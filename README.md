@@ -2,7 +2,7 @@
 
 **When a retrieval system finds every source, can a small model use the evidence?**
 
-Seven retrievers, 60 linked notes and 72 questions. Two of the retrievers feed the same local Qwen reader for 144 recorded answers. The benchmark includes a compatibility check against the [Second Brain starter](https://github.com/ilya-yarats/building-a-second-brain/tree/6dfad3267ea2b0a8813a102de4fbbe06a0369bf2) and runs entirely on fictional data.
+Seven retrievers, 60 linked notes and 72 questions. Two of the retrievers feed the same local Qwen reader for 144 recorded answers. The benchmark includes a compatibility check against the [Second Brain starter](https://github.com/ilya-yarats/building-a-second-brain/tree/a7b49faf051ff9d1cae6395985baf191b19a35bd) and runs entirely on fictional data.
 
 [Full scorecard and every prediction](results/REPORT.md) · [Cases](data/cases.json) · [Notes](data/notes.json) · [Method](#method) · [Reproduce](#reproduce)
 
@@ -75,7 +75,7 @@ The integration test renders the fictional notes as Markdown and wiki links in a
 
 ```bash
 git clone https://github.com/ilya-yarats/building-a-second-brain.git run/starter
-git -C run/starter checkout --detach 6dfad3267ea2b0a8813a102de4fbbe06a0369bf2
+git -C run/starter checkout --detach a7b49faf051ff9d1cae6395985baf191b19a35bd
 python3 compare_starter.py run/starter/profiles/agentic/overlay/scripts/retrieval_eval.py
 ```
 
