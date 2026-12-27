@@ -1,0 +1,638 @@
+[
+  {
+    "id": "a01",
+    "kind": "direct",
+    "query": "How far before the tightest bend is the first listening post at Cinder Loop?",
+    "gold": [
+      "A01"
+    ],
+    "answer": "eighteen metres"
+  },
+  {
+    "id": "a02",
+    "kind": "paraphrase",
+    "query": "Which wheel shaft gets the triangular mark when Cinder Loop staff prepare a drawing?",
+    "gold": [
+      "A03"
+    ],
+    "answer": "leading axle"
+  },
+  {
+    "id": "a03",
+    "kind": "paraphrase",
+    "query": "What file holds the original wheel drawings near the machine tool at Cinder Loop?",
+    "gold": [
+      "A03"
+    ],
+    "answer": "blue folio"
+  },
+  {
+    "id": "a04",
+    "kind": "conflict",
+    "query": "How long does Cinder Loop currently keep raw audio from the bend?",
+    "gold": [
+      "A05"
+    ],
+    "answer": "thirty days"
+  },
+  {
+    "id": "a05",
+    "kind": "bridge",
+    "query": "Which shed reviews a Cinder Loop recording with a sharp squeal on entry?",
+    "gold": [
+      "A01",
+      "A02"
+    ],
+    "answer": "Juniper shed"
+  },
+  {
+    "id": "a06",
+    "kind": "unanswerable",
+    "query": "What sampling rate does the exit microphone at Cinder Loop use?",
+    "gold": [],
+    "answer": "UNKNOWN"
+  },
+  {
+    "id": "a07",
+    "kind": "direct",
+    "query": "Which pier provides the view for boarding ramp photographs at Opal Narrows?",
+    "gold": [
+      "A06"
+    ],
+    "answer": "eastern pier"
+  },
+  {
+    "id": "a08",
+    "kind": "paraphrase",
+    "query": "Where is the Opal Narrows tally device sheltered from wet weather?",
+    "gold": [
+      "A08"
+    ],
+    "answer": "old ticket booth"
+  },
+  {
+    "id": "a09",
+    "kind": "paraphrase",
+    "query": "Which sailing brings the completed Opal Narrows passenger forms back?",
+    "gold": [
+      "A08"
+    ],
+    "answer": "last ferry"
+  },
+  {
+    "id": "a10",
+    "kind": "conflict",
+    "query": "Which lane should cyclists queue in under the current Opal Narrows boarding plan?",
+    "gold": [
+      "A10"
+    ],
+    "answer": "orchard lane"
+  },
+  {
+    "id": "a11",
+    "kind": "bridge",
+    "query": "Which locker receives a request for a gap in the rubber edging on the Opal Narrows ramp?",
+    "gold": [
+      "A06",
+      "A07"
+    ],
+    "answer": "Willow locker"
+  },
+  {
+    "id": "a12",
+    "kind": "unanswerable",
+    "query": "What is the maximum number of cargo bikes allowed on an Opal Narrows crossing?",
+    "gold": [],
+    "answer": "UNKNOWN"
+  },
+  {
+    "id": "a13",
+    "kind": "direct",
+    "query": "How many bands describe fog depth in the Thistle Shelf weather log?",
+    "gold": [
+      "A11"
+    ],
+    "answer": "three bands"
+  },
+  {
+    "id": "a14",
+    "kind": "paraphrase",
+    "query": "What visual aid reveals distortion in new glazing on the Thistle Shelf cable cars?",
+    "gold": [
+      "A13"
+    ],
+    "answer": "striped card"
+  },
+  {
+    "id": "a15",
+    "kind": "paraphrase",
+    "query": "What protects the Thistle Shelf window test pattern from bending in storage?",
+    "gold": [
+      "A13"
+    ],
+    "answer": "linen sleeve"
+  },
+  {
+    "id": "a16",
+    "kind": "conflict",
+    "query": "What is the current interval between cabin window washes at Thistle Shelf?",
+    "gold": [
+      "A15"
+    ],
+    "answer": "twenty trips"
+  },
+  {
+    "id": "a17",
+    "kind": "bridge",
+    "query": "Which binder holds a Thistle Shelf observation when cloud hides the upper platform from the valley station?",
+    "gold": [
+      "A11",
+      "A12"
+    ],
+    "answer": "copper binder"
+  },
+  {
+    "id": "a18",
+    "kind": "unanswerable",
+    "query": "How high above the valley station is the upper platform at Thistle Shelf?",
+    "gold": [],
+    "answer": "UNKNOWN"
+  },
+  {
+    "id": "a19",
+    "kind": "direct",
+    "query": "How many bays does Quarry Finch assign to electric bus inspections?",
+    "gold": [
+      "A16"
+    ],
+    "answer": "four bays"
+  },
+  {
+    "id": "a20",
+    "kind": "paraphrase",
+    "query": "Where in Quarry Finch are replacement casings for bus mirrors stored?",
+    "gold": [
+      "A18"
+    ],
+    "answer": "mezzanine"
+  },
+  {
+    "id": "a21",
+    "kind": "paraphrase",
+    "query": "What detail on a Quarry Finch mirror part label identifies the range of buses it fits?",
+    "gold": [
+      "A18"
+    ],
+    "answer": "vehicle series"
+  },
+  {
+    "id": "a22",
+    "kind": "conflict",
+    "query": "How many signatures does a parts discrepancy report require at Quarry Finch today?",
+    "gold": [
+      "A20"
+    ],
+    "answer": "one signature"
+  },
+  {
+    "id": "a23",
+    "kind": "bridge",
+    "query": "Which bench should receive a Quarry Finch intake card for uneven wear on a charging shoe?",
+    "gold": [
+      "A16",
+      "A17"
+    ],
+    "answer": "contact bench"
+  },
+  {
+    "id": "a24",
+    "kind": "unanswerable",
+    "query": "What is the charging power of an electric bus bay at Quarry Finch?",
+    "gold": [],
+    "answer": "UNKNOWN"
+  },
+  {
+    "id": "b01",
+    "kind": "direct",
+    "query": "How long does the Copperfin receipt ledger retain event identifiers?",
+    "gold": [
+      "B01"
+    ],
+    "answer": "36 hours"
+  },
+  {
+    "id": "b02",
+    "kind": "paraphrase",
+    "query": "After a reboot, where does a Copperfin subscriber pick up the stream?",
+    "gold": [
+      "B02"
+    ],
+    "answer": "last committed offset"
+  },
+  {
+    "id": "b03",
+    "kind": "paraphrase",
+    "query": "Which Copperfin store helps recognize an inventory update that has already been processed?",
+    "gold": [
+      "B01"
+    ],
+    "answer": "receipt ledger"
+  },
+  {
+    "id": "b04",
+    "kind": "conflict",
+    "query": "What is the current aggregate replay rate limit for Copperfin in events per second?",
+    "gold": [
+      "B03"
+    ],
+    "answer": "240"
+  },
+  {
+    "id": "b05",
+    "kind": "bridge",
+    "query": "Which reviewer authorizes release of a Copperfin event diverted because its warehouse code is missing?",
+    "gold": [
+      "B02",
+      "B04"
+    ],
+    "answer": "dispatch supervisor"
+  },
+  {
+    "id": "b06",
+    "kind": "unanswerable",
+    "query": "How many partitions does the Copperfin inventory stream have?",
+    "gold": [],
+    "answer": "UNKNOWN"
+  },
+  {
+    "id": "b07",
+    "kind": "direct",
+    "query": "How often does the Larchglass freshness monitor sample the watermark?",
+    "gold": [
+      "B06"
+    ],
+    "answer": "15 seconds"
+  },
+  {
+    "id": "b08",
+    "kind": "paraphrase",
+    "query": "Which destination handles Larchglass price lookups when the nearest copy is stale?",
+    "gold": [
+      "B07"
+    ],
+    "answer": "writer"
+  },
+  {
+    "id": "b09",
+    "kind": "paraphrase",
+    "query": "What field tells a Larchglass reader how far the catalog copy has caught up?",
+    "gold": [
+      "B06"
+    ],
+    "answer": "commit watermark"
+  },
+  {
+    "id": "b10",
+    "kind": "conflict",
+    "query": "How many consecutive missed heartbeats does the active Larchglass failover rule require before promotion?",
+    "gold": [
+      "B08"
+    ],
+    "answer": "three"
+  },
+  {
+    "id": "b11",
+    "kind": "bridge",
+    "query": "How many workers are reserved for overflow at the destination used for Larchglass product images during replication lag?",
+    "gold": [
+      "B07",
+      "B09"
+    ],
+    "answer": "12 workers"
+  },
+  {
+    "id": "b12",
+    "kind": "unanswerable",
+    "query": "How many regions host Larchglass catalog replicas?",
+    "gold": [],
+    "answer": "UNKNOWN"
+  },
+  {
+    "id": "b13",
+    "kind": "direct",
+    "query": "How long is the Flintmere alert grouping window?",
+    "gold": [
+      "B11"
+    ],
+    "answer": "eight minutes"
+  },
+  {
+    "id": "b14",
+    "kind": "paraphrase",
+    "query": "What label does Flintmere give an incident when one probe keeps alternating between healthy and unhealthy?",
+    "gold": [
+      "B12"
+    ],
+    "answer": "intermittent"
+  },
+  {
+    "id": "b15",
+    "kind": "paraphrase",
+    "query": "For two Flintmere alerts within the same grouping window, which attribute determines whether they share a page?",
+    "gold": [
+      "B11"
+    ],
+    "answer": "failure domain"
+  },
+  {
+    "id": "b16",
+    "kind": "conflict",
+    "query": "Under the current Flintmere escalation policy, how long does the primary responder have to acknowledge a critical page?",
+    "gold": [
+      "B13"
+    ],
+    "answer": "four minutes"
+  },
+  {
+    "id": "b17",
+    "kind": "bridge",
+    "query": "Where does the backup rotation that receives unanswered Flintmere escalations record outstanding incidents?",
+    "gold": [
+      "B12",
+      "B14"
+    ],
+    "answer": "watch journal"
+  },
+  {
+    "id": "b18",
+    "kind": "unanswerable",
+    "query": "How long does Flintmere retain the incident review queue before deletion?",
+    "gold": [],
+    "answer": "UNKNOWN"
+  },
+  {
+    "id": "b19",
+    "kind": "direct",
+    "query": "How large is the sample of records checked by the Mossrelay verifier?",
+    "gold": [
+      "B16"
+    ],
+    "answer": "80 rows"
+  },
+  {
+    "id": "b20",
+    "kind": "paraphrase",
+    "query": "Which artifact does Mossrelay consult to see if the recovered table has the expected number of entries?",
+    "gold": [
+      "B16"
+    ],
+    "answer": "manifest"
+  },
+  {
+    "id": "b21",
+    "kind": "paraphrase",
+    "query": "How does the Mossrelay coordinator flag a backup that fails verification?",
+    "gold": [
+      "B17"
+    ],
+    "answer": "suspect"
+  },
+  {
+    "id": "b22",
+    "kind": "conflict",
+    "query": "How many verified snapshots does the current Mossrelay policy keep in fast storage?",
+    "gold": [
+      "B18"
+    ],
+    "answer": "14"
+  },
+  {
+    "id": "b23",
+    "kind": "bridge",
+    "query": "How long is the normal grace period for temporary volumes in the environment used for Mossrelay recovery drills?",
+    "gold": [
+      "B17",
+      "B19"
+    ],
+    "answer": "90 minutes"
+  },
+  {
+    "id": "b24",
+    "kind": "unanswerable",
+    "query": "How frequently does Mossrelay create a new snapshot?",
+    "gold": [],
+    "answer": "UNKNOWN"
+  },
+  {
+    "id": "c01",
+    "kind": "direct",
+    "query": "How wide is the largest blister on the Saltlight Panorama?",
+    "gold": [
+      "C01"
+    ],
+    "answer": "twelve millimeters"
+  },
+  {
+    "id": "c02",
+    "kind": "paraphrase",
+    "query": "Which landmark on the Saltlight painting has a smooth join behind it?",
+    "gold": [
+      "C01"
+    ],
+    "answer": "lighthouse"
+  },
+  {
+    "id": "c03",
+    "kind": "paraphrase",
+    "query": "What material closed the crack at the bottom of the gilded Saltlight surround?",
+    "gold": [
+      "C04"
+    ],
+    "answer": "tinted wax"
+  },
+  {
+    "id": "c04",
+    "kind": "conflict",
+    "query": "What maximum light level is now permitted on the painted surface of Saltlight?",
+    "gold": [
+      "C05"
+    ],
+    "answer": "forty lux"
+  },
+  {
+    "id": "c05",
+    "kind": "bridge",
+    "query": "What lines the support rails of the carrier assigned to the Saltlight jetty panels?",
+    "gold": [
+      "C01",
+      "C02"
+    ],
+    "answer": "charcoal felt"
+  },
+  {
+    "id": "c06",
+    "kind": "unanswerable",
+    "query": "What pigment gives the Saltlight Panorama its blue glaze?",
+    "gold": [],
+    "answer": "UNKNOWN"
+  },
+  {
+    "id": "c07",
+    "kind": "direct",
+    "query": "What marks the replacement clapper in the Tern Glass Orchestra?",
+    "gold": [
+      "C06"
+    ],
+    "answer": "cobalt bead"
+  },
+  {
+    "id": "c08",
+    "kind": "paraphrase",
+    "query": "What shape of crack was found just below the lip of the tiniest Tern bell?",
+    "gold": [
+      "C06"
+    ],
+    "answer": "star fracture"
+  },
+  {
+    "id": "c09",
+    "kind": "paraphrase",
+    "query": "Which component silenced the rattle from the Tern audio mounting hardware?",
+    "gold": [
+      "C09"
+    ],
+    "answer": "leather washer"
+  },
+  {
+    "id": "c10",
+    "kind": "conflict",
+    "query": "What equipment plays the Tern ensemble recording for gallery visitors under the current arrangement?",
+    "gold": [
+      "C10"
+    ],
+    "answer": "directional horns"
+  },
+  {
+    "id": "c11",
+    "kind": "bridge",
+    "query": "What keeps curved objects from rolling in the upper compartment of the cabinet that houses the cracked Tern bell?",
+    "gold": [
+      "C06",
+      "C07"
+    ],
+    "answer": "cork wedges"
+  },
+  {
+    "id": "c12",
+    "kind": "unanswerable",
+    "query": "What pitch did the smallest Tern bell produce before it cracked?",
+    "gold": [],
+    "answer": "UNKNOWN"
+  },
+  {
+    "id": "c13",
+    "kind": "direct",
+    "query": "How many reels of marsh sounds are in Ember Reed?",
+    "gold": [
+      "C11"
+    ],
+    "answer": "nine"
+  },
+  {
+    "id": "c14",
+    "kind": "paraphrase",
+    "query": "Which bird is audible at the very start of the last Ember Reed tape?",
+    "gold": [
+      "C11"
+    ],
+    "answer": "bittern"
+  },
+  {
+    "id": "c15",
+    "kind": "paraphrase",
+    "query": "What physical defect caused the recurring noise amid the frogs in Ember Reed?",
+    "gold": [
+      "C14"
+    ],
+    "answer": "stiff splice"
+  },
+  {
+    "id": "c16",
+    "kind": "conflict",
+    "query": "What is the primary grouping criterion in the current Ember Reed catalog?",
+    "gold": [
+      "C15"
+    ],
+    "answer": "habitat type"
+  },
+  {
+    "id": "c17",
+    "kind": "bridge",
+    "query": "What guides the supply side of the deck assigned to the triangle-marked Ember Reed recording?",
+    "gold": [
+      "C11",
+      "C12"
+    ],
+    "answer": "sapphire guide"
+  },
+  {
+    "id": "c18",
+    "kind": "unanswerable",
+    "query": "How many minutes of marsh sounds are on the final Ember Reed reel?",
+    "gold": [],
+    "answer": "UNKNOWN"
+  },
+  {
+    "id": "c19",
+    "kind": "direct",
+    "query": "How many stitched islands does the Moth Atlas contain?",
+    "gold": [
+      "C16"
+    ],
+    "answer": "six"
+  },
+  {
+    "id": "c20",
+    "kind": "paraphrase",
+    "query": "Which embroidery technique outlines the southern shores in the Moth Atlas?",
+    "gold": [
+      "C19"
+    ],
+    "answer": "chain stitch"
+  },
+  {
+    "id": "c21",
+    "kind": "paraphrase",
+    "query": "How are ports represented on the Moth Atlas?",
+    "gold": [
+      "C19"
+    ],
+    "answer": "Tiny knots"
+  },
+  {
+    "id": "c22",
+    "kind": "conflict",
+    "query": "Under the latest loan terms, what supports the Moth Atlas during transport?",
+    "gold": [
+      "C20"
+    ],
+    "answer": "rigid panel"
+  },
+  {
+    "id": "c23",
+    "kind": "bridge",
+    "query": "What improves contrast under the stage of the instrument assigned to the torn Moth Atlas border sample?",
+    "gold": [
+      "C16",
+      "C17"
+    ],
+    "answer": "green filter"
+  },
+  {
+    "id": "c24",
+    "kind": "unanswerable",
+    "query": "How long is the silver shipping route on the Moth Atlas?",
+    "gold": [],
+    "answer": "UNKNOWN"
+  }
+]

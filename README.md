@@ -1,0 +1,96 @@
+# Second Brain · RAG benchmark
+
+**When a retrieval system finds every source, can a small model use the evidence?**
+
+Seven retrievers, 60 linked notes and 72 questions. Two of the retrievers feed the same local Qwen reader for 144 recorded answers. The benchmark includes a compatibility check against the [Second Brain starter](https://github.com/ilya-yarats/building-a-second-brain/tree/6dfad3267ea2b0a8813a102de4fbbe06a0369bf2) and runs entirely on fictional data.
+
+[Full scorecard and every prediction](results/REPORT.md) · [Cases](data/cases.json) · [Notes](data/notes.json) · [Method](#method) · [Reproduce](#reproduce)
+
+![BM25 retrieved complete evidence for 57 of 60 cases and three-way fusion for 59. The reader returned 14 and 16 exact answers with complete citations respectively.](results/evidence.svg)
+
+## What changed
+
+Three-way rank fusion recovered the full evidence set in **59 of 60** answerable cases, up from **57** with BM25. Both runs produced 26 exact answer matches. Requiring the correct source set reduced that count to 16 for fusion and 14 for BM25. On the other 12 questions, where no answer existed, the reader correctly abstained 8 times with fusion and 7 times with BM25.
+
+| Search method | Hit@1 | All@5 | MRR | p95 per query |
+|:--|--:|--:|--:|--:|
+| Starter log TF | 70.0% | 91.7% | 0.821 | 0.152 ms |
+| BM25 | 76.7% | 95.0% | 0.855 | 0.180 ms |
+| Weighted text | 53.3% | 80.0% | 0.698 | 0.624 ms |
+| Weighted text + one hop | 48.3% | 76.7% | 0.668 | 0.631 ms |
+| MiniLM | 83.3% | 95.0% | **0.907** | 9.690 ms |
+| BM25 + MiniLM | 76.7% | **98.3%** | 0.874 | 9.573 ms |
+| BM25 + MiniLM + linked text | **83.3%** | **98.3%** | 0.902 | 10.302 ms |
+
+**Engineering decision.** Keep BM25 as the low-latency baseline. If coverage of multi-note evidence matters, test two-way fusion first. Adding the linked branch gave no extra complete sets here. One-hop expansion alone pushed relevant notes down on some queries. The reader remains the limiting step under the strict citation metric.
+
+Only two retrieval variants went through generation. The observed difference in fully correct responses is small. Its paired project-bootstrap interval spans zero, from −3.3 to +10.0 percentage points. These data do not establish a general winner.
+
+## Read three failures
+
+- **Missing context · [a23](results/REPORT.md#a23--bridge).** A workshop note assigns uneven wear a *fern stamp*. The missing register maps that stamp to the *contact bench*. Both systems returned the first note alone from this pair. A hit-based metric counts this as success.
+- **Incomplete attribution · [a05](results/REPORT.md#a05--bridge).** The reader answered *Juniper shed* correctly. It cited the note assigning a sound label and omitted the directory linking that label to the shed.
+- **Scoring boundary · [a01](results/REPORT.md#a01--direct).** The model returned *18 metres* with the right source. The reference says *eighteen metres*. Strict matching rejected it. Inspect the raw predictions before interpreting the rate as factual accuracy.
+
+The next experiment would compare a reader that extracts and cites intermediate evidence before answering, with a fresh project-level holdout. A separate numeric-equivalence metric would quantify formatting errors while preserving the strict baseline.
+
+## Reproduce
+
+### Inspect the saved run on any platform
+
+Python 3.11 and the standard library suffice. No account, model download or API key is needed for these commands.
+
+```bash
+python3 -m unittest -v
+python3 inspect_case.py a23
+python3 inspect_case.py a05 --method bm25
+python3 report.py
+python3 chart.py
+python3 benchmark.py --out run/lexical
+```
+
+The tests rebuild the four lexical rankings, verify both fusion rankings using the recorded dense order, check that each reader saw the correct top five and rescore all outputs. The last command times the lexical methods alone. The report and chart commands regenerate the tracked summaries from the saved logs.
+
+### Run retrieval and generation from scratch
+
+Tested with Python 3.11.14 on an Apple M1 Pro. The full reader uses MLX on Apple silicon. Create a dedicated model directory. The initial download is approximately 1 GB. [MiniLM](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/tree/1110a243fdf4706b3f48f1d95db1a4f5529b4d41) and [Qwen2.5 1.5B Instruct, 4-bit](https://huggingface.co/mlx-community/Qwen2.5-1.5B-Instruct-4bit/tree/8b403126fc14f14cfc99bb4cfa72ecbc129ea677) are pinned by revision and file checksum in [models.py](models.py). Model weights stay outside version control.
+
+```bash
+python3.11 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements-macos.txt
+python models.py --models models
+python models.py --models models --check-only
+export TOKENIZERS_PARALLELISM=false HF_HUB_OFFLINE=1
+python benchmark.py --models models --repeats 10 --out run
+python reader.py --models models --out run
+python report.py --out run
+```
+
+Open `run/REPORT.md` alongside [the published run](results/REPORT.md). Model kernels, device load and runtime versions can change timings or greedy decoding near a tie. The run folder is ignored by Git. Keep the model cache and the full logs from the same run together when reproducing the experiment.
+
+### Verify compatibility with Second Brain
+
+The integration test renders the fictional notes as Markdown and wiki links in a temporary vault. It checks the pinned upstream script checksum before executing it on that vault. **All 60 top-five lists and first relevant ranks matched** the local log-TF implementation. Only this baseline is a parity test. Other retrieval designs below are experiments on the same public fixture.
+
+```bash
+git clone https://github.com/ilya-yarats/building-a-second-brain.git run/starter
+git -C run/starter checkout --detach 6dfad3267ea2b0a8813a102de4fbbe06a0369bf2
+python3 compare_starter.py run/starter/profiles/agentic/overlay/scripts/retrieval_eval.py
+```
+
+## Method
+
+**Corpus.** Twelve fictional projects each contain five notes and six questions. The topics are transit operations, software reliability and museum conservation. Each project contributes one direct lookup, two paraphrases, one current-versus-retired rule, one question requiring two linked notes and one unanswerable question. Relevance labels and answers live in a separate file. The retrievers see text and links, and the reader receives five numbered texts and a question. The project IDs, reference answer, question type and gold evidence are withheld from the prompt.
+
+The AI-assisted synthetic fixture was checked for link integrity, source spans, ambiguous wording and identifiers. Two queries were clarified during a pilot. The reported run uses the revised fixture throughout. It is a development benchmark with shared vocabulary and short notes. There is no unseen test set or claim about a personal vault, customer traffic or production latency.
+
+**Retrieval.** Each whole note is one document. Log TF sums 1 + ln(term frequency) for matching query tokens. BM25 uses k1 = 1.2 and b = 0.75. Weighted text awards six points for a title substring and up to three occurrences per token in the combined text. The linked variant distributes 35% of each of the two top notes’ original scores across their outgoing neighbors as a bonus, once. The comparison of weighted text with linked text isolates this bonus. Three-way fusion adds the entire linked retriever.
+
+MiniLM uses a single-thread CPU ONNX session, masked mean pooling and unit-normalized vectors. Dense ranking uses cosine similarity. Reciprocal rank fusion sums 1 / (60 + rank) across complete rankings with equal weights. All ties use ascending note ID.
+
+**Scoring.** Hit@k counts questions with at least one relevant result. All@5 requires every relevant note. Recall@5 averages the fraction of relevant notes retrieved per question. MRR uses the full first relevant rank. nDCG@5 uses binary relevance. Only 60 answerable cases enter these metrics. Reader scores use those same 60 cases and a separate abstention denominator of 12.
+
+**Reader.** Both systems use the [same prompt](reader.py), greedy decoding, a 32-token cap and alternating evaluation order. Exact match compares case-folded word tokens after removing bracketed source indices. Numeric spelling, missing units and extra words matter. Citation scoring compares the set of cited note IDs with the full reference set. The strict joint score requires both. This checks attribution against labels and does not judge semantic entailment. Abstention requires UNKNOWN without a citation.
+
+**Timing.** Each retriever warmed up on the full set before ten shuffled passes over all 72 questions. Nearest-rank p50 and p95 cover query processing and ranking, including query encoding, with an in-memory index. Model loading, document encoding and disk I/O are excluded. Reader time covers prompt formatting, tokenization and generation after warm-up. Each reader condition runs once per question. The [raw retrieval log](results/retrieval.json) includes all 5,040 timings. The [reader log](results/answers.json) stores the contexts, outputs and timings. The [machine-readable scorecard](results/summary.json) includes paired intervals and results by question type.

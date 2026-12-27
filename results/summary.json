@@ -1,0 +1,362 @@
+{
+  "dataset": "9dc417644950294ecca1f6a53eea55bea6ee97def646c4a5d45eb7d246969911",
+  "retrieval": {
+    "logtf": {
+      "overall": {
+        "hit1": 0.7,
+        "hit5": 0.966667,
+        "complete5": 0.916667,
+        "recall5": 0.941667,
+        "rr": 0.820694,
+        "ndcg5": 0.828699,
+        "p50_ms": 0.107,
+        "p95_ms": 0.152
+      },
+      "slices": {
+        "bridge": {
+          "hit1": 0.916667,
+          "hit5": 1,
+          "complete5": 0.75,
+          "recall5": 0.875,
+          "rr": 0.958333,
+          "ndcg5": 0.841262
+        },
+        "conflict": {
+          "hit1": 0.416667,
+          "hit5": 1,
+          "complete5": 1,
+          "recall5": 1.0,
+          "rr": 0.694444,
+          "ndcg5": 0.773798
+        },
+        "direct": {
+          "hit1": 1,
+          "hit5": 1,
+          "complete5": 1,
+          "recall5": 1.0,
+          "rr": 1.0,
+          "ndcg5": 1.0
+        },
+        "paraphrase": {
+          "hit1": 0.583333,
+          "hit5": 0.916667,
+          "complete5": 0.916667,
+          "recall5": 0.916667,
+          "rr": 0.725347,
+          "ndcg5": 0.764219
+        }
+      }
+    },
+    "bm25": {
+      "overall": {
+        "hit1": 0.766667,
+        "hit5": 0.966667,
+        "complete5": 0.95,
+        "recall5": 0.958333,
+        "rr": 0.854762,
+        "ndcg5": 0.872887,
+        "p50_ms": 0.126,
+        "p95_ms": 0.18
+      },
+      "slices": {
+        "bridge": {
+          "hit1": 0.916667,
+          "hit5": 1,
+          "complete5": 0.916667,
+          "recall5": 0.958333,
+          "rr": 0.958333,
+          "ndcg5": 0.935525
+        },
+        "conflict": {
+          "hit1": 0.666667,
+          "hit5": 1,
+          "complete5": 1,
+          "recall5": 1.0,
+          "rr": 0.833333,
+          "ndcg5": 0.876977
+        },
+        "direct": {
+          "hit1": 1,
+          "hit5": 1,
+          "complete5": 1,
+          "recall5": 1.0,
+          "rr": 1.0,
+          "ndcg5": 1.0
+        },
+        "paraphrase": {
+          "hit1": 0.625,
+          "hit5": 0.916667,
+          "complete5": 0.916667,
+          "recall5": 0.916667,
+          "rr": 0.741071,
+          "ndcg5": 0.775967
+        }
+      }
+    },
+    "weighted": {
+      "overall": {
+        "hit1": 0.533333,
+        "hit5": 0.933333,
+        "complete5": 0.8,
+        "recall5": 0.866667,
+        "rr": 0.698279,
+        "ndcg5": 0.704229,
+        "p50_ms": 0.433,
+        "p95_ms": 0.624
+      },
+      "slices": {
+        "bridge": {
+          "hit1": 0.75,
+          "hit5": 0.916667,
+          "complete5": 0.25,
+          "recall5": 0.583333,
+          "rr": 0.813542,
+          "ndcg5": 0.589417
+        },
+        "conflict": {
+          "hit1": 0.583333,
+          "hit5": 1,
+          "complete5": 1,
+          "recall5": 1.0,
+          "rr": 0.756944,
+          "ndcg5": 0.818622
+        },
+        "direct": {
+          "hit1": 0.75,
+          "hit5": 1,
+          "complete5": 1,
+          "recall5": 1.0,
+          "rr": 0.861111,
+          "ndcg5": 0.896822
+        },
+        "paraphrase": {
+          "hit1": 0.291667,
+          "hit5": 0.875,
+          "complete5": 0.875,
+          "recall5": 0.875,
+          "rr": 0.529898,
+          "ndcg5": 0.608141
+        }
+      }
+    },
+    "linked": {
+      "overall": {
+        "hit1": 0.483333,
+        "hit5": 0.883333,
+        "complete5": 0.766667,
+        "recall5": 0.825,
+        "rr": 0.667733,
+        "ndcg5": 0.681661,
+        "p50_ms": 0.448,
+        "p95_ms": 0.631
+      },
+      "slices": {
+        "bridge": {
+          "hit1": 0.333333,
+          "hit5": 0.833333,
+          "complete5": 0.25,
+          "recall5": 0.541667,
+          "rr": 0.57702,
+          "ndcg5": 0.474452
+        },
+        "conflict": {
+          "hit1": 0.75,
+          "hit5": 1,
+          "complete5": 1,
+          "recall5": 1.0,
+          "rr": 0.854167,
+          "ndcg5": 0.891045
+        },
+        "direct": {
+          "hit1": 0.75,
+          "hit5": 1,
+          "complete5": 1,
+          "recall5": 1.0,
+          "rr": 0.875,
+          "ndcg5": 0.907732
+        },
+        "paraphrase": {
+          "hit1": 0.291667,
+          "hit5": 0.791667,
+          "complete5": 0.791667,
+          "recall5": 0.791667,
+          "rr": 0.51624,
+          "ndcg5": 0.567537
+        }
+      }
+    },
+    "dense": {
+      "overall": {
+        "hit1": 0.833333,
+        "hit5": 1,
+        "complete5": 0.95,
+        "recall5": 0.975,
+        "rr": 0.906944,
+        "ndcg5": 0.898369,
+        "p50_ms": 6.99,
+        "p95_ms": 9.69
+      },
+      "slices": {
+        "bridge": {
+          "hit1": 0.916667,
+          "hit5": 1,
+          "complete5": 0.75,
+          "recall5": 0.875,
+          "rr": 0.9375,
+          "ndcg5": 0.790468
+        },
+        "conflict": {
+          "hit1": 0.583333,
+          "hit5": 1,
+          "complete5": 1,
+          "recall5": 1.0,
+          "rr": 0.791667,
+          "ndcg5": 0.846221
+        },
+        "direct": {
+          "hit1": 0.916667,
+          "hit5": 1,
+          "complete5": 1,
+          "recall5": 1.0,
+          "rr": 0.958333,
+          "ndcg5": 0.969244
+        },
+        "paraphrase": {
+          "hit1": 0.875,
+          "hit5": 1,
+          "complete5": 1,
+          "recall5": 1.0,
+          "rr": 0.923611,
+          "ndcg5": 0.942955
+        }
+      }
+    },
+    "fusion": {
+      "overall": {
+        "hit1": 0.766667,
+        "hit5": 1,
+        "complete5": 0.983333,
+        "recall5": 0.991667,
+        "rr": 0.873611,
+        "ndcg5": 0.895757,
+        "p50_ms": 7.12,
+        "p95_ms": 9.573
+      },
+      "slices": {
+        "bridge": {
+          "hit1": 0.833333,
+          "hit5": 1,
+          "complete5": 0.916667,
+          "recall5": 0.958333,
+          "rr": 0.916667,
+          "ndcg5": 0.886365
+        },
+        "conflict": {
+          "hit1": 0.5,
+          "hit5": 1,
+          "complete5": 1,
+          "recall5": 1.0,
+          "rr": 0.75,
+          "ndcg5": 0.815465
+        },
+        "direct": {
+          "hit1": 1,
+          "hit5": 1,
+          "complete5": 1,
+          "recall5": 1.0,
+          "rr": 1.0,
+          "ndcg5": 1.0
+        },
+        "paraphrase": {
+          "hit1": 0.75,
+          "hit5": 1,
+          "complete5": 1,
+          "recall5": 1.0,
+          "rr": 0.850694,
+          "ndcg5": 0.888478
+        }
+      }
+    },
+    "graph_fusion": {
+      "overall": {
+        "hit1": 0.833333,
+        "hit5": 1,
+        "complete5": 0.983333,
+        "recall5": 0.991667,
+        "rr": 0.901944,
+        "ndcg5": 0.905593,
+        "p50_ms": 7.681,
+        "p95_ms": 10.302
+      },
+      "slices": {
+        "bridge": {
+          "hit1": 0.916667,
+          "hit5": 1,
+          "complete5": 0.916667,
+          "recall5": 0.958333,
+          "rr": 0.944444,
+          "ndcg5": 0.852704
+        },
+        "conflict": {
+          "hit1": 0.833333,
+          "hit5": 1,
+          "complete5": 1,
+          "recall5": 1.0,
+          "rr": 0.916667,
+          "ndcg5": 0.938488
+        },
+        "direct": {
+          "hit1": 1,
+          "hit5": 1,
+          "complete5": 1,
+          "recall5": 1.0,
+          "rr": 1.0,
+          "ndcg5": 1.0
+        },
+        "paraphrase": {
+          "hit1": 0.708333,
+          "hit5": 1,
+          "complete5": 1,
+          "recall5": 1.0,
+          "rr": 0.824306,
+          "ndcg5": 0.868385
+        }
+      }
+    }
+  },
+  "reader": {
+    "bm25": {
+      "em": 0.433333,
+      "citations": 0.366667,
+      "grounded": 0.233333,
+      "abstain": 0.583333,
+      "p50_ms": 593.964,
+      "p95_ms": 717.304
+    },
+    "graph_fusion": {
+      "em": 0.433333,
+      "citations": 0.366667,
+      "grounded": 0.266667,
+      "abstain": 0.666667,
+      "p50_ms": 587.882,
+      "p95_ms": 666.885
+    }
+  },
+  "differences": {
+    "linked minus weighted / hit1": [
+      -0.05,
+      -0.13333,
+      0.03333
+    ],
+    "graph_fusion minus bm25 / complete5": [
+      0.03333,
+      0,
+      0.08333
+    ],
+    "graph_fusion minus bm25 / grounded": [
+      0.03333,
+      -0.03333,
+      0.1
+    ]
+  }
+}

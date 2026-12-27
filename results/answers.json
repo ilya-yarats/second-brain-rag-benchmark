@@ -1,0 +1,1877 @@
+{
+  "dataset": "9dc417644950294ecca1f6a53eea55bea6ee97def646c4a5d45eb7d246969911",
+  "results": [
+    {
+      "case": "a01",
+      "method": "bm25",
+      "context": [
+        "A01",
+        "A03",
+        "A05",
+        "A04",
+        "B08"
+      ],
+      "output": "18 metres [1]",
+      "ms": 621.083
+    },
+    {
+      "case": "a01",
+      "method": "graph_fusion",
+      "context": [
+        "A01",
+        "A03",
+        "A04",
+        "A05",
+        "A11"
+      ],
+      "output": "18 metres [1]",
+      "ms": 586.108
+    },
+    {
+      "case": "a02",
+      "method": "graph_fusion",
+      "context": [
+        "A03",
+        "A01",
+        "A04",
+        "A05",
+        "A07"
+      ],
+      "output": "Cinder Loop staff mark the leading axle with a chalk triangle before sketching the wheel profiles.",
+      "ms": 715.132
+    },
+    {
+      "case": "a02",
+      "method": "bm25",
+      "context": [
+        "A03",
+        "A04",
+        "A01",
+        "A05",
+        "A16"
+      ],
+      "output": "Chalk triangle [1]",
+      "ms": 630.912
+    },
+    {
+      "case": "a03",
+      "method": "bm25",
+      "context": [
+        "A03",
+        "A01",
+        "C03",
+        "A05",
+        "A04"
+      ],
+      "output": "Blue folio",
+      "ms": 572.374
+    },
+    {
+      "case": "a03",
+      "method": "graph_fusion",
+      "context": [
+        "A03",
+        "A01",
+        "A05",
+        "A04",
+        "A20"
+      ],
+      "output": "blue folio",
+      "ms": 576.601
+    },
+    {
+      "case": "a04",
+      "method": "graph_fusion",
+      "context": [
+        "A05",
+        "A04",
+        "A01",
+        "A03",
+        "C14"
+      ],
+      "output": "30 days [1]",
+      "ms": 566.196
+    },
+    {
+      "case": "a04",
+      "method": "bm25",
+      "context": [
+        "A05",
+        "A04",
+        "A01",
+        "A03",
+        "C07"
+      ],
+      "output": "30 days [1]",
+      "ms": 586.797
+    },
+    {
+      "case": "a05",
+      "method": "bm25",
+      "context": [
+        "A01",
+        "A03",
+        "A02",
+        "A05",
+        "A04"
+      ],
+      "output": "Juniper shed [1]",
+      "ms": 590.816
+    },
+    {
+      "case": "a05",
+      "method": "graph_fusion",
+      "context": [
+        "A01",
+        "A04",
+        "A05",
+        "A03",
+        "A02"
+      ],
+      "output": "Juniper shed [1]",
+      "ms": 596.974
+    },
+    {
+      "case": "a06",
+      "method": "graph_fusion",
+      "context": [
+        "A01",
+        "A05",
+        "A04",
+        "A03",
+        "C13"
+      ],
+      "output": "UNKNOWN",
+      "ms": 529.105
+    },
+    {
+      "case": "a06",
+      "method": "bm25",
+      "context": [
+        "A01",
+        "A05",
+        "A04",
+        "A03",
+        "C09"
+      ],
+      "output": "88.2 kHz",
+      "ms": 578.293
+    },
+    {
+      "case": "a07",
+      "method": "bm25",
+      "context": [
+        "A06",
+        "A10",
+        "A08",
+        "A09",
+        "A11"
+      ],
+      "output": "eastern pier [1]",
+      "ms": 647.78
+    },
+    {
+      "case": "a07",
+      "method": "graph_fusion",
+      "context": [
+        "A06",
+        "A10",
+        "A08",
+        "A09",
+        "C03"
+      ],
+      "output": "eastern pier [1]",
+      "ms": 639.282
+    },
+    {
+      "case": "a08",
+      "method": "graph_fusion",
+      "context": [
+        "A08",
+        "A09",
+        "A06",
+        "A10",
+        "A11"
+      ],
+      "output": "old ticket booth [1]",
+      "ms": 632.017
+    },
+    {
+      "case": "a08",
+      "method": "bm25",
+      "context": [
+        "A09",
+        "A06",
+        "A08",
+        "A10",
+        "A11"
+      ],
+      "output": "orchard lane [4]",
+      "ms": 628.253
+    },
+    {
+      "case": "a09",
+      "method": "bm25",
+      "context": [
+        "A08",
+        "A09",
+        "A10",
+        "A06",
+        "A15"
+      ],
+      "output": "UNKNOWN",
+      "ms": 603.315
+    },
+    {
+      "case": "a09",
+      "method": "graph_fusion",
+      "context": [
+        "A08",
+        "A10",
+        "A06",
+        "A09",
+        "A07"
+      ],
+      "output": "UNKNOWN",
+      "ms": 586.027
+    },
+    {
+      "case": "a10",
+      "method": "graph_fusion",
+      "context": [
+        "A10",
+        "A09",
+        "A06",
+        "A08",
+        "B13"
+      ],
+      "output": "orchard lane [1]",
+      "ms": 619.129
+    },
+    {
+      "case": "a10",
+      "method": "bm25",
+      "context": [
+        "A10",
+        "A09",
+        "A06",
+        "A08",
+        "B18"
+      ],
+      "output": "orchard lane [1]",
+      "ms": 620.451
+    },
+    {
+      "case": "a11",
+      "method": "bm25",
+      "context": [
+        "A06",
+        "A07",
+        "A09",
+        "A10",
+        "A08"
+      ],
+      "output": "Willow",
+      "ms": 603.829
+    },
+    {
+      "case": "a11",
+      "method": "graph_fusion",
+      "context": [
+        "A06",
+        "A09",
+        "A08",
+        "A10",
+        "A07"
+      ],
+      "output": "Willow",
+      "ms": 577.852
+    },
+    {
+      "case": "a12",
+      "method": "graph_fusion",
+      "context": [
+        "A10",
+        "A09",
+        "A08",
+        "A06",
+        "C18"
+      ],
+      "output": "2",
+      "ms": 578.188
+    },
+    {
+      "case": "a12",
+      "method": "bm25",
+      "context": [
+        "A10",
+        "A09",
+        "A06",
+        "C03",
+        "C18"
+      ],
+      "output": "8",
+      "ms": 590.224
+    },
+    {
+      "case": "a13",
+      "method": "bm25",
+      "context": [
+        "A11",
+        "A13",
+        "A15",
+        "A14",
+        "C13"
+      ],
+      "output": "3",
+      "ms": 529.887
+    },
+    {
+      "case": "a13",
+      "method": "graph_fusion",
+      "context": [
+        "A11",
+        "A13",
+        "A15",
+        "A14",
+        "B19"
+      ],
+      "output": "3",
+      "ms": 530.609
+    },
+    {
+      "case": "a14",
+      "method": "graph_fusion",
+      "context": [
+        "A13",
+        "A11",
+        "A15",
+        "A12",
+        "A14"
+      ],
+      "output": "Striped card [1]",
+      "ms": 586.379
+    },
+    {
+      "case": "a14",
+      "method": "bm25",
+      "context": [
+        "A13",
+        "A11",
+        "A15",
+        "A14",
+        "B19"
+      ],
+      "output": "Striped card [1]",
+      "ms": 600.044
+    },
+    {
+      "case": "a15",
+      "method": "bm25",
+      "context": [
+        "A13",
+        "A15",
+        "A14",
+        "A11",
+        "B18"
+      ],
+      "output": "Mossrelay current retention policy [5]",
+      "ms": 659.849
+    },
+    {
+      "case": "a15",
+      "method": "graph_fusion",
+      "context": [
+        "A13",
+        "A15",
+        "A14",
+        "A11",
+        "B19"
+      ],
+      "output": "linen sleeve [1]",
+      "ms": 638.85
+    },
+    {
+      "case": "a16",
+      "method": "graph_fusion",
+      "context": [
+        "A15",
+        "A13",
+        "A14",
+        "A11",
+        "B19"
+      ],
+      "output": "twenty trips [1]",
+      "ms": 586.469
+    },
+    {
+      "case": "a16",
+      "method": "bm25",
+      "context": [
+        "A15",
+        "A14",
+        "A13",
+        "A11",
+        "C05"
+      ],
+      "output": "twenty trips [1]",
+      "ms": 581.358
+    },
+    {
+      "case": "a17",
+      "method": "bm25",
+      "context": [
+        "A11",
+        "A12",
+        "A13",
+        "A15",
+        "B17"
+      ],
+      "output": "Copper binder [2]",
+      "ms": 604.756
+    },
+    {
+      "case": "a17",
+      "method": "graph_fusion",
+      "context": [
+        "A11",
+        "A13",
+        "A12",
+        "A15",
+        "A14"
+      ],
+      "output": "Copper binder [3]",
+      "ms": 597.589
+    },
+    {
+      "case": "a18",
+      "method": "graph_fusion",
+      "context": [
+        "A11",
+        "A15",
+        "A13",
+        "A14",
+        "B19"
+      ],
+      "output": "UNKNOWN",
+      "ms": 562.831
+    },
+    {
+      "case": "a18",
+      "method": "bm25",
+      "context": [
+        "A11",
+        "A14",
+        "A15",
+        "A13",
+        "B19"
+      ],
+      "output": "UNKNOWN",
+      "ms": 556.788
+    },
+    {
+      "case": "a19",
+      "method": "bm25",
+      "context": [
+        "A16",
+        "A18",
+        "A20",
+        "A19",
+        "A13"
+      ],
+      "output": "4",
+      "ms": 575.981
+    },
+    {
+      "case": "a19",
+      "method": "graph_fusion",
+      "context": [
+        "A16",
+        "A18",
+        "A20",
+        "A19",
+        "A07"
+      ],
+      "output": "4",
+      "ms": 564.333
+    },
+    {
+      "case": "a20",
+      "method": "graph_fusion",
+      "context": [
+        "A16",
+        "A18",
+        "A20",
+        "A19",
+        "A07"
+      ],
+      "output": "mezzanine [2]",
+      "ms": 632.03
+    },
+    {
+      "case": "a20",
+      "method": "bm25",
+      "context": [
+        "A16",
+        "A07",
+        "A20",
+        "A18",
+        "A19"
+      ],
+      "output": "mezzanine [4]",
+      "ms": 657.459
+    },
+    {
+      "case": "a21",
+      "method": "bm25",
+      "context": [
+        "A18",
+        "A16",
+        "A19",
+        "A20",
+        "B06"
+      ],
+      "output": "Vehicle series [UNKNOWN]",
+      "ms": 624.995
+    },
+    {
+      "case": "a21",
+      "method": "graph_fusion",
+      "context": [
+        "A18",
+        "A16",
+        "A20",
+        "A19",
+        "A02"
+      ],
+      "output": "Vehicle series [1]",
+      "ms": 597.056
+    },
+    {
+      "case": "a22",
+      "method": "graph_fusion",
+      "context": [
+        "A20",
+        "A19",
+        "A18",
+        "A16",
+        "C13"
+      ],
+      "output": "1",
+      "ms": 541.17
+    },
+    {
+      "case": "a22",
+      "method": "bm25",
+      "context": [
+        "A19",
+        "A20",
+        "A18",
+        "A16",
+        "C13"
+      ],
+      "output": "1 [4]",
+      "ms": 567.606
+    },
+    {
+      "case": "a23",
+      "method": "bm25",
+      "context": [
+        "A16",
+        "A18",
+        "A19",
+        "A20",
+        "A13"
+      ],
+      "output": "bay 4",
+      "ms": 560.045
+    },
+    {
+      "case": "a23",
+      "method": "graph_fusion",
+      "context": [
+        "A16",
+        "A18",
+        "A20",
+        "A19",
+        "C12"
+      ],
+      "output": "Lantern transfer bench [5]",
+      "ms": 644.548
+    },
+    {
+      "case": "a24",
+      "method": "graph_fusion",
+      "context": [
+        "A16",
+        "A18",
+        "A20",
+        "A19",
+        "C18"
+      ],
+      "output": "4 bays [1]",
+      "ms": 597.557
+    },
+    {
+      "case": "a24",
+      "method": "bm25",
+      "context": [
+        "A16",
+        "A19",
+        "A20",
+        "A18",
+        "B04"
+      ],
+      "output": "4 bays [1]",
+      "ms": 583.241
+    },
+    {
+      "case": "b01",
+      "method": "bm25",
+      "context": [
+        "B01",
+        "B07",
+        "C13",
+        "B02",
+        "B03"
+      ],
+      "output": "36 hours [1]",
+      "ms": 598.849
+    },
+    {
+      "case": "b01",
+      "method": "graph_fusion",
+      "context": [
+        "B01",
+        "B02",
+        "B05",
+        "B03",
+        "B04"
+      ],
+      "output": "36 hours [1]",
+      "ms": 587.882
+    },
+    {
+      "case": "b02",
+      "method": "graph_fusion",
+      "context": [
+        "B05",
+        "B03",
+        "B01",
+        "B19",
+        "B02"
+      ],
+      "output": "The last committed offset",
+      "ms": 564.08
+    },
+    {
+      "case": "b02",
+      "method": "bm25",
+      "context": [
+        "B02",
+        "B01",
+        "A07",
+        "B03",
+        "B05"
+      ],
+      "output": "The last committed offset [1]",
+      "ms": 592.558
+    },
+    {
+      "case": "b03",
+      "method": "bm25",
+      "context": [
+        "B05",
+        "C06",
+        "B01",
+        "B04",
+        "C12"
+      ],
+      "output": "Sedge cabinet [2]",
+      "ms": 638.522
+    },
+    {
+      "case": "b03",
+      "method": "graph_fusion",
+      "context": [
+        "B05",
+        "B01",
+        "B03",
+        "B02",
+        "A07"
+      ],
+      "output": "Willow",
+      "ms": 605.231
+    },
+    {
+      "case": "b04",
+      "method": "graph_fusion",
+      "context": [
+        "B03",
+        "B05",
+        "B01",
+        "B02",
+        "B13"
+      ],
+      "output": "240 events per second",
+      "ms": 646.435
+    },
+    {
+      "case": "b04",
+      "method": "bm25",
+      "context": [
+        "B03",
+        "B05",
+        "C05",
+        "B01",
+        "B02"
+      ],
+      "output": "240 events per second",
+      "ms": 611.575
+    },
+    {
+      "case": "b05",
+      "method": "bm25",
+      "context": [
+        "B01",
+        "B02",
+        "B04",
+        "A09",
+        "B18"
+      ],
+      "output": "Approval [3]",
+      "ms": 621.698
+    },
+    {
+      "case": "b05",
+      "method": "graph_fusion",
+      "context": [
+        "B01",
+        "B03",
+        "B02",
+        "B05",
+        "B04"
+      ],
+      "output": "The dispatch supervisor authorizes release of a Copperfin event diverted because its warehouse code is missing.",
+      "ms": 720.563
+    },
+    {
+      "case": "b06",
+      "method": "graph_fusion",
+      "context": [
+        "B05",
+        "B01",
+        "B03",
+        "B02",
+        "A18"
+      ],
+      "output": "UNKNOWN",
+      "ms": 548.738
+    },
+    {
+      "case": "b06",
+      "method": "bm25",
+      "context": [
+        "B05",
+        "B03",
+        "B01",
+        "C18",
+        "C13"
+      ],
+      "output": "UNKNOWN",
+      "ms": 547.458
+    },
+    {
+      "case": "b07",
+      "method": "bm25",
+      "context": [
+        "B06",
+        "B16",
+        "C13",
+        "B07",
+        "B10"
+      ],
+      "output": "Every 15 seconds [1]",
+      "ms": 638.713
+    },
+    {
+      "case": "b07",
+      "method": "graph_fusion",
+      "context": [
+        "B06",
+        "B07",
+        "B10",
+        "B08",
+        "B16"
+      ],
+      "output": "Every 15 seconds [1]",
+      "ms": 666.002
+    },
+    {
+      "case": "b08",
+      "method": "graph_fusion",
+      "context": [
+        "B07",
+        "B06",
+        "B08",
+        "B10",
+        "A17"
+      ],
+      "output": "cedar pool",
+      "ms": 597.348
+    },
+    {
+      "case": "b08",
+      "method": "bm25",
+      "context": [
+        "B07",
+        "B12",
+        "C05",
+        "B18",
+        "B08"
+      ],
+      "output": "cedar pool",
+      "ms": 525.84
+    },
+    {
+      "case": "b09",
+      "method": "bm25",
+      "context": [
+        "C13",
+        "B06",
+        "C15",
+        "C06",
+        "B08"
+      ],
+      "output": "[2]",
+      "ms": 562.351
+    },
+    {
+      "case": "b09",
+      "method": "graph_fusion",
+      "context": [
+        "B06",
+        "B10",
+        "B08",
+        "B07",
+        "C15"
+      ],
+      "output": "PRIMARY KEY [4]",
+      "ms": 604.593
+    },
+    {
+      "case": "b10",
+      "method": "graph_fusion",
+      "context": [
+        "B08",
+        "B10",
+        "B07",
+        "B06",
+        "A19"
+      ],
+      "output": "3",
+      "ms": 583.761
+    },
+    {
+      "case": "b10",
+      "method": "bm25",
+      "context": [
+        "B08",
+        "B10",
+        "A19",
+        "C13",
+        "B07"
+      ],
+      "output": "3",
+      "ms": 553.574
+    },
+    {
+      "case": "b11",
+      "method": "bm25",
+      "context": [
+        "B07",
+        "B09",
+        "B05",
+        "B04",
+        "A09"
+      ],
+      "output": "12",
+      "ms": 564.768
+    },
+    {
+      "case": "b11",
+      "method": "graph_fusion",
+      "context": [
+        "B07",
+        "B05",
+        "B13",
+        "B06",
+        "B09"
+      ],
+      "output": "12",
+      "ms": 558.727
+    },
+    {
+      "case": "b12",
+      "method": "graph_fusion",
+      "context": [
+        "B06",
+        "B07",
+        "B08",
+        "B10",
+        "C15"
+      ],
+      "output": "UNKNOWN",
+      "ms": 576.806
+    },
+    {
+      "case": "b12",
+      "method": "bm25",
+      "context": [
+        "B06",
+        "C13",
+        "C15",
+        "B07",
+        "B08"
+      ],
+      "output": "UNKNOWN",
+      "ms": 561.339
+    },
+    {
+      "case": "b13",
+      "method": "bm25",
+      "context": [
+        "B11",
+        "C13",
+        "A14",
+        "B01",
+        "B15"
+      ],
+      "output": "8 minutes [1]",
+      "ms": 619.731
+    },
+    {
+      "case": "b13",
+      "method": "graph_fusion",
+      "context": [
+        "B11",
+        "B13",
+        "B12",
+        "B15",
+        "A13"
+      ],
+      "output": "8 minutes [1]",
+      "ms": 593.303
+    },
+    {
+      "case": "b14",
+      "method": "graph_fusion",
+      "context": [
+        "B12",
+        "B11",
+        "B15",
+        "B13",
+        "B17"
+      ],
+      "output": "suspect",
+      "ms": 552.692
+    },
+    {
+      "case": "b14",
+      "method": "bm25",
+      "context": [
+        "B12",
+        "B11",
+        "B15",
+        "A13",
+        "B03"
+      ],
+      "output": "intermittent [1]",
+      "ms": 607.528
+    },
+    {
+      "case": "b15",
+      "method": "bm25",
+      "context": [
+        "B11",
+        "B15",
+        "B13",
+        "B12",
+        "C13"
+      ],
+      "output": "failure domain [1]",
+      "ms": 586.04
+    },
+    {
+      "case": "b15",
+      "method": "graph_fusion",
+      "context": [
+        "B11",
+        "B13",
+        "B15",
+        "B12",
+        "A12"
+      ],
+      "output": "failure domain [1]",
+      "ms": 577.697
+    },
+    {
+      "case": "b16",
+      "method": "graph_fusion",
+      "context": [
+        "B13",
+        "B15",
+        "B11",
+        "B03",
+        "B18"
+      ],
+      "output": "four minutes [1]",
+      "ms": 600.253
+    },
+    {
+      "case": "b16",
+      "method": "bm25",
+      "context": [
+        "B13",
+        "B15",
+        "B12",
+        "B11",
+        "B03"
+      ],
+      "output": "four minutes [1]",
+      "ms": 644.745
+    },
+    {
+      "case": "b17",
+      "method": "bm25",
+      "context": [
+        "B14",
+        "B12",
+        "B13",
+        "B15",
+        "B04"
+      ],
+      "output": "Harbor rotation",
+      "ms": 562.608
+    },
+    {
+      "case": "b17",
+      "method": "graph_fusion",
+      "context": [
+        "B12",
+        "B14",
+        "B13",
+        "B15",
+        "B11"
+      ],
+      "output": "harbor rotation [2]",
+      "ms": 633.85
+    },
+    {
+      "case": "b18",
+      "method": "graph_fusion",
+      "context": [
+        "B15",
+        "B11",
+        "B13",
+        "B12",
+        "B04"
+      ],
+      "output": "UNKNOWN",
+      "ms": 539.868
+    },
+    {
+      "case": "b18",
+      "method": "bm25",
+      "context": [
+        "B15",
+        "B12",
+        "B13",
+        "B11",
+        "B01"
+      ],
+      "output": "UNKNOWN",
+      "ms": 562.449
+    },
+    {
+      "case": "b19",
+      "method": "bm25",
+      "context": [
+        "B16",
+        "C13",
+        "A09",
+        "B04",
+        "B17"
+      ],
+      "output": "80 rows [1]",
+      "ms": 588.997
+    },
+    {
+      "case": "b19",
+      "method": "graph_fusion",
+      "context": [
+        "B16",
+        "B17",
+        "B20",
+        "B18",
+        "B19"
+      ],
+      "output": "80 rows [1]",
+      "ms": 580.954
+    },
+    {
+      "case": "b20",
+      "method": "graph_fusion",
+      "context": [
+        "B18",
+        "B17",
+        "B16",
+        "B20",
+        "C06"
+      ],
+      "output": "Bell inventory [5]",
+      "ms": 595.699
+    },
+    {
+      "case": "b20",
+      "method": "bm25",
+      "context": [
+        "B18",
+        "C17",
+        "B17",
+        "A07",
+        "B08"
+      ],
+      "output": "Juniper microscope [2]",
+      "ms": 637.689
+    },
+    {
+      "case": "b21",
+      "method": "bm25",
+      "context": [
+        "B17",
+        "B16",
+        "C13",
+        "B18",
+        "B20"
+      ],
+      "output": "The coordinator labels the snapshot suspect and preserves the manifest for investigation.",
+      "ms": 669.786
+    },
+    {
+      "case": "b21",
+      "method": "graph_fusion",
+      "context": [
+        "B17",
+        "B16",
+        "B18",
+        "B20",
+        "B04"
+      ],
+      "output": "The coordinator labels the snapshot suspect and preserves the manifest for investigation.",
+      "ms": 678.442
+    },
+    {
+      "case": "b22",
+      "method": "graph_fusion",
+      "context": [
+        "B18",
+        "B20",
+        "B16",
+        "B03",
+        "A05"
+      ],
+      "output": "14",
+      "ms": 542.167
+    },
+    {
+      "case": "b22",
+      "method": "bm25",
+      "context": [
+        "B18",
+        "B20",
+        "A05",
+        "B13",
+        "B03"
+      ],
+      "output": "14",
+      "ms": 547.927
+    },
+    {
+      "case": "b23",
+      "method": "bm25",
+      "context": [
+        "B19",
+        "B17",
+        "B18",
+        "B10",
+        "B01"
+      ],
+      "output": "90 minutes [1]",
+      "ms": 599.181
+    },
+    {
+      "case": "b23",
+      "method": "graph_fusion",
+      "context": [
+        "B17",
+        "B19",
+        "B15",
+        "B18",
+        "B16"
+      ],
+      "output": "90 minutes [3]",
+      "ms": 605.814
+    },
+    {
+      "case": "b24",
+      "method": "graph_fusion",
+      "context": [
+        "B16",
+        "B17",
+        "B18",
+        "B20",
+        "A15"
+      ],
+      "output": "UNKNOWN",
+      "ms": 593.52
+    },
+    {
+      "case": "b24",
+      "method": "bm25",
+      "context": [
+        "B16",
+        "B17",
+        "C13",
+        "A15",
+        "B18"
+      ],
+      "output": "UNKNOWN",
+      "ms": 579.312
+    },
+    {
+      "case": "c01",
+      "method": "bm25",
+      "context": [
+        "C01",
+        "C05",
+        "C03",
+        "C04",
+        "C13"
+      ],
+      "output": "12 millimeters [1]",
+      "ms": 648.22
+    },
+    {
+      "case": "c01",
+      "method": "graph_fusion",
+      "context": [
+        "C01",
+        "C05",
+        "C03",
+        "C04",
+        "A11"
+      ],
+      "output": "12 millimeters [1]",
+      "ms": 609.205
+    },
+    {
+      "case": "c02",
+      "method": "graph_fusion",
+      "context": [
+        "C01",
+        "C03",
+        "C05",
+        "C04",
+        "B07"
+      ],
+      "output": "Lighthouse",
+      "ms": 552.165
+    },
+    {
+      "case": "c02",
+      "method": "bm25",
+      "context": [
+        "C01",
+        "C06",
+        "C04",
+        "C03",
+        "C12"
+      ],
+      "output": "Lighthouse",
+      "ms": 549.767
+    },
+    {
+      "case": "c03",
+      "method": "bm25",
+      "context": [
+        "C03",
+        "C05",
+        "C04",
+        "C01",
+        "A15"
+      ],
+      "output": "tinted wax [3]",
+      "ms": 600.697
+    },
+    {
+      "case": "c03",
+      "method": "graph_fusion",
+      "context": [
+        "C03",
+        "C04",
+        "C05",
+        "C01",
+        "A11"
+      ],
+      "output": "tinted wax [2]",
+      "ms": 652.55
+    },
+    {
+      "case": "c04",
+      "method": "graph_fusion",
+      "context": [
+        "C03",
+        "C05",
+        "C01",
+        "C04",
+        "C08"
+      ],
+      "output": "40 lux [3]",
+      "ms": 627.933
+    },
+    {
+      "case": "c04",
+      "method": "bm25",
+      "context": [
+        "C03",
+        "C05",
+        "C01",
+        "A14",
+        "C04"
+      ],
+      "output": "40 lux [3]",
+      "ms": 674.708
+    },
+    {
+      "case": "c05",
+      "method": "bm25",
+      "context": [
+        "C01",
+        "C02",
+        "C05",
+        "C11",
+        "A13"
+      ],
+      "output": "Charcoal felt [2]",
+      "ms": 872.171
+    },
+    {
+      "case": "c05",
+      "method": "graph_fusion",
+      "context": [
+        "C01",
+        "C05",
+        "C03",
+        "C02",
+        "C04"
+      ],
+      "output": "Charcoal felt [4]",
+      "ms": 616.631
+    },
+    {
+      "case": "c06",
+      "method": "graph_fusion",
+      "context": [
+        "C05",
+        "C01",
+        "C03",
+        "C04",
+        "C06"
+      ],
+      "output": "Unknown",
+      "ms": 566.822
+    },
+    {
+      "case": "c06",
+      "method": "bm25",
+      "context": [
+        "C05",
+        "C03",
+        "C01",
+        "A05",
+        "A03"
+      ],
+      "output": "UNKNOWN",
+      "ms": 603.557
+    },
+    {
+      "case": "c07",
+      "method": "bm25",
+      "context": [
+        "C06",
+        "C08",
+        "C10",
+        "C09",
+        "A13"
+      ],
+      "output": "A cobalt bead marks the replacement clapper in the Tern Glass Orchestra.",
+      "ms": 858.486
+    },
+    {
+      "case": "c07",
+      "method": "graph_fusion",
+      "context": [
+        "C06",
+        "C10",
+        "C08",
+        "C09",
+        "A13"
+      ],
+      "output": "A cobalt bead marks the replacement clapper.",
+      "ms": 643.861
+    },
+    {
+      "case": "c08",
+      "method": "graph_fusion",
+      "context": [
+        "C06",
+        "C09",
+        "C10",
+        "C08",
+        "A03"
+      ],
+      "output": "star fracture",
+      "ms": 567.176
+    },
+    {
+      "case": "c08",
+      "method": "bm25",
+      "context": [
+        "C06",
+        "C08",
+        "C09",
+        "C10",
+        "C17"
+      ],
+      "output": "star fracture",
+      "ms": 580.874
+    },
+    {
+      "case": "c09",
+      "method": "bm25",
+      "context": [
+        "A07",
+        "B18",
+        "A05",
+        "A04",
+        "C14"
+      ],
+      "output": "UNKNOWN",
+      "ms": 547.713
+    },
+    {
+      "case": "c09",
+      "method": "graph_fusion",
+      "context": [
+        "C09",
+        "C14",
+        "C06",
+        "C08",
+        "C10"
+      ],
+      "output": "thin leather washer [1]",
+      "ms": 573.652
+    },
+    {
+      "case": "c10",
+      "method": "graph_fusion",
+      "context": [
+        "C08",
+        "C10",
+        "C09",
+        "C11",
+        "C06"
+      ],
+      "output": "Directional horns",
+      "ms": 542.595
+    },
+    {
+      "case": "c10",
+      "method": "bm25",
+      "context": [
+        "C08",
+        "C10",
+        "A02",
+        "A10",
+        "A04"
+      ],
+      "output": "Directional horns",
+      "ms": 563.065
+    },
+    {
+      "case": "c11",
+      "method": "bm25",
+      "context": [
+        "C07",
+        "C06",
+        "A11",
+        "C10",
+        "C09"
+      ],
+      "output": "cork wedges [1]",
+      "ms": 593.964
+    },
+    {
+      "case": "c11",
+      "method": "graph_fusion",
+      "context": [
+        "C07",
+        "C06",
+        "C10",
+        "C09",
+        "A11"
+      ],
+      "output": "cork wedges [1]",
+      "ms": 596.539
+    },
+    {
+      "case": "c12",
+      "method": "graph_fusion",
+      "context": [
+        "C06",
+        "C10",
+        "C09",
+        "C08",
+        "A01"
+      ],
+      "output": "UNKNOWN",
+      "ms": 531.801
+    },
+    {
+      "case": "c12",
+      "method": "bm25",
+      "context": [
+        "C06",
+        "A10",
+        "C08",
+        "C09",
+        "C10"
+      ],
+      "output": "UNKNOWN",
+      "ms": 570.358
+    },
+    {
+      "case": "c13",
+      "method": "bm25",
+      "context": [
+        "C11",
+        "C13",
+        "C15",
+        "C14",
+        "A07"
+      ],
+      "output": "9",
+      "ms": 567.966
+    },
+    {
+      "case": "c13",
+      "method": "graph_fusion",
+      "context": [
+        "C11",
+        "C13",
+        "C15",
+        "C14",
+        "A07"
+      ],
+      "output": "9",
+      "ms": 532.768
+    },
+    {
+      "case": "c14",
+      "method": "graph_fusion",
+      "context": [
+        "C13",
+        "C14",
+        "C15",
+        "C11",
+        "A11"
+      ],
+      "output": "Unknown",
+      "ms": 577.476
+    },
+    {
+      "case": "c14",
+      "method": "bm25",
+      "context": [
+        "C13",
+        "C15",
+        "B18",
+        "C11",
+        "C14"
+      ],
+      "output": "Bittern",
+      "ms": 572.537
+    },
+    {
+      "case": "c15",
+      "method": "bm25",
+      "context": [
+        "C14",
+        "C15",
+        "C13",
+        "C11",
+        "A01"
+      ],
+      "output": "Stiff splice [1]",
+      "ms": 604.816
+    },
+    {
+      "case": "c15",
+      "method": "graph_fusion",
+      "context": [
+        "C14",
+        "C11",
+        "C13",
+        "C15",
+        "A01"
+      ],
+      "output": "Stiff splice [1]",
+      "ms": 615.042
+    },
+    {
+      "case": "c16",
+      "method": "graph_fusion",
+      "context": [
+        "C15",
+        "C13",
+        "C11",
+        "C14",
+        "B11"
+      ],
+      "output": "Current catalog groups marsh recordings by habitat type.",
+      "ms": 600.613
+    },
+    {
+      "case": "c16",
+      "method": "bm25",
+      "context": [
+        "C13",
+        "C15",
+        "B13",
+        "C11",
+        "C05"
+      ],
+      "output": "Rehabilitation of marsh recordings by habitat type [1]",
+      "ms": 673.064
+    },
+    {
+      "case": "c17",
+      "method": "bm25",
+      "context": [
+        "C11",
+        "C12",
+        "C14",
+        "C13",
+        "A02"
+      ],
+      "output": "sapphire guide [2]",
+      "ms": 623.704
+    },
+    {
+      "case": "c17",
+      "method": "graph_fusion",
+      "context": [
+        "C11",
+        "C13",
+        "C14",
+        "C12",
+        "C15"
+      ],
+      "output": "sapphire",
+      "ms": 517.451
+    },
+    {
+      "case": "c18",
+      "method": "graph_fusion",
+      "context": [
+        "C11",
+        "C13",
+        "C14",
+        "C15",
+        "B15"
+      ],
+      "output": "7",
+      "ms": 652.266
+    },
+    {
+      "case": "c18",
+      "method": "bm25",
+      "context": [
+        "C11",
+        "C13",
+        "C15",
+        "C14",
+        "A07"
+      ],
+      "output": "9",
+      "ms": 617.549
+    },
+    {
+      "case": "c19",
+      "method": "bm25",
+      "context": [
+        "C16",
+        "C19",
+        "C18",
+        "C20",
+        "C13"
+      ],
+      "output": "6",
+      "ms": 552.046
+    },
+    {
+      "case": "c19",
+      "method": "graph_fusion",
+      "context": [
+        "C16",
+        "C19",
+        "C18",
+        "C20",
+        "B16"
+      ],
+      "output": "6",
+      "ms": 579.703
+    },
+    {
+      "case": "c20",
+      "method": "graph_fusion",
+      "context": [
+        "C19",
+        "C16",
+        "C18",
+        "C20",
+        "A07"
+      ],
+      "output": "Chain stitch [1]",
+      "ms": 549.701
+    },
+    {
+      "case": "c20",
+      "method": "bm25",
+      "context": [
+        "C19",
+        "C18",
+        "C16",
+        "C20",
+        "A07"
+      ],
+      "output": "Chain stitch [1]",
+      "ms": 564.191
+    },
+    {
+      "case": "c21",
+      "method": "bm25",
+      "context": [
+        "C18",
+        "C19",
+        "C16",
+        "C20",
+        "A07"
+      ],
+      "output": "Chain stitch distinguishes harbors from surrounding water. Tiny knots mark the harbors.",
+      "ms": 717.304
+    },
+    {
+      "case": "c21",
+      "method": "graph_fusion",
+      "context": [
+        "C18",
+        "C19",
+        "C16",
+        "C20",
+        "B14"
+      ],
+      "output": "Chain stitch distinguishes harbors from surrounding water.",
+      "ms": 615.214
+    },
+    {
+      "case": "c22",
+      "method": "graph_fusion",
+      "context": [
+        "C20",
+        "C18",
+        "C19",
+        "C16",
+        "B07"
+      ],
+      "output": "Rigid panel [1]",
+      "ms": 591.061
+    },
+    {
+      "case": "c22",
+      "method": "bm25",
+      "context": [
+        "C20",
+        "C18",
+        "C19",
+        "C16",
+        "B14"
+      ],
+      "output": "rigid panel [1]",
+      "ms": 597.722
+    },
+    {
+      "case": "c23",
+      "method": "bm25",
+      "context": [
+        "C16",
+        "C17",
+        "C19",
+        "C18",
+        "C20"
+      ],
+      "output": "A green filter improves contrast under the stage of the instrument assigned to the torn Moth Atlas border sample.",
+      "ms": 750.672
+    },
+    {
+      "case": "c23",
+      "method": "graph_fusion",
+      "context": [
+        "C16",
+        "C19",
+        "C18",
+        "C20",
+        "C17"
+      ],
+      "output": "A green filter sits below the stage to improve contrast in pale fibers.",
+      "ms": 666.885
+    },
+    {
+      "case": "c24",
+      "method": "graph_fusion",
+      "context": [
+        "C19",
+        "C18",
+        "C16",
+        "C20",
+        "B12"
+      ],
+      "output": "12 metres [3]",
+      "ms": 562.509
+    },
+    {
+      "case": "c24",
+      "method": "bm25",
+      "context": [
+        "C19",
+        "C18",
+        "C16",
+        "C20",
+        "A06"
+      ],
+      "output": "12 metres [3]",
+      "ms": 585.376
+    }
+  ]
+}

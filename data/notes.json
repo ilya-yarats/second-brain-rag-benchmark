@@ -1,0 +1,533 @@
+[
+  {
+    "id": "A01",
+    "title": "Cinder Loop | Curve recordings",
+    "body": "The first listening post sits eighteen metres before the tightest bend at Cinder Loop. A second microphone covers the exit. Recordings with a sharp squeal on entry receive the Amber Reed label for workshop review.",
+    "links": [
+      "A02",
+      "A03"
+    ]
+  },
+  {
+    "id": "A02",
+    "title": "Workshop directory | Acoustic labels",
+    "body": "Juniper shed handles the Amber Reed queue. Its bench pairs sound clips with wheel profiles. The neighbouring Alder shed handles low rumbles under the Grey Leaf label and uses the same kind of recording equipment.",
+    "links": [
+      "A01"
+    ]
+  },
+  {
+    "id": "A03",
+    "title": "Cinder Loop | Wheel profile sketches",
+    "body": "A technician marks the leading axle with a chalk triangle before sketching the wheel profiles. Cinder Loop crews keep these drawings in the blue folio beside the lathe. A photograph of each sketch accompanies the sound clip.",
+    "links": [
+      "A01",
+      "A05"
+    ]
+  },
+  {
+    "id": "A04",
+    "title": "Cinder Loop | Retired sound archive policy",
+    "body": "Under the retired scheme, Cinder Loop retained raw audio for ninety days. The workshop kept selected sketches indefinitely. This arrangement ended when the storage team introduced a rolling archive for all curve recordings.",
+    "links": [
+      "A01",
+      "A05"
+    ]
+  },
+  {
+    "id": "A05",
+    "title": "Cinder Loop | Rolling archive",
+    "body": "The current Cinder Loop retention policy gives raw audio a lifetime of thirty days. Storage software removes expired recordings overnight. The change supersedes the former sound archive policy and leaves the sketch collection untouched.",
+    "links": [
+      "A03",
+      "A04"
+    ]
+  },
+  {
+    "id": "A06",
+    "title": "Opal Narrows | Boarding ramp survey",
+    "body": "At Opal Narrows the survey crew photographs the boarding ramp from the eastern pier. A visible gap in the rubber edging earns a silver pennant on the survey sheet. Faded paint earns a white pennant instead.",
+    "links": [
+      "A07",
+      "A08"
+    ]
+  },
+  {
+    "id": "A07",
+    "title": "Marine stores | Pennant routing",
+    "body": "The silver pennant routes a repair request to the Willow locker, where replacement strips are cut to length. The white pennant routes requests to the Sedge locker, which holds brushes and tins in several colours.",
+    "links": [
+      "A06"
+    ]
+  },
+  {
+    "id": "A08",
+    "title": "Opal Narrows | Passenger flow sample",
+    "body": "A surveyor counts passengers carrying bicycles separately from the other foot traffic at Opal Narrows. The counter sits inside the old ticket booth so rain cannot obscure the display. Survey sheets travel back with the last ferry.",
+    "links": [
+      "A06",
+      "A10"
+    ]
+  },
+  {
+    "id": "A09",
+    "title": "Opal Narrows | Superseded queue layout",
+    "body": "The original Opal Narrows queue layout reserved the riverside lane for cyclists. Pedestrians waited under the canopy. This drawing is obsolete and survives in the archive because it records the dimensions of the former railings.",
+    "links": [
+      "A08",
+      "A10"
+    ]
+  },
+  {
+    "id": "A10",
+    "title": "Opal Narrows | Active boarding layout",
+    "body": "The current boarding layout at Opal Narrows assigns cyclists to the orchard lane. A wider turning area there accommodates cargo bikes. The canopy still shelters the pedestrian queue, as it did under the earlier arrangement.",
+    "links": [
+      "A08",
+      "A09"
+    ]
+  },
+  {
+    "id": "A11",
+    "title": "Thistle Shelf | Cable car weather log",
+    "body": "The weather log at Thistle Shelf records fog depth in three bands. When cloud hides the upper platform from the valley station, the observer enters the code Veil. A view of the entire line receives the code Glass.",
+    "links": [
+      "A12",
+      "A13"
+    ]
+  },
+  {
+    "id": "A12",
+    "title": "Archive key for visibility observations",
+    "body": "The archive stores Glass observations in the slate binder and Veil observations in the copper binder. The binders share a shelf with pressure charts. A separate index lists the initials of the observer for each entry.",
+    "links": [
+      "A11"
+    ]
+  },
+  {
+    "id": "A13",
+    "title": "Thistle Shelf | Cabin window checks",
+    "body": "The Thistle Shelf inspection team uses a striped card to spot distortion in replacement cabin windows. Wavy lines on the card appear in the inspection photograph. A linen sleeve keeps the card flat between inspections.",
+    "links": [
+      "A11",
+      "A15"
+    ]
+  },
+  {
+    "id": "A14",
+    "title": "Thistle Shelf | Withdrawn cabin cleaning schedule",
+    "body": "The withdrawn schedule called for cabin window cleaning after every twelve trips at Thistle Shelf. Staff logged the work beside the cabin number. That schedule predates the introduction of washable outer panels and is now obsolete.",
+    "links": [
+      "A13",
+      "A15"
+    ]
+  },
+  {
+    "id": "A15",
+    "title": "Thistle Shelf | Washable panel schedule",
+    "body": "The active maintenance plan at Thistle Shelf specifies a cabin window cleaning interval of twenty trips. The new outer panels collect less dust. The cabin number remains the reference for recording each completed wash.",
+    "links": [
+      "A13",
+      "A14"
+    ]
+  },
+  {
+    "id": "A16",
+    "title": "Quarry Finch | Electric bus workshop intake",
+    "body": "Quarry Finch assigns four bays to electric bus inspections. An uneven pattern of wear on a charging shoe gets a fern stamp on the intake card. Cosmetic scratches on the cover get a pebble stamp.",
+    "links": [
+      "A17",
+      "A18"
+    ]
+  },
+  {
+    "id": "A17",
+    "title": "Repair desk | Stamp register",
+    "body": "Cards bearing the fern stamp go to the contact bench for a surface measurement. Those carrying the pebble stamp go to the finishing bench for a colour match. Both benches send a copy of their findings to stores.",
+    "links": [
+      "A16"
+    ]
+  },
+  {
+    "id": "A18",
+    "title": "Quarry Finch | Spare parts inventory",
+    "body": "Quarry Finch keeps spare mirror housings on the mezzanine. Each housing carries a paper tag showing the vehicle series. The inventory clerk uses a brass clip to separate returned tags from those belonging to unused stock.",
+    "links": [
+      "A16",
+      "A20"
+    ]
+  },
+  {
+    "id": "A19",
+    "title": "Quarry Finch | Former stock count rule",
+    "body": "The former stock count rule at Quarry Finch required two signatures on each parts discrepancy report. A clerk and a supervisor signed the same paper sheet. This procedure ended with the introduction of electronic inventory records.",
+    "links": [
+      "A18",
+      "A20"
+    ]
+  },
+  {
+    "id": "A20",
+    "title": "Quarry Finch | Electronic stock reconciliation",
+    "body": "Quarry Finch now requires one signature per parts discrepancy report under the current electronic procedure. The system records the reviewer automatically. This replaces the paper process while preserving the original stock count for comparison.",
+    "links": [
+      "A18",
+      "A19"
+    ]
+  },
+  {
+    "id": "B01",
+    "title": "Copperfin event delivery",
+    "body": "Copperfin delivers inventory changes to warehouse subscribers. Each consumer records the event identifier in a receipt ledger before acknowledging delivery. The ledger retains identifiers for 36 hours, long enough to cover a typical broker replay.",
+    "links": [
+      "B02",
+      "B03"
+    ]
+  },
+  {
+    "id": "B02",
+    "title": "Copperfin consumer recovery",
+    "body": "During a consumer restart, delivery resumes from the last committed offset. Copperfin routes events without a warehouse code to the amber queue. A malformed record therefore leaves the main partition available to subsequent deliveries.",
+    "links": [
+      "B01",
+      "B04"
+    ]
+  },
+  {
+    "id": "B03",
+    "title": "Copperfin replay policy in force",
+    "body": "The current replay policy limits Copperfin to 240 events per second across all partitions. The consumer pool shares one allowance. A backlog drains more slowly when live traffic consumes most of the available database connections.",
+    "links": [
+      "B01",
+      "B05"
+    ]
+  },
+  {
+    "id": "B04",
+    "title": "Amber queue ownership",
+    "body": "The amber queue holds records that need a routing correction. The dispatch supervisor is the designated reviewer for release. Approval leaves an audit entry alongside the revised destination and the reference to the original record.",
+    "links": [
+      "B02"
+    ]
+  },
+  {
+    "id": "B05",
+    "title": "Copperfin replay policy before pooling",
+    "body": "The retired Copperfin replay policy allowed 600 events per second across all partitions. Under that arrangement each worker reserved database connections independently. A burst of recovered workers could delay fresh inventory changes until the backlog drained.",
+    "links": [
+      "B03"
+    ]
+  },
+  {
+    "id": "B06",
+    "title": "Larchglass replica freshness",
+    "body": "Larchglass serves catalog reads from regional replicas. Each response includes a commit watermark that identifies the newest visible transaction. The freshness monitor samples the watermark every 15 seconds and compares it with the writer's position.",
+    "links": [
+      "B07",
+      "B08"
+    ]
+  },
+  {
+    "id": "B07",
+    "title": "Larchglass routing under replication lag",
+    "body": "When a local replica falls behind, Larchglass sends price checks to the writer. For product images the router chooses the cedar pool instead. Image requests retain their original cache keys throughout the detour.",
+    "links": [
+      "B06",
+      "B09"
+    ]
+  },
+  {
+    "id": "B08",
+    "title": "Larchglass live failover criteria",
+    "body": "The active Larchglass failover rule requires three consecutive missed heartbeats before promotion can begin. The election also needs a majority of witnesses. A lone witness never grants the lease, even if the writer is unreachable.",
+    "links": [
+      "B06",
+      "B10"
+    ]
+  },
+  {
+    "id": "B09",
+    "title": "Cedar pool capacity",
+    "body": "The cedar pool reserves 12 workers for overflow. Remaining workers handle routine traffic. The capacity report measures active workers separately from standby workers so that temporary spikes do not distort the regular utilization estimate.",
+    "links": [
+      "B07"
+    ]
+  },
+  {
+    "id": "B10",
+    "title": "Larchglass superseded failover rule",
+    "body": "The original Larchglass failover rule required five consecutive missed heartbeats before promotion. That threshold belonged to the previous lease design. The migration report retains the rule to explain the slower recovery seen in earlier drills.",
+    "links": [
+      "B08"
+    ]
+  },
+  {
+    "id": "B11",
+    "title": "Flintmere incident grouping",
+    "body": "Flintmere groups alerts by failure domain. The incident router opens one page per affected domain and attaches subsequent alerts as evidence. The grouping window lasts eight minutes from the first observation, regardless of later duplicates.",
+    "links": [
+      "B12",
+      "B13"
+    ]
+  },
+  {
+    "id": "B12",
+    "title": "Flintmere overnight routing",
+    "body": "Flintmere routes an escalation to the harbor rotation when the primary responder leaves a page unanswered. A separate route handles noisy monitors. When a single probe repeatedly flaps, the router marks its incident as intermittent for the morning review.",
+    "links": [
+      "B11",
+      "B14"
+    ]
+  },
+  {
+    "id": "B13",
+    "title": "Flintmere escalation policy in force",
+    "body": "The current Flintmere escalation policy allows four minutes for the primary responder to acknowledge a critical page. Lower severity notifications remain in the review queue. Each escalation records the elapsed interval and the destination rotation.",
+    "links": [
+      "B11",
+      "B15"
+    ]
+  },
+  {
+    "id": "B14",
+    "title": "Harbor rotation handoff",
+    "body": "Responders on the harbor rotation record outstanding incidents in the watch journal. Each handoff includes a short impact statement and the latest mitigation. The incoming responder checks the journal before accepting the next shift.",
+    "links": [
+      "B12"
+    ]
+  },
+  {
+    "id": "B15",
+    "title": "Flintmere former escalation policy",
+    "body": "The former Flintmere escalation policy allowed seven minutes for the primary responder to acknowledge a critical page. The incident review attributed several delayed handoffs to that interval. The old timing remains in archived drill reports.",
+    "links": [
+      "B13"
+    ]
+  },
+  {
+    "id": "B16",
+    "title": "Mossrelay snapshot integrity",
+    "body": "Mossrelay stores a manifest alongside each snapshot. The verifier compares the restored row count with the manifest before checking a sample of records. The sample contains 80 rows selected across the restored partitions.",
+    "links": [
+      "B17",
+      "B18"
+    ]
+  },
+  {
+    "id": "B17",
+    "title": "Mossrelay restore isolation",
+    "body": "Mossrelay runs recovery drills in the thistle enclave to isolate restored copies from live readers. When verification detects a mismatch, the recovery coordinator labels the snapshot suspect and preserves the manifest for investigation.",
+    "links": [
+      "B16",
+      "B19"
+    ]
+  },
+  {
+    "id": "B18",
+    "title": "Mossrelay current retention policy",
+    "body": "Mossrelay now keeps 14 verified snapshots in its fast storage tier. Age alone never qualifies a copy for eviction. The retention counter advances only after a successful integrity check, which protects the last known good recovery point.",
+    "links": [
+      "B16",
+      "B20"
+    ]
+  },
+  {
+    "id": "B19",
+    "title": "Thistle enclave cleanup",
+    "body": "The thistle enclave releases temporary volumes after a grace period of 90 minutes. A failed inspection extends the hold until review is complete. Volume disposal leaves a receipt in the environment's resource inventory.",
+    "links": [
+      "B17"
+    ]
+  },
+  {
+    "id": "B20",
+    "title": "Mossrelay archived retention policy",
+    "body": "The retired Mossrelay retention policy kept 30 verified snapshots in the fast storage tier. Earlier capacity estimates assumed small partitions. The larger partition layout exhausted available space and prompted a change to the retention budget.",
+    "links": [
+      "B18"
+    ]
+  },
+  {
+    "id": "C01",
+    "title": "Saltlight Panorama | Condition survey",
+    "body": "Raking light revealed raised paint along the painted jetty. The largest blister spans twelve millimeters. A narrow seam behind the lighthouse remains flat. The survey assigns the jetty panels to the Kestrel cradle for transport between galleries.",
+    "links": [
+      "C02",
+      "C03",
+      "C05"
+    ]
+  },
+  {
+    "id": "C02",
+    "title": "Kestrel cradle | Fitting record",
+    "body": "The support rails carry a removable liner of charcoal felt. The cradle rests on a wheeled base with two locking casters. A separate tray holds the loose fasteners for the return journey.",
+    "links": [
+      "C01",
+      "C04"
+    ]
+  },
+  {
+    "id": "C03",
+    "title": "Saltlight | Superseded installation sheet",
+    "body": "The original panorama display allowed a maximum of eighty lux at the painted surface. Gallery staff measured exposure near the pier. This sheet remains in the archive to explain the markings on the old light meter.",
+    "links": [
+      "C05",
+      "C01"
+    ]
+  },
+  {
+    "id": "C04",
+    "title": "Saltlight | Frame repairs",
+    "body": "A split in the lower molding exposed pale wood underneath the gilding. The repair team filled the gap with tinted wax. A strip of linen covers the corresponding joint on the back of the frame.",
+    "links": [
+      "C01",
+      "C02"
+    ]
+  },
+  {
+    "id": "C05",
+    "title": "Saltlight Panorama | Approved lighting revision",
+    "body": "Fading in the blue glaze prompted a lower exposure ceiling. The current limit at the painted surface is forty lux. A hood shields the nearest lamp so the jetty and pier receive comparable illumination.",
+    "links": [
+      "C03",
+      "C01"
+    ]
+  },
+  {
+    "id": "C06",
+    "title": "Tern Glass Orchestra | Bell inventory",
+    "body": "The smallest surviving bell has a star fracture beneath its rim. A cobalt bead marks the replacement clapper. The inventory places the cracked bell in the Sedge cabinet while the other instruments remain on display.",
+    "links": [
+      "C07",
+      "C10"
+    ]
+  },
+  {
+    "id": "C07",
+    "title": "Sedge cabinet | Drawer fittings",
+    "body": "Each drawer slides on wooden runners. The upper compartment uses cork wedges to keep curved objects from rolling. Flat objects occupy the lower compartment on shallow trays lined with unbleached cotton.",
+    "links": [
+      "C06",
+      "C09"
+    ]
+  },
+  {
+    "id": "C08",
+    "title": "Tern Gallery | Retired listening arrangement",
+    "body": "Visitors once heard the glass orchestra through ceiling speakers during the gallery tour. The retired arrangement relied on a single recording of the full ensemble. Its wiring diagram survives in the installation folder.",
+    "links": [
+      "C10",
+      "C09"
+    ]
+  },
+  {
+    "id": "C09",
+    "title": "Tern | Acoustic inspection",
+    "body": "A loose bracket introduced a faint buzz during playback of the glass bells. A thin leather washer stopped the vibration. The recording itself contained a quieter hiss that the listening team traced to the original microphone.",
+    "links": [
+      "C08",
+      "C10"
+    ]
+  },
+  {
+    "id": "C10",
+    "title": "Tern Glass Orchestra | Current listening arrangement",
+    "body": "The revised gallery tour offers the ensemble recording through directional horns beside the display. The present arrangement keeps the neighboring reading room quiet. A bench faces the central pair of bells behind the barrier.",
+    "links": [
+      "C08",
+      "C06",
+      "C09"
+    ]
+  },
+  {
+    "id": "C11",
+    "title": "Ember Reed | Field recording accession",
+    "body": "The collection contains nine reels of marsh sounds. The final reel opens with the call of a bittern. A penciled triangle identifies the recording assigned to the Lantern transfer bench for a second pass.",
+    "links": [
+      "C12",
+      "C13",
+      "C15"
+    ]
+  },
+  {
+    "id": "C12",
+    "title": "Lantern transfer bench | Calibration log",
+    "body": "The playback deck uses a sapphire guide on the supply side. An aluminum roller supports the return path. The alignment chart hangs above the bench in a sleeve that protects it from dust.",
+    "links": [
+      "C11",
+      "C14"
+    ]
+  },
+  {
+    "id": "C13",
+    "title": "Ember Reed | Archived catalog rules",
+    "body": "The former catalog grouped the marsh recordings by reel diameter. It stored the microphone position in a free text field. A surviving card index illustrates how the older grouping separated recordings of the same bird.",
+    "links": [
+      "C15",
+      "C11"
+    ]
+  },
+  {
+    "id": "C14",
+    "title": "Ember Reed | Audio restoration journal",
+    "body": "A periodic click interrupts the chorus of frogs on the third reel. Inspection linked the sound to a stiff splice. The conservator preserved the original recording and marked the affected passage on the access copy.",
+    "links": [
+      "C11",
+      "C12"
+    ]
+  },
+  {
+    "id": "C15",
+    "title": "Ember Reed | Active catalog rules",
+    "body": "The current catalog groups marsh recordings by habitat type. Reel measurements remain searchable as secondary fields. The revised arrangement gathers bird calls from similar landscapes together for comparison in the listening room.",
+    "links": [
+      "C13",
+      "C14"
+    ]
+  },
+  {
+    "id": "C16",
+    "title": "Moth Atlas | Textile examination",
+    "body": "The embroidered map contains six stitched islands. A torn silk border surrounds the northernmost island. The examination sheet assigns the fragile border sample to the Juniper microscope for a closer look at the damaged thread.",
+    "links": [
+      "C17",
+      "C19"
+    ]
+  },
+  {
+    "id": "C17",
+    "title": "Juniper microscope | Optical setup",
+    "body": "A green filter sits below the stage to improve contrast in pale fibers. The eyepiece carries a measuring scale. The instrument shares a padded table with a small camera and a tray for glass slides.",
+    "links": [
+      "C16",
+      "C20"
+    ]
+  },
+  {
+    "id": "C18",
+    "title": "Moth Atlas | Withdrawn loan terms",
+    "body": "The previous lending agreement allowed the embroidered map to travel on a padded roller. The loan office kept this version to document the cost of an unused cylinder. These terms have since expired.",
+    "links": [
+      "C20",
+      "C19"
+    ]
+  },
+  {
+    "id": "C19",
+    "title": "Moth Atlas | Stitch survey",
+    "body": "The embroidered coastline uses chain stitch throughout the southern islands. Tiny knots distinguish the harbors from the surrounding water. A line of silver thread traces a shipping route that disappears beneath the silk border.",
+    "links": [
+      "C16",
+      "C18"
+    ]
+  },
+  {
+    "id": "C20",
+    "title": "Moth Atlas | Approved loan terms",
+    "body": "The current lending agreement requires a rigid panel as the travel support for the embroidered map. The entire textile lies flat during transit. A removable cover keeps loose fibers clear of the outer crate.",
+    "links": [
+      "C18",
+      "C16"
+    ]
+  }
+]

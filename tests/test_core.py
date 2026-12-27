@@ -1,0 +1,118 @@
+"""Offline checks for the fixture, rankings, evidence metrics and reader contract."""
+import math
+import unittest
+from collections import Counter
+
+from benchmark import averages, generation, percentile, retrieval
+from dataio import load, validate
+from reader import parse, prompt
+from search import expand, fuse, methods, ranked
+
+
+class FixtureTests(unittest.TestCase):
+    def test_labels_and_links(self):
+        docs, cases = load()
+        self.assertEqual(len(docs), 60)
+        self.assertEqual(len(cases), 72)
+        self.assertEqual(Counter(c['kind'] for c in cases), {
+            'direct': 12, 'paraphrase': 24, 'bridge': 12,
+            'conflict': 12, 'unanswerable': 12,
+        })
+        for note in docs.values():
+            self.assertEqual(set(note), {'id', 'title', 'body', 'links'})
+        for case in cases:
+            with self.subTest(case=case['id']):
+                gold = case['gold']
+                if case['kind'] == 'unanswerable':
+                    self.assertEqual((gold, case['answer']), ([], 'UNKNOWN'))
+                    continue
+                if case['kind'] == 'bridge':
+                    self.assertIn(gold[1], docs[gold[0]]['links'])
+                self.assertIn(case['answer'].casefold(), docs[gold[-1]]['body'].casefold())
+
+    def test_invalid_links_and_leaked_labels(self):
+        docs, cases = load()
+        notes = list(docs.values())
+        for edit in [{'links': ['absent']}, {'links': [notes[0]['id']]}, {'gold': []}]:
+            with self.subTest(edit=edit), self.assertRaises(ValueError):
+                validate([notes[0] | edit, *notes[1:]], cases)
+        for edit in [{'query': 'Where is A01?'}, {'gold': []}, {'answer': 'missing span'}]:
+            with self.subTest(edit=edit), self.assertRaises(ValueError):
+                validate(notes, [cases[0] | edit])
+
+
+class RankingTests(unittest.TestCase):
+    def test_ties_and_rank_fusion(self):
+        self.assertEqual(ranked({'b': 2, 'a': 2, 'c': 3}), ['c', 'a', 'b'])
+        self.assertEqual(fuse(['b', 'a'], ['a', 'b']), ['a', 'b'])
+        # A shared second place beats two isolated first places at k=60.
+        self.assertEqual(fuse(['b', 'c'], ['a', 'c']), ['c', 'a', 'b'])
+        self.assertEqual(fuse([], []), [])
+
+    def test_one_hop_splits_mass_without_cascading(self):
+        scores = {'a': 8, 'b': 4, 'c': 1, 'd': 0}
+        links = {'a': ['b', 'c'], 'b': ['c'], 'c': ['d'], 'd': []}
+        result = expand(scores, links, strength=0.5)
+        self.assertEqual(result, {'a': 8, 'b': 6, 'c': 5, 'd': 0})
+        self.assertEqual(scores['b'], 4)
+
+    def test_rankers_receive_no_labels(self):
+        docs, cases = load()
+        for name, rank in methods(docs).items():
+            with self.subTest(method=name):
+                query = cases[0]['query']
+                self.assertCountEqual(rank(query), docs.keys())
+                self.assertEqual(rank(query), rank(query))
+
+
+class MetricTests(unittest.TestCase):
+    def test_bridge_partial_and_complete_evidence(self):
+        partial = retrieval(['x', 'a'], ['a', 'b'])
+        self.assertEqual((partial['hit1'], partial['hit5'], partial['complete5']), (0, 1, 0))
+        self.assertEqual((partial['recall5'], partial['rr']), (0.5, 0.5))
+        self.assertAlmostEqual(partial['ndcg5'], 1 / (math.log2(3) + 1))
+        full = retrieval(['b', 'a'], ['a', 'b'])
+        self.assertTrue(all(v == 1 for v in full.values()))
+
+    def test_empty_ranking_and_unanswerable_denominator(self):
+        miss = retrieval([], ['a'])
+        self.assertEqual(len(miss), 6)
+        self.assertTrue(all(v == 0 for v in miss.values()))
+        self.assertEqual(retrieval(['x'], []), {})
+        rows = [miss, retrieval(['a'], ['a']), retrieval([], [])]
+        self.assertEqual(averages(rows)['hit1'], 0.5)
+
+    def test_full_rank_and_nearest_rank_percentile(self):
+        row = retrieval(list('abcdef'), ['f'])
+        self.assertEqual((row['rr'], row['hit5'], row['ndcg5']), (1 / 6, 0, 0))
+        self.assertEqual(percentile(list(range(21, 0, -1)), 0.95), 20)
+
+
+class ReaderTests(unittest.TestCase):
+    def test_prompt_uses_only_numbered_context_and_query(self):
+        docs, cases = load()
+        question = cases[0]['query']
+        key = next(k for k in docs if k not in cases[0]['gold'])
+        system, user = prompt(docs, [key], question)
+        self.assertEqual(system['role'], 'system')
+        self.assertIn('UNKNOWN', system['content'])
+        expected = f"[1] {docs[key]['title']}\n{docs[key]['body']}\n\nQuestion: {question}"
+        self.assertEqual(user, {'role': 'user', 'content': expected})
+
+    def test_invalid_citations_and_bridge_grounding(self):
+        context = ['b', 'a', 'c']
+        case = {'answer': 'blue', 'gold': ['a', 'b']}
+        self.assertEqual(parse('blue [0] [4]', context), ('blue', {'INVALID'}))
+        self.assertEqual(generation('Blue. [2] [1]', context, case)['grounded'], 1)
+        for output in ['blue [2]', 'blue [1] [2] [4]', 'blue [1] [2] [3]', 'red [1] [2]']:
+            with self.subTest(output=output):
+                self.assertEqual(generation(output, context, case)['grounded'], 0)
+
+    def test_abstention_needs_an_explicit_uncited_unknown(self):
+        case = {'gold': [], 'answer': 'UNKNOWN'}
+        for output, expected in [('UNKNOWN', 1), ('', 0), ('UNKNOWN [1]', 0), ('blue', 0)]:
+            self.assertEqual(generation(output, ['x'], case), {'abstain': expected})
+
+
+if __name__ == '__main__':
+    unittest.main()
