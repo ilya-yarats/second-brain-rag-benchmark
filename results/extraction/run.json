@@ -1,0 +1,3825 @@
+{
+  "dataset": "9dc417644950294ecca1f6a53eea55bea6ee97def646c4a5d45eb7d246969911",
+  "frozen": {
+    "answers": "e903447d85f63424f3cddb25f798f6e443c0e7874cbe537e78bda79ced44f1e8",
+    "retrieval": "2fe20290fcb83cacec1ac05f6c8ba1d565490cd26ed91a03a16195608851a8c4"
+  },
+  "model": [
+    "mlx-community/Qwen2.5-1.5B-Instruct-4bit",
+    "8b403126fc14f14cfc99bb4cfa72ecbc129ea677"
+  ],
+  "tokens": 32,
+  "temperature": 0,
+  "seed": 0,
+  "program": "92d1ecad6dffc2a60cd34086d7088e9bf162ada767544bbd8b0ecc1e15ef9599",
+  "rows": [
+    {
+      "case": "a01",
+      "method": "bm25",
+      "context": [
+        "A01",
+        "A03",
+        "A05",
+        "A04",
+        "B08"
+      ],
+      "direct": {
+        "raw": "18 metres [1]",
+        "ms": 505.747
+      },
+      "extraction": {
+        "raw": "[A]",
+        "ms": 462.417
+      },
+      "status": "selected",
+      "selected": [
+        "A01.1"
+      ],
+      "response": {
+        "raw": "18 metres [1]",
+        "ms": 306.543
+      }
+    },
+    {
+      "case": "a01",
+      "method": "graph_fusion",
+      "context": [
+        "A01",
+        "A03",
+        "A04",
+        "A05",
+        "A11"
+      ],
+      "direct": {
+        "raw": "18 metres [1]",
+        "ms": 455.258
+      },
+      "extraction": {
+        "raw": "[A]",
+        "ms": 452.699
+      },
+      "status": "selected",
+      "selected": [
+        "A01.1"
+      ],
+      "response": {
+        "raw": "18 metres [1]",
+        "ms": 288.62
+      }
+    },
+    {
+      "case": "a02",
+      "method": "graph_fusion",
+      "context": [
+        "A03",
+        "A01",
+        "A04",
+        "A05",
+        "A07"
+      ],
+      "direct": {
+        "raw": "Cinder Loop staff mark the leading axle with a chalk triangle before sketching the wheel profiles.",
+        "ms": 544.154
+      },
+      "extraction": {
+        "raw": "[A]",
+        "ms": 447.497
+      },
+      "status": "selected",
+      "selected": [
+        "A03.1"
+      ],
+      "response": {
+        "raw": "leading axle [1]",
+        "ms": 297.406
+      }
+    },
+    {
+      "case": "a02",
+      "method": "bm25",
+      "context": [
+        "A03",
+        "A04",
+        "A01",
+        "A05",
+        "A16"
+      ],
+      "direct": {
+        "raw": "Chalk triangle [1]",
+        "ms": 445.982
+      },
+      "extraction": {
+        "raw": "[A]",
+        "ms": 461.325
+      },
+      "status": "selected",
+      "selected": [
+        "A03.1"
+      ],
+      "response": {
+        "raw": "leading axle [1]",
+        "ms": 279.632
+      }
+    },
+    {
+      "case": "a03",
+      "method": "bm25",
+      "context": [
+        "A03",
+        "A01",
+        "C03",
+        "A05",
+        "A04"
+      ],
+      "direct": {
+        "raw": "Blue folio",
+        "ms": 435.93
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 438.012
+      },
+      "status": "selected",
+      "selected": [
+        "A03.2"
+      ],
+      "response": {
+        "raw": "blue folio [1]",
+        "ms": 292.191
+      }
+    },
+    {
+      "case": "a03",
+      "method": "graph_fusion",
+      "context": [
+        "A03",
+        "A01",
+        "A05",
+        "A04",
+        "A20"
+      ],
+      "direct": {
+        "raw": "blue folio",
+        "ms": 467.302
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 444.527
+      },
+      "status": "selected",
+      "selected": [
+        "A03.2"
+      ],
+      "response": {
+        "raw": "blue folio [1]",
+        "ms": 288.258
+      }
+    },
+    {
+      "case": "a04",
+      "method": "graph_fusion",
+      "context": [
+        "A05",
+        "A04",
+        "A01",
+        "A03",
+        "C14"
+      ],
+      "direct": {
+        "raw": "30 days [1]",
+        "ms": 458.954
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 448.787
+      },
+      "status": "selected",
+      "selected": [
+        "A05.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 258.564
+      }
+    },
+    {
+      "case": "a04",
+      "method": "bm25",
+      "context": [
+        "A05",
+        "A04",
+        "A01",
+        "A03",
+        "C07"
+      ],
+      "direct": {
+        "raw": "30 days [1]",
+        "ms": 555.877
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 473.752
+      },
+      "status": "selected",
+      "selected": [
+        "A05.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 257.812
+      }
+    },
+    {
+      "case": "a05",
+      "method": "bm25",
+      "context": [
+        "A01",
+        "A03",
+        "A02",
+        "A05",
+        "A04"
+      ],
+      "direct": {
+        "raw": "Juniper shed [1]",
+        "ms": 497.145
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 458.894
+      },
+      "status": "selected",
+      "selected": [
+        "A01.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 262.794
+      }
+    },
+    {
+      "case": "a05",
+      "method": "graph_fusion",
+      "context": [
+        "A01",
+        "A04",
+        "A05",
+        "A03",
+        "A02"
+      ],
+      "direct": {
+        "raw": "Juniper shed [1]",
+        "ms": 495.505
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 462.61
+      },
+      "status": "selected",
+      "selected": [
+        "A01.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 293.392
+      }
+    },
+    {
+      "case": "a06",
+      "method": "graph_fusion",
+      "context": [
+        "A01",
+        "A05",
+        "A04",
+        "A03",
+        "C13"
+      ],
+      "direct": {
+        "raw": "UNKNOWN",
+        "ms": 442.626
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 489.43
+      },
+      "status": "selected",
+      "selected": [
+        "A01.2"
+      ],
+      "response": {
+        "raw": "44.1 kHz [1]",
+        "ms": 332.495
+      }
+    },
+    {
+      "case": "a06",
+      "method": "bm25",
+      "context": [
+        "A01",
+        "A05",
+        "A04",
+        "A03",
+        "C09"
+      ],
+      "direct": {
+        "raw": "88.2 kHz",
+        "ms": 476.586
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 468.876
+      },
+      "status": "selected",
+      "selected": [
+        "A01.2"
+      ],
+      "response": {
+        "raw": "44.1 kHz [1]",
+        "ms": 313.805
+      }
+    },
+    {
+      "case": "a07",
+      "method": "bm25",
+      "context": [
+        "A06",
+        "A10",
+        "A08",
+        "A09",
+        "A11"
+      ],
+      "direct": {
+        "raw": "eastern pier [1]",
+        "ms": 510.974
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 502.445
+      },
+      "status": "selected",
+      "selected": [
+        "A06.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 266.385
+      }
+    },
+    {
+      "case": "a07",
+      "method": "graph_fusion",
+      "context": [
+        "A06",
+        "A10",
+        "A08",
+        "A09",
+        "C03"
+      ],
+      "direct": {
+        "raw": "eastern pier [1]",
+        "ms": 492.364
+      },
+      "extraction": {
+        "raw": "[A]",
+        "ms": 470.86
+      },
+      "status": "selected",
+      "selected": [
+        "A06.1"
+      ],
+      "response": {
+        "raw": "eastern pier [1]",
+        "ms": 311.338
+      }
+    },
+    {
+      "case": "a08",
+      "method": "graph_fusion",
+      "context": [
+        "A08",
+        "A09",
+        "A06",
+        "A10",
+        "A11"
+      ],
+      "direct": {
+        "raw": "old ticket booth [1]",
+        "ms": 482.114
+      },
+      "extraction": {
+        "raw": "[B] The counter sits inside the old ticket booth so rain cannot obscure the display.",
+        "ms": 591.157
+      },
+      "status": "format",
+      "selected": [],
+      "response": {
+        "raw": "Opal Narrows [1]",
+        "ms": 285.106
+      }
+    },
+    {
+      "case": "a08",
+      "method": "bm25",
+      "context": [
+        "A09",
+        "A06",
+        "A08",
+        "A10",
+        "A11"
+      ],
+      "direct": {
+        "raw": "orchard lane [4]",
+        "ms": 486.326
+      },
+      "extraction": {
+        "raw": "[B] Pedestrians waited under the canopy.",
+        "ms": 561.611
+      },
+      "status": "format",
+      "selected": [],
+      "response": {
+        "raw": "Opal Narrows [1]",
+        "ms": 280.663
+      }
+    },
+    {
+      "case": "a09",
+      "method": "bm25",
+      "context": [
+        "A08",
+        "A09",
+        "A10",
+        "A06",
+        "A15"
+      ],
+      "direct": {
+        "raw": "UNKNOWN",
+        "ms": 432.817
+      },
+      "extraction": {
+        "raw": "UNKNOWN",
+        "ms": 474.315
+      },
+      "status": "unknown",
+      "selected": [],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 245.008
+      }
+    },
+    {
+      "case": "a09",
+      "method": "graph_fusion",
+      "context": [
+        "A08",
+        "A10",
+        "A06",
+        "A09",
+        "A07"
+      ],
+      "direct": {
+        "raw": "UNKNOWN",
+        "ms": 481.069
+      },
+      "extraction": {
+        "raw": "[C]",
+        "ms": 483.492
+      },
+      "status": "selected",
+      "selected": [
+        "A08.3"
+      ],
+      "response": {
+        "raw": "last ferry [1]",
+        "ms": 311.742
+      }
+    },
+    {
+      "case": "a10",
+      "method": "graph_fusion",
+      "context": [
+        "A10",
+        "A09",
+        "A06",
+        "A08",
+        "B13"
+      ],
+      "direct": {
+        "raw": "orchard lane [1]",
+        "ms": 533.313
+      },
+      "extraction": {
+        "raw": "[A] The current boarding layout at Opal Narrows assigns cyclists to the orchard lane.",
+        "ms": 620.748
+      },
+      "status": "format",
+      "selected": [],
+      "response": {
+        "raw": "under the current Opal Narrows boarding plan, cyclists should queue in the left lane [1]",
+        "ms": 413.201
+      }
+    },
+    {
+      "case": "a10",
+      "method": "bm25",
+      "context": [
+        "A10",
+        "A09",
+        "A06",
+        "A08",
+        "B18"
+      ],
+      "direct": {
+        "raw": "orchard lane [1]",
+        "ms": 496.143
+      },
+      "extraction": {
+        "raw": "[A]",
+        "ms": 532.202
+      },
+      "status": "selected",
+      "selected": [
+        "A10.1"
+      ],
+      "response": {
+        "raw": "orchard lane [1]",
+        "ms": 309.222
+      }
+    },
+    {
+      "case": "a11",
+      "method": "bm25",
+      "context": [
+        "A06",
+        "A07",
+        "A09",
+        "A10",
+        "A08"
+      ],
+      "direct": {
+        "raw": "Willow",
+        "ms": 461.243
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 483.352
+      },
+      "status": "selected",
+      "selected": [
+        "A06.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 263.056
+      }
+    },
+    {
+      "case": "a11",
+      "method": "graph_fusion",
+      "context": [
+        "A06",
+        "A09",
+        "A08",
+        "A10",
+        "A07"
+      ],
+      "direct": {
+        "raw": "Willow",
+        "ms": 464.105
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 478.921
+      },
+      "status": "selected",
+      "selected": [
+        "A06.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 255.034
+      }
+    },
+    {
+      "case": "a12",
+      "method": "graph_fusion",
+      "context": [
+        "A10",
+        "A09",
+        "A08",
+        "A06",
+        "C18"
+      ],
+      "direct": {
+        "raw": "2",
+        "ms": 433.677
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 455.425
+      },
+      "status": "selected",
+      "selected": [
+        "A10.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 267.216
+      }
+    },
+    {
+      "case": "a12",
+      "method": "bm25",
+      "context": [
+        "A10",
+        "A09",
+        "A06",
+        "C03",
+        "C18"
+      ],
+      "direct": {
+        "raw": "8",
+        "ms": 438.916
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 469.179
+      },
+      "status": "selected",
+      "selected": [
+        "A10.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 262.777
+      }
+    },
+    {
+      "case": "a13",
+      "method": "bm25",
+      "context": [
+        "A11",
+        "A13",
+        "A15",
+        "A14",
+        "C13"
+      ],
+      "direct": {
+        "raw": "3",
+        "ms": 422.714
+      },
+      "extraction": {
+        "raw": "[A] The weather log at Thistle Shelf records fog depth in three bands.",
+        "ms": 592.826
+      },
+      "status": "format",
+      "selected": [],
+      "response": {
+        "raw": "[1]",
+        "ms": 243.465
+      }
+    },
+    {
+      "case": "a13",
+      "method": "graph_fusion",
+      "context": [
+        "A11",
+        "A13",
+        "A15",
+        "A14",
+        "B19"
+      ],
+      "direct": {
+        "raw": "3",
+        "ms": 443.462
+      },
+      "extraction": {
+        "raw": "[A] The weather log at Thistle Shelf records fog depth in three bands.",
+        "ms": 562.304
+      },
+      "status": "format",
+      "selected": [],
+      "response": {
+        "raw": "[1]",
+        "ms": 251.899
+      }
+    },
+    {
+      "case": "a14",
+      "method": "graph_fusion",
+      "context": [
+        "A13",
+        "A11",
+        "A15",
+        "A12",
+        "A14"
+      ],
+      "direct": {
+        "raw": "Striped card [1]",
+        "ms": 471.546
+      },
+      "extraction": {
+        "raw": "[B] Wavy lines on the card appear in the inspection photograph.",
+        "ms": 539.4
+      },
+      "status": "format",
+      "selected": [],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 229.81
+      }
+    },
+    {
+      "case": "a14",
+      "method": "bm25",
+      "context": [
+        "A13",
+        "A11",
+        "A15",
+        "A14",
+        "B19"
+      ],
+      "direct": {
+        "raw": "Striped card [1]",
+        "ms": 468.206
+      },
+      "extraction": {
+        "raw": "[B] Wavy lines on the card appear in the inspection photograph.",
+        "ms": 559.062
+      },
+      "status": "format",
+      "selected": [],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 232.554
+      }
+    },
+    {
+      "case": "a15",
+      "method": "bm25",
+      "context": [
+        "A13",
+        "A15",
+        "A14",
+        "A11",
+        "B18"
+      ],
+      "direct": {
+        "raw": "Mossrelay current retention policy [5]",
+        "ms": 476.737
+      },
+      "extraction": {
+        "raw": "[C] A linen sleeve keeps the card flat between inspections.",
+        "ms": 519.269
+      },
+      "status": "format",
+      "selected": [],
+      "response": {
+        "raw": "stiff plastic [1]",
+        "ms": 277.338
+      }
+    },
+    {
+      "case": "a15",
+      "method": "graph_fusion",
+      "context": [
+        "A13",
+        "A15",
+        "A14",
+        "A11",
+        "B19"
+      ],
+      "direct": {
+        "raw": "linen sleeve [1]",
+        "ms": 465.187
+      },
+      "extraction": {
+        "raw": "[C] A linen sleeve keeps the card flat between inspections.",
+        "ms": 533.876
+      },
+      "status": "format",
+      "selected": [],
+      "response": {
+        "raw": "stiff plastic [1]",
+        "ms": 272.069
+      }
+    },
+    {
+      "case": "a16",
+      "method": "graph_fusion",
+      "context": [
+        "A15",
+        "A13",
+        "A14",
+        "A11",
+        "B19"
+      ],
+      "direct": {
+        "raw": "twenty trips [1]",
+        "ms": 487.673
+      },
+      "extraction": {
+        "raw": "[B] The new outer panels collect less dust.\n[H] Staff logged the work beside the cabin number.\n[I] That schedule predates the introduction of washable",
+        "ms": 673.721
+      },
+      "status": "format",
+      "selected": [],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 232.945
+      }
+    },
+    {
+      "case": "a16",
+      "method": "bm25",
+      "context": [
+        "A15",
+        "A14",
+        "A13",
+        "A11",
+        "C05"
+      ],
+      "direct": {
+        "raw": "twenty trips [1]",
+        "ms": 502.89
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 574.045
+      },
+      "status": "selected",
+      "selected": [
+        "A15.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 356.133
+      }
+    },
+    {
+      "case": "a17",
+      "method": "bm25",
+      "context": [
+        "A11",
+        "A12",
+        "A13",
+        "A15",
+        "B17"
+      ],
+      "direct": {
+        "raw": "Copper binder [2]",
+        "ms": 495.391
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 475.046
+      },
+      "status": "selected",
+      "selected": [
+        "A11.2"
+      ],
+      "response": {
+        "raw": "Thistle Shelf [1]",
+        "ms": 302.97
+      }
+    },
+    {
+      "case": "a17",
+      "method": "graph_fusion",
+      "context": [
+        "A11",
+        "A13",
+        "A12",
+        "A15",
+        "A14"
+      ],
+      "direct": {
+        "raw": "Copper binder [3]",
+        "ms": 465.346
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 461.436
+      },
+      "status": "selected",
+      "selected": [
+        "A11.2"
+      ],
+      "response": {
+        "raw": "Thistle Shelf [1]",
+        "ms": 295.417
+      }
+    },
+    {
+      "case": "a18",
+      "method": "graph_fusion",
+      "context": [
+        "A11",
+        "A15",
+        "A13",
+        "A14",
+        "B19"
+      ],
+      "direct": {
+        "raw": "UNKNOWN",
+        "ms": 445.933
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 477.979
+      },
+      "status": "selected",
+      "selected": [
+        "A11.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 273.827
+      }
+    },
+    {
+      "case": "a18",
+      "method": "bm25",
+      "context": [
+        "A11",
+        "A14",
+        "A15",
+        "A13",
+        "B19"
+      ],
+      "direct": {
+        "raw": "UNKNOWN",
+        "ms": 437.961
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 490.65
+      },
+      "status": "selected",
+      "selected": [
+        "A11.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 272.216
+      }
+    },
+    {
+      "case": "a19",
+      "method": "bm25",
+      "context": [
+        "A16",
+        "A18",
+        "A20",
+        "A19",
+        "A13"
+      ],
+      "direct": {
+        "raw": "4",
+        "ms": 426.856
+      },
+      "extraction": {
+        "raw": "[A]",
+        "ms": 474.06
+      },
+      "status": "selected",
+      "selected": [
+        "A16.1"
+      ],
+      "response": {
+        "raw": "4",
+        "ms": 274.881
+      }
+    },
+    {
+      "case": "a19",
+      "method": "graph_fusion",
+      "context": [
+        "A16",
+        "A18",
+        "A20",
+        "A19",
+        "A07"
+      ],
+      "direct": {
+        "raw": "4",
+        "ms": 465.863
+      },
+      "extraction": {
+        "raw": "[A]",
+        "ms": 484.32
+      },
+      "status": "selected",
+      "selected": [
+        "A16.1"
+      ],
+      "response": {
+        "raw": "4",
+        "ms": 292.43
+      }
+    },
+    {
+      "case": "a20",
+      "method": "graph_fusion",
+      "context": [
+        "A16",
+        "A18",
+        "A20",
+        "A19",
+        "A07"
+      ],
+      "direct": {
+        "raw": "mezzanine [2]",
+        "ms": 488.696
+      },
+      "extraction": {
+        "raw": "[B] An uneven pattern of wear on a charging shoe gets a fern stamp on the intake card.",
+        "ms": 588.126
+      },
+      "status": "format",
+      "selected": [],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 229.143
+      }
+    },
+    {
+      "case": "a20",
+      "method": "bm25",
+      "context": [
+        "A16",
+        "A07",
+        "A20",
+        "A18",
+        "A19"
+      ],
+      "direct": {
+        "raw": "mezzanine [4]",
+        "ms": 497.005
+      },
+      "extraction": {
+        "raw": "[I]",
+        "ms": 467.237
+      },
+      "status": "selected",
+      "selected": [
+        "A18.1"
+      ],
+      "response": {
+        "raw": "mezzanine [4]",
+        "ms": 321.445
+      }
+    },
+    {
+      "case": "a21",
+      "method": "bm25",
+      "context": [
+        "A18",
+        "A16",
+        "A19",
+        "A20",
+        "B06"
+      ],
+      "direct": {
+        "raw": "Vehicle series [UNKNOWN]",
+        "ms": 469.676
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 464.483
+      },
+      "status": "selected",
+      "selected": [
+        "A18.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 271.531
+      }
+    },
+    {
+      "case": "a21",
+      "method": "graph_fusion",
+      "context": [
+        "A18",
+        "A16",
+        "A20",
+        "A19",
+        "A02"
+      ],
+      "direct": {
+        "raw": "Vehicle series [1]",
+        "ms": 477.901
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 464.08
+      },
+      "status": "selected",
+      "selected": [
+        "A18.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 250.814
+      }
+    },
+    {
+      "case": "a22",
+      "method": "graph_fusion",
+      "context": [
+        "A20",
+        "A19",
+        "A18",
+        "A16",
+        "C13"
+      ],
+      "direct": {
+        "raw": "1",
+        "ms": 457.067
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 487.197
+      },
+      "status": "selected",
+      "selected": [
+        "A20.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 262.896
+      }
+    },
+    {
+      "case": "a22",
+      "method": "bm25",
+      "context": [
+        "A19",
+        "A20",
+        "A18",
+        "A16",
+        "C13"
+      ],
+      "direct": {
+        "raw": "1 [4]",
+        "ms": 470.151
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 515.154
+      },
+      "status": "selected",
+      "selected": [
+        "A19.2"
+      ],
+      "response": {
+        "raw": "1 [1]",
+        "ms": 297.737
+      }
+    },
+    {
+      "case": "a23",
+      "method": "bm25",
+      "context": [
+        "A16",
+        "A18",
+        "A19",
+        "A20",
+        "A13"
+      ],
+      "direct": {
+        "raw": "bay 4",
+        "ms": 449.396
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 475.742
+      },
+      "status": "selected",
+      "selected": [
+        "A16.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 285.956
+      }
+    },
+    {
+      "case": "a23",
+      "method": "graph_fusion",
+      "context": [
+        "A16",
+        "A18",
+        "A20",
+        "A19",
+        "C12"
+      ],
+      "direct": {
+        "raw": "Lantern transfer bench [5]",
+        "ms": 473.522
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 472.342
+      },
+      "status": "selected",
+      "selected": [
+        "A16.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 270.78
+      }
+    },
+    {
+      "case": "a24",
+      "method": "graph_fusion",
+      "context": [
+        "A16",
+        "A18",
+        "A20",
+        "A19",
+        "C18"
+      ],
+      "direct": {
+        "raw": "4 bays [1]",
+        "ms": 476.554
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 466.941
+      },
+      "status": "selected",
+      "selected": [
+        "A16.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 269.479
+      }
+    },
+    {
+      "case": "a24",
+      "method": "bm25",
+      "context": [
+        "A16",
+        "A19",
+        "A20",
+        "A18",
+        "B04"
+      ],
+      "direct": {
+        "raw": "4 bays [1]",
+        "ms": 475.504
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 487.549
+      },
+      "status": "selected",
+      "selected": [
+        "A16.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 280.757
+      }
+    },
+    {
+      "case": "b01",
+      "method": "bm25",
+      "context": [
+        "B01",
+        "B07",
+        "C13",
+        "B02",
+        "B03"
+      ],
+      "direct": {
+        "raw": "36 hours [1]",
+        "ms": 452.27
+      },
+      "extraction": {
+        "raw": "[C]",
+        "ms": 451.284
+      },
+      "status": "selected",
+      "selected": [
+        "B01.3"
+      ],
+      "response": {
+        "raw": "36 hours [1]",
+        "ms": 307.103
+      }
+    },
+    {
+      "case": "b01",
+      "method": "graph_fusion",
+      "context": [
+        "B01",
+        "B02",
+        "B05",
+        "B03",
+        "B04"
+      ],
+      "direct": {
+        "raw": "36 hours [1]",
+        "ms": 497.588
+      },
+      "extraction": {
+        "raw": "[C]",
+        "ms": 491.743
+      },
+      "status": "selected",
+      "selected": [
+        "B01.3"
+      ],
+      "response": {
+        "raw": "36 hours [1]",
+        "ms": 301.786
+      }
+    },
+    {
+      "case": "b02",
+      "method": "graph_fusion",
+      "context": [
+        "B05",
+        "B03",
+        "B01",
+        "B19",
+        "B02"
+      ],
+      "direct": {
+        "raw": "The last committed offset",
+        "ms": 458.14
+      },
+      "extraction": {
+        "raw": "[B] Under that arrangement each worker reserved database connections independently.\n[N] Copperfin routes events without a warehouse code to the amber queue.\n[O] A malformed",
+        "ms": 698.645
+      },
+      "status": "format",
+      "selected": [],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 224.518
+      }
+    },
+    {
+      "case": "b02",
+      "method": "bm25",
+      "context": [
+        "B02",
+        "B01",
+        "A07",
+        "B03",
+        "B05"
+      ],
+      "direct": {
+        "raw": "The last committed offset [1]",
+        "ms": 489.443
+      },
+      "extraction": {
+        "raw": "[B] Copperfin routes events without a warehouse code to the amber queue.",
+        "ms": 587.57
+      },
+      "status": "format",
+      "selected": [],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 249.755
+      }
+    },
+    {
+      "case": "b03",
+      "method": "bm25",
+      "context": [
+        "B05",
+        "C06",
+        "B01",
+        "B04",
+        "C12"
+      ],
+      "direct": {
+        "raw": "Sedge cabinet [2]",
+        "ms": 486.649
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 467.006
+      },
+      "status": "selected",
+      "selected": [
+        "B05.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 278.992
+      }
+    },
+    {
+      "case": "b03",
+      "method": "graph_fusion",
+      "context": [
+        "B05",
+        "B01",
+        "B03",
+        "B02",
+        "A07"
+      ],
+      "direct": {
+        "raw": "Willow",
+        "ms": 505.324
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 486.563
+      },
+      "status": "selected",
+      "selected": [
+        "B05.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 270.155
+      }
+    },
+    {
+      "case": "b04",
+      "method": "graph_fusion",
+      "context": [
+        "B03",
+        "B05",
+        "B01",
+        "B02",
+        "B13"
+      ],
+      "direct": {
+        "raw": "240 events per second",
+        "ms": 612.892
+      },
+      "extraction": {
+        "raw": "[B] The consumer pool shares one allowance.",
+        "ms": 627.903
+      },
+      "status": "format",
+      "selected": [],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 243.089
+      }
+    },
+    {
+      "case": "b04",
+      "method": "bm25",
+      "context": [
+        "B03",
+        "B05",
+        "C05",
+        "B01",
+        "B02"
+      ],
+      "direct": {
+        "raw": "240 events per second",
+        "ms": 480.115
+      },
+      "extraction": {
+        "raw": "[B] The consumer pool shares one allowance.",
+        "ms": 540.749
+      },
+      "status": "format",
+      "selected": [],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 245.243
+      }
+    },
+    {
+      "case": "b05",
+      "method": "bm25",
+      "context": [
+        "B01",
+        "B02",
+        "B04",
+        "A09",
+        "B18"
+      ],
+      "direct": {
+        "raw": "Approval [3]",
+        "ms": 475.649
+      },
+      "extraction": {
+        "raw": "[H]",
+        "ms": 473.464
+      },
+      "status": "selected",
+      "selected": [
+        "B04.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 269.7
+      }
+    },
+    {
+      "case": "b05",
+      "method": "graph_fusion",
+      "context": [
+        "B01",
+        "B03",
+        "B02",
+        "B05",
+        "B04"
+      ],
+      "direct": {
+        "raw": "The dispatch supervisor authorizes release of a Copperfin event diverted because its warehouse code is missing.",
+        "ms": 585.563
+      },
+      "extraction": {
+        "raw": "[N]",
+        "ms": 473.047
+      },
+      "status": "selected",
+      "selected": [
+        "B04.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 263.719
+      }
+    },
+    {
+      "case": "b06",
+      "method": "graph_fusion",
+      "context": [
+        "B05",
+        "B01",
+        "B03",
+        "B02",
+        "A18"
+      ],
+      "direct": {
+        "raw": "UNKNOWN",
+        "ms": 436.604
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 468.583
+      },
+      "status": "selected",
+      "selected": [
+        "B05.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 270.15
+      }
+    },
+    {
+      "case": "b06",
+      "method": "bm25",
+      "context": [
+        "B05",
+        "B03",
+        "B01",
+        "C18",
+        "C13"
+      ],
+      "direct": {
+        "raw": "UNKNOWN",
+        "ms": 448.665
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 480.908
+      },
+      "status": "selected",
+      "selected": [
+        "B05.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 270.464
+      }
+    },
+    {
+      "case": "b07",
+      "method": "bm25",
+      "context": [
+        "B06",
+        "B16",
+        "C13",
+        "B07",
+        "B10"
+      ],
+      "direct": {
+        "raw": "Every 15 seconds [1]",
+        "ms": 529.128
+      },
+      "extraction": {
+        "raw": "[C]",
+        "ms": 463.879
+      },
+      "status": "selected",
+      "selected": [
+        "B06.3"
+      ],
+      "response": {
+        "raw": "every 15 seconds [1]",
+        "ms": 325.877
+      }
+    },
+    {
+      "case": "b07",
+      "method": "graph_fusion",
+      "context": [
+        "B06",
+        "B07",
+        "B10",
+        "B08",
+        "B16"
+      ],
+      "direct": {
+        "raw": "Every 15 seconds [1]",
+        "ms": 481.111
+      },
+      "extraction": {
+        "raw": "[C]",
+        "ms": 477.038
+      },
+      "status": "selected",
+      "selected": [
+        "B06.3"
+      ],
+      "response": {
+        "raw": "every 15 seconds [1]",
+        "ms": 329.166
+      }
+    },
+    {
+      "case": "b08",
+      "method": "graph_fusion",
+      "context": [
+        "B07",
+        "B06",
+        "B08",
+        "B10",
+        "A17"
+      ],
+      "direct": {
+        "raw": "cedar pool",
+        "ms": 453.324
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 456.83
+      },
+      "status": "selected",
+      "selected": [
+        "B07.2"
+      ],
+      "response": {
+        "raw": "cedar pool [1]",
+        "ms": 300.439
+      }
+    },
+    {
+      "case": "b08",
+      "method": "bm25",
+      "context": [
+        "B07",
+        "B12",
+        "C05",
+        "B18",
+        "B08"
+      ],
+      "direct": {
+        "raw": "cedar pool",
+        "ms": 451.186
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 470.701
+      },
+      "status": "selected",
+      "selected": [
+        "B07.2"
+      ],
+      "response": {
+        "raw": "cedar pool [1]",
+        "ms": 313.53
+      }
+    },
+    {
+      "case": "b09",
+      "method": "bm25",
+      "context": [
+        "C13",
+        "B06",
+        "C15",
+        "C06",
+        "B08"
+      ],
+      "direct": {
+        "raw": "[2]",
+        "ms": 449.78
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 461.699
+      },
+      "status": "selected",
+      "selected": [
+        "C13.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 271.28
+      }
+    },
+    {
+      "case": "b09",
+      "method": "graph_fusion",
+      "context": [
+        "B06",
+        "B10",
+        "B08",
+        "B07",
+        "C15"
+      ],
+      "direct": {
+        "raw": "PRIMARY KEY [4]",
+        "ms": 521.068
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 470.989
+      },
+      "status": "selected",
+      "selected": [
+        "B06.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 263.077
+      }
+    },
+    {
+      "case": "b10",
+      "method": "graph_fusion",
+      "context": [
+        "B08",
+        "B10",
+        "B07",
+        "B06",
+        "A19"
+      ],
+      "direct": {
+        "raw": "3",
+        "ms": 489.281
+      },
+      "extraction": {
+        "raw": "[A]",
+        "ms": 476.284
+      },
+      "status": "selected",
+      "selected": [
+        "B08.1"
+      ],
+      "response": {
+        "raw": "3",
+        "ms": 271.612
+      }
+    },
+    {
+      "case": "b10",
+      "method": "bm25",
+      "context": [
+        "B08",
+        "B10",
+        "A19",
+        "C13",
+        "B07"
+      ],
+      "direct": {
+        "raw": "3",
+        "ms": 438.266
+      },
+      "extraction": {
+        "raw": "[A]",
+        "ms": 468.202
+      },
+      "status": "selected",
+      "selected": [
+        "B08.1"
+      ],
+      "response": {
+        "raw": "3",
+        "ms": 262.537
+      }
+    },
+    {
+      "case": "b11",
+      "method": "bm25",
+      "context": [
+        "B07",
+        "B09",
+        "B05",
+        "B04",
+        "A09"
+      ],
+      "direct": {
+        "raw": "12",
+        "ms": 443.324
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 472.472
+      },
+      "status": "selected",
+      "selected": [
+        "B07.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 281.185
+      }
+    },
+    {
+      "case": "b11",
+      "method": "graph_fusion",
+      "context": [
+        "B07",
+        "B05",
+        "B13",
+        "B06",
+        "B09"
+      ],
+      "direct": {
+        "raw": "12",
+        "ms": 461.907
+      },
+      "extraction": {
+        "raw": "C",
+        "ms": 462.291
+      },
+      "status": "format",
+      "selected": [],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 245.413
+      }
+    },
+    {
+      "case": "b12",
+      "method": "graph_fusion",
+      "context": [
+        "B06",
+        "B07",
+        "B08",
+        "B10",
+        "C15"
+      ],
+      "direct": {
+        "raw": "UNKNOWN",
+        "ms": 449.795
+      },
+      "extraction": {
+        "raw": "UNKNOWN",
+        "ms": 457.765
+      },
+      "status": "unknown",
+      "selected": [],
+      "response": {
+        "raw": "[1] 12",
+        "ms": 281.532
+      }
+    },
+    {
+      "case": "b12",
+      "method": "bm25",
+      "context": [
+        "B06",
+        "C13",
+        "C15",
+        "B07",
+        "B08"
+      ],
+      "direct": {
+        "raw": "UNKNOWN",
+        "ms": 452.729
+      },
+      "extraction": {
+        "raw": "UNKNOWN",
+        "ms": 482.878
+      },
+      "status": "unknown",
+      "selected": [],
+      "response": {
+        "raw": "[1] 12",
+        "ms": 282.878
+      }
+    },
+    {
+      "case": "b13",
+      "method": "bm25",
+      "context": [
+        "B11",
+        "C13",
+        "A14",
+        "B01",
+        "B15"
+      ],
+      "direct": {
+        "raw": "8 minutes [1]",
+        "ms": 455.594
+      },
+      "extraction": {
+        "raw": "[C] The grouping window lasts eight minutes from the first observation, regardless of later duplicates.",
+        "ms": 594.849
+      },
+      "status": "format",
+      "selected": [],
+      "response": {
+        "raw": "1 hour [1]",
+        "ms": 270.45
+      }
+    },
+    {
+      "case": "b13",
+      "method": "graph_fusion",
+      "context": [
+        "B11",
+        "B13",
+        "B12",
+        "B15",
+        "A13"
+      ],
+      "direct": {
+        "raw": "8 minutes [1]",
+        "ms": 477.49
+      },
+      "extraction": {
+        "raw": "[C] The grouping window lasts eight minutes from the first observation, regardless of later duplicates.",
+        "ms": 617.268
+      },
+      "status": "format",
+      "selected": [],
+      "response": {
+        "raw": "1 hour [1]",
+        "ms": 272.788
+      }
+    },
+    {
+      "case": "b14",
+      "method": "graph_fusion",
+      "context": [
+        "B12",
+        "B11",
+        "B15",
+        "B13",
+        "B17"
+      ],
+      "direct": {
+        "raw": "suspect",
+        "ms": 457.43
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 471.23
+      },
+      "status": "selected",
+      "selected": [
+        "B12.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 270.839
+      }
+    },
+    {
+      "case": "b14",
+      "method": "bm25",
+      "context": [
+        "B12",
+        "B11",
+        "B15",
+        "A13",
+        "B03"
+      ],
+      "direct": {
+        "raw": "intermittent [1]",
+        "ms": 500.128
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 478.076
+      },
+      "status": "selected",
+      "selected": [
+        "B12.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 277.141
+      }
+    },
+    {
+      "case": "b15",
+      "method": "bm25",
+      "context": [
+        "B11",
+        "B15",
+        "B13",
+        "B12",
+        "C13"
+      ],
+      "direct": {
+        "raw": "failure domain [1]",
+        "ms": 480.022
+      },
+      "extraction": {
+        "raw": "[B] The incident router opens one page per affected domain and attaches subsequent alerts as evidence.",
+        "ms": 610.254
+      },
+      "status": "format",
+      "selected": [],
+      "response": {
+        "raw": "[1]",
+        "ms": 253.236
+      }
+    },
+    {
+      "case": "b15",
+      "method": "graph_fusion",
+      "context": [
+        "B11",
+        "B13",
+        "B15",
+        "B12",
+        "A12"
+      ],
+      "direct": {
+        "raw": "failure domain [1]",
+        "ms": 493.077
+      },
+      "extraction": {
+        "raw": "[B] The incident router opens one page per affected domain and attaches subsequent alerts as evidence.",
+        "ms": 605.245
+      },
+      "status": "format",
+      "selected": [],
+      "response": {
+        "raw": "[1]",
+        "ms": 265.132
+      }
+    },
+    {
+      "case": "b16",
+      "method": "graph_fusion",
+      "context": [
+        "B13",
+        "B15",
+        "B11",
+        "B03",
+        "B18"
+      ],
+      "direct": {
+        "raw": "four minutes [1]",
+        "ms": 474.052
+      },
+      "extraction": {
+        "raw": "[A]",
+        "ms": 471.516
+      },
+      "status": "selected",
+      "selected": [
+        "B13.1"
+      ],
+      "response": {
+        "raw": "4 minutes [1]",
+        "ms": 284.497
+      }
+    },
+    {
+      "case": "b16",
+      "method": "bm25",
+      "context": [
+        "B13",
+        "B15",
+        "B12",
+        "B11",
+        "B03"
+      ],
+      "direct": {
+        "raw": "four minutes [1]",
+        "ms": 467.363
+      },
+      "extraction": {
+        "raw": "[A] The current Flintmere escalation policy allows four minutes for the primary responder to acknowledge a critical page.",
+        "ms": 586.14
+      },
+      "status": "format",
+      "selected": [],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 243.706
+      }
+    },
+    {
+      "case": "b17",
+      "method": "bm25",
+      "context": [
+        "B14",
+        "B12",
+        "B13",
+        "B15",
+        "B04"
+      ],
+      "direct": {
+        "raw": "Harbor rotation",
+        "ms": 462.726
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 463.297
+      },
+      "status": "selected",
+      "selected": [
+        "B14.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 256.909
+      }
+    },
+    {
+      "case": "b17",
+      "method": "graph_fusion",
+      "context": [
+        "B12",
+        "B14",
+        "B13",
+        "B15",
+        "B11"
+      ],
+      "direct": {
+        "raw": "harbor rotation [2]",
+        "ms": 462.267
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 467.836
+      },
+      "status": "selected",
+      "selected": [
+        "B12.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 262.207
+      }
+    },
+    {
+      "case": "b18",
+      "method": "graph_fusion",
+      "context": [
+        "B15",
+        "B11",
+        "B13",
+        "B12",
+        "B04"
+      ],
+      "direct": {
+        "raw": "UNKNOWN",
+        "ms": 421.156
+      },
+      "extraction": {
+        "raw": "UNKNOWN",
+        "ms": 437.781
+      },
+      "status": "unknown",
+      "selected": [],
+      "response": {
+        "raw": "30 days [1]",
+        "ms": 285.869
+      }
+    },
+    {
+      "case": "b18",
+      "method": "bm25",
+      "context": [
+        "B15",
+        "B12",
+        "B13",
+        "B11",
+        "B01"
+      ],
+      "direct": {
+        "raw": "UNKNOWN",
+        "ms": 423.587
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 465.263
+      },
+      "status": "selected",
+      "selected": [
+        "B15.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 260.498
+      }
+    },
+    {
+      "case": "b19",
+      "method": "bm25",
+      "context": [
+        "B16",
+        "C13",
+        "A09",
+        "B04",
+        "B17"
+      ],
+      "direct": {
+        "raw": "80 rows [1]",
+        "ms": 462.147
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 419.097
+      },
+      "status": "selected",
+      "selected": [
+        "B16.2"
+      ],
+      "response": {
+        "raw": "12 metres [3] [1]",
+        "ms": 316.503
+      }
+    },
+    {
+      "case": "b19",
+      "method": "graph_fusion",
+      "context": [
+        "B16",
+        "B17",
+        "B20",
+        "B18",
+        "B19"
+      ],
+      "direct": {
+        "raw": "80 rows [1]",
+        "ms": 462.712
+      },
+      "extraction": {
+        "raw": "[C] The sample contains 80 rows selected across the restored partitions.",
+        "ms": 549.716
+      },
+      "status": "format",
+      "selected": [],
+      "response": {
+        "raw": "12 metres [3] [1]",
+        "ms": 300.216
+      }
+    },
+    {
+      "case": "b20",
+      "method": "graph_fusion",
+      "context": [
+        "B18",
+        "B17",
+        "B16",
+        "B20",
+        "C06"
+      ],
+      "direct": {
+        "raw": "Bell inventory [5]",
+        "ms": 442.301
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 481.581
+      },
+      "status": "selected",
+      "selected": [
+        "B18.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 259.407
+      }
+    },
+    {
+      "case": "b20",
+      "method": "bm25",
+      "context": [
+        "B18",
+        "C17",
+        "B17",
+        "A07",
+        "B08"
+      ],
+      "direct": {
+        "raw": "Juniper microscope [2]",
+        "ms": 486.726
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 465.336
+      },
+      "status": "selected",
+      "selected": [
+        "B18.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 268.2
+      }
+    },
+    {
+      "case": "b21",
+      "method": "bm25",
+      "context": [
+        "B17",
+        "B16",
+        "C13",
+        "B18",
+        "B20"
+      ],
+      "direct": {
+        "raw": "The coordinator labels the snapshot suspect and preserves the manifest for investigation.",
+        "ms": 541.806
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 423.84
+      },
+      "status": "selected",
+      "selected": [
+        "B17.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 266.713
+      }
+    },
+    {
+      "case": "b21",
+      "method": "graph_fusion",
+      "context": [
+        "B17",
+        "B16",
+        "B18",
+        "B20",
+        "B04"
+      ],
+      "direct": {
+        "raw": "The coordinator labels the snapshot suspect and preserves the manifest for investigation.",
+        "ms": 516.79
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 467.892
+      },
+      "status": "selected",
+      "selected": [
+        "B17.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 258.712
+      }
+    },
+    {
+      "case": "b22",
+      "method": "graph_fusion",
+      "context": [
+        "B18",
+        "B20",
+        "B16",
+        "B03",
+        "A05"
+      ],
+      "direct": {
+        "raw": "14",
+        "ms": 450.254
+      },
+      "extraction": {
+        "raw": "[A] Mossrelay now keeps 14 verified snapshots in its fast storage tier.",
+        "ms": 582.139
+      },
+      "status": "format",
+      "selected": [],
+      "response": {
+        "raw": "[1] 1000",
+        "ms": 276.592
+      }
+    },
+    {
+      "case": "b22",
+      "method": "bm25",
+      "context": [
+        "B18",
+        "B20",
+        "A05",
+        "B13",
+        "B03"
+      ],
+      "direct": {
+        "raw": "14",
+        "ms": 429.969
+      },
+      "extraction": {
+        "raw": "[A] Mossrelay now keeps 14 verified snapshots in its fast storage tier.",
+        "ms": 559.465
+      },
+      "status": "format",
+      "selected": [],
+      "response": {
+        "raw": "[1] 1000",
+        "ms": 283.905
+      }
+    },
+    {
+      "case": "b23",
+      "method": "bm25",
+      "context": [
+        "B19",
+        "B17",
+        "B18",
+        "B10",
+        "B01"
+      ],
+      "direct": {
+        "raw": "90 minutes [1]",
+        "ms": 497.042
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 486.906
+      },
+      "status": "selected",
+      "selected": [
+        "B19.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 265.696
+      }
+    },
+    {
+      "case": "b23",
+      "method": "graph_fusion",
+      "context": [
+        "B17",
+        "B19",
+        "B15",
+        "B18",
+        "B16"
+      ],
+      "direct": {
+        "raw": "90 minutes [3]",
+        "ms": 475.997
+      },
+      "extraction": {
+        "raw": "[C] The thistle enclave releases temporary volumes after a grace period of 90 minutes.",
+        "ms": 585.558
+      },
+      "status": "format",
+      "selected": [],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 228.336
+      }
+    },
+    {
+      "case": "b24",
+      "method": "graph_fusion",
+      "context": [
+        "B16",
+        "B17",
+        "B18",
+        "B20",
+        "A15"
+      ],
+      "direct": {
+        "raw": "UNKNOWN",
+        "ms": 421.163
+      },
+      "extraction": {
+        "raw": "[A] Mossrelay stores a manifest alongside each snapshot.",
+        "ms": 511.123
+      },
+      "status": "format",
+      "selected": [],
+      "response": {
+        "raw": "1 hour [1]",
+        "ms": 274.922
+      }
+    },
+    {
+      "case": "b24",
+      "method": "bm25",
+      "context": [
+        "B16",
+        "B17",
+        "C13",
+        "A15",
+        "B18"
+      ],
+      "direct": {
+        "raw": "UNKNOWN",
+        "ms": 426.298
+      },
+      "extraction": {
+        "raw": "[L] Mossrelay now keeps 14 verified snapshots in its fast storage tier.",
+        "ms": 571.522
+      },
+      "status": "format",
+      "selected": [],
+      "response": {
+        "raw": "1 hour [1]",
+        "ms": 271.826
+      }
+    },
+    {
+      "case": "c01",
+      "method": "bm25",
+      "context": [
+        "C01",
+        "C05",
+        "C03",
+        "C04",
+        "C13"
+      ],
+      "direct": {
+        "raw": "12 millimeters [1]",
+        "ms": 464.333
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 447.389
+      },
+      "status": "selected",
+      "selected": [
+        "C01.2"
+      ],
+      "response": {
+        "raw": "12 millimeters [1]",
+        "ms": 305.245
+      }
+    },
+    {
+      "case": "c01",
+      "method": "graph_fusion",
+      "context": [
+        "C01",
+        "C05",
+        "C03",
+        "C04",
+        "A11"
+      ],
+      "direct": {
+        "raw": "12 millimeters [1]",
+        "ms": 487.589
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 484.015
+      },
+      "status": "selected",
+      "selected": [
+        "C01.2"
+      ],
+      "response": {
+        "raw": "12 millimeters [1]",
+        "ms": 312.86
+      }
+    },
+    {
+      "case": "c02",
+      "method": "graph_fusion",
+      "context": [
+        "C01",
+        "C03",
+        "C05",
+        "C04",
+        "B07"
+      ],
+      "direct": {
+        "raw": "Lighthouse",
+        "ms": 440.758
+      },
+      "extraction": {
+        "raw": "[B] The largest blister spans twelve millimeters.",
+        "ms": 536.521
+      },
+      "status": "format",
+      "selected": [],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 240.819
+      }
+    },
+    {
+      "case": "c02",
+      "method": "bm25",
+      "context": [
+        "C01",
+        "C06",
+        "C04",
+        "C03",
+        "C12"
+      ],
+      "direct": {
+        "raw": "Lighthouse",
+        "ms": 443.549
+      },
+      "extraction": {
+        "raw": "[D]",
+        "ms": 532.965
+      },
+      "status": "selected",
+      "selected": [
+        "C01.4"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 271.351
+      }
+    },
+    {
+      "case": "c03",
+      "method": "bm25",
+      "context": [
+        "C03",
+        "C05",
+        "C04",
+        "C01",
+        "A15"
+      ],
+      "direct": {
+        "raw": "tinted wax [3]",
+        "ms": 462.714
+      },
+      "extraction": {
+        "raw": "[H]",
+        "ms": 454.188
+      },
+      "status": "selected",
+      "selected": [
+        "C04.2"
+      ],
+      "response": {
+        "raw": "tinted wax [3]",
+        "ms": 305.502
+      }
+    },
+    {
+      "case": "c03",
+      "method": "graph_fusion",
+      "context": [
+        "C03",
+        "C04",
+        "C05",
+        "C01",
+        "A11"
+      ],
+      "direct": {
+        "raw": "tinted wax [2]",
+        "ms": 520.659
+      },
+      "extraction": {
+        "raw": "[F]",
+        "ms": 648.417
+      },
+      "status": "selected",
+      "selected": [
+        "C04.3"
+      ],
+      "response": {
+        "raw": "linen [1]",
+        "ms": 305.945
+      }
+    },
+    {
+      "case": "c04",
+      "method": "graph_fusion",
+      "context": [
+        "C03",
+        "C05",
+        "C01",
+        "C04",
+        "C08"
+      ],
+      "direct": {
+        "raw": "40 lux [3]",
+        "ms": 452.835
+      },
+      "extraction": {
+        "raw": "[C] This sheet remains in the archive to explain the markings on the old light meter.",
+        "ms": 576.934
+      },
+      "status": "format",
+      "selected": [],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 238.186
+      }
+    },
+    {
+      "case": "c04",
+      "method": "bm25",
+      "context": [
+        "C03",
+        "C05",
+        "C01",
+        "A14",
+        "C04"
+      ],
+      "direct": {
+        "raw": "40 lux [3]",
+        "ms": 513.423
+      },
+      "extraction": {
+        "raw": "[C] This sheet remains in the archive to explain the markings on the old light meter.",
+        "ms": 587.711
+      },
+      "status": "format",
+      "selected": [],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 242.676
+      }
+    },
+    {
+      "case": "c05",
+      "method": "bm25",
+      "context": [
+        "C01",
+        "C02",
+        "C05",
+        "C11",
+        "A13"
+      ],
+      "direct": {
+        "raw": "Charcoal felt [2]",
+        "ms": 481.553
+      },
+      "extraction": {
+        "raw": "[G]",
+        "ms": 448.744
+      },
+      "status": "selected",
+      "selected": [
+        "C02.3"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 275.741
+      }
+    },
+    {
+      "case": "c05",
+      "method": "graph_fusion",
+      "context": [
+        "C01",
+        "C05",
+        "C03",
+        "C02",
+        "C04"
+      ],
+      "direct": {
+        "raw": "Charcoal felt [4]",
+        "ms": 475.829
+      },
+      "extraction": {
+        "raw": "[K]",
+        "ms": 477.591
+      },
+      "status": "selected",
+      "selected": [
+        "C02.1"
+      ],
+      "response": {
+        "raw": "charcoal felt [1]",
+        "ms": 288.582
+      }
+    },
+    {
+      "case": "c06",
+      "method": "graph_fusion",
+      "context": [
+        "C05",
+        "C01",
+        "C03",
+        "C04",
+        "C06"
+      ],
+      "direct": {
+        "raw": "Unknown",
+        "ms": 469.699
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 510.26
+      },
+      "status": "selected",
+      "selected": [
+        "C05.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 277.942
+      }
+    },
+    {
+      "case": "c06",
+      "method": "bm25",
+      "context": [
+        "C05",
+        "C03",
+        "C01",
+        "A05",
+        "A03"
+      ],
+      "direct": {
+        "raw": "UNKNOWN",
+        "ms": 442.493
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 473.425
+      },
+      "status": "selected",
+      "selected": [
+        "C05.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 272.167
+      }
+    },
+    {
+      "case": "c07",
+      "method": "bm25",
+      "context": [
+        "C06",
+        "C08",
+        "C10",
+        "C09",
+        "A13"
+      ],
+      "direct": {
+        "raw": "A cobalt bead marks the replacement clapper in the Tern Glass Orchestra.",
+        "ms": 545.245
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 427.206
+      },
+      "status": "selected",
+      "selected": [
+        "C06.2"
+      ],
+      "response": {
+        "raw": "cobalt blue [2]",
+        "ms": 289.11
+      }
+    },
+    {
+      "case": "c07",
+      "method": "graph_fusion",
+      "context": [
+        "C06",
+        "C10",
+        "C08",
+        "C09",
+        "A13"
+      ],
+      "direct": {
+        "raw": "A cobalt bead marks the replacement clapper.",
+        "ms": 492.62
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 485.182
+      },
+      "status": "selected",
+      "selected": [
+        "C06.2"
+      ],
+      "response": {
+        "raw": "cobalt blue [2]",
+        "ms": 306.472
+      }
+    },
+    {
+      "case": "c08",
+      "method": "graph_fusion",
+      "context": [
+        "C06",
+        "C09",
+        "C10",
+        "C08",
+        "A03"
+      ],
+      "direct": {
+        "raw": "star fracture",
+        "ms": 435.868
+      },
+      "extraction": {
+        "raw": "[A]",
+        "ms": 469.637
+      },
+      "status": "selected",
+      "selected": [
+        "C06.1"
+      ],
+      "response": {
+        "raw": "star fracture [1]",
+        "ms": 301.985
+      }
+    },
+    {
+      "case": "c08",
+      "method": "bm25",
+      "context": [
+        "C06",
+        "C08",
+        "C09",
+        "C10",
+        "C17"
+      ],
+      "direct": {
+        "raw": "star fracture",
+        "ms": 436.921
+      },
+      "extraction": {
+        "raw": "[C]",
+        "ms": 460.888
+      },
+      "status": "selected",
+      "selected": [
+        "C06.3"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 263.901
+      }
+    },
+    {
+      "case": "c09",
+      "method": "bm25",
+      "context": [
+        "A07",
+        "B18",
+        "A05",
+        "A04",
+        "C14"
+      ],
+      "direct": {
+        "raw": "UNKNOWN",
+        "ms": 428.712
+      },
+      "extraction": {
+        "raw": "UNKNOWN",
+        "ms": 464.206
+      },
+      "status": "unknown",
+      "selected": [],
+      "response": {
+        "raw": "silencer [1]",
+        "ms": 262.316
+      }
+    },
+    {
+      "case": "c09",
+      "method": "graph_fusion",
+      "context": [
+        "C09",
+        "C14",
+        "C06",
+        "C08",
+        "C10"
+      ],
+      "direct": {
+        "raw": "thin leather washer [1]",
+        "ms": 461.893
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 430.657
+      },
+      "status": "selected",
+      "selected": [
+        "C09.2"
+      ],
+      "response": {
+        "raw": "thin leather washer [1]",
+        "ms": 308.126
+      }
+    },
+    {
+      "case": "c10",
+      "method": "graph_fusion",
+      "context": [
+        "C08",
+        "C10",
+        "C09",
+        "C11",
+        "C06"
+      ],
+      "direct": {
+        "raw": "Directional horns",
+        "ms": 450.938
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 452.236
+      },
+      "status": "selected",
+      "selected": [
+        "C08.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 269.194
+      }
+    },
+    {
+      "case": "c10",
+      "method": "bm25",
+      "context": [
+        "C08",
+        "C10",
+        "A02",
+        "A10",
+        "A04"
+      ],
+      "direct": {
+        "raw": "Directional horns",
+        "ms": 446.501
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 510.111
+      },
+      "status": "selected",
+      "selected": [
+        "C08.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 260.103
+      }
+    },
+    {
+      "case": "c11",
+      "method": "bm25",
+      "context": [
+        "C07",
+        "C06",
+        "A11",
+        "C10",
+        "C09"
+      ],
+      "direct": {
+        "raw": "cork wedges [1]",
+        "ms": 461.618
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 459.273
+      },
+      "status": "selected",
+      "selected": [
+        "C07.2"
+      ],
+      "response": {
+        "raw": "cork wedges [1]",
+        "ms": 319.703
+      }
+    },
+    {
+      "case": "c11",
+      "method": "graph_fusion",
+      "context": [
+        "C07",
+        "C06",
+        "C10",
+        "C09",
+        "A11"
+      ],
+      "direct": {
+        "raw": "cork wedges [1]",
+        "ms": 490.112
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 460.428
+      },
+      "status": "selected",
+      "selected": [
+        "C07.2"
+      ],
+      "response": {
+        "raw": "cork wedges [1]",
+        "ms": 315.403
+      }
+    },
+    {
+      "case": "c12",
+      "method": "graph_fusion",
+      "context": [
+        "C06",
+        "C10",
+        "C09",
+        "C08",
+        "A01"
+      ],
+      "direct": {
+        "raw": "UNKNOWN",
+        "ms": 423.91
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 437.485
+      },
+      "status": "selected",
+      "selected": [
+        "C06.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 275.649
+      }
+    },
+    {
+      "case": "c12",
+      "method": "bm25",
+      "context": [
+        "C06",
+        "A10",
+        "C08",
+        "C09",
+        "C10"
+      ],
+      "direct": {
+        "raw": "UNKNOWN",
+        "ms": 436.359
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 476.162
+      },
+      "status": "selected",
+      "selected": [
+        "C06.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 260.487
+      }
+    },
+    {
+      "case": "c13",
+      "method": "bm25",
+      "context": [
+        "C11",
+        "C13",
+        "C15",
+        "C14",
+        "A07"
+      ],
+      "direct": {
+        "raw": "9",
+        "ms": 421.192
+      },
+      "extraction": {
+        "raw": "[A]",
+        "ms": 436.13
+      },
+      "status": "selected",
+      "selected": [
+        "C11.1"
+      ],
+      "response": {
+        "raw": "9",
+        "ms": 269.012
+      }
+    },
+    {
+      "case": "c13",
+      "method": "graph_fusion",
+      "context": [
+        "C11",
+        "C13",
+        "C15",
+        "C14",
+        "A07"
+      ],
+      "direct": {
+        "raw": "9",
+        "ms": 442.579
+      },
+      "extraction": {
+        "raw": "[A]",
+        "ms": 443.597
+      },
+      "status": "selected",
+      "selected": [
+        "C11.1"
+      ],
+      "response": {
+        "raw": "9",
+        "ms": 258.813
+      }
+    },
+    {
+      "case": "c14",
+      "method": "graph_fusion",
+      "context": [
+        "C13",
+        "C14",
+        "C15",
+        "C11",
+        "A11"
+      ],
+      "direct": {
+        "raw": "Unknown",
+        "ms": 436.232
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 469.29
+      },
+      "status": "selected",
+      "selected": [
+        "C13.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 283.308
+      }
+    },
+    {
+      "case": "c14",
+      "method": "bm25",
+      "context": [
+        "C13",
+        "C15",
+        "B18",
+        "C11",
+        "C14"
+      ],
+      "direct": {
+        "raw": "Bittern",
+        "ms": 437.328
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 472.997
+      },
+      "status": "selected",
+      "selected": [
+        "C13.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 267.496
+      }
+    },
+    {
+      "case": "c15",
+      "method": "bm25",
+      "context": [
+        "C14",
+        "C15",
+        "C13",
+        "C11",
+        "A01"
+      ],
+      "direct": {
+        "raw": "Stiff splice [1]",
+        "ms": 469.671
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 428.345
+      },
+      "status": "selected",
+      "selected": [
+        "C14.2"
+      ],
+      "response": {
+        "raw": "Stiff splice [1]",
+        "ms": 296.073
+      }
+    },
+    {
+      "case": "c15",
+      "method": "graph_fusion",
+      "context": [
+        "C14",
+        "C11",
+        "C13",
+        "C15",
+        "A01"
+      ],
+      "direct": {
+        "raw": "Stiff splice [1]",
+        "ms": 474.727
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 453.475
+      },
+      "status": "selected",
+      "selected": [
+        "C14.2"
+      ],
+      "response": {
+        "raw": "Stiff splice [1]",
+        "ms": 298.394
+      }
+    },
+    {
+      "case": "c16",
+      "method": "graph_fusion",
+      "context": [
+        "C15",
+        "C13",
+        "C11",
+        "C14",
+        "B11"
+      ],
+      "direct": {
+        "raw": "Current catalog groups marsh recordings by habitat type.",
+        "ms": 483.751
+      },
+      "extraction": {
+        "raw": "[A] The current catalog groups marsh recordings by habitat type.",
+        "ms": 502.166
+      },
+      "status": "format",
+      "selected": [],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 231.88
+      }
+    },
+    {
+      "case": "c16",
+      "method": "bm25",
+      "context": [
+        "C13",
+        "C15",
+        "B13",
+        "C11",
+        "C05"
+      ],
+      "direct": {
+        "raw": "Rehabilitation of marsh recordings by habitat type [1]",
+        "ms": 520.331
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 437.707
+      },
+      "status": "selected",
+      "selected": [
+        "C13.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 258.976
+      }
+    },
+    {
+      "case": "c17",
+      "method": "bm25",
+      "context": [
+        "C11",
+        "C12",
+        "C14",
+        "C13",
+        "A02"
+      ],
+      "direct": {
+        "raw": "sapphire guide [2]",
+        "ms": 468.492
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 472.779
+      },
+      "status": "selected",
+      "selected": [
+        "C11.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 271.854
+      }
+    },
+    {
+      "case": "c17",
+      "method": "graph_fusion",
+      "context": [
+        "C11",
+        "C13",
+        "C14",
+        "C12",
+        "C15"
+      ],
+      "direct": {
+        "raw": "sapphire",
+        "ms": 421.869
+      },
+      "extraction": {
+        "raw": "[J]",
+        "ms": 445.341
+      },
+      "status": "selected",
+      "selected": [
+        "C12.1"
+      ],
+      "response": {
+        "raw": "sapphire guide [4]",
+        "ms": 297.57
+      }
+    },
+    {
+      "case": "c18",
+      "method": "graph_fusion",
+      "context": [
+        "C11",
+        "C13",
+        "C14",
+        "C15",
+        "B15"
+      ],
+      "direct": {
+        "raw": "7",
+        "ms": 421.937
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 434.622
+      },
+      "status": "selected",
+      "selected": [
+        "C11.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 266.76
+      }
+    },
+    {
+      "case": "c18",
+      "method": "bm25",
+      "context": [
+        "C11",
+        "C13",
+        "C15",
+        "C14",
+        "A07"
+      ],
+      "direct": {
+        "raw": "9",
+        "ms": 444.94
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 440.022
+      },
+      "status": "selected",
+      "selected": [
+        "C11.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 268.1
+      }
+    },
+    {
+      "case": "c19",
+      "method": "bm25",
+      "context": [
+        "C16",
+        "C19",
+        "C18",
+        "C20",
+        "C13"
+      ],
+      "direct": {
+        "raw": "6",
+        "ms": 429.332
+      },
+      "extraction": {
+        "raw": "[A]",
+        "ms": 536.161
+      },
+      "status": "selected",
+      "selected": [
+        "C16.1"
+      ],
+      "response": {
+        "raw": "6",
+        "ms": 271.875
+      }
+    },
+    {
+      "case": "c19",
+      "method": "graph_fusion",
+      "context": [
+        "C16",
+        "C19",
+        "C18",
+        "C20",
+        "B16"
+      ],
+      "direct": {
+        "raw": "6",
+        "ms": 446.805
+      },
+      "extraction": {
+        "raw": "[A] The embroidered map contains six stitched islands.",
+        "ms": 526.222
+      },
+      "status": "format",
+      "selected": [],
+      "response": {
+        "raw": "[1] 144",
+        "ms": 292.824
+      }
+    },
+    {
+      "case": "c20",
+      "method": "graph_fusion",
+      "context": [
+        "C19",
+        "C16",
+        "C18",
+        "C20",
+        "A07"
+      ],
+      "direct": {
+        "raw": "Chain stitch [1]",
+        "ms": 485.513
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 454.599
+      },
+      "status": "selected",
+      "selected": [
+        "C19.2"
+      ],
+      "response": {
+        "raw": "Stitch survey [1]",
+        "ms": 313.958
+      }
+    },
+    {
+      "case": "c20",
+      "method": "bm25",
+      "context": [
+        "C19",
+        "C18",
+        "C16",
+        "C20",
+        "A07"
+      ],
+      "direct": {
+        "raw": "Chain stitch [1]",
+        "ms": 474.285
+      },
+      "extraction": {
+        "raw": "[A]",
+        "ms": 458.294
+      },
+      "status": "selected",
+      "selected": [
+        "C19.1"
+      ],
+      "response": {
+        "raw": "Chain stitch [1]",
+        "ms": 290.245
+      }
+    },
+    {
+      "case": "c21",
+      "method": "bm25",
+      "context": [
+        "C18",
+        "C19",
+        "C16",
+        "C20",
+        "A07"
+      ],
+      "direct": {
+        "raw": "Chain stitch distinguishes harbors from surrounding water. Tiny knots mark the harbors.",
+        "ms": 542.414
+      },
+      "extraction": {
+        "raw": "[B] The loan office kept this version to document the cost of an unused cylinder.\n[I] The examination sheet assigns the fragile border sample to the Juniper microscope",
+        "ms": 670.939
+      },
+      "status": "format",
+      "selected": [],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 239.738
+      }
+    },
+    {
+      "case": "c21",
+      "method": "graph_fusion",
+      "context": [
+        "C18",
+        "C19",
+        "C16",
+        "C20",
+        "B14"
+      ],
+      "direct": {
+        "raw": "Chain stitch distinguishes harbors from surrounding water.",
+        "ms": 563.836
+      },
+      "extraction": {
+        "raw": "[B] The loan office kept this version to document the cost of an unused cylinder.\n[I] The examination sheet assigns the fragile border sample to the Juniper microscope",
+        "ms": 842.126
+      },
+      "status": "format",
+      "selected": [],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 266.331
+      }
+    },
+    {
+      "case": "c22",
+      "method": "graph_fusion",
+      "context": [
+        "C20",
+        "C18",
+        "C19",
+        "C16",
+        "B07"
+      ],
+      "direct": {
+        "raw": "Rigid panel [1]",
+        "ms": 548.37
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 481.545
+      },
+      "status": "selected",
+      "selected": [
+        "C20.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 272.79
+      }
+    },
+    {
+      "case": "c22",
+      "method": "bm25",
+      "context": [
+        "C20",
+        "C18",
+        "C19",
+        "C16",
+        "B14"
+      ],
+      "direct": {
+        "raw": "rigid panel [1]",
+        "ms": 485.521
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 441.281
+      },
+      "status": "selected",
+      "selected": [
+        "C20.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 290.052
+      }
+    },
+    {
+      "case": "c23",
+      "method": "bm25",
+      "context": [
+        "C16",
+        "C17",
+        "C19",
+        "C18",
+        "C20"
+      ],
+      "direct": {
+        "raw": "A green filter improves contrast under the stage of the instrument assigned to the torn Moth Atlas border sample.",
+        "ms": 579.872
+      },
+      "extraction": {
+        "raw": "[B]",
+        "ms": 457.541
+      },
+      "status": "selected",
+      "selected": [
+        "C16.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 267.328
+      }
+    },
+    {
+      "case": "c23",
+      "method": "graph_fusion",
+      "context": [
+        "C16",
+        "C19",
+        "C18",
+        "C20",
+        "C17"
+      ],
+      "direct": {
+        "raw": "A green filter sits below the stage to improve contrast in pale fibers.",
+        "ms": 569.496
+      },
+      "extraction": {
+        "raw": "O",
+        "ms": 460.951
+      },
+      "status": "format",
+      "selected": [],
+      "response": {
+        "raw": "Lighting [1]",
+        "ms": 277.88
+      }
+    },
+    {
+      "case": "c24",
+      "method": "graph_fusion",
+      "context": [
+        "C19",
+        "C18",
+        "C16",
+        "C20",
+        "B12"
+      ],
+      "direct": {
+        "raw": "12 metres [3]",
+        "ms": 488.578
+      },
+      "extraction": {
+        "raw": "[C]",
+        "ms": 448.49
+      },
+      "status": "selected",
+      "selected": [
+        "C19.3"
+      ],
+      "response": {
+        "raw": "12 metres [3]",
+        "ms": 301.925
+      }
+    },
+    {
+      "case": "c24",
+      "method": "bm25",
+      "context": [
+        "C19",
+        "C18",
+        "C16",
+        "C20",
+        "A06"
+      ],
+      "direct": {
+        "raw": "12 metres [3]",
+        "ms": 467.954
+      },
+      "extraction": {
+        "raw": "[C]",
+        "ms": 462.716
+      },
+      "status": "selected",
+      "selected": [
+        "C19.3"
+      ],
+      "response": {
+        "raw": "12 metres [3]",
+        "ms": 300.417
+      }
+    }
+  ]
+}

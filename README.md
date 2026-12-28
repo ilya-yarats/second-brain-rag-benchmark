@@ -8,7 +8,9 @@ Seven retrievers, 60 linked notes and 72 questions. Two of the retrievers feed t
 
 Start with **b23**. The model answers *90 minutes* but cites a policy about acknowledging alerts within seven minutes. In Hybrid search, deselect [3] and select [1] and [2]. The source set now matches the two steps needed to justify the answer. Switch to BM25 to see how the same question produced a different citation error. Trial edits never change the saved scores.
 
-Across 12 two-source questions, each method retrieved both notes 11 times. The reader never cited both. I would test how the reader selects evidence before adding another retrieval method. These counts describe one frozen run on synthetic data.
+Across 12 two-source questions, each method retrieved both notes 11 times. The reader never cited both. These counts describe one frozen run on synthetic data.
+
+**[Experiment 2 · What if the model picks supporting sentences first?](EXPERIMENT-2.md)** I kept the same five notes in the same order for each question. On the 60 answerable questions with hybrid search, the count of exact answers with the correct source set fell from **16 to 7**. A more permissive parser brought it to **12**. In a separate check, I supplied both supporting sentences for four partially cited answers. Qwen got all four answers right and cited only one note each time. [Inspect the four cases and the complete results](results/extraction/REPORT.md) or [download the offline viewer in Russian](results/extraction/review.html).
 
 [Full scorecard and every prediction](results/REPORT.md) · [Cases](data/cases.json) · [Notes](data/notes.json) · [Method](#method) · [Reproduce](#reproduce)
 
@@ -38,7 +40,7 @@ Only two retrieval variants went through generation. The observed difference in 
 - **Incomplete attribution · [a05](results/REPORT.md#a05--bridge).** The reader answered *Juniper shed* correctly. It cited the note assigning a sound label and omitted the directory linking that label to the shed.
 - **Scoring boundary · [a01](results/REPORT.md#a01--direct).** The model returned *18 metres* with the right source. The reference says *eighteen metres*. Strict matching rejected it. Inspect the raw predictions before interpreting the rate as factual accuracy.
 
-The next experiment would compare a reader that extracts and cites intermediate evidence before answering, with a fresh project-level holdout. A separate numeric-equivalence metric would quantify formatting errors while preserving the strict baseline.
+The [sentence selection experiment](EXPERIMENT-2.md) reuses these questions for a paired comparison. A fresh project-level holdout would help test whether the results generalize. A separate numeric-equivalence metric would quantify formatting errors while preserving the strict baseline.
 
 ## Reproduce
 

@@ -1,0 +1,1758 @@
+{
+  "dataset": "9dc417644950294ecca1f6a53eea55bea6ee97def646c4a5d45eb7d246969911",
+  "frozen": {
+    "answers": "e903447d85f63424f3cddb25f798f6e443c0e7874cbe537e78bda79ced44f1e8",
+    "retrieval": "2fe20290fcb83cacec1ac05f6c8ba1d565490cd26ed91a03a16195608851a8c4"
+  },
+  "model": [
+    "mlx-community/Qwen2.5-1.5B-Instruct-4bit",
+    "8b403126fc14f14cfc99bb4cfa72ecbc129ea677"
+  ],
+  "tokens": 32,
+  "temperature": 0,
+  "seed": 0,
+  "program": "92d1ecad6dffc2a60cd34086d7088e9bf162ada767544bbd8b0ecc1e15ef9599",
+  "rows": [
+    {
+      "case": "a01",
+      "method": "bm25",
+      "context": [
+        "A01",
+        "A03",
+        "A05",
+        "A04",
+        "B08"
+      ],
+      "response": {
+        "raw": "18 metres [1]",
+        "ms": 330.666
+      }
+    },
+    {
+      "case": "a01",
+      "method": "graph_fusion",
+      "context": [
+        "A01",
+        "A03",
+        "A04",
+        "A05",
+        "A11"
+      ],
+      "response": {
+        "raw": "18 metres [1]",
+        "ms": 297.531
+      }
+    },
+    {
+      "case": "a02",
+      "method": "graph_fusion",
+      "context": [
+        "A03",
+        "A01",
+        "A04",
+        "A05",
+        "A07"
+      ],
+      "response": {
+        "raw": "leading axle [1]",
+        "ms": 294.402
+      }
+    },
+    {
+      "case": "a02",
+      "method": "bm25",
+      "context": [
+        "A03",
+        "A04",
+        "A01",
+        "A05",
+        "A16"
+      ],
+      "response": {
+        "raw": "leading axle [1]",
+        "ms": 296.285
+      }
+    },
+    {
+      "case": "a03",
+      "method": "bm25",
+      "context": [
+        "A03",
+        "A01",
+        "C03",
+        "A05",
+        "A04"
+      ],
+      "response": {
+        "raw": "blue folio [1]",
+        "ms": 307.36
+      }
+    },
+    {
+      "case": "a03",
+      "method": "graph_fusion",
+      "context": [
+        "A03",
+        "A01",
+        "A05",
+        "A04",
+        "A20"
+      ],
+      "response": {
+        "raw": "blue folio [1]",
+        "ms": 306.157
+      }
+    },
+    {
+      "case": "a04",
+      "method": "graph_fusion",
+      "context": [
+        "A05",
+        "A04",
+        "A01",
+        "A03",
+        "C14"
+      ],
+      "response": {
+        "raw": "30 days [1]",
+        "ms": 296.892
+      }
+    },
+    {
+      "case": "a04",
+      "method": "bm25",
+      "context": [
+        "A05",
+        "A04",
+        "A01",
+        "A03",
+        "C07"
+      ],
+      "response": {
+        "raw": "30 days [1]",
+        "ms": 301.425
+      }
+    },
+    {
+      "case": "a05",
+      "method": "bm25",
+      "context": [
+        "A01",
+        "A03",
+        "A02",
+        "A05",
+        "A04"
+      ],
+      "response": {
+        "raw": "Juniper shed [3]",
+        "ms": 334.962
+      }
+    },
+    {
+      "case": "a05",
+      "method": "graph_fusion",
+      "context": [
+        "A01",
+        "A04",
+        "A05",
+        "A03",
+        "A02"
+      ],
+      "response": {
+        "raw": "Juniper shed [5]",
+        "ms": 327.421
+      }
+    },
+    {
+      "case": "a07",
+      "method": "bm25",
+      "context": [
+        "A06",
+        "A10",
+        "A08",
+        "A09",
+        "A11"
+      ],
+      "response": {
+        "raw": "eastern pier [1]",
+        "ms": 298.112
+      }
+    },
+    {
+      "case": "a07",
+      "method": "graph_fusion",
+      "context": [
+        "A06",
+        "A10",
+        "A08",
+        "A09",
+        "C03"
+      ],
+      "response": {
+        "raw": "eastern pier [1]",
+        "ms": 308.267
+      }
+    },
+    {
+      "case": "a08",
+      "method": "graph_fusion",
+      "context": [
+        "A08",
+        "A09",
+        "A06",
+        "A10",
+        "A11"
+      ],
+      "response": {
+        "raw": "inside the old ticket booth [1]",
+        "ms": 337.217
+      }
+    },
+    {
+      "case": "a08",
+      "method": "bm25",
+      "context": [
+        "A09",
+        "A06",
+        "A08",
+        "A10",
+        "A11"
+      ],
+      "response": {
+        "raw": "inside the old ticket booth [1]",
+        "ms": 327.284
+      }
+    },
+    {
+      "case": "a09",
+      "method": "bm25",
+      "context": [
+        "A08",
+        "A09",
+        "A10",
+        "A06",
+        "A15"
+      ],
+      "response": {
+        "raw": "last ferry [1]",
+        "ms": 297.32
+      }
+    },
+    {
+      "case": "a09",
+      "method": "graph_fusion",
+      "context": [
+        "A08",
+        "A10",
+        "A06",
+        "A09",
+        "A07"
+      ],
+      "response": {
+        "raw": "last ferry [1]",
+        "ms": 305.527
+      }
+    },
+    {
+      "case": "a10",
+      "method": "graph_fusion",
+      "context": [
+        "A10",
+        "A09",
+        "A06",
+        "A08",
+        "B13"
+      ],
+      "response": {
+        "raw": "orchard lane [1]",
+        "ms": 318.765
+      }
+    },
+    {
+      "case": "a10",
+      "method": "bm25",
+      "context": [
+        "A10",
+        "A09",
+        "A06",
+        "A08",
+        "B18"
+      ],
+      "response": {
+        "raw": "orchard lane [1]",
+        "ms": 305.033
+      }
+    },
+    {
+      "case": "a11",
+      "method": "bm25",
+      "context": [
+        "A06",
+        "A07",
+        "A09",
+        "A10",
+        "A08"
+      ],
+      "response": {
+        "raw": "Willow",
+        "ms": 287.969
+      }
+    },
+    {
+      "case": "a11",
+      "method": "graph_fusion",
+      "context": [
+        "A06",
+        "A09",
+        "A08",
+        "A10",
+        "A07"
+      ],
+      "response": {
+        "raw": "Willow",
+        "ms": 292.082
+      }
+    },
+    {
+      "case": "a13",
+      "method": "bm25",
+      "context": [
+        "A11",
+        "A13",
+        "A15",
+        "A14",
+        "C13"
+      ],
+      "response": {
+        "raw": "[1]",
+        "ms": 279.726
+      }
+    },
+    {
+      "case": "a13",
+      "method": "graph_fusion",
+      "context": [
+        "A11",
+        "A13",
+        "A15",
+        "A14",
+        "B19"
+      ],
+      "response": {
+        "raw": "[1]",
+        "ms": 302.582
+      }
+    },
+    {
+      "case": "a14",
+      "method": "graph_fusion",
+      "context": [
+        "A13",
+        "A11",
+        "A15",
+        "A12",
+        "A14"
+      ],
+      "response": {
+        "raw": "striped card [1]",
+        "ms": 582.617
+      }
+    },
+    {
+      "case": "a14",
+      "method": "bm25",
+      "context": [
+        "A13",
+        "A11",
+        "A15",
+        "A14",
+        "B19"
+      ],
+      "response": {
+        "raw": "striped card [1]",
+        "ms": 306.205
+      }
+    },
+    {
+      "case": "a15",
+      "method": "bm25",
+      "context": [
+        "A13",
+        "A15",
+        "A14",
+        "A11",
+        "B18"
+      ],
+      "response": {
+        "raw": "linen sleeve [1]",
+        "ms": 302.558
+      }
+    },
+    {
+      "case": "a15",
+      "method": "graph_fusion",
+      "context": [
+        "A13",
+        "A15",
+        "A14",
+        "A11",
+        "B19"
+      ],
+      "response": {
+        "raw": "linen sleeve [1]",
+        "ms": 302.602
+      }
+    },
+    {
+      "case": "a16",
+      "method": "graph_fusion",
+      "context": [
+        "A15",
+        "A13",
+        "A14",
+        "A11",
+        "B19"
+      ],
+      "response": {
+        "raw": "twenty trips [1]",
+        "ms": 313.767
+      }
+    },
+    {
+      "case": "a16",
+      "method": "bm25",
+      "context": [
+        "A15",
+        "A14",
+        "A13",
+        "A11",
+        "C05"
+      ],
+      "response": {
+        "raw": "twenty trips [1]",
+        "ms": 296.253
+      }
+    },
+    {
+      "case": "a17",
+      "method": "bm25",
+      "context": [
+        "A11",
+        "A12",
+        "A13",
+        "A15",
+        "B17"
+      ],
+      "response": {
+        "raw": "Copper binder [2]",
+        "ms": 324.947
+      }
+    },
+    {
+      "case": "a17",
+      "method": "graph_fusion",
+      "context": [
+        "A11",
+        "A13",
+        "A12",
+        "A15",
+        "A14"
+      ],
+      "response": {
+        "raw": "Copper binder [3]",
+        "ms": 332.392
+      }
+    },
+    {
+      "case": "a19",
+      "method": "bm25",
+      "context": [
+        "A16",
+        "A18",
+        "A20",
+        "A19",
+        "A13"
+      ],
+      "response": {
+        "raw": "4",
+        "ms": 271.512
+      }
+    },
+    {
+      "case": "a19",
+      "method": "graph_fusion",
+      "context": [
+        "A16",
+        "A18",
+        "A20",
+        "A19",
+        "A07"
+      ],
+      "response": {
+        "raw": "4",
+        "ms": 274.325
+      }
+    },
+    {
+      "case": "a20",
+      "method": "graph_fusion",
+      "context": [
+        "A16",
+        "A18",
+        "A20",
+        "A19",
+        "A07"
+      ],
+      "response": {
+        "raw": "mezzanine [1]",
+        "ms": 317.608
+      }
+    },
+    {
+      "case": "a20",
+      "method": "bm25",
+      "context": [
+        "A16",
+        "A07",
+        "A20",
+        "A18",
+        "A19"
+      ],
+      "response": {
+        "raw": "mezzanine [4]",
+        "ms": 300.913
+      }
+    },
+    {
+      "case": "a21",
+      "method": "bm25",
+      "context": [
+        "A18",
+        "A16",
+        "A19",
+        "A20",
+        "B06"
+      ],
+      "response": {
+        "raw": "vehicle series [1]",
+        "ms": 297.089
+      }
+    },
+    {
+      "case": "a21",
+      "method": "graph_fusion",
+      "context": [
+        "A18",
+        "A16",
+        "A20",
+        "A19",
+        "A02"
+      ],
+      "response": {
+        "raw": "vehicle series [1]",
+        "ms": 290.778
+      }
+    },
+    {
+      "case": "a22",
+      "method": "graph_fusion",
+      "context": [
+        "A20",
+        "A19",
+        "A18",
+        "A16",
+        "C13"
+      ],
+      "response": {
+        "raw": "1 [1]",
+        "ms": 292.585
+      }
+    },
+    {
+      "case": "a22",
+      "method": "bm25",
+      "context": [
+        "A19",
+        "A20",
+        "A18",
+        "A16",
+        "C13"
+      ],
+      "response": {
+        "raw": "1",
+        "ms": 266.236
+      }
+    },
+    {
+      "case": "b01",
+      "method": "bm25",
+      "context": [
+        "B01",
+        "B07",
+        "C13",
+        "B02",
+        "B03"
+      ],
+      "response": {
+        "raw": "36 hours [1]",
+        "ms": 307.303
+      }
+    },
+    {
+      "case": "b01",
+      "method": "graph_fusion",
+      "context": [
+        "B01",
+        "B02",
+        "B05",
+        "B03",
+        "B04"
+      ],
+      "response": {
+        "raw": "36 hours [1]",
+        "ms": 303.34
+      }
+    },
+    {
+      "case": "b02",
+      "method": "graph_fusion",
+      "context": [
+        "B05",
+        "B03",
+        "B01",
+        "B19",
+        "B02"
+      ],
+      "response": {
+        "raw": "last committed offset [5]",
+        "ms": 298.074
+      }
+    },
+    {
+      "case": "b02",
+      "method": "bm25",
+      "context": [
+        "B02",
+        "B01",
+        "A07",
+        "B03",
+        "B05"
+      ],
+      "response": {
+        "raw": "last committed offset [1]",
+        "ms": 295.749
+      }
+    },
+    {
+      "case": "b03",
+      "method": "bm25",
+      "context": [
+        "B05",
+        "C06",
+        "B01",
+        "B04",
+        "C12"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 274.743
+      }
+    },
+    {
+      "case": "b03",
+      "method": "graph_fusion",
+      "context": [
+        "B05",
+        "B01",
+        "B03",
+        "B02",
+        "A07"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 273.658
+      }
+    },
+    {
+      "case": "b04",
+      "method": "graph_fusion",
+      "context": [
+        "B03",
+        "B05",
+        "B01",
+        "B02",
+        "B13"
+      ],
+      "response": {
+        "raw": "240 [1]",
+        "ms": 308.351
+      }
+    },
+    {
+      "case": "b04",
+      "method": "bm25",
+      "context": [
+        "B03",
+        "B05",
+        "C05",
+        "B01",
+        "B02"
+      ],
+      "response": {
+        "raw": "240 [1]",
+        "ms": 301.305
+      }
+    },
+    {
+      "case": "b05",
+      "method": "bm25",
+      "context": [
+        "B01",
+        "B02",
+        "B04",
+        "A09",
+        "B18"
+      ],
+      "response": {
+        "raw": "dispatch supervisor [3]",
+        "ms": 300.799
+      }
+    },
+    {
+      "case": "b05",
+      "method": "graph_fusion",
+      "context": [
+        "B01",
+        "B03",
+        "B02",
+        "B05",
+        "B04"
+      ],
+      "response": {
+        "raw": "dispatch supervisor [UNKNOWN]",
+        "ms": 301.678
+      }
+    },
+    {
+      "case": "b07",
+      "method": "bm25",
+      "context": [
+        "B06",
+        "B16",
+        "C13",
+        "B07",
+        "B10"
+      ],
+      "response": {
+        "raw": "every 15 seconds [1]",
+        "ms": 318.549
+      }
+    },
+    {
+      "case": "b07",
+      "method": "graph_fusion",
+      "context": [
+        "B06",
+        "B07",
+        "B10",
+        "B08",
+        "B16"
+      ],
+      "response": {
+        "raw": "every 15 seconds [1]",
+        "ms": 308.627
+      }
+    },
+    {
+      "case": "b08",
+      "method": "graph_fusion",
+      "context": [
+        "B07",
+        "B06",
+        "B08",
+        "B10",
+        "A17"
+      ],
+      "response": {
+        "raw": "writer [1]",
+        "ms": 289.889
+      }
+    },
+    {
+      "case": "b08",
+      "method": "bm25",
+      "context": [
+        "B07",
+        "B12",
+        "C05",
+        "B18",
+        "B08"
+      ],
+      "response": {
+        "raw": "writer [1]",
+        "ms": 292.172
+      }
+    },
+    {
+      "case": "b09",
+      "method": "bm25",
+      "context": [
+        "C13",
+        "B06",
+        "C15",
+        "C06",
+        "B08"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 267.606
+      }
+    },
+    {
+      "case": "b09",
+      "method": "graph_fusion",
+      "context": [
+        "B06",
+        "B10",
+        "B08",
+        "B07",
+        "C15"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 272.93
+      }
+    },
+    {
+      "case": "b10",
+      "method": "graph_fusion",
+      "context": [
+        "B08",
+        "B10",
+        "B07",
+        "B06",
+        "A19"
+      ],
+      "response": {
+        "raw": "3",
+        "ms": 283.611
+      }
+    },
+    {
+      "case": "b10",
+      "method": "bm25",
+      "context": [
+        "B08",
+        "B10",
+        "A19",
+        "C13",
+        "B07"
+      ],
+      "response": {
+        "raw": "3",
+        "ms": 278.544
+      }
+    },
+    {
+      "case": "b11",
+      "method": "bm25",
+      "context": [
+        "B07",
+        "B09",
+        "B05",
+        "B04",
+        "A09"
+      ],
+      "response": {
+        "raw": "12 [2]",
+        "ms": 315.995
+      }
+    },
+    {
+      "case": "b11",
+      "method": "graph_fusion",
+      "context": [
+        "B07",
+        "B05",
+        "B13",
+        "B06",
+        "B09"
+      ],
+      "response": {
+        "raw": "12 [5]",
+        "ms": 318.594
+      }
+    },
+    {
+      "case": "b13",
+      "method": "bm25",
+      "context": [
+        "B11",
+        "C13",
+        "A14",
+        "B01",
+        "B15"
+      ],
+      "response": {
+        "raw": "8 minutes [1]",
+        "ms": 302.857
+      }
+    },
+    {
+      "case": "b13",
+      "method": "graph_fusion",
+      "context": [
+        "B11",
+        "B13",
+        "B12",
+        "B15",
+        "A13"
+      ],
+      "response": {
+        "raw": "8 minutes [1]",
+        "ms": 339.12
+      }
+    },
+    {
+      "case": "b14",
+      "method": "graph_fusion",
+      "context": [
+        "B12",
+        "B11",
+        "B15",
+        "B13",
+        "B17"
+      ],
+      "response": {
+        "raw": "intermittent [1]",
+        "ms": 293.962
+      }
+    },
+    {
+      "case": "b14",
+      "method": "bm25",
+      "context": [
+        "B12",
+        "B11",
+        "B15",
+        "A13",
+        "B03"
+      ],
+      "response": {
+        "raw": "intermittent [1]",
+        "ms": 301.469
+      }
+    },
+    {
+      "case": "b15",
+      "method": "bm25",
+      "context": [
+        "B11",
+        "B15",
+        "B13",
+        "B12",
+        "C13"
+      ],
+      "response": {
+        "raw": "failure domain [1]",
+        "ms": 312.625
+      }
+    },
+    {
+      "case": "b15",
+      "method": "graph_fusion",
+      "context": [
+        "B11",
+        "B13",
+        "B15",
+        "B12",
+        "A12"
+      ],
+      "response": {
+        "raw": "failure domain [1]",
+        "ms": 307.027
+      }
+    },
+    {
+      "case": "b16",
+      "method": "graph_fusion",
+      "context": [
+        "B13",
+        "B15",
+        "B11",
+        "B03",
+        "B18"
+      ],
+      "response": {
+        "raw": "4 minutes [1]",
+        "ms": 289.621
+      }
+    },
+    {
+      "case": "b16",
+      "method": "bm25",
+      "context": [
+        "B13",
+        "B15",
+        "B12",
+        "B11",
+        "B03"
+      ],
+      "response": {
+        "raw": "4 minutes [1]",
+        "ms": 296.348
+      }
+    },
+    {
+      "case": "b17",
+      "method": "bm25",
+      "context": [
+        "B14",
+        "B12",
+        "B13",
+        "B15",
+        "B04"
+      ],
+      "response": {
+        "raw": "harbor rotation",
+        "ms": 317.046
+      }
+    },
+    {
+      "case": "b17",
+      "method": "graph_fusion",
+      "context": [
+        "B12",
+        "B14",
+        "B13",
+        "B15",
+        "B11"
+      ],
+      "response": {
+        "raw": "harbor rotation [2]",
+        "ms": 326.123
+      }
+    },
+    {
+      "case": "b19",
+      "method": "bm25",
+      "context": [
+        "B16",
+        "C13",
+        "A09",
+        "B04",
+        "B17"
+      ],
+      "response": {
+        "raw": "80 rows [1]",
+        "ms": 297.969
+      }
+    },
+    {
+      "case": "b19",
+      "method": "graph_fusion",
+      "context": [
+        "B16",
+        "B17",
+        "B20",
+        "B18",
+        "B19"
+      ],
+      "response": {
+        "raw": "80 rows [1]",
+        "ms": 302.408
+      }
+    },
+    {
+      "case": "b20",
+      "method": "graph_fusion",
+      "context": [
+        "B18",
+        "B17",
+        "B16",
+        "B20",
+        "C06"
+      ],
+      "response": {
+        "raw": "manifest [1]",
+        "ms": 301.197
+      }
+    },
+    {
+      "case": "b21",
+      "method": "bm25",
+      "context": [
+        "B17",
+        "B16",
+        "C13",
+        "B18",
+        "B20"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 271.864
+      }
+    },
+    {
+      "case": "b21",
+      "method": "graph_fusion",
+      "context": [
+        "B17",
+        "B16",
+        "B18",
+        "B20",
+        "B04"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 275.051
+      }
+    },
+    {
+      "case": "b22",
+      "method": "graph_fusion",
+      "context": [
+        "B18",
+        "B20",
+        "B16",
+        "B03",
+        "A05"
+      ],
+      "response": {
+        "raw": "14 [1]",
+        "ms": 309.189
+      }
+    },
+    {
+      "case": "b22",
+      "method": "bm25",
+      "context": [
+        "B18",
+        "B20",
+        "A05",
+        "B13",
+        "B03"
+      ],
+      "response": {
+        "raw": "14 [1]",
+        "ms": 297.525
+      }
+    },
+    {
+      "case": "b23",
+      "method": "bm25",
+      "context": [
+        "B19",
+        "B17",
+        "B18",
+        "B10",
+        "B01"
+      ],
+      "response": {
+        "raw": "90 minutes [1]",
+        "ms": 313.656
+      }
+    },
+    {
+      "case": "b23",
+      "method": "graph_fusion",
+      "context": [
+        "B17",
+        "B19",
+        "B15",
+        "B18",
+        "B16"
+      ],
+      "response": {
+        "raw": "90 minutes [2]",
+        "ms": 351.286
+      }
+    },
+    {
+      "case": "c01",
+      "method": "bm25",
+      "context": [
+        "C01",
+        "C05",
+        "C03",
+        "C04",
+        "C13"
+      ],
+      "response": {
+        "raw": "12 millimeters [1]",
+        "ms": 299.739
+      }
+    },
+    {
+      "case": "c01",
+      "method": "graph_fusion",
+      "context": [
+        "C01",
+        "C05",
+        "C03",
+        "C04",
+        "A11"
+      ],
+      "response": {
+        "raw": "12 millimeters [1]",
+        "ms": 307.155
+      }
+    },
+    {
+      "case": "c02",
+      "method": "graph_fusion",
+      "context": [
+        "C01",
+        "C03",
+        "C05",
+        "C04",
+        "B07"
+      ],
+      "response": {
+        "raw": "Lighthouse [1]",
+        "ms": 294.542
+      }
+    },
+    {
+      "case": "c02",
+      "method": "bm25",
+      "context": [
+        "C01",
+        "C06",
+        "C04",
+        "C03",
+        "C12"
+      ],
+      "response": {
+        "raw": "Lighthouse [1]",
+        "ms": 304.459
+      }
+    },
+    {
+      "case": "c03",
+      "method": "bm25",
+      "context": [
+        "C03",
+        "C05",
+        "C04",
+        "C01",
+        "A15"
+      ],
+      "response": {
+        "raw": "tinted wax [3]",
+        "ms": 307.706
+      }
+    },
+    {
+      "case": "c03",
+      "method": "graph_fusion",
+      "context": [
+        "C03",
+        "C04",
+        "C05",
+        "C01",
+        "A11"
+      ],
+      "response": {
+        "raw": "tinted wax [1]",
+        "ms": 306.285
+      }
+    },
+    {
+      "case": "c04",
+      "method": "graph_fusion",
+      "context": [
+        "C03",
+        "C05",
+        "C01",
+        "C04",
+        "C08"
+      ],
+      "response": {
+        "raw": "40 lux [2]",
+        "ms": 297.709
+      }
+    },
+    {
+      "case": "c04",
+      "method": "bm25",
+      "context": [
+        "C03",
+        "C05",
+        "C01",
+        "A14",
+        "C04"
+      ],
+      "response": {
+        "raw": "40 lux [2]",
+        "ms": 296.206
+      }
+    },
+    {
+      "case": "c05",
+      "method": "bm25",
+      "context": [
+        "C01",
+        "C02",
+        "C05",
+        "C11",
+        "A13"
+      ],
+      "response": {
+        "raw": "Charcoal felt [2]",
+        "ms": 316.717
+      }
+    },
+    {
+      "case": "c05",
+      "method": "graph_fusion",
+      "context": [
+        "C01",
+        "C05",
+        "C03",
+        "C02",
+        "C04"
+      ],
+      "response": {
+        "raw": "Charcoal felt [4]",
+        "ms": 326.418
+      }
+    },
+    {
+      "case": "c07",
+      "method": "bm25",
+      "context": [
+        "C06",
+        "C08",
+        "C10",
+        "C09",
+        "A13"
+      ],
+      "response": {
+        "raw": "cobalt blue [2]",
+        "ms": 303.546
+      }
+    },
+    {
+      "case": "c07",
+      "method": "graph_fusion",
+      "context": [
+        "C06",
+        "C10",
+        "C08",
+        "C09",
+        "A13"
+      ],
+      "response": {
+        "raw": "cobalt blue [2]",
+        "ms": 303.994
+      }
+    },
+    {
+      "case": "c08",
+      "method": "graph_fusion",
+      "context": [
+        "C06",
+        "C09",
+        "C10",
+        "C08",
+        "A03"
+      ],
+      "response": {
+        "raw": "star fracture [1]",
+        "ms": 295.796
+      }
+    },
+    {
+      "case": "c08",
+      "method": "bm25",
+      "context": [
+        "C06",
+        "C08",
+        "C09",
+        "C10",
+        "C17"
+      ],
+      "response": {
+        "raw": "star fracture [1]",
+        "ms": 293.339
+      }
+    },
+    {
+      "case": "c09",
+      "method": "graph_fusion",
+      "context": [
+        "C09",
+        "C14",
+        "C06",
+        "C08",
+        "C10"
+      ],
+      "response": {
+        "raw": "thin leather washer [1]",
+        "ms": 296.765
+      }
+    },
+    {
+      "case": "c10",
+      "method": "graph_fusion",
+      "context": [
+        "C08",
+        "C10",
+        "C09",
+        "C11",
+        "C06"
+      ],
+      "response": {
+        "raw": "Directional horns [2]",
+        "ms": 327.063
+      }
+    },
+    {
+      "case": "c10",
+      "method": "bm25",
+      "context": [
+        "C08",
+        "C10",
+        "A02",
+        "A10",
+        "A04"
+      ],
+      "response": {
+        "raw": "Directional horns [2]",
+        "ms": 367.108
+      }
+    },
+    {
+      "case": "c11",
+      "method": "bm25",
+      "context": [
+        "C07",
+        "C06",
+        "A11",
+        "C10",
+        "C09"
+      ],
+      "response": {
+        "raw": "cork wedges [1]",
+        "ms": 351.228
+      }
+    },
+    {
+      "case": "c11",
+      "method": "graph_fusion",
+      "context": [
+        "C07",
+        "C06",
+        "C10",
+        "C09",
+        "A11"
+      ],
+      "response": {
+        "raw": "cork wedges [1]",
+        "ms": 327.022
+      }
+    },
+    {
+      "case": "c13",
+      "method": "bm25",
+      "context": [
+        "C11",
+        "C13",
+        "C15",
+        "C14",
+        "A07"
+      ],
+      "response": {
+        "raw": "9",
+        "ms": 252.903
+      }
+    },
+    {
+      "case": "c13",
+      "method": "graph_fusion",
+      "context": [
+        "C11",
+        "C13",
+        "C15",
+        "C14",
+        "A07"
+      ],
+      "response": {
+        "raw": "9",
+        "ms": 264.897
+      }
+    },
+    {
+      "case": "c14",
+      "method": "graph_fusion",
+      "context": [
+        "C13",
+        "C14",
+        "C15",
+        "C11",
+        "A11"
+      ],
+      "response": {
+        "raw": "Bittern [4]",
+        "ms": 316.624
+      }
+    },
+    {
+      "case": "c14",
+      "method": "bm25",
+      "context": [
+        "C13",
+        "C15",
+        "B18",
+        "C11",
+        "C14"
+      ],
+      "response": {
+        "raw": "Bittern [4]",
+        "ms": 310.683
+      }
+    },
+    {
+      "case": "c15",
+      "method": "bm25",
+      "context": [
+        "C14",
+        "C15",
+        "C13",
+        "C11",
+        "A01"
+      ],
+      "response": {
+        "raw": "stiff splice [1]",
+        "ms": 307.931
+      }
+    },
+    {
+      "case": "c15",
+      "method": "graph_fusion",
+      "context": [
+        "C14",
+        "C11",
+        "C13",
+        "C15",
+        "A01"
+      ],
+      "response": {
+        "raw": "stiff splice [1]",
+        "ms": 318.808
+      }
+    },
+    {
+      "case": "c16",
+      "method": "graph_fusion",
+      "context": [
+        "C15",
+        "C13",
+        "C11",
+        "C14",
+        "B11"
+      ],
+      "response": {
+        "raw": "habitat type [1]",
+        "ms": 318.896
+      }
+    },
+    {
+      "case": "c16",
+      "method": "bm25",
+      "context": [
+        "C13",
+        "C15",
+        "B13",
+        "C11",
+        "C05"
+      ],
+      "response": {
+        "raw": "habitat type [1]",
+        "ms": 311.014
+      }
+    },
+    {
+      "case": "c17",
+      "method": "bm25",
+      "context": [
+        "C11",
+        "C12",
+        "C14",
+        "C13",
+        "A02"
+      ],
+      "response": {
+        "raw": "sapphire guide [2]",
+        "ms": 327.826
+      }
+    },
+    {
+      "case": "c17",
+      "method": "graph_fusion",
+      "context": [
+        "C11",
+        "C13",
+        "C14",
+        "C12",
+        "C15"
+      ],
+      "response": {
+        "raw": "sapphire guide [4]",
+        "ms": 334.41
+      }
+    },
+    {
+      "case": "c19",
+      "method": "bm25",
+      "context": [
+        "C16",
+        "C19",
+        "C18",
+        "C20",
+        "C13"
+      ],
+      "response": {
+        "raw": "6",
+        "ms": 287.618
+      }
+    },
+    {
+      "case": "c19",
+      "method": "graph_fusion",
+      "context": [
+        "C16",
+        "C19",
+        "C18",
+        "C20",
+        "B16"
+      ],
+      "response": {
+        "raw": "6",
+        "ms": 281.296
+      }
+    },
+    {
+      "case": "c20",
+      "method": "graph_fusion",
+      "context": [
+        "C19",
+        "C16",
+        "C18",
+        "C20",
+        "A07"
+      ],
+      "response": {
+        "raw": "Chain stitch [1]",
+        "ms": 305.606
+      }
+    },
+    {
+      "case": "c20",
+      "method": "bm25",
+      "context": [
+        "C19",
+        "C18",
+        "C16",
+        "C20",
+        "A07"
+      ],
+      "response": {
+        "raw": "Chain stitch [1]",
+        "ms": 300.048
+      }
+    },
+    {
+      "case": "c21",
+      "method": "bm25",
+      "context": [
+        "C18",
+        "C19",
+        "C16",
+        "C20",
+        "A07"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 269.352
+      }
+    },
+    {
+      "case": "c21",
+      "method": "graph_fusion",
+      "context": [
+        "C18",
+        "C19",
+        "C16",
+        "C20",
+        "B14"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 276.098
+      }
+    },
+    {
+      "case": "c22",
+      "method": "graph_fusion",
+      "context": [
+        "C20",
+        "C18",
+        "C19",
+        "C16",
+        "B07"
+      ],
+      "response": {
+        "raw": "rigid panel [1]",
+        "ms": 322.445
+      }
+    },
+    {
+      "case": "c22",
+      "method": "bm25",
+      "context": [
+        "C20",
+        "C18",
+        "C19",
+        "C16",
+        "B14"
+      ],
+      "response": {
+        "raw": "rigid panel [1]",
+        "ms": 309.655
+      }
+    },
+    {
+      "case": "c23",
+      "method": "bm25",
+      "context": [
+        "C16",
+        "C17",
+        "C19",
+        "C18",
+        "C20"
+      ],
+      "response": {
+        "raw": "green filter [2]",
+        "ms": 328.545
+      }
+    },
+    {
+      "case": "c23",
+      "method": "graph_fusion",
+      "context": [
+        "C16",
+        "C19",
+        "C18",
+        "C20",
+        "C17"
+      ],
+      "response": {
+        "raw": "green filter [5]",
+        "ms": 321.362
+      }
+    }
+  ],
+  "key": "f094f8f6c85359b821ce458ee046079deff66e8baf25aa81551b6eedebfc7dc8"
+}

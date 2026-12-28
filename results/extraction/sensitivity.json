@@ -1,0 +1,642 @@
+{
+  "source": "e4b7c26f0bb8fb7c8b1ead8391286ca16078e1b7d438a491a7b8d2f027238072",
+  "program": "1008ffc9b453050c9c65774d7cbd0b3efab3bfb28c944df9fecb3b1efd545333",
+  "rows": [
+    {
+      "case": "a08",
+      "method": "graph_fusion",
+      "context": [
+        "A08",
+        "A09",
+        "A06",
+        "A10",
+        "A11"
+      ],
+      "selected": [
+        "A08.2"
+      ],
+      "response": {
+        "raw": "inside the old ticket booth [1]",
+        "ms": 348.656
+      }
+    },
+    {
+      "case": "a08",
+      "method": "bm25",
+      "context": [
+        "A09",
+        "A06",
+        "A08",
+        "A10",
+        "A11"
+      ],
+      "selected": [
+        "A09.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 272.319
+      }
+    },
+    {
+      "case": "a10",
+      "method": "graph_fusion",
+      "context": [
+        "A10",
+        "A09",
+        "A06",
+        "A08",
+        "B13"
+      ],
+      "selected": [
+        "A10.1"
+      ],
+      "response": {
+        "raw": "orchard lane [1]",
+        "ms": 321.752
+      }
+    },
+    {
+      "case": "a13",
+      "method": "bm25",
+      "context": [
+        "A11",
+        "A13",
+        "A15",
+        "A14",
+        "C13"
+      ],
+      "selected": [
+        "A11.1"
+      ],
+      "response": {
+        "raw": "[1]",
+        "ms": 329.034
+      }
+    },
+    {
+      "case": "a13",
+      "method": "graph_fusion",
+      "context": [
+        "A11",
+        "A13",
+        "A15",
+        "A14",
+        "B19"
+      ],
+      "selected": [
+        "A11.1"
+      ],
+      "response": {
+        "raw": "[1]",
+        "ms": 298.642
+      }
+    },
+    {
+      "case": "a14",
+      "method": "graph_fusion",
+      "context": [
+        "A13",
+        "A11",
+        "A15",
+        "A12",
+        "A14"
+      ],
+      "selected": [
+        "A13.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 419.194
+      }
+    },
+    {
+      "case": "a14",
+      "method": "bm25",
+      "context": [
+        "A13",
+        "A11",
+        "A15",
+        "A14",
+        "B19"
+      ],
+      "selected": [
+        "A13.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 305.826
+      }
+    },
+    {
+      "case": "a15",
+      "method": "bm25",
+      "context": [
+        "A13",
+        "A15",
+        "A14",
+        "A11",
+        "B18"
+      ],
+      "selected": [
+        "A13.3"
+      ],
+      "response": {
+        "raw": "linen sleeve [1]",
+        "ms": 497.607
+      }
+    },
+    {
+      "case": "a15",
+      "method": "graph_fusion",
+      "context": [
+        "A13",
+        "A15",
+        "A14",
+        "A11",
+        "B19"
+      ],
+      "selected": [
+        "A13.3"
+      ],
+      "response": {
+        "raw": "linen sleeve [1]",
+        "ms": 868.834
+      }
+    },
+    {
+      "case": "a16",
+      "method": "graph_fusion",
+      "context": [
+        "A15",
+        "A13",
+        "A14",
+        "A11",
+        "B19"
+      ],
+      "selected": [
+        "A15.2",
+        "A14.2",
+        "A14.3"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 505.245
+      }
+    },
+    {
+      "case": "a20",
+      "method": "graph_fusion",
+      "context": [
+        "A16",
+        "A18",
+        "A20",
+        "A19",
+        "A07"
+      ],
+      "selected": [
+        "A16.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 450.945
+      }
+    },
+    {
+      "case": "b02",
+      "method": "graph_fusion",
+      "context": [
+        "B05",
+        "B03",
+        "B01",
+        "B19",
+        "B02"
+      ],
+      "selected": [
+        "B05.2",
+        "B02.2",
+        "B02.3"
+      ],
+      "response": {
+        "raw": "amber queue [1]",
+        "ms": 404.14
+      }
+    },
+    {
+      "case": "b02",
+      "method": "bm25",
+      "context": [
+        "B02",
+        "B01",
+        "A07",
+        "B03",
+        "B05"
+      ],
+      "selected": [
+        "B02.2"
+      ],
+      "response": {
+        "raw": "amber queue [1]",
+        "ms": 337.498
+      }
+    },
+    {
+      "case": "b04",
+      "method": "graph_fusion",
+      "context": [
+        "B03",
+        "B05",
+        "B01",
+        "B02",
+        "B13"
+      ],
+      "selected": [
+        "B03.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 276.373
+      }
+    },
+    {
+      "case": "b04",
+      "method": "bm25",
+      "context": [
+        "B03",
+        "B05",
+        "C05",
+        "B01",
+        "B02"
+      ],
+      "selected": [
+        "B03.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 279.493
+      }
+    },
+    {
+      "case": "b11",
+      "method": "graph_fusion",
+      "context": [
+        "B07",
+        "B05",
+        "B13",
+        "B06",
+        "B09"
+      ],
+      "selected": [
+        "B07.3"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 268.634
+      }
+    },
+    {
+      "case": "b13",
+      "method": "bm25",
+      "context": [
+        "B11",
+        "C13",
+        "A14",
+        "B01",
+        "B15"
+      ],
+      "selected": [
+        "B11.3"
+      ],
+      "response": {
+        "raw": "8 minutes [1]",
+        "ms": 299.097
+      }
+    },
+    {
+      "case": "b13",
+      "method": "graph_fusion",
+      "context": [
+        "B11",
+        "B13",
+        "B12",
+        "B15",
+        "A13"
+      ],
+      "selected": [
+        "B11.3"
+      ],
+      "response": {
+        "raw": "8 minutes [1]",
+        "ms": 308.357
+      }
+    },
+    {
+      "case": "b15",
+      "method": "bm25",
+      "context": [
+        "B11",
+        "B15",
+        "B13",
+        "B12",
+        "C13"
+      ],
+      "selected": [
+        "B11.2"
+      ],
+      "response": {
+        "raw": "affected domain [1]",
+        "ms": 343.545
+      }
+    },
+    {
+      "case": "b15",
+      "method": "graph_fusion",
+      "context": [
+        "B11",
+        "B13",
+        "B15",
+        "B12",
+        "A12"
+      ],
+      "selected": [
+        "B11.2"
+      ],
+      "response": {
+        "raw": "affected domain [1]",
+        "ms": 303.304
+      }
+    },
+    {
+      "case": "b16",
+      "method": "bm25",
+      "context": [
+        "B13",
+        "B15",
+        "B12",
+        "B11",
+        "B03"
+      ],
+      "selected": [
+        "B13.1"
+      ],
+      "response": {
+        "raw": "4 minutes [1]",
+        "ms": 303.118
+      }
+    },
+    {
+      "case": "b19",
+      "method": "graph_fusion",
+      "context": [
+        "B16",
+        "B17",
+        "B20",
+        "B18",
+        "B19"
+      ],
+      "selected": [
+        "B16.3"
+      ],
+      "response": {
+        "raw": "80 rows [1]",
+        "ms": 297.215
+      }
+    },
+    {
+      "case": "b22",
+      "method": "graph_fusion",
+      "context": [
+        "B18",
+        "B20",
+        "B16",
+        "B03",
+        "A05"
+      ],
+      "selected": [
+        "B18.1"
+      ],
+      "response": {
+        "raw": "14 [1]",
+        "ms": 293.729
+      }
+    },
+    {
+      "case": "b22",
+      "method": "bm25",
+      "context": [
+        "B18",
+        "B20",
+        "A05",
+        "B13",
+        "B03"
+      ],
+      "selected": [
+        "B18.1"
+      ],
+      "response": {
+        "raw": "14 [1]",
+        "ms": 296.463
+      }
+    },
+    {
+      "case": "b23",
+      "method": "graph_fusion",
+      "context": [
+        "B17",
+        "B19",
+        "B15",
+        "B18",
+        "B16"
+      ],
+      "selected": [
+        "B19.1"
+      ],
+      "response": {
+        "raw": "90 minutes [2]",
+        "ms": 302.548
+      }
+    },
+    {
+      "case": "b24",
+      "method": "graph_fusion",
+      "context": [
+        "B16",
+        "B17",
+        "B18",
+        "B20",
+        "A15"
+      ],
+      "selected": [
+        "B16.1"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 269.574
+      }
+    },
+    {
+      "case": "b24",
+      "method": "bm25",
+      "context": [
+        "B16",
+        "B17",
+        "C13",
+        "A15",
+        "B18"
+      ],
+      "selected": [
+        "B18.1"
+      ],
+      "response": {
+        "raw": "14 [5]",
+        "ms": 308.904
+      }
+    },
+    {
+      "case": "c02",
+      "method": "graph_fusion",
+      "context": [
+        "C01",
+        "C03",
+        "C05",
+        "C04",
+        "B07"
+      ],
+      "selected": [
+        "C01.2"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 269.579
+      }
+    },
+    {
+      "case": "c04",
+      "method": "graph_fusion",
+      "context": [
+        "C03",
+        "C05",
+        "C01",
+        "C04",
+        "C08"
+      ],
+      "selected": [
+        "C03.3"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 290.914
+      }
+    },
+    {
+      "case": "c04",
+      "method": "bm25",
+      "context": [
+        "C03",
+        "C05",
+        "C01",
+        "A14",
+        "C04"
+      ],
+      "selected": [
+        "C03.3"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 281.945
+      }
+    },
+    {
+      "case": "c16",
+      "method": "graph_fusion",
+      "context": [
+        "C15",
+        "C13",
+        "C11",
+        "C14",
+        "B11"
+      ],
+      "selected": [
+        "C15.1"
+      ],
+      "response": {
+        "raw": "habitat type [1]",
+        "ms": 300.843
+      }
+    },
+    {
+      "case": "c19",
+      "method": "graph_fusion",
+      "context": [
+        "C16",
+        "C19",
+        "C18",
+        "C20",
+        "B16"
+      ],
+      "selected": [
+        "C16.1"
+      ],
+      "response": {
+        "raw": "6",
+        "ms": 261.493
+      }
+    },
+    {
+      "case": "c21",
+      "method": "bm25",
+      "context": [
+        "C18",
+        "C19",
+        "C16",
+        "C20",
+        "A07"
+      ],
+      "selected": [
+        "C18.2",
+        "C16.3"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 289.18
+      }
+    },
+    {
+      "case": "c21",
+      "method": "graph_fusion",
+      "context": [
+        "C18",
+        "C19",
+        "C16",
+        "C20",
+        "B14"
+      ],
+      "selected": [
+        "C18.2",
+        "C16.3"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 277.191
+      }
+    },
+    {
+      "case": "c23",
+      "method": "graph_fusion",
+      "context": [
+        "C16",
+        "C19",
+        "C18",
+        "C20",
+        "C17"
+      ],
+      "selected": [
+        "C17.3"
+      ],
+      "response": {
+        "raw": "UNKNOWN",
+        "ms": 272.518
+      }
+    }
+  ]
+}

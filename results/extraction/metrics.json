@@ -1,0 +1,476 @@
+{
+  "bm25": {
+    "frozen_contexts": 72,
+    "available": 57,
+    "replay_changes": [],
+    "replay": {
+      "text": 26,
+      "cite": 22,
+      "pass": 14
+    },
+    "replay_unknown": 7,
+    "comparison": {
+      "text": {
+        "before": 26,
+        "after": 9,
+        "gained": [
+          "a02"
+        ],
+        "lost": [
+          "a05",
+          "a07",
+          "a14",
+          "a16",
+          "a17",
+          "b14",
+          "b15",
+          "b16",
+          "b19",
+          "b22",
+          "b23",
+          "c02",
+          "c05",
+          "c08",
+          "c10",
+          "c14",
+          "c17",
+          "c22"
+        ],
+        "paired": [
+          -0.28333,
+          -0.41667,
+          -0.15
+        ]
+      },
+      "cite": {
+        "before": 22,
+        "after": 17,
+        "gained": [
+          "a03",
+          "a13",
+          "a15",
+          "b08",
+          "b22"
+        ],
+        "lost": [
+          "a04",
+          "a07",
+          "a14",
+          "a16",
+          "b02",
+          "b09",
+          "b14",
+          "b16",
+          "b19",
+          "c22"
+        ],
+        "paired": [
+          -0.08333,
+          -0.16667,
+          -0.01667
+        ]
+      },
+      "pass": {
+        "before": 14,
+        "after": 8,
+        "gained": [
+          "a02",
+          "a03"
+        ],
+        "lost": [
+          "a07",
+          "a14",
+          "a16",
+          "b14",
+          "b15",
+          "b16",
+          "b19",
+          "c22"
+        ],
+        "paired": [
+          -0.1,
+          -0.23333,
+          0.03333
+        ]
+      }
+    },
+    "unknown": {
+      "before": 7,
+      "after": 8,
+      "extractor_unknown": 1
+    },
+    "extraction": {
+      "status": {
+        "selected": 56,
+        "format": 13,
+        "unknown": 3
+      },
+      "hits": 25,
+      "selected": 46,
+      "reference": 80,
+      "precision": 0.54348,
+      "recall": 0.3125,
+      "complete": 14,
+      "exact": 14,
+      "all_notes": 27
+    },
+    "given_complete": {
+      "text": 5,
+      "cite": 8,
+      "pass": 5
+    },
+    "flow": {
+      "text_mismatch": 9,
+      "joint_pass": 5,
+      "selection_gap": 43,
+      "retrieval_gap": 3
+    },
+    "selected_multiple": 0,
+    "shown_sources": 12,
+    "shown_joint": 8,
+    "sensitivity": {
+      "modified": 13,
+      "complete": 18,
+      "joint": 10,
+      "unknown": 8,
+      "partial": 0
+    },
+    "unseen_citations": [
+      "a08",
+      "a13",
+      "a15",
+      "b12",
+      "b13",
+      "b15",
+      "b19",
+      "b22",
+      "b24",
+      "c07",
+      "c09",
+      "c24"
+    ],
+    "supported": 5,
+    "bridge": {
+      "available": 11,
+      "complete": 0,
+      "before": {
+        "text": 6,
+        "cite": 0,
+        "pass": 0
+      },
+      "after": {
+        "text": 1,
+        "cite": 0,
+        "pass": 0
+      },
+      "cited_both": 0,
+      "diagnostic": {
+        "text": 8,
+        "cite": 0,
+        "pass": 0
+      }
+    },
+    "cohort": {
+      "total": 12,
+      "complete": 1,
+      "after": {
+        "text": 2,
+        "cite": 2,
+        "pass": 1
+      }
+    },
+    "partial": {
+      "ids": [
+        "a05",
+        "a17",
+        "b23",
+        "c05",
+        "c11",
+        "c17"
+      ],
+      "complete": 0,
+      "after": {
+        "text": 1,
+        "cite": 0,
+        "pass": 0
+      },
+      "diagnostic": {
+        "text": 6,
+        "cite": 0,
+        "pass": 0
+      }
+    },
+    "same_subset": {
+      "n": 57,
+      "direct": {
+        "text": 26,
+        "cite": 22,
+        "pass": 14
+      },
+      "staged": {
+        "text": 9,
+        "cite": 17,
+        "pass": 8
+      },
+      "diagnostic": {
+        "text": 35,
+        "cite": 34,
+        "pass": 26
+      }
+    },
+    "timing": {
+      "direct": {
+        "median_ms": 467.7,
+        "p95_ms": 542.4
+      },
+      "staged": {
+        "median_ms": 753.1,
+        "p95_ms": 863.5
+      }
+    }
+  },
+  "graph_fusion": {
+    "frozen_contexts": 72,
+    "available": 59,
+    "replay_changes": [],
+    "replay": {
+      "text": 26,
+      "cite": 22,
+      "pass": 16
+    },
+    "replay_unknown": 8,
+    "comparison": {
+      "text": {
+        "before": 26,
+        "after": 10,
+        "gained": [
+          "a02",
+          "a09",
+          "c17"
+        ],
+        "lost": [
+          "a05",
+          "a08",
+          "a10",
+          "a14",
+          "a15",
+          "a16",
+          "a17",
+          "a20",
+          "a21",
+          "b15",
+          "b16",
+          "b19",
+          "b22",
+          "b23",
+          "c02",
+          "c03",
+          "c10",
+          "c20",
+          "c22"
+        ],
+        "paired": [
+          -0.26667,
+          -0.43333,
+          -0.11667
+        ]
+      },
+      "cite": {
+        "before": 22,
+        "after": 22,
+        "gained": [
+          "a02",
+          "a03",
+          "a09",
+          "a13",
+          "b08",
+          "b22",
+          "c08",
+          "c19"
+        ],
+        "lost": [
+          "a04",
+          "a14",
+          "a16",
+          "a20",
+          "a21",
+          "b19",
+          "c03",
+          "c22"
+        ],
+        "paired": [
+          0,
+          -0.1,
+          0.1
+        ]
+      },
+      "pass": {
+        "before": 16,
+        "after": 7,
+        "gained": [
+          "a02",
+          "a03",
+          "a09",
+          "c08"
+        ],
+        "lost": [
+          "a08",
+          "a10",
+          "a14",
+          "a15",
+          "a16",
+          "a20",
+          "a21",
+          "b15",
+          "b16",
+          "b19",
+          "c03",
+          "c20",
+          "c22"
+        ],
+        "paired": [
+          -0.15,
+          -0.3,
+          0
+        ]
+      }
+    },
+    "unknown": {
+      "before": 8,
+      "after": 7,
+      "extractor_unknown": 2
+    },
+    "extraction": {
+      "status": {
+        "selected": 48,
+        "format": 22,
+        "unknown": 2
+      },
+      "hits": 26,
+      "selected": 39,
+      "reference": 80,
+      "precision": 0.66667,
+      "recall": 0.325,
+      "complete": 15,
+      "exact": 15,
+      "all_notes": 26
+    },
+    "given_complete": {
+      "text": 5,
+      "cite": 9,
+      "pass": 5
+    },
+    "flow": {
+      "text_mismatch": 10,
+      "joint_pass": 5,
+      "selection_gap": 44,
+      "retrieval_gap": 1
+    },
+    "selected_multiple": 0,
+    "shown_sources": 14,
+    "shown_joint": 7,
+    "sensitivity": {
+      "modified": 22,
+      "complete": 22,
+      "joint": 12,
+      "unknown": 8,
+      "partial": 0
+    },
+    "unseen_citations": [
+      "a08",
+      "a10",
+      "a13",
+      "a15",
+      "b12",
+      "b13",
+      "b15",
+      "b18",
+      "b19",
+      "b22",
+      "b24",
+      "c03",
+      "c05",
+      "c07",
+      "c19",
+      "c23",
+      "c24"
+    ],
+    "supported": 5,
+    "bridge": {
+      "available": 11,
+      "complete": 0,
+      "before": {
+        "text": 5,
+        "cite": 0,
+        "pass": 0
+      },
+      "after": {
+        "text": 3,
+        "cite": 0,
+        "pass": 0
+      },
+      "cited_both": 0,
+      "diagnostic": {
+        "text": 7,
+        "cite": 0,
+        "pass": 0
+      }
+    },
+    "cohort": {
+      "total": 10,
+      "complete": 2,
+      "after": {
+        "text": 4,
+        "cite": 3,
+        "pass": 2
+      }
+    },
+    "partial": {
+      "ids": [
+        "a05",
+        "a17",
+        "c05",
+        "c11"
+      ],
+      "complete": 0,
+      "after": {
+        "text": 2,
+        "cite": 0,
+        "pass": 0
+      },
+      "diagnostic": {
+        "text": 4,
+        "cite": 0,
+        "pass": 0
+      }
+    },
+    "same_subset": {
+      "n": 59,
+      "direct": {
+        "text": 26,
+        "cite": 22,
+        "pass": 16
+      },
+      "staged": {
+        "text": 10,
+        "cite": 22,
+        "pass": 7
+      },
+      "diagnostic": {
+        "text": 35,
+        "cite": 36,
+        "pass": 25
+      }
+    },
+    "timing": {
+      "direct": {
+        "median_ms": 470.6,
+        "p95_ms": 563.8
+      },
+      "staged": {
+        "median_ms": 756.4,
+        "p95_ms": 923.2
+      }
+    }
+  }
+}
