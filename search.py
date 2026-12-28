@@ -9,6 +9,18 @@ def words(text):
     return re.findall(r"[\w-]+", unicodedata.normalize("NFC", text).casefold())
 
 
+def term_sum(values):
+    """Match the frozen Python 3.11 run, adding each score in query order.
+
+    Built-in float summation changed in 3.12. A one-ulp change can turn a
+    near tie into a tie and change the document-ID tie break on replay.
+    """
+    total = 0.0
+    for value in values:
+        total += value
+    return total
+
+
 def ranked(scores):
     return sorted(scores, key=lambda key: (-scores[key], key))
 
@@ -43,7 +55,7 @@ class Index:
 
     def logtf(self, query):
         terms = words(query)
-        return ranked({k: sum(1 + math.log(tf[t]) for t in terms if tf[t])
+        return ranked({k: term_sum(1 + math.log(tf[t]) for t in terms if tf[t])
                        for k, tf in self.tf.items()})
 
     def bm25(self, query):
@@ -51,7 +63,7 @@ class Index:
         terms = words(query)
         def score(key, tf):
             norm = k1 * (1 - b + b * self.lengths[key] / self.avg)
-            return sum(self.idf[t] * tf[t] * (1 + k1) / (tf[t] + norm) for t in terms if tf[t])
+            return term_sum(self.idf[t] * tf[t] * (1 + k1) / (tf[t] + norm) for t in terms if tf[t])
         return ranked({k: score(k, tf) for k, tf in self.tf.items()})
 
     def lexical(self, query, linked=False):

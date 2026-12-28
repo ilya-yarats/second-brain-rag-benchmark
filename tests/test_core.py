@@ -42,6 +42,20 @@ class FixtureTests(unittest.TestCase):
 
 
 class RankingTests(unittest.TestCase):
+    def test_near_ties_match_frozen_query_order(self):
+        # CPython 3.12+ sum(float) changes these ranks outside the top five.
+        docs, cases = load()
+        queries = {case['id']: case['query'] for case in cases}
+        ranks = methods(docs)
+        for method, case, start, expected in [
+            ('logtf', 'c23', 8, ['C03', 'A09']),
+            ('bm25', 'c14', 11, ['B08', 'A02']),
+            ('bm25', 'c16', 15, ['B08', 'A01', 'A02']),
+        ]:
+            with self.subTest(method=method, case=case):
+                order = ranks[method](queries[case])
+                self.assertEqual(order[start:start+len(expected)], expected)
+
     def test_ties_and_rank_fusion(self):
         self.assertEqual(ranked({'b': 2, 'a': 2, 'c': 3}), ['c', 'a', 'b'])
         self.assertEqual(fuse(['b', 'a'], ['a', 'b']), ['a', 'b'])

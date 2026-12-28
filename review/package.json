@@ -1,0 +1,10 @@
+{
+  "name": "second-brain-citation-review",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "python3 build.py",
+    "check": "python3 build.py --check"
+  },
+  "devDependencies": { "typescript": "5.9.3" }
+}

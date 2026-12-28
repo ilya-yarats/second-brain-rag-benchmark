@@ -4,6 +4,12 @@
 
 Seven retrievers, 60 linked notes and 72 questions. Two of the retrievers feed the same local Qwen reader for 144 recorded answers. The benchmark includes a compatibility check against the [Second Brain starter](https://github.com/ilya-yarats/building-a-second-brain/tree/a7b49faf051ff9d1cae6395985baf191b19a35bd) and runs entirely on fictional data.
 
+**Try it in a minute.** [Open the citation audit](results/audit.md) or download [the offline interactive viewer](results/review.html) using GitHub’s Download raw file button. Open the HTML in your browser. No account, network connection, or model is needed.
+
+Start with **b23**. The model answers *90 minutes* but cites a policy about acknowledging alerts within seven minutes. In Hybrid search, deselect [3] and select [1] and [2]. The source set now matches the two steps needed to justify the answer. Switch to BM25 to see how the same question produced a different citation error. Trial edits never change the saved scores.
+
+Across 12 two-source questions, each method retrieved both notes 11 times. The reader never cited both. I would test how the reader selects evidence before adding another retrieval method. These counts describe one frozen run on synthetic data.
+
 [Full scorecard and every prediction](results/REPORT.md) · [Cases](data/cases.json) · [Notes](data/notes.json) · [Method](#method) · [Reproduce](#reproduce)
 
 ![BM25 retrieved complete evidence for 57 of 60 cases and three-way fusion for 59. The reader returned 14 and 16 exact answers with complete citations respectively.](results/evidence.svg)
@@ -42,6 +48,7 @@ Python 3.11 and the standard library suffice. No account, model download or API 
 
 ```bash
 python3 -m unittest -v
+python3 audit.py --check
 python3 inspect_case.py a23
 python3 inspect_case.py a05 --method bm25
 python3 report.py
@@ -50,6 +57,21 @@ python3 benchmark.py --out run/lexical
 ```
 
 The tests rebuild the four lexical rankings, verify both fusion rankings using the recorded dense order, check that each reader saw the correct top five and rescore all outputs. The last command times the lexical methods alone. The report and chart commands regenerate the tracked summaries from the saved logs.
+
+The replay tests cover CPython 3.11–3.14. The lexical scorers add term scores in query order to preserve the original 3.11 rounding behavior. A change in floating-point summation affected three rankings below the top five. The stored predictions, timings and scores are unchanged.
+
+### Rebuild the citation viewer
+
+Run the following commands from the repository root with Python 3.11+, Node.js and npm. Only the build needs TypeScript. The resulting HTML embeds the validated public notes, labels and model outputs and has no external dependencies.
+
+```bash
+python3 audit.py
+npm ci --prefix review --ignore-scripts
+npm run build --prefix review
+npm run check --prefix review
+```
+
+The [audit](audit.py) replays the stored rankings and verifies each model context before exporting any results. The [TypeScript viewer](review/review.ts) resolves citations against that run’s ranked context. Try a05 for a partial citation, a23 for missing context and a01 for a strict wording mismatch. The review checks the labeled note set, leaving semantic judgment to the reader.
 
 ### Run retrieval and generation from scratch
 
