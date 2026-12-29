@@ -1,0 +1,1810 @@
+[
+  {
+    "id": "a05",
+    "variant": "base",
+    "text": "Juniper shed",
+    "correct": true,
+    "expected": [
+      "A01",
+      "A02"
+    ],
+    "selected": [
+      "A02.1",
+      "A01.1"
+    ],
+    "quotes": [
+      "Juniper shed handles the Amber Reed queue.",
+      "Recordings with a sharp squeal on entry receive the Amber Reed label for workshop review."
+    ],
+    "exact": true
+  },
+  {
+    "id": "a05",
+    "variant": "base",
+    "text": "Alder shed",
+    "correct": false,
+    "expected": [
+      "A01",
+      "A02"
+    ],
+    "selected": [
+      "A02.2",
+      "A01.1"
+    ],
+    "quotes": [
+      "Alder shed handles the Grey Leaf queue.",
+      "Recordings with a sharp squeal on entry receive the Amber Reed label for workshop review."
+    ],
+    "exact": true
+  },
+  {
+    "id": "a05",
+    "variant": "link",
+    "text": "Alder shed",
+    "correct": true,
+    "expected": [
+      "A01",
+      "A02"
+    ],
+    "selected": [
+      "A02.2",
+      "A01.1"
+    ],
+    "quotes": [
+      "Alder shed handles the Grey Leaf queue.",
+      "Recordings with a sharp squeal on entry receive the Grey Leaf label for workshop review."
+    ],
+    "exact": true
+  },
+  {
+    "id": "a05",
+    "variant": "link",
+    "text": "Juniper shed",
+    "correct": false,
+    "expected": [
+      "A01",
+      "A02"
+    ],
+    "selected": [
+      "A02.1",
+      "A01.1"
+    ],
+    "quotes": [
+      "Juniper shed handles the Amber Reed queue.",
+      "Recordings with a sharp squeal on entry receive the Grey Leaf label for workshop review."
+    ],
+    "exact": true
+  },
+  {
+    "id": "a05",
+    "variant": "map",
+    "text": "Alder shed",
+    "correct": true,
+    "expected": [
+      "A01",
+      "A02"
+    ],
+    "selected": [
+      "A02.1",
+      "A01.1"
+    ],
+    "quotes": [
+      "Alder shed handles the Amber Reed queue.",
+      "Recordings with a sharp squeal on entry receive the Amber Reed label for workshop review."
+    ],
+    "exact": true
+  },
+  {
+    "id": "a05",
+    "variant": "map",
+    "text": "Juniper shed",
+    "correct": false,
+    "expected": [
+      "A01",
+      "A02"
+    ],
+    "selected": [
+      "A02.2",
+      "A01.1"
+    ],
+    "quotes": [
+      "Juniper shed handles the Grey Leaf queue.",
+      "Recordings with a sharp squeal on entry receive the Amber Reed label for workshop review."
+    ],
+    "exact": true
+  },
+  {
+    "id": "a05",
+    "variant": "both",
+    "text": "Juniper shed",
+    "correct": true,
+    "expected": [
+      "A01",
+      "A02"
+    ],
+    "selected": [
+      "A02.2",
+      "A01.1"
+    ],
+    "quotes": [
+      "Juniper shed handles the Grey Leaf queue.",
+      "Recordings with a sharp squeal on entry receive the Grey Leaf label for workshop review."
+    ],
+    "exact": true
+  },
+  {
+    "id": "a05",
+    "variant": "both",
+    "text": "Alder shed",
+    "correct": false,
+    "expected": [
+      "A01",
+      "A02"
+    ],
+    "selected": [
+      "A02.1",
+      "A01.1"
+    ],
+    "quotes": [
+      "Alder shed handles the Amber Reed queue.",
+      "Recordings with a sharp squeal on entry receive the Grey Leaf label for workshop review."
+    ],
+    "exact": true
+  },
+  {
+    "id": "a11",
+    "variant": "base",
+    "text": "Willow locker",
+    "correct": true,
+    "expected": [
+      "A06",
+      "A07"
+    ],
+    "selected": [
+      "A07.2",
+      "A06.1"
+    ],
+    "quotes": [
+      "The silver pennant routes a repair request to the Willow locker.",
+      "A visible gap in the rubber edging earns a silver pennant on the survey sheet."
+    ],
+    "exact": true
+  },
+  {
+    "id": "a11",
+    "variant": "base",
+    "text": "Sedge locker",
+    "correct": false,
+    "expected": [
+      "A06",
+      "A07"
+    ],
+    "selected": [
+      "A07.1",
+      "A06.1"
+    ],
+    "quotes": [
+      "The white pennant routes a repair request to the Sedge locker.",
+      "A visible gap in the rubber edging earns a silver pennant on the survey sheet."
+    ],
+    "exact": true
+  },
+  {
+    "id": "a11",
+    "variant": "link",
+    "text": "Sedge locker",
+    "correct": true,
+    "expected": [
+      "A06",
+      "A07"
+    ],
+    "selected": [
+      "A07.1",
+      "A06.1"
+    ],
+    "quotes": [
+      "The white pennant routes a repair request to the Sedge locker.",
+      "A visible gap in the rubber edging earns a white pennant on the survey sheet."
+    ],
+    "exact": true
+  },
+  {
+    "id": "a11",
+    "variant": "link",
+    "text": "Willow locker",
+    "correct": false,
+    "expected": [
+      "A06",
+      "A07"
+    ],
+    "selected": [
+      "A07.2",
+      "A06.1"
+    ],
+    "quotes": [
+      "The silver pennant routes a repair request to the Willow locker.",
+      "A visible gap in the rubber edging earns a white pennant on the survey sheet."
+    ],
+    "exact": true
+  },
+  {
+    "id": "a11",
+    "variant": "map",
+    "text": "Sedge locker",
+    "correct": true,
+    "expected": [
+      "A06",
+      "A07"
+    ],
+    "selected": [
+      "A07.2",
+      "A06.1"
+    ],
+    "quotes": [
+      "The silver pennant routes a repair request to the Sedge locker.",
+      "A visible gap in the rubber edging earns a silver pennant on the survey sheet."
+    ],
+    "exact": true
+  },
+  {
+    "id": "a11",
+    "variant": "map",
+    "text": "Willow locker",
+    "correct": false,
+    "expected": [
+      "A06",
+      "A07"
+    ],
+    "selected": [
+      "A07.1",
+      "A06.1"
+    ],
+    "quotes": [
+      "The white pennant routes a repair request to the Willow locker.",
+      "A visible gap in the rubber edging earns a silver pennant on the survey sheet."
+    ],
+    "exact": true
+  },
+  {
+    "id": "a11",
+    "variant": "both",
+    "text": "Willow locker",
+    "correct": true,
+    "expected": [
+      "A06",
+      "A07"
+    ],
+    "selected": [
+      "A07.1",
+      "A06.1"
+    ],
+    "quotes": [
+      "The white pennant routes a repair request to the Willow locker.",
+      "A visible gap in the rubber edging earns a white pennant on the survey sheet."
+    ],
+    "exact": true
+  },
+  {
+    "id": "a11",
+    "variant": "both",
+    "text": "Sedge locker",
+    "correct": false,
+    "expected": [
+      "A06",
+      "A07"
+    ],
+    "selected": [
+      "A07.2",
+      "A06.1"
+    ],
+    "quotes": [
+      "The silver pennant routes a repair request to the Sedge locker.",
+      "A visible gap in the rubber edging earns a white pennant on the survey sheet."
+    ],
+    "exact": true
+  },
+  {
+    "id": "a17",
+    "variant": "base",
+    "text": "copper binder",
+    "correct": true,
+    "expected": [
+      "A11",
+      "A12"
+    ],
+    "selected": [
+      "A12.1",
+      "A11.1"
+    ],
+    "quotes": [
+      "The archive stores Veil observations in the copper binder.",
+      "When cloud hides the upper platform from the valley station, the observer enters the code Veil."
+    ],
+    "exact": true
+  },
+  {
+    "id": "a17",
+    "variant": "base",
+    "text": "slate binder",
+    "correct": false,
+    "expected": [
+      "A11",
+      "A12"
+    ],
+    "selected": [
+      "A12.2"
+    ],
+    "quotes": [
+      "The archive stores Glass observations in the slate binder."
+    ],
+    "exact": false
+  },
+  {
+    "id": "a17",
+    "variant": "link",
+    "text": "slate binder",
+    "correct": true,
+    "expected": [
+      "A11",
+      "A12"
+    ],
+    "selected": [
+      "A12.2",
+      "A11.1"
+    ],
+    "quotes": [
+      "The archive stores Glass observations in the slate binder.",
+      "When cloud hides the upper platform from the valley station, the observer enters the code Glass."
+    ],
+    "exact": true
+  },
+  {
+    "id": "a17",
+    "variant": "link",
+    "text": "copper binder",
+    "correct": false,
+    "expected": [
+      "A11",
+      "A12"
+    ],
+    "selected": [
+      "A12.1"
+    ],
+    "quotes": [
+      "The archive stores Veil observations in the copper binder."
+    ],
+    "exact": false
+  },
+  {
+    "id": "a17",
+    "variant": "map",
+    "text": "slate binder",
+    "correct": true,
+    "expected": [
+      "A11",
+      "A12"
+    ],
+    "selected": [
+      "A12.1",
+      "A11.1"
+    ],
+    "quotes": [
+      "The archive stores Veil observations in the slate binder.",
+      "When cloud hides the upper platform from the valley station, the observer enters the code Veil."
+    ],
+    "exact": true
+  },
+  {
+    "id": "a17",
+    "variant": "map",
+    "text": "copper binder",
+    "correct": false,
+    "expected": [
+      "A11",
+      "A12"
+    ],
+    "selected": [
+      "A12.2"
+    ],
+    "quotes": [
+      "The archive stores Glass observations in the copper binder."
+    ],
+    "exact": false
+  },
+  {
+    "id": "a17",
+    "variant": "both",
+    "text": "copper binder",
+    "correct": true,
+    "expected": [
+      "A11",
+      "A12"
+    ],
+    "selected": [
+      "A12.2",
+      "A11.1"
+    ],
+    "quotes": [
+      "The archive stores Glass observations in the copper binder.",
+      "When cloud hides the upper platform from the valley station, the observer enters the code Glass."
+    ],
+    "exact": true
+  },
+  {
+    "id": "a17",
+    "variant": "both",
+    "text": "slate binder",
+    "correct": false,
+    "expected": [
+      "A11",
+      "A12"
+    ],
+    "selected": [
+      "A12.1"
+    ],
+    "quotes": [
+      "The archive stores Veil observations in the slate binder."
+    ],
+    "exact": false
+  },
+  {
+    "id": "a23",
+    "variant": "base",
+    "text": "contact bench",
+    "correct": true,
+    "expected": [
+      "A16",
+      "A17"
+    ],
+    "selected": [
+      "A17.2",
+      "A16.1"
+    ],
+    "quotes": [
+      "Cards bearing the fern stamp go to the contact bench.",
+      "An uneven pattern of wear on a charging shoe gets a fern stamp on the intake card."
+    ],
+    "exact": true
+  },
+  {
+    "id": "a23",
+    "variant": "base",
+    "text": "finishing bench",
+    "correct": false,
+    "expected": [
+      "A16",
+      "A17"
+    ],
+    "selected": [
+      "A17.1",
+      "A16.1"
+    ],
+    "quotes": [
+      "Cards bearing the pebble stamp go to the finishing bench.",
+      "An uneven pattern of wear on a charging shoe gets a fern stamp on the intake card."
+    ],
+    "exact": true
+  },
+  {
+    "id": "a23",
+    "variant": "link",
+    "text": "finishing bench",
+    "correct": true,
+    "expected": [
+      "A16",
+      "A17"
+    ],
+    "selected": [
+      "A17.1",
+      "A16.1"
+    ],
+    "quotes": [
+      "Cards bearing the pebble stamp go to the finishing bench.",
+      "An uneven pattern of wear on a charging shoe gets a pebble stamp on the intake card."
+    ],
+    "exact": true
+  },
+  {
+    "id": "a23",
+    "variant": "link",
+    "text": "contact bench",
+    "correct": false,
+    "expected": [
+      "A16",
+      "A17"
+    ],
+    "selected": [
+      "A17.2",
+      "A16.1"
+    ],
+    "quotes": [
+      "Cards bearing the fern stamp go to the contact bench.",
+      "An uneven pattern of wear on a charging shoe gets a pebble stamp on the intake card."
+    ],
+    "exact": true
+  },
+  {
+    "id": "a23",
+    "variant": "map",
+    "text": "finishing bench",
+    "correct": true,
+    "expected": [
+      "A16",
+      "A17"
+    ],
+    "selected": [
+      "A17.2",
+      "A16.1"
+    ],
+    "quotes": [
+      "Cards bearing the fern stamp go to the finishing bench.",
+      "An uneven pattern of wear on a charging shoe gets a fern stamp on the intake card."
+    ],
+    "exact": true
+  },
+  {
+    "id": "a23",
+    "variant": "map",
+    "text": "contact bench",
+    "correct": false,
+    "expected": [
+      "A16",
+      "A17"
+    ],
+    "selected": [
+      "A17.1",
+      "A16.1"
+    ],
+    "quotes": [
+      "Cards bearing the pebble stamp go to the contact bench.",
+      "An uneven pattern of wear on a charging shoe gets a fern stamp on the intake card."
+    ],
+    "exact": true
+  },
+  {
+    "id": "a23",
+    "variant": "both",
+    "text": "contact bench",
+    "correct": true,
+    "expected": [
+      "A16",
+      "A17"
+    ],
+    "selected": [
+      "A17.1",
+      "A16.1"
+    ],
+    "quotes": [
+      "Cards bearing the pebble stamp go to the contact bench.",
+      "An uneven pattern of wear on a charging shoe gets a pebble stamp on the intake card."
+    ],
+    "exact": true
+  },
+  {
+    "id": "a23",
+    "variant": "both",
+    "text": "finishing bench",
+    "correct": false,
+    "expected": [
+      "A16",
+      "A17"
+    ],
+    "selected": [
+      "A17.2",
+      "A16.1"
+    ],
+    "quotes": [
+      "Cards bearing the fern stamp go to the finishing bench.",
+      "An uneven pattern of wear on a charging shoe gets a pebble stamp on the intake card."
+    ],
+    "exact": true
+  },
+  {
+    "id": "b05",
+    "variant": "base",
+    "text": "dispatch supervisor",
+    "correct": true,
+    "expected": [
+      "B02",
+      "B04"
+    ],
+    "selected": [
+      "B04.1",
+      "B02.1"
+    ],
+    "quotes": [
+      "For the amber queue, the dispatch supervisor authorizes release.",
+      "Copperfin routes events without a warehouse code to the amber queue."
+    ],
+    "exact": true
+  },
+  {
+    "id": "b05",
+    "variant": "base",
+    "text": "routing manager",
+    "correct": false,
+    "expected": [
+      "B02",
+      "B04"
+    ],
+    "selected": [
+      "B04.2",
+      "B02.1"
+    ],
+    "quotes": [
+      "For the violet queue, the routing manager authorizes release.",
+      "Copperfin routes events without a warehouse code to the amber queue."
+    ],
+    "exact": true
+  },
+  {
+    "id": "b05",
+    "variant": "link",
+    "text": "routing manager",
+    "correct": true,
+    "expected": [
+      "B02",
+      "B04"
+    ],
+    "selected": [
+      "B04.2",
+      "B02.1"
+    ],
+    "quotes": [
+      "For the violet queue, the routing manager authorizes release.",
+      "Copperfin routes events without a warehouse code to the violet queue."
+    ],
+    "exact": true
+  },
+  {
+    "id": "b05",
+    "variant": "link",
+    "text": "dispatch supervisor",
+    "correct": false,
+    "expected": [
+      "B02",
+      "B04"
+    ],
+    "selected": [
+      "B04.1",
+      "B02.1"
+    ],
+    "quotes": [
+      "For the amber queue, the dispatch supervisor authorizes release.",
+      "Copperfin routes events without a warehouse code to the violet queue."
+    ],
+    "exact": true
+  },
+  {
+    "id": "b05",
+    "variant": "map",
+    "text": "routing manager",
+    "correct": true,
+    "expected": [
+      "B02",
+      "B04"
+    ],
+    "selected": [
+      "B04.1",
+      "B02.1"
+    ],
+    "quotes": [
+      "For the amber queue, the routing manager authorizes release.",
+      "Copperfin routes events without a warehouse code to the amber queue."
+    ],
+    "exact": true
+  },
+  {
+    "id": "b05",
+    "variant": "map",
+    "text": "dispatch supervisor",
+    "correct": false,
+    "expected": [
+      "B02",
+      "B04"
+    ],
+    "selected": [
+      "B04.2",
+      "B02.1"
+    ],
+    "quotes": [
+      "For the violet queue, the dispatch supervisor authorizes release.",
+      "Copperfin routes events without a warehouse code to the amber queue."
+    ],
+    "exact": true
+  },
+  {
+    "id": "b05",
+    "variant": "both",
+    "text": "dispatch supervisor",
+    "correct": true,
+    "expected": [
+      "B02",
+      "B04"
+    ],
+    "selected": [
+      "B04.2",
+      "B02.1"
+    ],
+    "quotes": [
+      "For the violet queue, the dispatch supervisor authorizes release.",
+      "Copperfin routes events without a warehouse code to the violet queue."
+    ],
+    "exact": true
+  },
+  {
+    "id": "b05",
+    "variant": "both",
+    "text": "routing manager",
+    "correct": false,
+    "expected": [
+      "B02",
+      "B04"
+    ],
+    "selected": [
+      "B04.1",
+      "B02.1"
+    ],
+    "quotes": [
+      "For the amber queue, the routing manager authorizes release.",
+      "Copperfin routes events without a warehouse code to the violet queue."
+    ],
+    "exact": true
+  },
+  {
+    "id": "b11",
+    "variant": "base",
+    "text": "12 workers",
+    "correct": true,
+    "expected": [
+      "B07",
+      "B09"
+    ],
+    "selected": [
+      "B09.2",
+      "B07.1"
+    ],
+    "quotes": [
+      "The cedar pool reserves 12 workers for overflow.",
+      "For product images the router chooses the cedar pool instead."
+    ],
+    "exact": true
+  },
+  {
+    "id": "b11",
+    "variant": "base",
+    "text": "28 workers",
+    "correct": false,
+    "expected": [
+      "B07",
+      "B09"
+    ],
+    "selected": [
+      "B09.1",
+      "B07.1"
+    ],
+    "quotes": [
+      "The maple pool reserves 28 workers for overflow.",
+      "For product images the router chooses the cedar pool instead."
+    ],
+    "exact": true
+  },
+  {
+    "id": "b11",
+    "variant": "link",
+    "text": "28 workers",
+    "correct": true,
+    "expected": [
+      "B07",
+      "B09"
+    ],
+    "selected": [
+      "B09.1",
+      "B07.1"
+    ],
+    "quotes": [
+      "The maple pool reserves 28 workers for overflow.",
+      "For product images the router chooses the maple pool instead."
+    ],
+    "exact": true
+  },
+  {
+    "id": "b11",
+    "variant": "link",
+    "text": "12 workers",
+    "correct": false,
+    "expected": [
+      "B07",
+      "B09"
+    ],
+    "selected": [
+      "B09.2",
+      "B07.1"
+    ],
+    "quotes": [
+      "The cedar pool reserves 12 workers for overflow.",
+      "For product images the router chooses the maple pool instead."
+    ],
+    "exact": true
+  },
+  {
+    "id": "b11",
+    "variant": "map",
+    "text": "28 workers",
+    "correct": true,
+    "expected": [
+      "B07",
+      "B09"
+    ],
+    "selected": [
+      "B09.2",
+      "B07.1"
+    ],
+    "quotes": [
+      "The cedar pool reserves 28 workers for overflow.",
+      "For product images the router chooses the cedar pool instead."
+    ],
+    "exact": true
+  },
+  {
+    "id": "b11",
+    "variant": "map",
+    "text": "12 workers",
+    "correct": false,
+    "expected": [
+      "B07",
+      "B09"
+    ],
+    "selected": [
+      "B09.1",
+      "B07.1"
+    ],
+    "quotes": [
+      "The maple pool reserves 12 workers for overflow.",
+      "For product images the router chooses the cedar pool instead."
+    ],
+    "exact": true
+  },
+  {
+    "id": "b11",
+    "variant": "both",
+    "text": "12 workers",
+    "correct": true,
+    "expected": [
+      "B07",
+      "B09"
+    ],
+    "selected": [
+      "B09.1",
+      "B07.1"
+    ],
+    "quotes": [
+      "The maple pool reserves 12 workers for overflow.",
+      "For product images the router chooses the maple pool instead."
+    ],
+    "exact": true
+  },
+  {
+    "id": "b11",
+    "variant": "both",
+    "text": "28 workers",
+    "correct": false,
+    "expected": [
+      "B07",
+      "B09"
+    ],
+    "selected": [
+      "B09.2",
+      "B07.1"
+    ],
+    "quotes": [
+      "The cedar pool reserves 28 workers for overflow.",
+      "For product images the router chooses the maple pool instead."
+    ],
+    "exact": true
+  },
+  {
+    "id": "b17",
+    "variant": "base",
+    "text": "watch journal",
+    "correct": true,
+    "expected": [
+      "B12",
+      "B14"
+    ],
+    "selected": [
+      "B14.1",
+      "B12.1"
+    ],
+    "quotes": [
+      "Responders on the harbor rotation record outstanding incidents in the watch journal.",
+      "Flintmere routes an escalation to the harbor rotation when the primary responder leaves a page unanswered."
+    ],
+    "exact": true
+  },
+  {
+    "id": "b17",
+    "variant": "base",
+    "text": "shift diary",
+    "correct": false,
+    "expected": [
+      "B12",
+      "B14"
+    ],
+    "selected": [
+      "B14.2"
+    ],
+    "quotes": [
+      "Responders on the coastal rotation record outstanding incidents in the shift diary."
+    ],
+    "exact": false
+  },
+  {
+    "id": "b17",
+    "variant": "link",
+    "text": "shift diary",
+    "correct": true,
+    "expected": [
+      "B12",
+      "B14"
+    ],
+    "selected": [
+      "B14.2",
+      "B12.1"
+    ],
+    "quotes": [
+      "Responders on the coastal rotation record outstanding incidents in the shift diary.",
+      "Flintmere routes an escalation to the coastal rotation when the primary responder leaves a page unanswered."
+    ],
+    "exact": true
+  },
+  {
+    "id": "b17",
+    "variant": "link",
+    "text": "watch journal",
+    "correct": false,
+    "expected": [
+      "B12",
+      "B14"
+    ],
+    "selected": [
+      "B14.1"
+    ],
+    "quotes": [
+      "Responders on the harbor rotation record outstanding incidents in the watch journal."
+    ],
+    "exact": false
+  },
+  {
+    "id": "b17",
+    "variant": "map",
+    "text": "shift diary",
+    "correct": true,
+    "expected": [
+      "B12",
+      "B14"
+    ],
+    "selected": [
+      "B14.1",
+      "B12.1"
+    ],
+    "quotes": [
+      "Responders on the harbor rotation record outstanding incidents in the shift diary.",
+      "Flintmere routes an escalation to the harbor rotation when the primary responder leaves a page unanswered."
+    ],
+    "exact": true
+  },
+  {
+    "id": "b17",
+    "variant": "map",
+    "text": "watch journal",
+    "correct": false,
+    "expected": [
+      "B12",
+      "B14"
+    ],
+    "selected": [
+      "B14.2"
+    ],
+    "quotes": [
+      "Responders on the coastal rotation record outstanding incidents in the watch journal."
+    ],
+    "exact": false
+  },
+  {
+    "id": "b17",
+    "variant": "both",
+    "text": "watch journal",
+    "correct": true,
+    "expected": [
+      "B12",
+      "B14"
+    ],
+    "selected": [
+      "B14.2",
+      "B12.1"
+    ],
+    "quotes": [
+      "Responders on the coastal rotation record outstanding incidents in the watch journal.",
+      "Flintmere routes an escalation to the coastal rotation when the primary responder leaves a page unanswered."
+    ],
+    "exact": true
+  },
+  {
+    "id": "b17",
+    "variant": "both",
+    "text": "shift diary",
+    "correct": false,
+    "expected": [
+      "B12",
+      "B14"
+    ],
+    "selected": [
+      "B14.1"
+    ],
+    "quotes": [
+      "Responders on the harbor rotation record outstanding incidents in the shift diary."
+    ],
+    "exact": false
+  },
+  {
+    "id": "b23",
+    "variant": "base",
+    "text": "90 minutes",
+    "correct": true,
+    "expected": [
+      "B17",
+      "B19"
+    ],
+    "selected": [
+      "B19.2",
+      "B17.1"
+    ],
+    "quotes": [
+      "The thistle enclave releases temporary volumes after a grace period of 90 minutes.",
+      "Mossrelay runs recovery drills in the thistle enclave to isolate restored copies from live readers."
+    ],
+    "exact": true
+  },
+  {
+    "id": "b23",
+    "variant": "base",
+    "text": "45 minutes",
+    "correct": false,
+    "expected": [
+      "B17",
+      "B19"
+    ],
+    "selected": [
+      "B19.1",
+      "B17.1"
+    ],
+    "quotes": [
+      "The clover enclave releases temporary volumes after a grace period of 45 minutes.",
+      "Mossrelay runs recovery drills in the thistle enclave to isolate restored copies from live readers."
+    ],
+    "exact": true
+  },
+  {
+    "id": "b23",
+    "variant": "link",
+    "text": "45 minutes",
+    "correct": true,
+    "expected": [
+      "B17",
+      "B19"
+    ],
+    "selected": [
+      "B19.1",
+      "B17.1"
+    ],
+    "quotes": [
+      "The clover enclave releases temporary volumes after a grace period of 45 minutes.",
+      "Mossrelay runs recovery drills in the clover enclave to isolate restored copies from live readers."
+    ],
+    "exact": true
+  },
+  {
+    "id": "b23",
+    "variant": "link",
+    "text": "90 minutes",
+    "correct": false,
+    "expected": [
+      "B17",
+      "B19"
+    ],
+    "selected": [
+      "B19.2",
+      "B17.1"
+    ],
+    "quotes": [
+      "The thistle enclave releases temporary volumes after a grace period of 90 minutes.",
+      "Mossrelay runs recovery drills in the clover enclave to isolate restored copies from live readers."
+    ],
+    "exact": true
+  },
+  {
+    "id": "b23",
+    "variant": "map",
+    "text": "45 minutes",
+    "correct": true,
+    "expected": [
+      "B17",
+      "B19"
+    ],
+    "selected": [
+      "B19.2",
+      "B17.1"
+    ],
+    "quotes": [
+      "The thistle enclave releases temporary volumes after a grace period of 45 minutes.",
+      "Mossrelay runs recovery drills in the thistle enclave to isolate restored copies from live readers."
+    ],
+    "exact": true
+  },
+  {
+    "id": "b23",
+    "variant": "map",
+    "text": "90 minutes",
+    "correct": false,
+    "expected": [
+      "B17",
+      "B19"
+    ],
+    "selected": [
+      "B19.1",
+      "B17.1"
+    ],
+    "quotes": [
+      "The clover enclave releases temporary volumes after a grace period of 90 minutes.",
+      "Mossrelay runs recovery drills in the thistle enclave to isolate restored copies from live readers."
+    ],
+    "exact": true
+  },
+  {
+    "id": "b23",
+    "variant": "both",
+    "text": "90 minutes",
+    "correct": true,
+    "expected": [
+      "B17",
+      "B19"
+    ],
+    "selected": [
+      "B19.1",
+      "B17.1"
+    ],
+    "quotes": [
+      "The clover enclave releases temporary volumes after a grace period of 90 minutes.",
+      "Mossrelay runs recovery drills in the clover enclave to isolate restored copies from live readers."
+    ],
+    "exact": true
+  },
+  {
+    "id": "b23",
+    "variant": "both",
+    "text": "45 minutes",
+    "correct": false,
+    "expected": [
+      "B17",
+      "B19"
+    ],
+    "selected": [
+      "B19.2",
+      "B17.1"
+    ],
+    "quotes": [
+      "The thistle enclave releases temporary volumes after a grace period of 45 minutes.",
+      "Mossrelay runs recovery drills in the clover enclave to isolate restored copies from live readers."
+    ],
+    "exact": true
+  },
+  {
+    "id": "c05",
+    "variant": "base",
+    "text": "charcoal felt",
+    "correct": true,
+    "expected": [
+      "C01",
+      "C02"
+    ],
+    "selected": [
+      "C02.1",
+      "C01.1"
+    ],
+    "quotes": [
+      "The support rails of the Kestrel cradle carry a removable liner of charcoal felt.",
+      "The survey assigns the jetty panels to the Kestrel cradle for transport between galleries."
+    ],
+    "exact": true
+  },
+  {
+    "id": "c05",
+    "variant": "base",
+    "text": "linen tape",
+    "correct": false,
+    "expected": [
+      "C01",
+      "C02"
+    ],
+    "selected": [
+      "C02.2",
+      "C01.1"
+    ],
+    "quotes": [
+      "The support rails of the Falcon cradle carry a removable liner of linen tape.",
+      "The survey assigns the jetty panels to the Kestrel cradle for transport between galleries."
+    ],
+    "exact": true
+  },
+  {
+    "id": "c05",
+    "variant": "link",
+    "text": "linen tape",
+    "correct": true,
+    "expected": [
+      "C01",
+      "C02"
+    ],
+    "selected": [
+      "C02.2",
+      "C01.1"
+    ],
+    "quotes": [
+      "The support rails of the Falcon cradle carry a removable liner of linen tape.",
+      "The survey assigns the jetty panels to the Falcon cradle for transport between galleries."
+    ],
+    "exact": true
+  },
+  {
+    "id": "c05",
+    "variant": "link",
+    "text": "charcoal felt",
+    "correct": false,
+    "expected": [
+      "C01",
+      "C02"
+    ],
+    "selected": [
+      "C02.1",
+      "C01.1"
+    ],
+    "quotes": [
+      "The support rails of the Kestrel cradle carry a removable liner of charcoal felt.",
+      "The survey assigns the jetty panels to the Falcon cradle for transport between galleries."
+    ],
+    "exact": true
+  },
+  {
+    "id": "c05",
+    "variant": "map",
+    "text": "linen tape",
+    "correct": true,
+    "expected": [
+      "C01",
+      "C02"
+    ],
+    "selected": [
+      "C02.1",
+      "C01.1"
+    ],
+    "quotes": [
+      "The support rails of the Kestrel cradle carry a removable liner of linen tape.",
+      "The survey assigns the jetty panels to the Kestrel cradle for transport between galleries."
+    ],
+    "exact": true
+  },
+  {
+    "id": "c05",
+    "variant": "map",
+    "text": "charcoal felt",
+    "correct": false,
+    "expected": [
+      "C01",
+      "C02"
+    ],
+    "selected": [
+      "C02.2",
+      "C01.1"
+    ],
+    "quotes": [
+      "The support rails of the Falcon cradle carry a removable liner of charcoal felt.",
+      "The survey assigns the jetty panels to the Kestrel cradle for transport between galleries."
+    ],
+    "exact": true
+  },
+  {
+    "id": "c05",
+    "variant": "both",
+    "text": "charcoal felt",
+    "correct": true,
+    "expected": [
+      "C01",
+      "C02"
+    ],
+    "selected": [
+      "C02.2",
+      "C01.1"
+    ],
+    "quotes": [
+      "The support rails of the Falcon cradle carry a removable liner of charcoal felt.",
+      "The survey assigns the jetty panels to the Falcon cradle for transport between galleries."
+    ],
+    "exact": true
+  },
+  {
+    "id": "c05",
+    "variant": "both",
+    "text": "linen tape",
+    "correct": false,
+    "expected": [
+      "C01",
+      "C02"
+    ],
+    "selected": [
+      "C02.1",
+      "C01.1"
+    ],
+    "quotes": [
+      "The support rails of the Kestrel cradle carry a removable liner of linen tape.",
+      "The survey assigns the jetty panels to the Falcon cradle for transport between galleries."
+    ],
+    "exact": true
+  },
+  {
+    "id": "c11",
+    "variant": "base",
+    "text": "cork wedges",
+    "correct": true,
+    "expected": [
+      "C06",
+      "C07"
+    ],
+    "selected": [
+      "C07.2",
+      "C06.1"
+    ],
+    "quotes": [
+      "The upper compartment of the Sedge cabinet uses cork wedges to keep curved objects from rolling.",
+      "The inventory places the cracked bell in the Sedge cabinet while the other instruments remain on display."
+    ],
+    "exact": true
+  },
+  {
+    "id": "c11",
+    "variant": "base",
+    "text": "rubber blocks",
+    "correct": false,
+    "expected": [
+      "C06",
+      "C07"
+    ],
+    "selected": [
+      "C07.1",
+      "C06.1"
+    ],
+    "quotes": [
+      "The upper compartment of the Rush cabinet uses rubber blocks to keep curved objects from rolling.",
+      "The inventory places the cracked bell in the Sedge cabinet while the other instruments remain on display."
+    ],
+    "exact": true
+  },
+  {
+    "id": "c11",
+    "variant": "link",
+    "text": "rubber blocks",
+    "correct": true,
+    "expected": [
+      "C06",
+      "C07"
+    ],
+    "selected": [
+      "C07.1",
+      "C06.1"
+    ],
+    "quotes": [
+      "The upper compartment of the Rush cabinet uses rubber blocks to keep curved objects from rolling.",
+      "The inventory places the cracked bell in the Rush cabinet while the other instruments remain on display."
+    ],
+    "exact": true
+  },
+  {
+    "id": "c11",
+    "variant": "link",
+    "text": "cork wedges",
+    "correct": false,
+    "expected": [
+      "C06",
+      "C07"
+    ],
+    "selected": [
+      "C07.2",
+      "C06.1"
+    ],
+    "quotes": [
+      "The upper compartment of the Sedge cabinet uses cork wedges to keep curved objects from rolling.",
+      "The inventory places the cracked bell in the Rush cabinet while the other instruments remain on display."
+    ],
+    "exact": true
+  },
+  {
+    "id": "c11",
+    "variant": "map",
+    "text": "rubber blocks",
+    "correct": true,
+    "expected": [
+      "C06",
+      "C07"
+    ],
+    "selected": [
+      "C07.2",
+      "C06.1"
+    ],
+    "quotes": [
+      "The upper compartment of the Sedge cabinet uses rubber blocks to keep curved objects from rolling.",
+      "The inventory places the cracked bell in the Sedge cabinet while the other instruments remain on display."
+    ],
+    "exact": true
+  },
+  {
+    "id": "c11",
+    "variant": "map",
+    "text": "cork wedges",
+    "correct": false,
+    "expected": [
+      "C06",
+      "C07"
+    ],
+    "selected": [
+      "C07.1",
+      "C06.1"
+    ],
+    "quotes": [
+      "The upper compartment of the Rush cabinet uses cork wedges to keep curved objects from rolling.",
+      "The inventory places the cracked bell in the Sedge cabinet while the other instruments remain on display."
+    ],
+    "exact": true
+  },
+  {
+    "id": "c11",
+    "variant": "both",
+    "text": "cork wedges",
+    "correct": true,
+    "expected": [
+      "C06",
+      "C07"
+    ],
+    "selected": [
+      "C07.1",
+      "C06.1"
+    ],
+    "quotes": [
+      "The upper compartment of the Rush cabinet uses cork wedges to keep curved objects from rolling.",
+      "The inventory places the cracked bell in the Rush cabinet while the other instruments remain on display."
+    ],
+    "exact": true
+  },
+  {
+    "id": "c11",
+    "variant": "both",
+    "text": "rubber blocks",
+    "correct": false,
+    "expected": [
+      "C06",
+      "C07"
+    ],
+    "selected": [
+      "C07.2",
+      "C06.1"
+    ],
+    "quotes": [
+      "The upper compartment of the Sedge cabinet uses rubber blocks to keep curved objects from rolling.",
+      "The inventory places the cracked bell in the Rush cabinet while the other instruments remain on display."
+    ],
+    "exact": true
+  },
+  {
+    "id": "c17",
+    "variant": "base",
+    "text": "sapphire guide",
+    "correct": true,
+    "expected": [
+      "C11",
+      "C12"
+    ],
+    "selected": [
+      "C12.1",
+      "C11.1"
+    ],
+    "quotes": [
+      "The deck on the Lantern transfer bench uses a sapphire guide on the supply side.",
+      "A penciled triangle identifies the recording assigned to the Lantern transfer bench for a second pass."
+    ],
+    "exact": true
+  },
+  {
+    "id": "c17",
+    "variant": "base",
+    "text": "ceramic guide",
+    "correct": false,
+    "expected": [
+      "C11",
+      "C12"
+    ],
+    "selected": [
+      "C12.2",
+      "C11.1"
+    ],
+    "quotes": [
+      "The deck on the Beacon transfer bench uses a ceramic guide on the supply side.",
+      "A penciled triangle identifies the recording assigned to the Lantern transfer bench for a second pass."
+    ],
+    "exact": true
+  },
+  {
+    "id": "c17",
+    "variant": "link",
+    "text": "ceramic guide",
+    "correct": true,
+    "expected": [
+      "C11",
+      "C12"
+    ],
+    "selected": [
+      "C12.2",
+      "C11.1"
+    ],
+    "quotes": [
+      "The deck on the Beacon transfer bench uses a ceramic guide on the supply side.",
+      "A penciled triangle identifies the recording assigned to the Beacon transfer bench for a second pass."
+    ],
+    "exact": true
+  },
+  {
+    "id": "c17",
+    "variant": "link",
+    "text": "sapphire guide",
+    "correct": false,
+    "expected": [
+      "C11",
+      "C12"
+    ],
+    "selected": [
+      "C12.1",
+      "C11.1"
+    ],
+    "quotes": [
+      "The deck on the Lantern transfer bench uses a sapphire guide on the supply side.",
+      "A penciled triangle identifies the recording assigned to the Beacon transfer bench for a second pass."
+    ],
+    "exact": true
+  },
+  {
+    "id": "c17",
+    "variant": "map",
+    "text": "ceramic guide",
+    "correct": true,
+    "expected": [
+      "C11",
+      "C12"
+    ],
+    "selected": [
+      "C12.1",
+      "C11.1"
+    ],
+    "quotes": [
+      "The deck on the Lantern transfer bench uses a ceramic guide on the supply side.",
+      "A penciled triangle identifies the recording assigned to the Lantern transfer bench for a second pass."
+    ],
+    "exact": true
+  },
+  {
+    "id": "c17",
+    "variant": "map",
+    "text": "sapphire guide",
+    "correct": false,
+    "expected": [
+      "C11",
+      "C12"
+    ],
+    "selected": [
+      "C12.2",
+      "C11.1"
+    ],
+    "quotes": [
+      "The deck on the Beacon transfer bench uses a sapphire guide on the supply side.",
+      "A penciled triangle identifies the recording assigned to the Lantern transfer bench for a second pass."
+    ],
+    "exact": true
+  },
+  {
+    "id": "c17",
+    "variant": "both",
+    "text": "sapphire guide",
+    "correct": true,
+    "expected": [
+      "C11",
+      "C12"
+    ],
+    "selected": [
+      "C12.2",
+      "C11.1"
+    ],
+    "quotes": [
+      "The deck on the Beacon transfer bench uses a sapphire guide on the supply side.",
+      "A penciled triangle identifies the recording assigned to the Beacon transfer bench for a second pass."
+    ],
+    "exact": true
+  },
+  {
+    "id": "c17",
+    "variant": "both",
+    "text": "ceramic guide",
+    "correct": false,
+    "expected": [
+      "C11",
+      "C12"
+    ],
+    "selected": [
+      "C12.1",
+      "C11.1"
+    ],
+    "quotes": [
+      "The deck on the Lantern transfer bench uses a ceramic guide on the supply side.",
+      "A penciled triangle identifies the recording assigned to the Beacon transfer bench for a second pass."
+    ],
+    "exact": true
+  },
+  {
+    "id": "c23",
+    "variant": "base",
+    "text": "green filter",
+    "correct": true,
+    "expected": [
+      "C16",
+      "C17"
+    ],
+    "selected": [
+      "C17.2",
+      "C16.1"
+    ],
+    "quotes": [
+      "A green filter under the stage of the Juniper microscope improves contrast in pale fibers.",
+      "The examination sheet assigns the fragile border sample to the Juniper microscope for a closer look at the damaged thread."
+    ],
+    "exact": true
+  },
+  {
+    "id": "c23",
+    "variant": "base",
+    "text": "red filter",
+    "correct": false,
+    "expected": [
+      "C16",
+      "C17"
+    ],
+    "selected": [
+      "C17.1",
+      "C16.1"
+    ],
+    "quotes": [
+      "A red filter under the stage of the Cypress microscope improves contrast in pale fibers.",
+      "The examination sheet assigns the fragile border sample to the Juniper microscope for a closer look at the damaged thread."
+    ],
+    "exact": true
+  },
+  {
+    "id": "c23",
+    "variant": "link",
+    "text": "red filter",
+    "correct": true,
+    "expected": [
+      "C16",
+      "C17"
+    ],
+    "selected": [
+      "C17.1",
+      "C16.1"
+    ],
+    "quotes": [
+      "A red filter under the stage of the Cypress microscope improves contrast in pale fibers.",
+      "The examination sheet assigns the fragile border sample to the Cypress microscope for a closer look at the damaged thread."
+    ],
+    "exact": true
+  },
+  {
+    "id": "c23",
+    "variant": "link",
+    "text": "green filter",
+    "correct": false,
+    "expected": [
+      "C16",
+      "C17"
+    ],
+    "selected": [
+      "C17.2",
+      "C16.1"
+    ],
+    "quotes": [
+      "A green filter under the stage of the Juniper microscope improves contrast in pale fibers.",
+      "The examination sheet assigns the fragile border sample to the Cypress microscope for a closer look at the damaged thread."
+    ],
+    "exact": true
+  },
+  {
+    "id": "c23",
+    "variant": "map",
+    "text": "red filter",
+    "correct": true,
+    "expected": [
+      "C16",
+      "C17"
+    ],
+    "selected": [
+      "C17.2",
+      "C16.1"
+    ],
+    "quotes": [
+      "A red filter under the stage of the Juniper microscope improves contrast in pale fibers.",
+      "The examination sheet assigns the fragile border sample to the Juniper microscope for a closer look at the damaged thread."
+    ],
+    "exact": true
+  },
+  {
+    "id": "c23",
+    "variant": "map",
+    "text": "green filter",
+    "correct": false,
+    "expected": [
+      "C16",
+      "C17"
+    ],
+    "selected": [
+      "C17.1",
+      "C16.1"
+    ],
+    "quotes": [
+      "A green filter under the stage of the Cypress microscope improves contrast in pale fibers.",
+      "The examination sheet assigns the fragile border sample to the Juniper microscope for a closer look at the damaged thread."
+    ],
+    "exact": true
+  },
+  {
+    "id": "c23",
+    "variant": "both",
+    "text": "green filter",
+    "correct": true,
+    "expected": [
+      "C16",
+      "C17"
+    ],
+    "selected": [
+      "C17.1",
+      "C16.1"
+    ],
+    "quotes": [
+      "A green filter under the stage of the Cypress microscope improves contrast in pale fibers.",
+      "The examination sheet assigns the fragile border sample to the Cypress microscope for a closer look at the damaged thread."
+    ],
+    "exact": true
+  },
+  {
+    "id": "c23",
+    "variant": "both",
+    "text": "red filter",
+    "correct": false,
+    "expected": [
+      "C16",
+      "C17"
+    ],
+    "selected": [
+      "C17.2",
+      "C16.1"
+    ],
+    "quotes": [
+      "A red filter under the stage of the Juniper microscope improves contrast in pale fibers.",
+      "The examination sheet assigns the fragile border sample to the Cypress microscope for a closer look at the damaged thread."
+    ],
+    "exact": true
+  }
+]
