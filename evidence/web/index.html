@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Second Brain · Evidence search</title>
+    <meta
+      name="description"
+      content="Search public repositories or your own notes. Trace each result to a file and line, inspect missing terms and compare retrieval methods in your browser."
+    />
+    <meta property="og:title" content="Second Brain · Evidence search" />
+    <meta
+      property="og:description"
+      content="Check a requirement against real code, or search your own documents locally. Open the exact source lines."
+    />
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="app.mjs"></script>
+  </head>
+  <body>
+    <svg xmlns="http://www.w3.org/2000/svg" style="display: none">
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" /></symbol>
+      <symbol id="go" viewBox="0 0 24 24"><path d="M3 12h18M13 4l8 8-8 8" /></symbol>
+      <symbol id="doc" viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6zM14 3v6h5M9 13h7M9 17h5" /></symbol>
+      <symbol id="lock" viewBox="0 0 24 24">
+        <rect x="5" y="10" width="14" height="11" rx="2" />
+        <path d="M8 10V7a4 4 0 0 1 8 0v3M12 15v2" />
+      </symbol>
+      <symbol id="copy" viewBox="0 0 24 24">
+        <rect x="8" y="8" width="13" height="13" rx="2" />
+        <path d="M4 16H3V3h13v1" />
+      </symbol>
+    </svg>
+    <header>
+      <div class="wrap top">
+        <a class="brand" href="./"><img src="mark.svg" width="32" height="32" alt="" />Second Brain</a>
+        <nav>
+          <button id="method">How it works</button
+          ><a
+            href="https://github.com/ilya-yarats/second-brain-rag-benchmark"
+            target="_blank"
+            rel="noreferrer"
+            >GitHub <svg><use href="#arrow" /></svg
+          ></a>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="intro">
+        <h1>Find the source.</h1>
+        <p>Check a job requirement against real code, or look up a question in your own notes.</p>
+      </section>
+      <div class="layout">
+        <aside>
+          <h2>Search in</h2>
+          <div class="switch">
+            <button id="public" aria-pressed="true">Public code</button
+            ><button id="local" aria-pressed="false">
+              <svg><use href="#lock" /></svg>My files
+            </button>
+          </div>
+          <div id="scope"></div>
+          <h2 id="browseTitle">From job postings</h2>
+          <div id="examples"></div>
+          <p class="fine" id="archival">
+            Excerpts from archived listings. Select one to search, or type your own query.
+          </p>
+        </aside>
+        <section class="primary">
+          <form id="form" autocomplete="off">
+            <label class="sr" for="q">Search your sources</label>
+            <textarea
+              id="q"
+              rows="2"
+              maxlength="850"
+              placeholder="Enter a question or paste one requirement…"
+              required
+              spellcheck="false"
+              autocomplete="off"
+            ></textarea>
+            <div class="actions">
+              <div id="byline"></div>
+              <button class="search" id="submit">
+                Search <svg><use href="#go" /></svg>
+              </button>
+            </div>
+          </form>
+          <div id="importBox" hidden>
+            <div class="line">
+              <strong>Local documents</strong><button id="clear" class="link">Clear all</button>
+            </div>
+            <div class="importline">
+              <button id="choose" class="action">Add files</button
+              ><button id="folder" class="action">Markdown folder</button
+              ><button id="paste" class="link">Paste text</button
+              ><button id="noteTest" class="link" hidden>Test my notes</button>
+            </div>
+            <input type="file" accept=".md,.txt,.py,.ts,.js,.pdf,.docx" multiple hidden id="files" />
+            <input type="file" webkitdirectory multiple hidden id="directory" />
+            <p class="fine">
+              Choose notes, text, code, PDF or DOCX. Folder mode skips hidden folders, _private and
+              private. Files stay in this tab. Refresh to clear.
+            </p>
+            <details id="filelist">
+              <summary></summary>
+              <ul></ul>
+            </details>
+          </div>
+          <div id="notice" role="status"></div>
+          <div class="line bar">
+            <h2 id="count">Sources</h2>
+            <label class="rerank"
+              ><input type="checkbox" id="neural" />Rerank with MiniLM
+              <small id="size">35 MB</small></label
+            >
+          </div>
+          <div id="summary"></div>
+          <div id="hits"></div>
+          <details class="trace">
+            <summary id="traceTitle">Search details</summary>
+            <div id="trace"></div>
+          </details>
+        </section>
+      </div>
+    </main>
+    <footer class="wrap">
+      <span
+        ><svg><use href="#lock" /></svg>Search runs in this tab</span
+      ><button id="checks">Run retrieval checks</button><a href="licenses.txt">Source licenses</a>
+    </footer>
+    <dialog id="dialog">
+      <div class="line">
+        <h2 id="dialogTitle"></h2>
+        <button id="close" aria-label="Close">×</button>
+      </div>
+      <div id="content"></div>
+    </dialog>
+    <noscript>Enable JavaScript to search locally.</noscript>
+  </body>
+</html>
