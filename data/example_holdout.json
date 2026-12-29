@@ -1,0 +1,1274 @@
+[
+  {
+    "name": "Foxglove Bank bee census",
+    "notes": [
+      [
+        "Edge of the colony",
+        "The last burrow lies 26 metres from the stone trough. Beyond it the bank falls into deep shade and the footpath turns sharply uphill."
+      ],
+      [
+        "Morning flights",
+        "During the first watch the bees made 31 trips back to the bank. A shower interrupted the afternoon watch before the observers could finish counting."
+      ],
+      [
+        "Marking the boundary",
+        "The corners of the nesting area carry small flags on thin stakes. The uphill flag is scarlet so walkers can pick it out against the leaves."
+      ],
+      [
+        "Flowers along the track",
+        "A ribbon of wild onions runs along the track. Bees often stop there before crossing the cart ruts on their way back to the burrows."
+      ],
+      [
+        "Viewing shelter",
+        "The old shepherd's shelter overlooks the whole colony. A folding stool and a pair of binoculars sit inside the doorway beside a stack of spare tally sheets."
+      ]
+    ],
+    "known": [
+      [
+        "How far is the last burrow from the stone trough?",
+        "26 metres",
+        1
+      ],
+      [
+        "How many return trips did the observers count during the first watch?",
+        "31 trips",
+        2
+      ],
+      [
+        "What colour is the flag on the uphill side of the nesting area?",
+        "scarlet",
+        3
+      ],
+      [
+        "Which flowers grow in a ribbon along the track?",
+        "wild onions",
+        4
+      ]
+    ],
+    "missing": [
+      "How deep is the burrow nearest the stone trough?",
+      "How many minutes did the afternoon shower last?",
+      "What material are the flag stakes made of?",
+      "Which species of bee nests on the bank?"
+    ]
+  },
+  {
+    "name": "Rattlepan rain pools",
+    "notes": [
+      [
+        "Stone basin",
+        "Water collects in a hollow beside a split boulder. A narrow notch in the rim channels the overflow towards the foot of the outcrop."
+      ],
+      [
+        "Reading the scale",
+        "The water stood 85 millimetres deep at the centre of the hollow on Monday. A curl of dry grass had lodged against the measuring post."
+      ],
+      [
+        "Evening count",
+        "The survey crew spotted fairy shrimp near the sheltered lip of the basin just after sunset. Ripples obscured the view on the opposite side."
+      ],
+      [
+        "Storm record",
+        "The hilltop gauge began ticking shortly before dawn. Rain fell for 53 minutes before the wind shifted and the clouds broke up over the plain."
+      ],
+      [
+        "Access to the rim",
+        "The steps up to the pool are cut directly into the rock. A handrail made of steel follows the steepest section beside the split boulder."
+      ]
+    ],
+    "known": [
+      [
+        "What was the water depth at the centre of the hollow on Monday?",
+        "85 millimetres",
+        2
+      ],
+      [
+        "How long did the rain last at the hilltop gauge?",
+        "53 minutes",
+        4
+      ],
+      [
+        "What is the handrail beside the boulder made of?",
+        "steel",
+        5
+      ],
+      [
+        "What animals did the crew see near the sheltered lip of the basin?",
+        "fairy shrimp",
+        3
+      ]
+    ],
+    "missing": [
+      "How many litres of water does the hollow hold when filled to the rim?",
+      "How many steps lead up to the pool?",
+      "What colour is the measuring post in the hollow?",
+      "Which model of rain gauge is installed on the hilltop?"
+    ]
+  },
+  {
+    "name": "Kite Saddle snow survey",
+    "notes": [
+      [
+        "Weather window",
+        "A break in the mist gave the survey party 38 minutes of clear visibility. They used the opening to photograph the snow line from the saddle."
+      ],
+      [
+        "Crossing the saddle",
+        "The winter approach follows Hare Gully until the slope levels out. The party leaves its skis at the top and walks the final stretch in boots."
+      ],
+      [
+        "Drift profile",
+        "The longest drift on the ridge stretches 63 metres along the fence. Wind has sculpted a shallow groove down the middle of its exposed face."
+      ],
+      [
+        "Lunch stop",
+        "The team sheltered behind an abandoned stone hut to compare photographs. A small thermometer hung in the shade under the eaves near the broken shutter."
+      ],
+      [
+        "Finding the equipment",
+        "A long cord connects each probe to a tag that stays above the snow. The tags are fluorescent orange for easy recovery in flat light."
+      ]
+    ],
+    "known": [
+      [
+        "How long is the longest drift on the ridge?",
+        "63 metres",
+        3
+      ],
+      [
+        "For how long could the party see clearly through the break in the mist?",
+        "38 minutes",
+        1
+      ],
+      [
+        "What colour are the tags attached to the probes?",
+        "fluorescent orange",
+        5
+      ],
+      [
+        "Which gully does the winter approach follow?",
+        "Hare Gully",
+        2
+      ]
+    ],
+    "missing": [
+      "How high above sea level is the saddle?",
+      "How many photographs of the snow line did the party take?",
+      "What is the cord on each probe made of?",
+      "What brand of thermometer hangs under the eaves?"
+    ]
+  },
+  {
+    "name": "Oriole Viaduct bat watch",
+    "notes": [
+      [
+        "Equipment bag",
+        "The recorder travels in a pouch stitched from canvas. A separate pocket on the outside holds a spare battery and the laminated instructions for night work."
+      ],
+      [
+        "Location of the roost",
+        "The main roost sits inside the west arch of the viaduct. Droppings on the towpath mark the opening directly above the old mooring rings."
+      ],
+      [
+        "Evening traffic",
+        "At dusk a maintenance barge passed under the viaduct with its lights on. The surveyors waited on the bank until its engine faded into the distance."
+      ],
+      [
+        "Sound check",
+        "The microphone hangs 4 metres above the towpath on an adjustable arm. A clamp on the parapet keeps the assembly from twisting in the wind."
+      ],
+      [
+        "Counting departures",
+        "The volunteers recorded 76 bats leaving the roost before the street lamps came on. Later departures appear on the video but fall outside the official count."
+      ]
+    ],
+    "known": [
+      [
+        "At what height above the towpath is the microphone suspended?",
+        "4 metres",
+        4
+      ],
+      [
+        "How many bats left the roost before the street lamps came on?",
+        "76 bats",
+        5
+      ],
+      [
+        "Which fabric was used to make the recorder pouch?",
+        "canvas",
+        1
+      ],
+      [
+        "Where in the viaduct is the main roost?",
+        "west arch",
+        2
+      ]
+    ],
+    "missing": [
+      "What is the span of the west arch?",
+      "How many minutes of video were recorded after the street lamps came on?",
+      "What colour was the hull of the maintenance barge?",
+      "What species of bat occupies the main roost?"
+    ]
+  },
+  {
+    "name": "Plover Spit strandline walk",
+    "notes": [
+      [
+        "Debris tally",
+        "The morning team counted 28 bottle caps in the fresh strandline. They kept the caps apart from the fishing tackle to make the afternoon sorting easier."
+      ],
+      [
+        "Collection sacks",
+        "A sack with a yellow stripe takes the fishing tackle. The crews tie each filled sack shut and carry it to the gate above the dune."
+      ],
+      [
+        "Change of tide",
+        "A rising tide cut off the end of the spit during the afternoon walk. The crew moved inland and returned to the gate along a sheep track."
+      ],
+      [
+        "Driftwood",
+        "The largest log had a cluster of goose barnacles on its underside. The storm had wedged the log between the rocks at the end of the spit."
+      ],
+      [
+        "Walking distance",
+        "The marked stretch of beach runs for 650 metres from the signboard to a concrete post. A worn trail leads from the post to the top of the dune."
+      ]
+    ],
+    "known": [
+      [
+        "What distance does the marked beach section cover?",
+        "650 metres",
+        5
+      ],
+      [
+        "How many bottle caps turned up in the morning tally?",
+        "28 bottle caps",
+        1
+      ],
+      [
+        "What colour stripe identifies the sack for fishing tackle?",
+        "yellow",
+        2
+      ],
+      [
+        "What was growing on the underside of the largest log?",
+        "goose barnacles",
+        4
+      ]
+    ],
+    "missing": [
+      "What was the diameter of the largest log?",
+      "How many hours did the crew spend sorting the debris?",
+      "What material was used to make the signboard?",
+      "What is the name of the sheep track used on the return walk?"
+    ]
+  },
+  {
+    "name": "Elm Fold orchard census",
+    "notes": [
+      [
+        "Late blossom",
+        "The last pear variety to flower this spring was Autumn Bell. Its blossoms opened just as the petals on the other trees began to fall."
+      ],
+      [
+        "Windfall crates",
+        "Each empty crate weighs 3 kilograms on the packing shed scale. The pickers record the weight of each full crate before tipping out the fruit."
+      ],
+      [
+        "Row markers",
+        "A tag on the first tree of each row carries the planting year. The orchard crew switched to brass for the new tags after the old ones split."
+      ],
+      [
+        "Tree map",
+        "The orchard map shows 59 trees inside the boundary wall. Young saplings still in pots by the greenhouse are excluded from the map until planting."
+      ],
+      [
+        "Shaded corner",
+        "A patch of nettles has spread under the trees near the gate. An owl box faces the open pasture from a high branch in that corner."
+      ]
+    ],
+    "known": [
+      [
+        "How much does an empty windfall crate weigh?",
+        "3 kilograms",
+        2
+      ],
+      [
+        "How many trees appear on the orchard map?",
+        "59 trees",
+        4
+      ],
+      [
+        "Which material did the crew choose for the new row tags?",
+        "brass",
+        3
+      ],
+      [
+        "Which pear variety flowered last this spring?",
+        "Autumn Bell",
+        1
+      ]
+    ],
+    "missing": [
+      "How high above the ground is the owl box?",
+      "How many saplings are waiting in pots by the greenhouse?",
+      "What colour is the orchard gate?",
+      "Which variety of pear grows nearest the gate?"
+    ]
+  },
+  {
+    "name": "Dipper Falls fish passage",
+    "notes": [
+      [
+        "Bypass channel",
+        "The bypass channel is 95 centimetres wide at its narrowest point. Fallen leaves collect against a low sill where the channel rejoins the river."
+      ],
+      [
+        "Night patrol",
+        "A headlamp with a red lens helps the patrol read the counter after dark. The spare lamp hangs on a hook inside the hut."
+      ],
+      [
+        "High water",
+        "Last week's flood carried a fallen trunk over the weir. It came to rest on a gravel bar and remained there when the water receded."
+      ],
+      [
+        "Camera view",
+        "A patch of duckweed drifted across the camera window during the morning run. The technician waited for the current to clear the view before resuming the count."
+      ],
+      [
+        "Operating schedule",
+        "The fish counter runs for 9 hours each night during the autumn migration. The day crew copies the readings into a notebook before switching to manual observations."
+      ]
+    ],
+    "known": [
+      [
+        "What is the minimum width of the bypass channel?",
+        "95 centimetres",
+        1
+      ],
+      [
+        "How long does the fish counter run each night in autumn?",
+        "9 hours",
+        5
+      ],
+      [
+        "What colour is the lens on the patrol headlamp?",
+        "red",
+        2
+      ],
+      [
+        "What floated across the camera window in the morning?",
+        "duckweed",
+        4
+      ]
+    ],
+    "missing": [
+      "How far downstream from the weir is the gravel bar?",
+      "How many fish passed the counter on the night of the flood?",
+      "What is the low sill at the end of the channel made of?",
+      "Which species of fish was the first to appear on camera that morning?"
+    ]
+  },
+  {
+    "name": "Sunwell Prairie fire recovery",
+    "notes": [
+      [
+        "Plot boundaries",
+        "The crew used stakes of bamboo to mark the corners of the burned plots. A shallow furrow separates the plots from the untouched grass along the fence."
+      ],
+      [
+        "Spring growth",
+        "The first shoots emerged near the cattle pond. The tallest shoot in the western plot had reached 17 centimetres by the end of the spring survey."
+      ],
+      [
+        "Burrow activity",
+        "The camera beside the firebreak caught a badger carrying dry grass into a burrow. Fresh spoil covered part of the path when the crew returned at dawn."
+      ],
+      [
+        "Return visits",
+        "The field crew returns every 6 weeks to photograph the plots from fixed positions. Prints from successive visits hang side by side in the ranch office."
+      ],
+      [
+        "Pond margin",
+        "The fire left a narrow strip of rushes standing at the water's edge. Several old nests hung among the stems on the side facing the hill."
+      ]
+    ],
+    "known": [
+      [
+        "How tall was the tallest shoot in the western plot at the end of the spring survey?",
+        "17 centimetres",
+        2
+      ],
+      [
+        "How often does the field crew return to photograph the plots?",
+        "6 weeks",
+        4
+      ],
+      [
+        "What are the stakes at the corners of the burned plots made of?",
+        "bamboo",
+        1
+      ],
+      [
+        "Which animal carried dry grass into a burrow by the firebreak?",
+        "badger",
+        3
+      ]
+    ],
+    "missing": [
+      "How long is the firebreak beside the burrow?",
+      "How many nests among the rushes were still occupied after the fire?",
+      "What colour is the fence next to the untouched grass?",
+      "What started the prairie fire?"
+    ]
+  },
+  {
+    "name": "The Hazelnut Mill",
+    "notes": [
+      [
+        "Dough rest",
+        "After mixing the chestnut dough, the baker turns the bowl upside down over it. The dough rests for 35 minutes before it goes through the rollers."
+      ],
+      [
+        "Drying racks",
+        "Fresh ribbons hang from removable rods. The end of each rod has a scarlet cap so the crew can spot it against the pale flour on the wall."
+      ],
+      [
+        "Ribbon cutter",
+        "A guide on the cutting wheel keeps the noodles at a width of 8 millimetres. The two ragged edges go into the soup batch."
+      ],
+      [
+        "Packing room",
+        "The market stall sells nests of dried noodles in folded cartons. A window in the lid lets customers check for broken strands before buying."
+      ],
+      [
+        "Filling test",
+        "The kitchen chose roasted squash as the filling for the autumn ravioli. A squeeze of lemon cuts the sweetness without hiding the flavour of the dough."
+      ]
+    ],
+    "known": [
+      [
+        "How wide are the noodles coming off the cutting wheel?",
+        "8 millimetres",
+        3
+      ],
+      [
+        "How long does the chestnut dough rest before rolling?",
+        "35 minutes",
+        1
+      ],
+      [
+        "What colour are the caps on the drying rods?",
+        "scarlet",
+        2
+      ],
+      [
+        "What filling did the kitchen choose for the autumn ravioli?",
+        "roasted squash",
+        5
+      ]
+    ],
+    "missing": [
+      "What is the length of an individual drying rod?",
+      "How many noodle nests go in each carton?",
+      "What material is the cutting wheel made from?",
+      "Which variety of lemon does the kitchen use?"
+    ]
+  },
+  {
+    "name": "Parasol Shadow Theatre",
+    "notes": [
+      [
+        "Head rig",
+        "The crocodile puppet snaps its jaws when the operator pulls a bicycle cable. A small spring returns the jaw to its open position between snaps."
+      ],
+      [
+        "Screen fitting",
+        "The projection screen measures 4 metres across. Side curtains hide the operators as they reach around the frame to swap scenery during the river scene."
+      ],
+      [
+        "Tour luggage",
+        "A painted green eye marks the trunk containing the animal puppets. The costume trunk travels separately because some of the headdresses have delicate feathers."
+      ],
+      [
+        "Cue sheet",
+        "The river scene begins with a long whistle and lasts 7 minutes. The next cue sends a flock of birds racing across the screen."
+      ],
+      [
+        "Scenery bench",
+        "The crew cut the palace skyline from black card using a fresh blade. The small windows cast spots of light on the audience during the finale."
+      ]
+    ],
+    "known": [
+      [
+        "What is the width of the projection screen?",
+        "4 metres",
+        2
+      ],
+      [
+        "How much time does the river scene take?",
+        "7 minutes",
+        4
+      ],
+      [
+        "What did the crew cut the palace skyline from?",
+        "black card",
+        5
+      ],
+      [
+        "What does the operator pull to make the crocodile snap its jaws?",
+        "bicycle cable",
+        1
+      ]
+    ],
+    "missing": [
+      "How far behind the screen is the main lamp positioned?",
+      "How many animal puppets travel in the marked trunk?",
+      "What colour are the feathers on the headdresses?",
+      "Which instrument accompanies the flock of birds?"
+    ]
+  },
+  {
+    "name": "Peach Pit Pottery",
+    "notes": [
+      [
+        "Serving jugs",
+        "The little breakfast jug holds 650 millilitres when filled to the base of the spout. A thumb rest on the handle helps with pouring."
+      ],
+      [
+        "Stamp drawer",
+        "The studio uses a pear blossom as its maker's mark. The potter presses it into the foot of every jug while the clay is still soft."
+      ],
+      [
+        "Test shelf",
+        "A row of small tiles records glaze tests from the winter firing. Each tile has a hole at the top so it can hang beside the mixing bench."
+      ],
+      [
+        "Surface finish",
+        "The breakfast jug has a glossy interior and a matte exterior. The inside glaze turns honey yellow as the kiln cools and the final colour develops."
+      ],
+      [
+        "Handle work",
+        "The potter rolls a separate coil for each handle. After shaping, the coils firm up for 25 minutes on a board before attachment to the jugs."
+      ]
+    ],
+    "known": [
+      [
+        "How much liquid fits in the breakfast jug up to the base of its spout?",
+        "650 millilitres",
+        1
+      ],
+      [
+        "How long are shaped coils left on the board before attachment?",
+        "25 minutes",
+        5
+      ],
+      [
+        "What colour does the interior glaze turn after firing?",
+        "honey yellow",
+        4
+      ],
+      [
+        "What design serves as the studio's maker's mark?",
+        "pear blossom",
+        2
+      ]
+    ],
+    "missing": [
+      "How thick is a winter glaze test tile?",
+      "How many jugs were in the winter firing?",
+      "What material is the top of the mixing bench made of?",
+      "What is the name of the kiln manufacturer?"
+    ]
+  },
+  {
+    "name": "Kettle Hill Cordials",
+    "notes": [
+      [
+        "Spice sacks",
+        "The workers sew little bags from unbleached muslin to hold the spices. A long cord ties each bag to the rim of the kettle for easy removal."
+      ],
+      [
+        "Market tasting",
+        "The tasting table offers diluted cordial alongside plain water. Visitors drop a wooden token into the jar beside their favourite flavour on the way out."
+      ],
+      [
+        "Pear harvest",
+        "The orchard sends Conference pears to the cordial kitchen for its late summer blend. Bruised fruit goes to the compost heap behind the press house."
+      ],
+      [
+        "Filling line",
+        "Each gift bottle receives 375 millilitres of cordial. A small gap below the stopper leaves room for the liquid to expand during summer deliveries."
+      ],
+      [
+        "Flower infusion",
+        "The elderflowers steep in syrup for 9 hours in a covered vat. The syrup passes through a fine sieve before the team adds the fruit juice."
+      ]
+    ],
+    "known": [
+      [
+        "What volume of cordial goes into each gift bottle?",
+        "375 millilitres",
+        4
+      ],
+      [
+        "How long do the elderflowers steep in the syrup?",
+        "9 hours",
+        5
+      ],
+      [
+        "Which fabric is used to sew the spice bags?",
+        "unbleached muslin",
+        1
+      ],
+      [
+        "Which pears does the orchard supply for the late summer blend?",
+        "Conference pears",
+        3
+      ]
+    ],
+    "missing": [
+      "How deep is the covered vat used for the flowers?",
+      "How many votes did the winning flavour receive?",
+      "What colour is the fruit press?",
+      "Which spice do the workers put in the bags?"
+    ]
+  },
+  {
+    "name": "Falling Petal Paperworks",
+    "notes": [
+      [
+        "Pulp vat",
+        "The papermaker beats soaked fibres to a pulp with a heavy mallet. The beating stage takes 40 minutes for a batch of invitation paper."
+      ],
+      [
+        "Drying loft",
+        "New sheets dry flat against smooth boards in the loft. A narrow vent above the staircase allows moist air to escape into the courtyard."
+      ],
+      [
+        "Deckle",
+        "The opening in the invitation deckle is 21 centimetres wide. A removable divider lets the papermaker form a pair of narrow bookmarks on the same screen."
+      ],
+      [
+        "Wedding order",
+        "The couple chose cornflower petals to decorate the invitations. The papermaker scatters them over the wet pulp just before lifting the screen from the vat."
+      ],
+      [
+        "Press blankets",
+        "Blankets of merino wool separate the damp sheets in the screw press. The crew hangs the blankets on a rail to air out after each order."
+      ]
+    ],
+    "known": [
+      [
+        "How wide is the opening in the invitation deckle?",
+        "21 centimetres",
+        3
+      ],
+      [
+        "How much time is spent beating a batch of invitation pulp?",
+        "40 minutes",
+        1
+      ],
+      [
+        "What are the press blankets made of?",
+        "merino wool",
+        5
+      ],
+      [
+        "What did the couple choose to decorate their invitations?",
+        "cornflower petals",
+        4
+      ]
+    ],
+    "missing": [
+      "How much water does the pulp vat hold?",
+      "How many invitations did the couple order?",
+      "What colour are the walls of the drying loft?",
+      "What plant supplies the fibres for the invitation paper?"
+    ]
+  },
+  {
+    "name": "Foxglove Kite Club",
+    "notes": [
+      [
+        "Tail kit",
+        "The swallow kite trails a long tail with small bows at regular intervals. A swivel connects the tail to the spine so it can turn freely."
+      ],
+      [
+        "Sail table",
+        "The team makes the main sail from ripstop nylon. A hot knife seals the edges as the cutter follows a pattern pinned to the table."
+      ],
+      [
+        "Training day",
+        "The first flying lesson lasts 50 minutes and starts with a demonstration on the ground. Beginners work in pairs and take turns launching and steering."
+      ],
+      [
+        "Carry case",
+        "A roll of sail tape sits in the front pocket of the travel case. The long compartment holds spare spars and a pouch of connectors."
+      ],
+      [
+        "Bridle adjustment",
+        "The lower bridle leg on the swallow kite measures 83 centimetres from knot to knot. A sliding loop sets the angle of the sail in flight."
+      ]
+    ],
+    "known": [
+      [
+        "What is the knot-to-knot length of the lower bridle leg?",
+        "83 centimetres",
+        5
+      ],
+      [
+        "How long is the introductory flying lesson?",
+        "50 minutes",
+        3
+      ],
+      [
+        "Which material goes into the main sail?",
+        "ripstop nylon",
+        2
+      ],
+      [
+        "What connects the tail to the spine of the swallow kite?",
+        "swivel",
+        1
+      ]
+    ],
+    "missing": [
+      "How long is the tail of the swallow kite?",
+      "How many spare spars does the team pack?",
+      "What colour are the bows on the tail?",
+      "Which park hosts the first flying lesson?"
+    ]
+  },
+  {
+    "name": "Bottlebrush Print Room",
+    "notes": [
+      [
+        "Festival poster",
+        "The centre of the poster shows a dancing hare under a crescent moon. A wreath of leaves runs around the border and frames the festival dates."
+      ],
+      [
+        "Edition book",
+        "The printer signed an edition of 65 posters for the festival. The trial impressions have a diagonal pencil line across the back to distinguish them from the edition."
+      ],
+      [
+        "Wash station",
+        "The crew wipes spare ink from the rollers with a rag. A drying stand by the sink keeps the rollers upright and protects their surfaces."
+      ],
+      [
+        "Block preparation",
+        "Each printing block starts as a slab of cherry wood. The carver smooths the grain before transferring the drawing and outlining the fine details."
+      ],
+      [
+        "Layout sheet",
+        "The finished poster has a blank lower margin of 6 centimetres for the signature. Registration marks sit outside the trimmed edges of the sheet."
+      ]
+    ],
+    "known": [
+      [
+        "How much space does the lower margin leave for the signature?",
+        "6 centimetres",
+        5
+      ],
+      [
+        "How many posters did the printer sign for the festival?",
+        "65 posters",
+        2
+      ],
+      [
+        "What material does the carver use for the printing blocks?",
+        "cherry wood",
+        4
+      ],
+      [
+        "What figure appears beneath the moon in the centre of the poster?",
+        "dancing hare",
+        1
+      ]
+    ],
+    "missing": [
+      "What is the diameter of the largest ink roller?",
+      "How many trial impressions did the printer make?",
+      "What colour ink was used for the wreath of leaves?",
+      "Which festival is advertised on the poster?"
+    ]
+  },
+  {
+    "name": "Pocket Comet Confections",
+    "notes": [
+      [
+        "Slab table",
+        "The confectioner spreads hot toffee between a pair of metal rails. The finished slab is 5 millimetres thick once it cools on the table."
+      ],
+      [
+        "Brittle topping",
+        "The shop sprinkles toasted sesame seeds over the ginger brittle. A quick pass with the roller presses the topping into the surface before it sets."
+      ],
+      [
+        "Ribbon counter",
+        "Staff tie the sampler boxes with a plum ribbon. A folded menu slips beneath the bow so customers can read the flavour list without opening the box."
+      ],
+      [
+        "Cooling bench",
+        "The lemon drops spend 18 minutes on the cooling bench before wrapping. A shallow ridge along the edge catches any sweets that roll away."
+      ],
+      [
+        "Window display",
+        "The front window features a miniature fairground with a slowly rotating wheel. The stalls display small packets of sweets from the current seasonal range."
+      ]
+    ],
+    "known": [
+      [
+        "How thick is the cooled slab of toffee?",
+        "5 millimetres",
+        1
+      ],
+      [
+        "How long do the lemon drops cool before wrapping?",
+        "18 minutes",
+        4
+      ],
+      [
+        "What colour ribbon goes around the sampler boxes?",
+        "plum",
+        3
+      ],
+      [
+        "What topping does the shop put on its ginger brittle?",
+        "toasted sesame seeds",
+        2
+      ]
+    ],
+    "missing": [
+      "How wide is the gap between the toffee rails?",
+      "How many flavours are listed on the sampler menu?",
+      "What material covers the surface of the cooling bench?",
+      "Which sweet is the shop's best seller?"
+    ]
+  },
+  {
+    "name": "Wrenwell Library Annex",
+    "notes": [
+      [
+        "Outdoor book drop",
+        "The narrowest part of the return chute measures 36 centimetres across. Oversized books can be handed to a librarian inside the annex during opening hours."
+      ],
+      [
+        "Newspapers",
+        "The reading room receives the morning papers through a side entrance. Library volunteers put the foreign editions on a stand beside the courtyard windows."
+      ],
+      [
+        "Reserved books",
+        "Readers have 6 days to collect a reserved book after the notification arrives. After that period, a clerk offers it to the next reader in line."
+      ],
+      [
+        "Weekend activities",
+        "On Saturdays the library runs its storytelling sessions in the garden room. Folding seats for accompanying adults are stacked just inside the main door."
+      ],
+      [
+        "Quiet study",
+        "The dividers between study desks are made of cork. Small lamps clip onto the edge of each desk so readers can adjust the light without disturbing their neighbours."
+      ]
+    ],
+    "known": [
+      [
+        "How wide is the return chute at its narrowest point?",
+        "36 centimetres",
+        1
+      ],
+      [
+        "How much time do readers have to pick up a reserved book once notified?",
+        "6 days",
+        3
+      ],
+      [
+        "What material separates the desks in the quiet study area?",
+        "cork",
+        5
+      ],
+      [
+        "Where does the library hold Saturday storytelling sessions?",
+        "garden room",
+        4
+      ]
+    ],
+    "missing": [
+      "How long is the return chute from the outdoor slot to the collection bin?",
+      "How many morning papers does the annex receive each day?",
+      "What colour are the folding seats for adults?",
+      "Which newspaper publisher supplies the foreign editions?"
+    ]
+  },
+  {
+    "name": "Firgate Cycle Hub",
+    "notes": [
+      [
+        "Bicycle storage",
+        "The lower level offers 84 parking spaces for standard bicycles. A separate row of ground anchors near the entrance serves riders with cargo bikes."
+      ],
+      [
+        "Access badges",
+        "Commuters can pick up a new access badge at the tram kiosk. The attendant checks the application receipt before handing over a badge in a paper sleeve."
+      ],
+      [
+        "Air station",
+        "There is a fixed tyre pump next to the pedestrian exit. A bright yellow handle makes the pump easy to find against the dark wall."
+      ],
+      [
+        "Riding surface",
+        "The cycle lane bends around a ventilation shaft on the way down. At the bend the lane broadens to 4 metres to give uphill riders more space."
+      ],
+      [
+        "Wet gear",
+        "Riders can hang rain jackets in the drying alcove beside the stairs. The exhaust fan there starts automatically whenever someone shuts the alcove door."
+      ]
+    ],
+    "known": [
+      [
+        "What is the width of the cycle lane at the bend?",
+        "4 metres",
+        4
+      ],
+      [
+        "How much parking is available for standard bicycles on the lower level?",
+        "84 parking spaces",
+        1
+      ],
+      [
+        "What colour is the tyre pump handle?",
+        "bright yellow",
+        3
+      ],
+      [
+        "Where can a commuter collect a new access badge?",
+        "tram kiosk",
+        2
+      ]
+    ],
+    "missing": [
+      "How far is the tram kiosk from the pedestrian exit?",
+      "How long does the exhaust fan run after the alcove door closes?",
+      "What are the ground anchors for cargo bikes made of?",
+      "Which company built the fixed tyre pump?"
+    ]
+  },
+  {
+    "name": "Dovetail Splash Plaza",
+    "notes": [
+      [
+        "Water supply",
+        "The plaza draws water from a buried tank beneath the west terrace. The tank holds 850 litres when filled to the operating mark on its inner wall."
+      ],
+      [
+        "Changing area",
+        "The changing booths face a shared bench on the dry side of the plaza. A row of hooks behind the bench keeps bags off the ground."
+      ],
+      [
+        "Lost property",
+        "Attendants take items left by the water jets to the park lodge. Visitors can describe a missing item at the front counter to reclaim it."
+      ],
+      [
+        "Paving",
+        "A border of red sandstone marks the edge of the splash area. A shallow groove along its inner edge catches water before it reaches the benches."
+      ],
+      [
+        "Spray pattern",
+        "The fountain repeats its main sequence every 9 minutes. Low sprays along the outer ring come first and a tall central jet finishes the sequence."
+      ]
+    ],
+    "known": [
+      [
+        "How much water does the buried tank hold at the operating mark?",
+        "850 litres",
+        1
+      ],
+      [
+        "How often does the main fountain sequence repeat?",
+        "9 minutes",
+        5
+      ],
+      [
+        "Which stone forms the border of the splash area?",
+        "red sandstone",
+        4
+      ],
+      [
+        "Where do attendants bring belongings left by the jets?",
+        "park lodge",
+        3
+      ]
+    ],
+    "missing": [
+      "How high does the central jet reach at the end of the sequence?",
+      "How many changing booths face the shared bench?",
+      "What material lines the inside of the water tank?",
+      "Which department maintains the hooks behind the bench?"
+    ]
+  },
+  {
+    "name": "Clove Hill Arena",
+    "notes": [
+      [
+        "Score display",
+        "A suspended scoreboard hangs above the middle of the playing floor. Operators control the display from the press booth using a keypad beside the announcer's microphone."
+      ],
+      [
+        "Group bookings",
+        "The south stand has a section of 65 seats for visiting clubs. Group tickets for this section are collected at the entrance by a club representative."
+      ],
+      [
+        "Bag storage",
+        "Visitors with large bags can leave them in a staffed room off the main concourse. Each bag gets a violet tag bearing the matching claim number."
+      ],
+      [
+        "Deliveries",
+        "Catering vans use a service tunnel underneath the east stand. The tunnel has a vertical clearance of 3 metres at the lowest overhead beam."
+      ],
+      [
+        "Training days",
+        "Local teams share the court on weekday mornings. Coaches put portable screens across the centre line before practice and fold them against the wall afterwards."
+      ]
+    ],
+    "known": [
+      [
+        "How much vertical clearance is there under the lowest beam in the service tunnel?",
+        "3 metres",
+        4
+      ],
+      [
+        "How many seats in the south stand are set aside for visiting clubs?",
+        "65 seats",
+        2
+      ],
+      [
+        "What colour is the claim tag attached to a visitor's bag?",
+        "violet",
+        3
+      ],
+      [
+        "Which room do the scoreboard operators work from?",
+        "press booth",
+        1
+      ]
+    ],
+    "missing": [
+      "How far above the playing floor does the scoreboard hang?",
+      "How many hours of practice does each local team get per week?",
+      "What fabric is used for the portable screens?",
+      "Which catering firm delivers food through the tunnel?"
+    ]
+  },
+  {
+    "name": "Hedgerow Animal Centre",
+    "notes": [
+      [
+        "Visitor reception",
+        "People arriving to meet a dog sign in at reception. A volunteer then leads them into the orchard yard for the first meeting with the dog."
+      ],
+      [
+        "Kennel supplies",
+        "The centre issues a blanket to every dog entering the kennels. These blankets are woven from recycled wool and have the shelter emblem sewn into one corner."
+      ],
+      [
+        "Outdoor exercise",
+        "The longest walking trail on the grounds runs for 720 metres. It passes the old barn before turning back towards the exercise gate through the trees."
+      ],
+      [
+        "Foster equipment",
+        "Foster families can borrow pet carriers from the equipment store. Returned carriers go onto a separate rack until a member of staff has cleaned them."
+      ],
+      [
+        "Volunteer training",
+        "New volunteers attend an introductory workshop lasting 95 minutes. The instructor demonstrates kennel routines and leaves time at the end for questions about the duty roster."
+      ]
+    ],
+    "known": [
+      [
+        "What is the length of the longest walking trail at the centre?",
+        "720 metres",
+        3
+      ],
+      [
+        "How long does the introductory workshop for volunteers last?",
+        "95 minutes",
+        5
+      ],
+      [
+        "What are the kennel blankets woven from?",
+        "recycled wool",
+        2
+      ],
+      [
+        "Where does a visitor first meet a dog after signing in?",
+        "orchard yard",
+        1
+      ]
+    ],
+    "missing": [
+      "How wide is the exercise gate?",
+      "How many pet carriers are available for foster families to borrow?",
+      "What colour is the emblem on the blankets?",
+      "What is the name of the trail that passes the old barn?"
+    ]
+  },
+  {
+    "name": "Rowan Square Parcel Exchange",
+    "notes": [
+      [
+        "Returns",
+        "A customer sending a parcel back can print a label at the help desk. A roller beside the printer dispenses adhesive strips for sealing the box."
+      ],
+      [
+        "Collection window",
+        "A parcel can stay in a locker for 72 hours after delivery. Uncollected parcels leave on the next van to the central sorting office."
+      ],
+      [
+        "Evening access",
+        "After the shops close, customers reach the lockers through the market arcade. A sign on the pavement points towards the entrance under the canopy."
+      ],
+      [
+        "Cabinet finish",
+        "The cabinet doors are made of brushed aluminium. Maintenance staff wipe them with damp cloths at the start of the shift to remove fingerprints."
+      ],
+      [
+        "Oversized parcels",
+        "The largest locker has an internal depth of 68 centimetres. A diagram beside the keypad shows customers how to orient a long box before sliding it inside."
+      ]
+    ],
+    "known": [
+      [
+        "How deep is the largest locker on the inside?",
+        "68 centimetres",
+        5
+      ],
+      [
+        "How long may a parcel remain in a locker following delivery?",
+        "72 hours",
+        2
+      ],
+      [
+        "What are the cabinet doors made of?",
+        "brushed aluminium",
+        4
+      ],
+      [
+        "Which passage leads to the lockers when the shops are closed?",
+        "market arcade",
+        3
+      ]
+    ],
+    "missing": [
+      "What is the width of the largest locker opening?",
+      "How many adhesive strips are on a full roller?",
+      "What colour is the canopy over the evening entrance?",
+      "Which courier operates the van to the central sorting office?"
+    ]
+  },
+  {
+    "name": "Junco Community Washhouse",
+    "notes": [
+      [
+        "Detergent dispenser",
+        "The refillable detergent reservoir has a capacity of 18 litres. Staff check the level through a narrow window on the front of the machine."
+      ],
+      [
+        "Drying room",
+        "An ordinary drying cycle takes 35 minutes. A chime sounds at the end of the cycle so customers waiting in the lounge can collect their clothes."
+      ],
+      [
+        "Seating",
+        "The lounge has movable chairs and a low table with magazines. On busy mornings staff arrange the chairs along the wall to leave room for laundry carts."
+      ],
+      [
+        "Payment",
+        "Customers load credit onto their laundry cards at the bakery counter across the street. The attendant there can also issue a receipt showing the new balance."
+      ],
+      [
+        "Sorting tables",
+        "Each sorting table has a top made of bamboo. The rounded corners help prevent garments from snagging when customers pull them out of a full basket."
+      ]
+    ],
+    "known": [
+      [
+        "What volume of detergent can the reservoir hold?",
+        "18 litres",
+        1
+      ],
+      [
+        "How long is an ordinary drying cycle?",
+        "35 minutes",
+        2
+      ],
+      [
+        "Which material is used for the tops of the sorting tables?",
+        "bamboo",
+        5
+      ],
+      [
+        "Where can customers add credit to a laundry card?",
+        "bakery counter",
+        4
+      ]
+    ],
+    "missing": [
+      "How tall are the sorting tables?",
+      "How many chairs are available in the lounge?",
+      "What colour are the laundry cards?",
+      "Which brand of detergent does the washhouse use?"
+    ]
+  },
+  {
+    "name": "Plover Street Sports Courts",
+    "notes": [
+      [
+        "Court reservations",
+        "Each evening reservation covers 55 minutes of court time. A short break between bookings lets the outgoing group gather its equipment before the next players arrive."
+      ],
+      [
+        "Perimeter fencing",
+        "A fence along the northern boundary keeps stray balls out of the allotments. It stands 5 metres high and curves inwards above the spectator path."
+      ],
+      [
+        "Borrowed equipment",
+        "Visitors can borrow rackets from the recreation office. The clerk records each loan on a paper slip and checks the strings when the racket comes back."
+      ],
+      [
+        "Drinking water",
+        "A drinking fountain beside the spectator path has a separate spout for filling bottles. The basin below the spout drains into a planted strip behind the fence."
+      ],
+      [
+        "Court markings",
+        "The lines for doubles play are painted lime green. A diagram at the entrance helps new players distinguish them from the markings for other games."
+      ]
+    ],
+    "known": [
+      [
+        "How high is the fence that protects the allotments?",
+        "5 metres",
+        2
+      ],
+      [
+        "How much court time comes with an evening reservation?",
+        "55 minutes",
+        1
+      ],
+      [
+        "What colour identifies the lines for doubles play?",
+        "lime green",
+        5
+      ],
+      [
+        "Where can visitors borrow a racket?",
+        "recreation office",
+        3
+      ]
+    ],
+    "missing": [
+      "What is the length of the northern boundary fence?",
+      "How many spare rackets does the recreation office keep?",
+      "What material is the drinking fountain basin made from?",
+      "Which type of plant grows in the strip behind the fence?"
+    ]
+  }
+]
