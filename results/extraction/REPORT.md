@@ -2,18 +2,33 @@
 
 Paired offline follow-up on the original 72 synthetic questions. Each of the 144 contexts preserves all five original note IDs, their order and their contents. Both arms use the pinned 4-bit Qwen2.5 1.5B Instruct. The intervention adds a separate sentence selector. The final reader gets only selected sentences, note titles and original ranks.
 
-## Paired results
+## Paired results on visible notes
 
-Results use the original normalized text and exact note-set scorer. Twelve unanswerable questions are scored separately. Each cell shows direct → two-stage under one retriever.
+Direct uses all five notes. Strict uses only the passages accepted by the original parser. A note is visible if the final reader saw at least one of its sentences. A citation to a hidden note earns no credit, even if its rank happens to match the reference.
 
-| Search | Text /60 | Sources /60 | Both /60 | Correct abstentions /12 | Median reader time, ms |
-|---|---:|---:|---:|---:|---:|
-| bm25 | 26 → 9 | 22 → 17 | 14 → 8 | 7 → 8 | 467.7 → 753.1 |
-| graph_fusion | 26 → 10 | 22 → 22 | 16 → 7 | 8 → 7 | 470.6 → 756.4 |
+| Search | Reader input | Text /60 | All required notes cited /60 | Exact set /60 | Joint /60 | Citation precision | Abstain /12 |
+|---|---|---:|---:|---:|---:|---:|---:|
+| bm25 | direct | 26 | 22 | 22 | 14 | 29/36 | 7 |
+| bm25 | strict | 9 | 13 | 12 | 8 | 15/25 | 8 |
+| graph_fusion | direct | 26 | 22 | 22 | 16 | 27/32 | 8 |
+| graph_fusion | strict | 10 | 14 | 14 | 7 | 17/31 | 7 |
 
-**bm25.** 2 new passes and 8 regressions. Paired change -10.0 percentage points (95% project bootstrap interval -23.3 to +3.3). The direct replay reproduced 72/72 raw responses. Citations to unshown notes occurred in 12 staged responses. 5/60 passed both the legacy test and full sentence coverage.
+Completeness requires every reference note to be visible and cited. Exact set also rejects all extra or invalid citations. Joint requires an exact set and normalized text match. Citation precision divides visible reference citations by all parsed citations on the 60 answerable questions, counting each note once per response. Abstention uses the other 12 questions. Full sentence coverage is a separate, stricter check on the selected passages.
 
-**graph_fusion.** 4 new passes and 13 regressions. Paired change -15.0 percentage points (95% project bootstrap interval -30.0 to +0.0). The direct replay reproduced 72/72 raw responses. Citations to unshown notes occurred in 17 staged responses. 5/60 passed both the legacy test and full sentence coverage.
+**bm25.** 2 new passes and 8 regressions. Paired change -10.0 percentage points (95% project bootstrap interval -23.3 to +3.3). The direct replay reproduced 72/72 raw responses. Median reader time was 467.7 ms direct and 753.1 ms staged. 5/60 passed the joint check with full sentence coverage.
+
+**graph_fusion.** 4 new passes and 13 regressions. Paired change -15.0 percentage points (95% project bootstrap interval -30.0 to +0.0). The direct replay reproduced 72/72 raw responses. Median reader time was 470.6 ms direct and 756.4 ms staged. 5/60 passed the joint check with full sentence coverage.
+
+## Legacy rank scoring
+
+The original scorer resolves ranks against the full top five. It can credit a reference that the reader never saw. If the selection is empty, even a citation to the correct rank earns no credit under the visible-note check.
+
+| Search | Parser | Legacy complete /60 | Legacy exact /60 | Visible exact /60 | Legacy joint /60 | Hidden or invalid citations, responses /60 |
+|---|---|---:|---:|---:|---:|---:|
+| bm25 | strict | 18 | 17 | 12 | 8 | 9 |
+| bm25 | relaxed | 20 | 19 | 19 | 10 | 3 |
+| graph_fusion | strict | 23 | 22 | 14 | 7 | 13 |
+| graph_fusion | relaxed | 23 | 23 | 23 | 12 | 3 |
 
 ## Sentence extraction
 
@@ -42,19 +57,26 @@ Only answerable questions with all required notes in the fixed top five qualify.
 | bm25 | 57 | 14 | 8 | 35 | 34 | 26 |
 | graph_fusion | 59 | 16 | 7 | 35 | 36 | 25 |
 
-## Format sensitivity and unseen citations
+## Parser sensitivity on visible notes
 
-The preselected strict parser accepts bracketed letters or UNKNOWN. No valid strict output selected more than one sentence. After inspecting raw outputs, a second parser kept recognized bracketed letters even when accompanied by prose and accepted one bare capital letter. Only changed selections required another reader call. This is an exploratory check. The primary scores above retain all original failures.
+The preselected strict parser accepts bracketed letters or UNKNOWN. After inspecting raw outputs, a second parser kept recognized bracketed letters even when accompanied by prose and accepted one bare capital letter. Only changed selections required another reader call. This is an exploratory check. The primary scores above retain all original failures.
 
-| Search | Reparsed /72 | Full extraction /60 | Joint /60 | Clean abstention /12 |
-|---|---:|---:|---:|---:|
-| bm25 | 13 | 18 | 10 | 8 |
-| graph_fusion | 22 | 22 | 12 | 8 |
+| Search | Reader input | Text /60 | All required notes cited /60 | Exact set /60 | Joint /60 | Citation precision | Abstain /12 |
+|---|---|---:|---:|---:|---:|---:|---:|
+| bm25 | relaxed | 11 | 20 | 19 | 10 | 22/26 | 8 |
+| graph_fusion | relaxed | 16 | 23 | 23 | 12 | 27/31 | 8 |
 
-The original scorer maps any cited index to the corresponding note in the original top five. A rank can accidentally be correct even if the staged reader never saw that note. Requiring all cited notes to be shown gives these strict two-stage scores.
+- bm25 selected multiple sentences in 0/72 strict runs. Relaxing the parser changed 13/72 inputs and yielded full sentence coverage on 18/60 answerable questions.
+- graph_fusion selected multiple sentences in 0/72 strict runs. Relaxing the parser changed 22/72 inputs and yielded full sentence coverage on 22/60 answerable questions.
 
-- bm25 has 12/60 exact sets of visible notes and 8/60 exact answers with matching visible notes.
-- graph_fusion has 14/60 exact sets of visible notes and 7/60 exact answers with matching visible notes.
+## Offline fallback simulation
+
+This post-hoc simulation reuses the direct answer on format errors or unknown letters, returns uncited UNKNOWN when the selector abstains and keeps the strict response otherwise. Routing uses only the selector status. It requires no new generation and provides no latency measurement.
+
+| Search | Reader input | Text /60 | All required notes cited /60 | Exact set /60 | Joint /60 | Citation precision | Abstain /12 |
+|---|---|---:|---:|---:|---:|---:|---:|
+| bm25 | fallback | 13 | 18 | 17 | 11 | 20/26 | 10 |
+| graph_fusion | fallback | 21 | 23 | 23 | 15 | 26/31 | 10 |
 
 ## Original ten hybrid cases with a text match and a citation error
 

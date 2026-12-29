@@ -1,0 +1,519 @@
+[
+  {
+    "model": "3B",
+    "method": "graph_fusion",
+    "answer": 36,
+    "joint": {
+      "original": 26,
+      "literal": 20,
+      "pair": 28,
+      "reader": 27
+    },
+    "recovered": [
+      "a01",
+      "a04",
+      "a16",
+      "b13",
+      "b16",
+      "c01",
+      "c13",
+      "c19"
+    ],
+    "fallback_joint": 36,
+    "fallback_exact": 47,
+    "fallback_strict": 28,
+    "fallback_unsupported": 0,
+    "additions": [
+      {
+        "id": "a01",
+        "selected": [
+          "A01.1"
+        ],
+        "match": true,
+        "exact": true
+      },
+      {
+        "id": "a04",
+        "selected": [
+          "A05.1"
+        ],
+        "match": true,
+        "exact": true
+      },
+      {
+        "id": "a13",
+        "selected": [
+          "A11.1"
+        ],
+        "match": false,
+        "exact": true
+      },
+      {
+        "id": "a16",
+        "selected": [
+          "A15.1"
+        ],
+        "match": true,
+        "exact": true
+      },
+      {
+        "id": "a19",
+        "selected": [
+          "A16.1"
+        ],
+        "match": false,
+        "exact": true
+      },
+      {
+        "id": "a22",
+        "selected": [
+          "A20.1"
+        ],
+        "match": false,
+        "exact": true
+      },
+      {
+        "id": "b13",
+        "selected": [
+          "B11.3"
+        ],
+        "match": true,
+        "exact": true
+      },
+      {
+        "id": "b16",
+        "selected": [
+          "B13.1"
+        ],
+        "match": true,
+        "exact": true
+      },
+      {
+        "id": "c01",
+        "selected": [
+          "C01.2"
+        ],
+        "match": true,
+        "exact": true
+      },
+      {
+        "id": "c13",
+        "selected": [
+          "C11.1"
+        ],
+        "match": true,
+        "exact": true
+      },
+      {
+        "id": "c19",
+        "selected": [
+          "C16.1"
+        ],
+        "match": true,
+        "exact": true
+      }
+    ]
+  },
+  {
+    "model": "3B",
+    "method": "bm25",
+    "answer": 34,
+    "joint": {
+      "original": 24,
+      "literal": 19,
+      "pair": 27,
+      "reader": 27
+    },
+    "recovered": [
+      "a01",
+      "a04",
+      "b13",
+      "b16",
+      "c01",
+      "c13",
+      "c19"
+    ],
+    "fallback_joint": 34,
+    "fallback_exact": 45,
+    "fallback_strict": 27,
+    "fallback_unsupported": 1,
+    "additions": [
+      {
+        "id": "a01",
+        "selected": [
+          "A01.1"
+        ],
+        "match": true,
+        "exact": true
+      },
+      {
+        "id": "a04",
+        "selected": [
+          "A05.1"
+        ],
+        "match": true,
+        "exact": true
+      },
+      {
+        "id": "a13",
+        "selected": [
+          "A11.1"
+        ],
+        "match": false,
+        "exact": true
+      },
+      {
+        "id": "a16",
+        "selected": [
+          "A14.1"
+        ],
+        "match": false,
+        "exact": false
+      },
+      {
+        "id": "a19",
+        "selected": [
+          "A16.1"
+        ],
+        "match": false,
+        "exact": true
+      },
+      {
+        "id": "a22",
+        "selected": [
+          "A20.1"
+        ],
+        "match": false,
+        "exact": true
+      },
+      {
+        "id": "b13",
+        "selected": [
+          "B11.3"
+        ],
+        "match": true,
+        "exact": true
+      },
+      {
+        "id": "b16",
+        "selected": [
+          "B13.1"
+        ],
+        "match": true,
+        "exact": true
+      },
+      {
+        "id": "c01",
+        "selected": [
+          "C01.2"
+        ],
+        "match": true,
+        "exact": true
+      },
+      {
+        "id": "c13",
+        "selected": [
+          "C11.1"
+        ],
+        "match": true,
+        "exact": true
+      },
+      {
+        "id": "c19",
+        "selected": [
+          "C16.1"
+        ],
+        "match": true,
+        "exact": true
+      }
+    ]
+  },
+  {
+    "model": "1.5B",
+    "method": "graph_fusion",
+    "answer": 27,
+    "joint": {
+      "original": 15,
+      "literal": 13,
+      "pair": 18,
+      "reader": 18
+    },
+    "recovered": [
+      "a01",
+      "a04",
+      "b10",
+      "b13",
+      "b16",
+      "c01",
+      "c04",
+      "c13",
+      "c19"
+    ],
+    "fallback_joint": 27,
+    "fallback_exact": 42,
+    "fallback_strict": 18,
+    "fallback_unsupported": 3,
+    "additions": [
+      {
+        "id": "a01",
+        "selected": [
+          "A01.1"
+        ],
+        "match": true,
+        "exact": true
+      },
+      {
+        "id": "a04",
+        "selected": [
+          "A05.1"
+        ],
+        "match": true,
+        "exact": true
+      },
+      {
+        "id": "a13",
+        "selected": [
+          "A11.1"
+        ],
+        "match": false,
+        "exact": true
+      },
+      {
+        "id": "a19",
+        "selected": [
+          "A16.1"
+        ],
+        "match": false,
+        "exact": true
+      },
+      {
+        "id": "a22",
+        "selected": [
+          "A20.1"
+        ],
+        "match": false,
+        "exact": true
+      },
+      {
+        "id": "a24",
+        "selected": [
+          "A16.1"
+        ],
+        "match": false,
+        "exact": null
+      },
+      {
+        "id": "b10",
+        "selected": [
+          "B08.1"
+        ],
+        "match": true,
+        "exact": true
+      },
+      {
+        "id": "b13",
+        "selected": [
+          "B11.3"
+        ],
+        "match": true,
+        "exact": true
+      },
+      {
+        "id": "b16",
+        "selected": [
+          "B13.1"
+        ],
+        "match": true,
+        "exact": true
+      },
+      {
+        "id": "b18",
+        "selected": [
+          "B11.3"
+        ],
+        "match": false,
+        "exact": null
+      },
+      {
+        "id": "c01",
+        "selected": [
+          "C01.2"
+        ],
+        "match": true,
+        "exact": true
+      },
+      {
+        "id": "c04",
+        "selected": [
+          "C05.2"
+        ],
+        "match": true,
+        "exact": true
+      },
+      {
+        "id": "c13",
+        "selected": [
+          "C11.1"
+        ],
+        "match": true,
+        "exact": true
+      },
+      {
+        "id": "c18",
+        "selected": [
+          "B15.1"
+        ],
+        "match": false,
+        "exact": null
+      },
+      {
+        "id": "c19",
+        "selected": [
+          "C16.1"
+        ],
+        "match": true,
+        "exact": true
+      }
+    ]
+  },
+  {
+    "model": "1.5B",
+    "method": "bm25",
+    "answer": 26,
+    "joint": {
+      "original": 14,
+      "literal": 13,
+      "pair": 17,
+      "reader": 20
+    },
+    "recovered": [
+      "a01",
+      "a04",
+      "b10",
+      "b13",
+      "b16",
+      "c01",
+      "c04",
+      "c13",
+      "c19"
+    ],
+    "fallback_joint": 26,
+    "fallback_exact": 38,
+    "fallback_strict": 17,
+    "fallback_unsupported": 3,
+    "additions": [
+      {
+        "id": "a01",
+        "selected": [
+          "A01.1"
+        ],
+        "match": true,
+        "exact": true
+      },
+      {
+        "id": "a04",
+        "selected": [
+          "A05.1"
+        ],
+        "match": true,
+        "exact": true
+      },
+      {
+        "id": "a19",
+        "selected": [
+          "A16.1"
+        ],
+        "match": false,
+        "exact": true
+      },
+      {
+        "id": "a22",
+        "selected": [
+          "A20.1"
+        ],
+        "match": false,
+        "exact": true
+      },
+      {
+        "id": "a24",
+        "selected": [
+          "A16.1"
+        ],
+        "match": false,
+        "exact": null
+      },
+      {
+        "id": "b10",
+        "selected": [
+          "B08.1"
+        ],
+        "match": true,
+        "exact": true
+      },
+      {
+        "id": "b13",
+        "selected": [
+          "B11.3"
+        ],
+        "match": true,
+        "exact": true
+      },
+      {
+        "id": "b16",
+        "selected": [
+          "B13.1"
+        ],
+        "match": true,
+        "exact": true
+      },
+      {
+        "id": "b18",
+        "selected": [
+          "B11.3"
+        ],
+        "match": false,
+        "exact": null
+      },
+      {
+        "id": "c01",
+        "selected": [
+          "C01.2"
+        ],
+        "match": true,
+        "exact": true
+      },
+      {
+        "id": "c04",
+        "selected": [
+          "C05.2"
+        ],
+        "match": true,
+        "exact": true
+      },
+      {
+        "id": "c13",
+        "selected": [
+          "C11.1"
+        ],
+        "match": true,
+        "exact": true
+      },
+      {
+        "id": "c18",
+        "selected": [
+          "C11.1"
+        ],
+        "match": false,
+        "exact": null
+      },
+      {
+        "id": "c19",
+        "selected": [
+          "C16.1"
+        ],
+        "match": true,
+        "exact": true
+      }
+    ]
+  }
+]

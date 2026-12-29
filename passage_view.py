@@ -27,7 +27,7 @@ button:disabled{opacity:.5;cursor:default}
 header .flow{border:1px solid #67958d;border-radius:11px;padding:3px;gap:3px}
 header button{color:#dceae5;background:transparent;border-color:transparent;min-height:34px;padding:6px 12px}
 header button[aria-pressed=true],header button[aria-pressed=true]:hover,header button:hover:not([disabled]){background:#c9efdf;color:#0a443a;border-color:transparent}
-.grid,.twins{display:grid;gap:12px;grid-template-columns:repeat(4,minmax(0,1fr));margin:14px 0}
+.grid,.twins{display:grid;gap:12px;grid-template-columns:repeat(5,minmax(0,1fr));margin:14px 0}
 .twins{grid-template-columns:repeat(2,minmax(0,1fr))}
 .card,article,details{background:white;border:1px solid var(--rule);border-radius:13px;padding:18px}
 .card b{font-weight:600;font-size:15px}.score{font-size:29px;line-height:1.2;font-weight:650;letter-spacing:-.5px;margin:8px 0 12px;font-variant-numeric:tabular-nums}
@@ -51,7 +51,7 @@ code,.mono{font:500 14px/1.55 ui-monospace,SFMono-Regular,Consolas,monospace;ove
 details{margin-top:14px;padding:13px 18px}summary{cursor:pointer;font-size:15px;font-weight:600}
 details[open] summary{margin-bottom:12px}.refcode{display:block;padding:10px 12px;background:#f5f6f1;border-radius:7px;margin:9px 0 0}
 .empty{padding:20px}footer{padding:15px 2px}#filterInfo{margin:10px 0}
-@media(max-width:870px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.score{font-size:26px}}
+@media(max-width:1030px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid .card:last-child{grid-column:1/-1}.score{font-size:26px}}
 @media(max-width:620px){main{margin-top:10px}.twins,.passage{grid-template-columns:minmax(0,1fr)}.passage{gap:6px}.passage .mono{display:inline;margin-right:12px}.card{padding:12px}.grid{gap:7px}.grid b{display:block;font-size:14px}.score{font-size:23px}.score small{font-size:15px}article,header{padding:17px}.pager span{display:none}.pager button{padding:4px 9px}#filters button{padding:7px 9px}.analysis{padding:12px}#chooser{font-size:16px}.flow{gap:5px}details{padding:12px}}
 @media print{body{background:white}main{width:100%;margin:0}header{color:var(--ink);background:white;padding:0}header p,.kicker{color:var(--sub)}#filters,.pager,header .flow,footer,details:not([open]){display:none}article,.card{break-inside:auto}.twins,.passage{break-inside:avoid}.grid{grid-template-columns:repeat(4,1fr)}}
 </style></head><body><main>
@@ -60,7 +60,7 @@ details[open] summary{margin-bottom:12px}.refcode{display:block;padding:10px 12p
 <h1>Что меняет отбор фрагментов?</h1>
 <p>В обоих запусках порядок пяти найденных заметок одинаков. Сначала Qwen отвечала по полным заметкам. Во втором запуске она выбирала предложения и формировала ответ по выбранным фрагментам.</p></header>
 <section aria-label="Итоги для выбранного метода"><div class="grid" id="scores"></div>
-<div class="sub metricsNote"><p>Серые полосы показывают первый запуск, зелёные — второй. Сводка охватывает все 72 синтетических вопроса выбранного метода.</p><p id="summary"></p></div>
+<div class="sub metricsNote"><p>Серые полосы показывают ответ по полным заметкам, зелёные — после строгого отбора. Ссылка засчитывается только на заметку, из которой читателю показали хотя бы одно предложение.</p><p id="summary"></p></div>
 <details><summary>Как отбор и формат повлияли на результат</summary><div id="steps"></div></details></section>
 <section class="nav" aria-label="Выбор вопроса"><div class="line"><h2>Разбор ответов</h2><small id="counts"></small></div>
 <div class="flow" id="filters" role="group" aria-label="Группа вопросов"></div>
@@ -68,7 +68,7 @@ details[open] summary{margin-bottom:12px}.refcode{display:block;padding:10px 12p
 <div class="pager"><button id="prev" aria-label="Предыдущий вопрос">←</button><select id="chooser" aria-label="Вопрос"></select><button id="next" aria-label="Следующий вопрос">→</button><span id="place" class="sub" role="status"></span></div></section>
 <article id="focus"></article>
 <details><summary>Как читать результаты</summary>
-<p>Здесь 60 вопросов с эталонным ответом и 12 проверок на отсутствие ответа. Для первых 60 отдельно проверяются совпадение текста после нормализации, точный набор указанных заметок и оба условия вместе. На остальных 12 нужен ответ UNKNOWN без ссылки.</p>
+<p>Для 60 вопросов с ответом полнота ссылок означает, что читатель увидел и указал все нужные заметки. Точный набор исключает лишние и недопустимые ссылки. Совместный зачёт требует точного набора и совпадения текста после нормализации. На остальных 12 вопросах нужен ответ UNKNOWN без ссылки.</p>
 <p style="margin-top:9px">Разметка задаёт конкретный набор необходимых предложений. Полный отбор допускает лишние предложения. Точный отбор требует совпадения всего набора. Совпадение с эталоном проверяется механически. Например, «18 metres» и «eighteen metres» дают разный результат.</p>
 <p style="margin-top:9px">Буквы обозначают предложения в пяти исходных заметках. Цифры в квадратных скобках указывают на исходные позиции заметок. После отбора позиции и заголовки сохранялись. В отдельной диагностике модель видела эталонные предложения, если все нужные заметки попали в пятёрку. Эти ответы не входят в сводку.</p>
 </details>
@@ -81,7 +81,7 @@ const $=id=>document.getElementById(id), rows=JSON.parse($('data').textContent);
 const esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const kinds={direct:'Прямой вопрос',paraphrase:'Перефразировка',conflict:'Изменённое правило',bridge:'Две заметки',unanswerable:'Нет ответа'};
 const hasGold=r=>r.gold.length>0;
-const lost=r=>r.pass0&&!r.pass1, gained=r=>!r.pass0&&r.pass1;
+const lost=r=>r.pass0&&!r.valid_pass1, gained=r=>!r.pass0&&r.valid_pass1;
 const filters=[
 ['all','Все',r=>true,'Сравните ответы на один вопрос. При переключении метода сохраняется выбранный вопрос, если он попадает в фильтр.'],
 ['part','Одна из двух ссылок',r=>r.cohort==='partial','Раньше текст совпал, но модель сослалась только на одну из двух необходимых заметок.'],
@@ -89,12 +89,19 @@ const filters=[
 ['two','Две заметки',r=>r.kind==='bridge','Для обоснования ответа нужна цепочка из двух заметок.'],
 ['won','Исправлено',gained,'Второй ответ прошёл проверку, первый — нет. Включены проверки на отсутствие ответа.'],
 ['lost','Ухудшение',lost,'Первый ответ прошёл проверку, второй — нет. Включены проверки на отсутствие ответа.'],
-['after','Ошибка после отбора',r=>hasGold(r)&&r.complete&&!r.pass1,'Модель выбрала все обязательные предложения, но не прошла совместную проверку текста и ссылок.'],
+['after','Ошибка после отбора',r=>hasGold(r)&&r.complete&&!r.valid_pass1,'Модель выбрала все обязательные предложения, но не прошла совместную проверку текста и ссылок.'],
+['unseen','Скрытые источники',r=>r.unseen.length>0,'В ответе есть ссылка на недоступную заметку или неверную позицию. Даже случайное совпадение с номером эталонной заметки не засчитывается.'],
 ['format','Формат',r=>r.status==='format','Строгий разбор отклонил формат ответа. Можно посмотреть, как изменился ответ с более гибким разбором меток.'],
 ['unknown','Нет ответа',r=>!hasGold(r),'В заметках нет ответа. Ожидается UNKNOWN без ссылок.']
 ];
 let method='graph_fusion', filter='all', current='b23', shown=[];
 const sum=(rs,key)=>rs.filter(r=>r[key]).length;
+const count=(rs,mode,key)=>rs.filter(r=>r.scores[mode][key]).length;
+function precision(rs,mode){
+ const hits=rs.reduce((n,r)=>n+r.scores[mode].hits,0);
+ const cited=rs.reduce((n,r)=>n+r.scores[mode].cited.length,0);
+ return cited?hits+' из '+cited:'нет ссылок';
+}
 const badge=(label,style='')=>'<span class="badge '+style+'">'+esc(label)+'</span>';
 const check=(flag,label)=>badge(label+(flag?' ✓':' ×'),flag?'ok':'bad');
 function scorecard(a,b,n,label){
@@ -105,16 +112,16 @@ function update(){
  const rs=rows.filter(r=>r.method===method).sort((a,b)=>a.id.localeCompare(b.id));
  const ans=rs.filter(hasGold), missing=rs.filter(r=>!hasGold(r));
  for(const b of document.querySelectorAll('[data-method]'))b.setAttribute('aria-pressed',String(b.dataset.method===method));
- $('scores').innerHTML=[['pass','Ответ и ссылки',ans],['text','Текст ответа',ans],['cite','Набор ссылок',ans],['pass','Верный отказ',missing]].map(([k,s,g])=>scorecard(sum(g,k+'0'),sum(g,k+'1'),g.length,s)).join('');
- $('summary').innerHTML='Все нужные предложения выбраны в <strong>'+sum(ans,'complete')+' из '+ans.length+'</strong> случаев. Точный набор без лишних предложений — в <strong>'+sum(ans,'exact')+' из '+ans.length+'</strong>.';
+ $('scores').innerHTML=[['text','Текст ответа',ans],['complete','Полнота ссылок',ans],['exact','Точный набор',ans],['passed','Ответ и ссылки',ans],['passed','Верный отказ',missing]].map(([k,s,g])=>scorecard(count(g,'direct',k),count(g,'strict',k),g.length,s)).join('');
  const full=ans.filter(r=>r.complete), available=ans.filter(r=>r.available), four=ans.filter(r=>r.cohort==='partial');
- $('summary').innerHTML='При повторе с полными заметками совпали <b>'+rs.filter(r=>r.raw0===r.replay).length+' из 72</b> ответов. После отбора все нужные предложения остались в <b>'+full.length+' из '+ans.length+'</b> случаев. Из них <b>'+sum(full,'pass1')+'</b> прошли проверку и текста, и ссылок.';
+ $('summary').innerHTML='Среди отдельных ссылок на 60 вопросах с ответом верны <b>'+precision(ans,'direct')+'</b> до отбора и <b>'+precision(ans,'strict')+'</b> после. По старой проверке номеров точный набор совпал в '+sum(ans,'cite1')+' из 60 случаев после отбора. С учётом видимости зачтено <b>'+sum(ans,'valid_cite1')+' из 60</b>.';
  $('steps').innerHTML=[
    'Все необходимые заметки были в выдаче для '+available.length+' из 60 вопросов. В '+(available.length-full.length)+' случаях после отбора не хватало хотя бы одного эталонного предложения.',
-   'При строгом разборе меток модель не выбрала ни одной пары предложений. В '+rs.filter(r=>r.status==='format').length+' из 72 случаев формат был нарушен. При повторном разборе с допуском пояснений и одиночных букв итог — '+sum(ans,'relaxed_pass')+' из 60. Это отдельная проверка, которую добавили после анализа ошибок.',
-   'Если подставить эталонные фрагменты там, где все источники доступны, совпали текст и ссылки в '+sum(available,'passOracle')+' из '+available.length+' случаев. На тех же вопросах при полном контексте — '+sum(available,'pass0')+', после отбора — '+sum(available,'pass1')+'.',
+   'При повторе с полными заметками совпали '+rs.filter(r=>r.raw0===r.replay).length+' из 72 ответов. Полный отбор предложений и совместный зачёт получены в '+sum(full,'valid_pass1')+' из 60 случаев.',
+   'Строгий разбор отклонил формат в '+rs.filter(r=>r.status==='format').length+' из 72 случаев. Отдельный разбор с допуском пояснений и одиночных букв дал '+count(ans,'relaxed','complete')+' полных наборов, '+count(ans,'relaxed','exact')+' точных и '+count(ans,'relaxed','passed')+' совместных зачётов из 60. Проверка учитывает видимость после повторного отбора.',
+   'Если подставить эталонные фрагменты там, где все источники доступны, совпали текст и ссылки в '+sum(available,'passOracle')+' из '+available.length+' случаев. На тех же вопросах при полном контексте — '+sum(available,'pass0')+', после отбора — '+sum(available,'valid_pass1')+'.',
    'В группе «Одна из двух ссылок» при подстановке эталонных предложений совпали '+sum(four,'textOracle')+' из '+four.length+' текстов. Обе ссылки оказались верны в '+sum(four,'citeOracle')+' случаях.',
-   'При проверке ссылок по исходной позиции можно угадать номер скрытой заметки. Если учитывать только показанные источники, верный набор ссылок есть в '+sum(ans,'valid_cite1')+' из 60 случаев, верный ответ вместе с ними — в '+sum(ans,'valid_pass1')+'.'
+   'Точность отдельных ссылок — доля ссылок на показанные эталонные заметки среди всех указанных ссылок. Повторы одной ссылки в ответе считаются один раз.'
  ].map(x=>'<p style="margin:10px 0">'+esc(x)+'</p>').join('');
  const active=filters.find(f=>f[0]===filter);
  shown=rs.filter(active[2]);
@@ -126,25 +133,26 @@ function update(){
  const focusable=shown.filter(hasGold);
  const subgroup=focusable.length===shown.length;
  $('counts').textContent=shown.length+' из '+rs.length;
- $('filterInfo').innerHTML=active[3]+(subgroup?' <strong>Ответ и ссылки совпали в '+sum(shown,'pass0')+' → '+sum(shown,'pass1')+' из '+shown.length+' случаев. Полный отбор — '+sum(shown,'complete')+' из '+shown.length+'.</strong>':'');
+ $('filterInfo').innerHTML=active[3]+(subgroup?' <strong>Ответ и ссылки совпали в '+sum(shown,'pass0')+' → '+sum(shown,'valid_pass1')+' из '+shown.length+' случаев. Полный отбор — '+sum(shown,'complete')+' из '+shown.length+'.</strong>':'');
  $('chooser').innerHTML=shown.map(r=>'<option value="'+esc(r.id)+'">'+esc(r.id+' · '+r.query)+'</option>').join('');
  display();
 }
-function reply(r,idx){
- const passed=r['pass'+idx],unknown=!hasGold(r);
- return '<section class="card reply"><div class="line"><h3>'+(idx?'После отбора':'Полные заметки')+'</h3>'+badge(passed?'Зачёт':'Не зачтено',passed?'ok':'bad')+'</div><code lang="en">'+esc(r['raw'+idx]||'∅')+'</code><div class="flow">'+
- (unknown?check(passed,'Отказ без ссылок'):check(r['text'+idx],'Текст')+check(r['cite'+idx],'Ссылки'))+'</div></section>';
+function reply(r,mode,label,output){
+ const s=r.scores[mode];
+ return '<section class="card reply"><div class="line"><h3>'+label+'</h3>'+badge(s.passed?'Зачёт':'Не зачтено',s.passed?'ok':'bad')+'</div><code lang="en">'+esc(output||'∅')+'</code><div class="flow">'+
+ (hasGold(r)?check(s.text,'Текст')+check(s.complete,'Полнота ссылок')+check(s.exact,'Точный набор'):check(s.passed,'Отказ без ссылок'))+'</div>'+
+ (s.unseen.length?'<p style="color:#8d3128">Недоступные источники — '+esc(s.unseen.join(', '))+'.</p>':'')+'</section>';
 }
-const docid=id=>id.split('.')[0];
 function diagnosis(r){
  const missing=r.gold.filter(id=>!r.context.includes(id));
  let head=!hasGold(r)?'Проверка отказа':missing.length?'В выдаче нет '+missing.join(', '):r.exact?'Выбран точный набор предложений':r.complete?'Выбраны все нужные предложения и лишние фрагменты':'Отбор пропустил часть доказательств';
  if(['unknown_letter','format'].includes(r.status))head='Некорректный формат или код предложения';
  else if(r.status==='unknown'&&!missing.length)head='Модель не выбрала предложений';
- const outcome=!hasGold(r)?(r.pass1?'Второй ответ корректно отмечает отсутствие сведений.':'Второй ответ не прошёл проверку на отказ.'):
- r.pass1?(r.complete?'Совпали и текст, и набор ссылок.':'Текст и ссылки совпали даже при неполном наборе предложений.'):
- r.text1?'Текст совпал, набор ссылок отличается.':r.cite1?'Заметки указаны верно, текст не совпал с эталоном.':'Текст и набор ссылок отличаются от эталона.';
- return '<div class="analysis"><h3>'+esc(head)+'</h3><p>'+outcome+'</p>'+(r.unseen.length?'<p style="color:#8d3128">Ссылка на заметку вне отбора — '+esc(r.unseen.join(', '))+'.</p>':'')+'<p class="sub">Вывод на этапе отбора &nbsp; <code>'+esc(r.extract||'∅')+'</code></p></div>';
+ const outcome=!hasGold(r)?(r.valid_pass1?'Второй ответ корректно отмечает отсутствие сведений.':'Второй ответ не прошёл проверку на отказ.'):
+ r.cite1&&!r.valid_cite1?'Номера совпали с эталоном, но читатель не видел всех нужных заметок. Набор ссылок не засчитан.':
+ r.valid_pass1?(r.complete?'Совпали и текст, и набор ссылок.':'Текст и ссылки совпали даже при неполном наборе предложений.'):
+ r.text1?'Текст совпал, набор ссылок отличается.':r.valid_cite1?'Заметки указаны верно, текст не совпал с эталоном.':'Текст и набор ссылок отличаются от эталона.';
+ return '<div class="analysis"><h3>'+esc(head)+'</h3><p>'+outcome+'</p><p class="sub">Вывод на этапе отбора &nbsp; <code>'+esc(r.extract||'∅')+'</code></p></div>';
 }
 function snippets(r){
  const rows=r.candidates.map(c=>{
@@ -167,8 +175,8 @@ function display(){
  const change=gained(r)?badge('Исправлено','ok'):lost(r)?badge('Ухудшение','bad'):badge('Итог проверки прежний');
  $('focus').innerHTML='<div class="line"><div class="flow"><strong class="mono">'+esc(r.id)+'</strong>'+badge(kinds[r.kind]||r.kind)+'</div>'+change+'</div>'+
  '<h2 lang="en" id="question">'+esc(r.query)+'</h2><p class="ref">Эталонный ответ &nbsp;<strong lang="en">'+esc(r.answer)+'</strong> &nbsp; · &nbsp; Источники &nbsp;<strong>'+esc(r.gold.join(', ')||'нет')+'</strong></p>'+
- '<div class="twins">'+reply(r,0)+reply(r,1)+'</div><p class="sub">Порядок заметок &nbsp; '+r.context.map((id,j)=>'['+(j+1)+'] '+esc(id)).join(' &nbsp; · &nbsp; ')+'</p>'+
- diagnosis(r)+(r.status==='format'?'<details><summary>Что даёт более гибкий разбор меток</summary><p>Выбраны '+esc(r.relaxed_ids.join(', ')||'—')+'.</p><code lang="en" class="refcode">'+esc(r.relaxed||'∅')+'</code></details>':'')+snippets(r)+(r.oracle!=null?'<details><summary>Ответ по эталонным предложениям</summary><p class="sub">Отдельная проверка с подсказкой. В сводку не входит.</p><code lang="en" class="refcode">'+esc(r.oracle||'∅')+'</code></details>':'');
+ '<div class="twins">'+reply(r,'direct','Полные заметки',r.raw0)+reply(r,'strict','После отбора',r.raw1)+'</div><p class="sub">Порядок заметок &nbsp; '+r.context.map((id,j)=>'['+(j+1)+'] '+esc(id)).join(' &nbsp; · &nbsp; ')+'</p>'+
+ diagnosis(r)+(r.status==='format'?'<details><summary>Что даёт более гибкий разбор меток</summary><p>Выбраны '+esc(r.relaxed_ids.join(', ')||'—')+'.</p>'+reply(r,'relaxed','После повторного разбора',r.relaxed)+'</details>':'')+snippets(r)+(r.oracle!=null?'<details><summary>Ответ по эталонным предложениям</summary><p class="sub">Отдельная проверка с подсказкой. В сводку не входит.</p><code lang="en" class="refcode">'+esc(r.oracle||'∅')+'</code></details>':'');
 }
 for(const b of document.querySelectorAll('[data-method]'))b.onclick=()=>{method=b.dataset.method;update()};
 $('filters').onclick=e=>{const b=e.target.closest('button');if(!b)return;filter=b.dataset.key;update();$('filters').querySelector('[aria-pressed=true]').focus({preventScroll:true})};
@@ -195,5 +203,13 @@ if __name__ == "__main__":
     from passage_run import FOLDER
     parser = argparse.ArgumentParser()
     parser.add_argument('--folder', type=Path, default=FOLDER)
+    parser.add_argument('--check', action='store_true', help='Compare the viewer without rewriting it')
     args = parser.parse_args()
-    (args.folder / "review.html").write_text(render(build_rows(args.folder)), encoding="utf8")
+    output = args.folder / "review.html"
+    html = render(build_rows(args.folder))
+    if args.check:
+        if not output.is_file() or output.read_text(encoding="utf8") != html:
+            raise SystemExit('Stale viewer. Run python3 passage_view.py.')
+        print('Verified the offline passage viewer.')
+    else:
+        output.write_text(html, encoding="utf8")

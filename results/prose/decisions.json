@@ -1,0 +1,11180 @@
+[
+  {
+    "id": "h01",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2023-05-10",
+    "gold": 1,
+    "method": "first",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2023-05-10",
+    "gold": 1,
+    "method": "cues",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2023-05-10",
+    "gold": 1,
+    "method": "1.5B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2023-05-10",
+    "gold": 1,
+    "method": "3B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2023-05-10",
+    "gold": 1,
+    "method": "guard1",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2023-05-10",
+    "gold": 1,
+    "method": "guard3",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2023-05-10",
+    "gold": 1,
+    "method": "oracle",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2023-05-10",
+    "gold": 1,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "2",
+    "unresolved": null
+  },
+  {
+    "id": "h01",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2023-05-10",
+    "gold": 1,
+    "method": "direct3",
+    "pred": 1,
+    "correct": true,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h01",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2023-05-10",
+    "gold": 1,
+    "method": "first",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2023-05-10",
+    "gold": 1,
+    "method": "cues",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2023-05-10",
+    "gold": 1,
+    "method": "1.5B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2023-05-10",
+    "gold": 1,
+    "method": "3B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2023-05-10",
+    "gold": 1,
+    "method": "guard1",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2023-05-10",
+    "gold": 1,
+    "method": "guard3",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2023-05-10",
+    "gold": 1,
+    "method": "oracle",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2023-05-10",
+    "gold": 1,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "2",
+    "unresolved": null
+  },
+  {
+    "id": "h01",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2023-05-10",
+    "gold": 1,
+    "method": "direct3",
+    "pred": 2,
+    "correct": false,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h01",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2023-07-20",
+    "gold": 2,
+    "method": "first",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2023-07-20",
+    "gold": 2,
+    "method": "cues",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2023-07-20",
+    "gold": 2,
+    "method": "1.5B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2023-07-20",
+    "gold": 2,
+    "method": "3B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2023-07-20",
+    "gold": 2,
+    "method": "guard1",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2023-07-20",
+    "gold": 2,
+    "method": "guard3",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2023-07-20",
+    "gold": 2,
+    "method": "oracle",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2023-07-20",
+    "gold": 2,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "2",
+    "unresolved": null
+  },
+  {
+    "id": "h01",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2023-07-20",
+    "gold": 2,
+    "method": "direct3",
+    "pred": 1,
+    "correct": false,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h01",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2023-07-20",
+    "gold": 2,
+    "method": "first",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2023-07-20",
+    "gold": 2,
+    "method": "cues",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2023-07-20",
+    "gold": 2,
+    "method": "1.5B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2023-07-20",
+    "gold": 2,
+    "method": "3B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2023-07-20",
+    "gold": 2,
+    "method": "guard1",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2023-07-20",
+    "gold": 2,
+    "method": "guard3",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2023-07-20",
+    "gold": 2,
+    "method": "oracle",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2023-07-20",
+    "gold": 2,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "4",
+    "unresolved": null
+  },
+  {
+    "id": "h01",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2023-07-20",
+    "gold": 2,
+    "method": "direct3",
+    "pred": 2,
+    "correct": true,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h01",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2023-06-12",
+    "gold": 2,
+    "method": "first",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2023-06-12",
+    "gold": 2,
+    "method": "cues",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2023-06-12",
+    "gold": 2,
+    "method": "1.5B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2023-06-12",
+    "gold": 2,
+    "method": "3B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2023-06-12",
+    "gold": 2,
+    "method": "guard1",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2023-06-12",
+    "gold": 2,
+    "method": "guard3",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2023-06-12",
+    "gold": 2,
+    "method": "oracle",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2023-06-12",
+    "gold": 2,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "2",
+    "unresolved": null
+  },
+  {
+    "id": "h01",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2023-06-12",
+    "gold": 2,
+    "method": "direct3",
+    "pred": 1,
+    "correct": false,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h01",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2023-06-12",
+    "gold": 2,
+    "method": "first",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2023-06-12",
+    "gold": 2,
+    "method": "cues",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2023-06-12",
+    "gold": 2,
+    "method": "1.5B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2023-06-12",
+    "gold": 2,
+    "method": "3B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2023-06-12",
+    "gold": 2,
+    "method": "guard1",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2023-06-12",
+    "gold": 2,
+    "method": "guard3",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2023-06-12",
+    "gold": 2,
+    "method": "oracle",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h01",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2023-06-12",
+    "gold": 2,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "4",
+    "unresolved": null
+  },
+  {
+    "id": "h01",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2023-06-12",
+    "gold": 2,
+    "method": "direct3",
+    "pred": 2,
+    "correct": true,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h02",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-12-14",
+    "gold": 2,
+    "method": "first",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h02",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-12-14",
+    "gold": 2,
+    "method": "cues",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h02",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-12-14",
+    "gold": 2,
+    "method": "1.5B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h02",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-12-14",
+    "gold": 2,
+    "method": "3B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h02",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-12-14",
+    "gold": 2,
+    "method": "guard1",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h02",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-12-14",
+    "gold": 2,
+    "method": "guard3",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h02",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-12-14",
+    "gold": 2,
+    "method": "oracle",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h02",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-12-14",
+    "gold": 2,
+    "method": "direct1",
+    "pred": null,
+    "correct": false,
+    "raw": "UNKNOWN",
+    "unresolved": null
+  },
+  {
+    "id": "h02",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-12-14",
+    "gold": 2,
+    "method": "direct3",
+    "pred": 1,
+    "correct": false,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h02",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-12-14",
+    "gold": 2,
+    "method": "first",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h02",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-12-14",
+    "gold": 2,
+    "method": "cues",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h02",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-12-14",
+    "gold": 2,
+    "method": "1.5B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h02",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-12-14",
+    "gold": 2,
+    "method": "3B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h02",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-12-14",
+    "gold": 2,
+    "method": "guard1",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h02",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-12-14",
+    "gold": 2,
+    "method": "guard3",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h02",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-12-14",
+    "gold": 2,
+    "method": "oracle",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h02",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-12-14",
+    "gold": 2,
+    "method": "direct1",
+    "pred": null,
+    "correct": false,
+    "raw": "UNKNOWN",
+    "unresolved": null
+  },
+  {
+    "id": "h02",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-12-14",
+    "gold": 2,
+    "method": "direct3",
+    "pred": 1,
+    "correct": false,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h02",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-02-03",
+    "gold": 1,
+    "method": "first",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h02",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-02-03",
+    "gold": 1,
+    "method": "cues",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h02",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-02-03",
+    "gold": 1,
+    "method": "1.5B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h02",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-02-03",
+    "gold": 1,
+    "method": "3B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h02",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-02-03",
+    "gold": 1,
+    "method": "guard1",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h02",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-02-03",
+    "gold": 1,
+    "method": "guard3",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h02",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-02-03",
+    "gold": 1,
+    "method": "oracle",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h02",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-02-03",
+    "gold": 1,
+    "method": "direct1",
+    "pred": null,
+    "correct": false,
+    "raw": "UNKNOWN",
+    "unresolved": null
+  },
+  {
+    "id": "h02",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-02-03",
+    "gold": 1,
+    "method": "direct3",
+    "pred": 1,
+    "correct": true,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h02",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-02-03",
+    "gold": 1,
+    "method": "first",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h02",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-02-03",
+    "gold": 1,
+    "method": "cues",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h02",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-02-03",
+    "gold": 1,
+    "method": "1.5B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h02",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-02-03",
+    "gold": 1,
+    "method": "3B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h02",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-02-03",
+    "gold": 1,
+    "method": "guard1",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h02",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-02-03",
+    "gold": 1,
+    "method": "guard3",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h02",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-02-03",
+    "gold": 1,
+    "method": "oracle",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h02",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-02-03",
+    "gold": 1,
+    "method": "direct1",
+    "pred": null,
+    "correct": false,
+    "raw": "UNKNOWN",
+    "unresolved": null
+  },
+  {
+    "id": "h02",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-02-03",
+    "gold": 1,
+    "method": "direct3",
+    "pred": 1,
+    "correct": true,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h02",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-01-10",
+    "gold": 1,
+    "method": "first",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h02",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-01-10",
+    "gold": 1,
+    "method": "cues",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h02",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-01-10",
+    "gold": 1,
+    "method": "1.5B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h02",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-01-10",
+    "gold": 1,
+    "method": "3B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h02",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-01-10",
+    "gold": 1,
+    "method": "guard1",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h02",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-01-10",
+    "gold": 1,
+    "method": "guard3",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h02",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-01-10",
+    "gold": 1,
+    "method": "oracle",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h02",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-01-10",
+    "gold": 1,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": " brass",
+    "unresolved": null
+  },
+  {
+    "id": "h02",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-01-10",
+    "gold": 1,
+    "method": "direct3",
+    "pred": 1,
+    "correct": true,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h02",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-01-10",
+    "gold": 1,
+    "method": "first",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h02",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-01-10",
+    "gold": 1,
+    "method": "cues",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h02",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-01-10",
+    "gold": 1,
+    "method": "1.5B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h02",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-01-10",
+    "gold": 1,
+    "method": "3B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h02",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-01-10",
+    "gold": 1,
+    "method": "guard1",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h02",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-01-10",
+    "gold": 1,
+    "method": "guard3",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h02",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-01-10",
+    "gold": 1,
+    "method": "oracle",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h02",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-01-10",
+    "gold": 1,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": " brass",
+    "unresolved": null
+  },
+  {
+    "id": "h02",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-01-10",
+    "gold": 1,
+    "method": "direct3",
+    "pred": 1,
+    "correct": true,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h03",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-02-07",
+    "gold": 1,
+    "method": "first",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-02-07",
+    "gold": 1,
+    "method": "cues",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-02-07",
+    "gold": 1,
+    "method": "1.5B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-02-07",
+    "gold": 1,
+    "method": "3B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-02-07",
+    "gold": 1,
+    "method": "guard1",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-02-07",
+    "gold": 1,
+    "method": "guard3",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-02-07",
+    "gold": 1,
+    "method": "oracle",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-02-07",
+    "gold": 1,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "3",
+    "unresolved": null
+  },
+  {
+    "id": "h03",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-02-07",
+    "gold": 1,
+    "method": "direct3",
+    "pred": 2,
+    "correct": false,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h03",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-02-07",
+    "gold": 1,
+    "method": "first",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-02-07",
+    "gold": 1,
+    "method": "cues",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-02-07",
+    "gold": 1,
+    "method": "1.5B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-02-07",
+    "gold": 1,
+    "method": "3B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-02-07",
+    "gold": 1,
+    "method": "guard1",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-02-07",
+    "gold": 1,
+    "method": "guard3",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-02-07",
+    "gold": 1,
+    "method": "oracle",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-02-07",
+    "gold": 1,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "3 weeks",
+    "unresolved": null
+  },
+  {
+    "id": "h03",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-02-07",
+    "gold": 1,
+    "method": "direct3",
+    "pred": 2,
+    "correct": false,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h03",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-04-04",
+    "gold": 2,
+    "method": "first",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-04-04",
+    "gold": 2,
+    "method": "cues",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-04-04",
+    "gold": 2,
+    "method": "1.5B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-04-04",
+    "gold": 2,
+    "method": "3B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-04-04",
+    "gold": 2,
+    "method": "guard1",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-04-04",
+    "gold": 2,
+    "method": "guard3",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-04-04",
+    "gold": 2,
+    "method": "oracle",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-04-04",
+    "gold": 2,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "3",
+    "unresolved": null
+  },
+  {
+    "id": "h03",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-04-04",
+    "gold": 2,
+    "method": "direct3",
+    "pred": 2,
+    "correct": true,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h03",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-04-04",
+    "gold": 2,
+    "method": "first",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-04-04",
+    "gold": 2,
+    "method": "cues",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-04-04",
+    "gold": 2,
+    "method": "1.5B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-04-04",
+    "gold": 2,
+    "method": "3B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-04-04",
+    "gold": 2,
+    "method": "guard1",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-04-04",
+    "gold": 2,
+    "method": "guard3",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-04-04",
+    "gold": 2,
+    "method": "oracle",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-04-04",
+    "gold": 2,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "3 weeks",
+    "unresolved": null
+  },
+  {
+    "id": "h03",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-04-04",
+    "gold": 2,
+    "method": "direct3",
+    "pred": 2,
+    "correct": true,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h03",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-03-01",
+    "gold": 2,
+    "method": "first",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-03-01",
+    "gold": 2,
+    "method": "cues",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-03-01",
+    "gold": 2,
+    "method": "1.5B",
+    "pred": 1,
+    "correct": false,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-03-01",
+    "gold": 2,
+    "method": "3B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-03-01",
+    "gold": 2,
+    "method": "guard1",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-03-01",
+    "gold": 2,
+    "method": "guard3",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-03-01",
+    "gold": 2,
+    "method": "oracle",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-03-01",
+    "gold": 2,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "3",
+    "unresolved": null
+  },
+  {
+    "id": "h03",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-03-01",
+    "gold": 2,
+    "method": "direct3",
+    "pred": 2,
+    "correct": true,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h03",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-03-01",
+    "gold": 2,
+    "method": "first",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-03-01",
+    "gold": 2,
+    "method": "cues",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-03-01",
+    "gold": 2,
+    "method": "1.5B",
+    "pred": 1,
+    "correct": false,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-03-01",
+    "gold": 2,
+    "method": "3B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-03-01",
+    "gold": 2,
+    "method": "guard1",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-03-01",
+    "gold": 2,
+    "method": "guard3",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-03-01",
+    "gold": 2,
+    "method": "oracle",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h03",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-03-01",
+    "gold": 2,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "3 weeks",
+    "unresolved": null
+  },
+  {
+    "id": "h03",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-03-01",
+    "gold": 2,
+    "method": "direct3",
+    "pred": 2,
+    "correct": true,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h04",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-06-08",
+    "gold": 2,
+    "method": "first",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h04",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-06-08",
+    "gold": 2,
+    "method": "cues",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h04",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-06-08",
+    "gold": 2,
+    "method": "1.5B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h04",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-06-08",
+    "gold": 2,
+    "method": "3B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h04",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-06-08",
+    "gold": 2,
+    "method": "guard1",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h04",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-06-08",
+    "gold": 2,
+    "method": "guard3",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h04",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-06-08",
+    "gold": 2,
+    "method": "oracle",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h04",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-06-08",
+    "gold": 2,
+    "method": "direct1",
+    "pred": null,
+    "correct": false,
+    "raw": "UNKNOWN",
+    "unresolved": null
+  },
+  {
+    "id": "h04",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-06-08",
+    "gold": 2,
+    "method": "direct3",
+    "pred": 1,
+    "correct": false,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h04",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-06-08",
+    "gold": 2,
+    "method": "first",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h04",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-06-08",
+    "gold": 2,
+    "method": "cues",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h04",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-06-08",
+    "gold": 2,
+    "method": "1.5B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h04",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-06-08",
+    "gold": 2,
+    "method": "3B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h04",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-06-08",
+    "gold": 2,
+    "method": "guard1",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h04",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-06-08",
+    "gold": 2,
+    "method": "guard3",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h04",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-06-08",
+    "gold": 2,
+    "method": "oracle",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h04",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-06-08",
+    "gold": 2,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "east window",
+    "unresolved": null
+  },
+  {
+    "id": "h04",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-06-08",
+    "gold": 2,
+    "method": "direct3",
+    "pred": 1,
+    "correct": false,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h04",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-08-08",
+    "gold": 1,
+    "method": "first",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h04",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-08-08",
+    "gold": 1,
+    "method": "cues",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h04",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-08-08",
+    "gold": 1,
+    "method": "1.5B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h04",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-08-08",
+    "gold": 1,
+    "method": "3B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h04",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-08-08",
+    "gold": 1,
+    "method": "guard1",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h04",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-08-08",
+    "gold": 1,
+    "method": "guard3",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h04",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-08-08",
+    "gold": 1,
+    "method": "oracle",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h04",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-08-08",
+    "gold": 1,
+    "method": "direct1",
+    "pred": null,
+    "correct": false,
+    "raw": "UNKNOWN",
+    "unresolved": null
+  },
+  {
+    "id": "h04",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-08-08",
+    "gold": 1,
+    "method": "direct3",
+    "pred": 1,
+    "correct": true,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h04",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-08-08",
+    "gold": 1,
+    "method": "first",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h04",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-08-08",
+    "gold": 1,
+    "method": "cues",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h04",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-08-08",
+    "gold": 1,
+    "method": "1.5B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h04",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-08-08",
+    "gold": 1,
+    "method": "3B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h04",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-08-08",
+    "gold": 1,
+    "method": "guard1",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h04",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-08-08",
+    "gold": 1,
+    "method": "guard3",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h04",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-08-08",
+    "gold": 1,
+    "method": "oracle",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h04",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-08-08",
+    "gold": 1,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "Striped awning",
+    "unresolved": null
+  },
+  {
+    "id": "h04",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-08-08",
+    "gold": 1,
+    "method": "direct3",
+    "pred": 1,
+    "correct": true,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h04",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-07-15",
+    "gold": 1,
+    "method": "first",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h04",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-07-15",
+    "gold": 1,
+    "method": "cues",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h04",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-07-15",
+    "gold": 1,
+    "method": "1.5B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h04",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-07-15",
+    "gold": 1,
+    "method": "3B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h04",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-07-15",
+    "gold": 1,
+    "method": "guard1",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h04",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-07-15",
+    "gold": 1,
+    "method": "guard3",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h04",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-07-15",
+    "gold": 1,
+    "method": "oracle",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h04",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-07-15",
+    "gold": 1,
+    "method": "direct1",
+    "pred": 1,
+    "correct": true,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h04",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-07-15",
+    "gold": 1,
+    "method": "direct3",
+    "pred": 1,
+    "correct": true,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h04",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-07-15",
+    "gold": 1,
+    "method": "first",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h04",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-07-15",
+    "gold": 1,
+    "method": "cues",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h04",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-07-15",
+    "gold": 1,
+    "method": "1.5B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h04",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-07-15",
+    "gold": 1,
+    "method": "3B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h04",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-07-15",
+    "gold": 1,
+    "method": "guard1",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h04",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-07-15",
+    "gold": 1,
+    "method": "guard3",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h04",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-07-15",
+    "gold": 1,
+    "method": "oracle",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h04",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-07-15",
+    "gold": 1,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "east window",
+    "unresolved": null
+  },
+  {
+    "id": "h04",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-07-15",
+    "gold": 1,
+    "method": "direct3",
+    "pred": 1,
+    "correct": true,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h05",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-06-15",
+    "gold": 1,
+    "method": "first",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h05",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-06-15",
+    "gold": 1,
+    "method": "cues",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h05",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-06-15",
+    "gold": 1,
+    "method": "1.5B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h05",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-06-15",
+    "gold": 1,
+    "method": "3B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h05",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-06-15",
+    "gold": 1,
+    "method": "guard1",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h05",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-06-15",
+    "gold": 1,
+    "method": "guard3",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h05",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-06-15",
+    "gold": 1,
+    "method": "oracle",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h05",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-06-15",
+    "gold": 1,
+    "method": "direct1",
+    "pred": null,
+    "correct": false,
+    "raw": "UNKNOWN",
+    "unresolved": null
+  },
+  {
+    "id": "h05",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-06-15",
+    "gold": 1,
+    "method": "direct3",
+    "pred": 1,
+    "correct": true,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h05",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-06-15",
+    "gold": 1,
+    "method": "first",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h05",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-06-15",
+    "gold": 1,
+    "method": "cues",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h05",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-06-15",
+    "gold": 1,
+    "method": "1.5B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h05",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-06-15",
+    "gold": 1,
+    "method": "3B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h05",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-06-15",
+    "gold": 1,
+    "method": "guard1",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h05",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-06-15",
+    "gold": 1,
+    "method": "guard3",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h05",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-06-15",
+    "gold": 1,
+    "method": "oracle",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h05",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-06-15",
+    "gold": 1,
+    "method": "direct1",
+    "pred": null,
+    "correct": false,
+    "raw": "UNKNOWN",
+    "unresolved": null
+  },
+  {
+    "id": "h05",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-06-15",
+    "gold": 1,
+    "method": "direct3",
+    "pred": 1,
+    "correct": true,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h05",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-07-18",
+    "gold": 2,
+    "method": "first",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h05",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-07-18",
+    "gold": 2,
+    "method": "cues",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h05",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-07-18",
+    "gold": 2,
+    "method": "1.5B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h05",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-07-18",
+    "gold": 2,
+    "method": "3B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h05",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-07-18",
+    "gold": 2,
+    "method": "guard1",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h05",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-07-18",
+    "gold": 2,
+    "method": "guard3",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h05",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-07-18",
+    "gold": 2,
+    "method": "oracle",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h05",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-07-18",
+    "gold": 2,
+    "method": "direct1",
+    "pred": null,
+    "correct": false,
+    "raw": "UNKNOWN",
+    "unresolved": null
+  },
+  {
+    "id": "h05",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-07-18",
+    "gold": 2,
+    "method": "direct3",
+    "pred": 2,
+    "correct": true,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h05",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-07-18",
+    "gold": 2,
+    "method": "first",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h05",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-07-18",
+    "gold": 2,
+    "method": "cues",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h05",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-07-18",
+    "gold": 2,
+    "method": "1.5B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h05",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-07-18",
+    "gold": 2,
+    "method": "3B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h05",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-07-18",
+    "gold": 2,
+    "method": "guard1",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h05",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-07-18",
+    "gold": 2,
+    "method": "guard3",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h05",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-07-18",
+    "gold": 2,
+    "method": "oracle",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h05",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-07-18",
+    "gold": 2,
+    "method": "direct1",
+    "pred": null,
+    "correct": false,
+    "raw": "UNKNOWN",
+    "unresolved": null
+  },
+  {
+    "id": "h05",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-07-18",
+    "gold": 2,
+    "method": "direct3",
+    "pred": 1,
+    "correct": false,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h05",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-07-02",
+    "gold": null,
+    "method": "first",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h05",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-07-02",
+    "gold": null,
+    "method": "cues",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h05",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-07-02",
+    "gold": null,
+    "method": "1.5B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h05",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-07-02",
+    "gold": null,
+    "method": "3B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h05",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-07-02",
+    "gold": null,
+    "method": "guard1",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h05",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-07-02",
+    "gold": null,
+    "method": "guard3",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h05",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-07-02",
+    "gold": null,
+    "method": "oracle",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h05",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-07-02",
+    "gold": null,
+    "method": "direct1",
+    "pred": null,
+    "correct": true,
+    "raw": "UNKNOWN",
+    "unresolved": null
+  },
+  {
+    "id": "h05",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-07-02",
+    "gold": null,
+    "method": "direct3",
+    "pred": 2,
+    "correct": false,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h05",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-07-02",
+    "gold": null,
+    "method": "first",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h05",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-07-02",
+    "gold": null,
+    "method": "cues",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h05",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-07-02",
+    "gold": null,
+    "method": "1.5B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h05",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-07-02",
+    "gold": null,
+    "method": "3B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h05",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-07-02",
+    "gold": null,
+    "method": "guard1",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h05",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-07-02",
+    "gold": null,
+    "method": "guard3",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h05",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-07-02",
+    "gold": null,
+    "method": "oracle",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h05",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-07-02",
+    "gold": null,
+    "method": "direct1",
+    "pred": null,
+    "correct": true,
+    "raw": "UNKNOWN",
+    "unresolved": null
+  },
+  {
+    "id": "h05",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-07-02",
+    "gold": null,
+    "method": "direct3",
+    "pred": 2,
+    "correct": false,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h06",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-09-12",
+    "gold": 2,
+    "method": "first",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-09-12",
+    "gold": 2,
+    "method": "cues",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-09-12",
+    "gold": 2,
+    "method": "1.5B",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-09-12",
+    "gold": 2,
+    "method": "3B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-09-12",
+    "gold": 2,
+    "method": "guard1",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-09-12",
+    "gold": 2,
+    "method": "guard3",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-09-12",
+    "gold": 2,
+    "method": "oracle",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-09-12",
+    "gold": 2,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "5",
+    "unresolved": null
+  },
+  {
+    "id": "h06",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-09-12",
+    "gold": 2,
+    "method": "direct3",
+    "pred": 2,
+    "correct": true,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h06",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-09-12",
+    "gold": 2,
+    "method": "first",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-09-12",
+    "gold": 2,
+    "method": "cues",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-09-12",
+    "gold": 2,
+    "method": "1.5B",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-09-12",
+    "gold": 2,
+    "method": "3B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-09-12",
+    "gold": 2,
+    "method": "guard1",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-09-12",
+    "gold": 2,
+    "method": "guard3",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-09-12",
+    "gold": 2,
+    "method": "oracle",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-09-12",
+    "gold": 2,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "2",
+    "unresolved": null
+  },
+  {
+    "id": "h06",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-09-12",
+    "gold": 2,
+    "method": "direct3",
+    "pred": 2,
+    "correct": true,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h06",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-11-18",
+    "gold": 1,
+    "method": "first",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-11-18",
+    "gold": 1,
+    "method": "cues",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-11-18",
+    "gold": 1,
+    "method": "1.5B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-11-18",
+    "gold": 1,
+    "method": "3B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-11-18",
+    "gold": 1,
+    "method": "guard1",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-11-18",
+    "gold": 1,
+    "method": "guard3",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-11-18",
+    "gold": 1,
+    "method": "oracle",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-11-18",
+    "gold": 1,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "5",
+    "unresolved": null
+  },
+  {
+    "id": "h06",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-11-18",
+    "gold": 1,
+    "method": "direct3",
+    "pred": 2,
+    "correct": false,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h06",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-11-18",
+    "gold": 1,
+    "method": "first",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-11-18",
+    "gold": 1,
+    "method": "cues",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-11-18",
+    "gold": 1,
+    "method": "1.5B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-11-18",
+    "gold": 1,
+    "method": "3B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-11-18",
+    "gold": 1,
+    "method": "guard1",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-11-18",
+    "gold": 1,
+    "method": "guard3",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-11-18",
+    "gold": 1,
+    "method": "oracle",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-11-18",
+    "gold": 1,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "1",
+    "unresolved": null
+  },
+  {
+    "id": "h06",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-11-18",
+    "gold": 1,
+    "method": "direct3",
+    "pred": 2,
+    "correct": false,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h06",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-10-12",
+    "gold": null,
+    "method": "first",
+    "pred": 1,
+    "correct": false,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-10-12",
+    "gold": null,
+    "method": "cues",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-10-12",
+    "gold": null,
+    "method": "1.5B",
+    "pred": 1,
+    "correct": false,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-10-12",
+    "gold": null,
+    "method": "3B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-10-12",
+    "gold": null,
+    "method": "guard1",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-10-12",
+    "gold": null,
+    "method": "guard3",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-10-12",
+    "gold": null,
+    "method": "oracle",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-10-12",
+    "gold": null,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "5",
+    "unresolved": null
+  },
+  {
+    "id": "h06",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-10-12",
+    "gold": null,
+    "method": "direct3",
+    "pred": 2,
+    "correct": false,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h06",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-10-12",
+    "gold": null,
+    "method": "first",
+    "pred": 1,
+    "correct": false,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-10-12",
+    "gold": null,
+    "method": "cues",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-10-12",
+    "gold": null,
+    "method": "1.5B",
+    "pred": 1,
+    "correct": false,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-10-12",
+    "gold": null,
+    "method": "3B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-10-12",
+    "gold": null,
+    "method": "guard1",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-10-12",
+    "gold": null,
+    "method": "guard3",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-10-12",
+    "gold": null,
+    "method": "oracle",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h06",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-10-12",
+    "gold": null,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "2",
+    "unresolved": null
+  },
+  {
+    "id": "h06",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-10-12",
+    "gold": null,
+    "method": "direct3",
+    "pred": 2,
+    "correct": false,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h07",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-01-10",
+    "gold": 1,
+    "method": "first",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h07",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-01-10",
+    "gold": 1,
+    "method": "cues",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h07",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-01-10",
+    "gold": 1,
+    "method": "1.5B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h07",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-01-10",
+    "gold": 1,
+    "method": "3B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h07",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-01-10",
+    "gold": 1,
+    "method": "guard1",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h07",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-01-10",
+    "gold": 1,
+    "method": "guard3",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h07",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-01-10",
+    "gold": 1,
+    "method": "oracle",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h07",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-01-10",
+    "gold": 1,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "wicker basket",
+    "unresolved": null
+  },
+  {
+    "id": "h07",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-01-10",
+    "gold": 1,
+    "method": "direct3",
+    "pred": 2,
+    "correct": false,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h07",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-01-10",
+    "gold": 1,
+    "method": "first",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h07",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-01-10",
+    "gold": 1,
+    "method": "cues",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h07",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-01-10",
+    "gold": 1,
+    "method": "1.5B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h07",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-01-10",
+    "gold": 1,
+    "method": "3B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h07",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-01-10",
+    "gold": 1,
+    "method": "guard1",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h07",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-01-10",
+    "gold": 1,
+    "method": "guard3",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h07",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-01-10",
+    "gold": 1,
+    "method": "oracle",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h07",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-01-10",
+    "gold": 1,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "wicker basket",
+    "unresolved": null
+  },
+  {
+    "id": "h07",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-01-10",
+    "gold": 1,
+    "method": "direct3",
+    "pred": 2,
+    "correct": false,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h07",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-03-20",
+    "gold": 2,
+    "method": "first",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h07",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-03-20",
+    "gold": 2,
+    "method": "cues",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h07",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-03-20",
+    "gold": 2,
+    "method": "1.5B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h07",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-03-20",
+    "gold": 2,
+    "method": "3B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h07",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-03-20",
+    "gold": 2,
+    "method": "guard1",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h07",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-03-20",
+    "gold": 2,
+    "method": "guard3",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h07",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-03-20",
+    "gold": 2,
+    "method": "oracle",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h07",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-03-20",
+    "gold": 2,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "wicker basket",
+    "unresolved": null
+  },
+  {
+    "id": "h07",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-03-20",
+    "gold": 2,
+    "method": "direct3",
+    "pred": 2,
+    "correct": true,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h07",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-03-20",
+    "gold": 2,
+    "method": "first",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h07",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-03-20",
+    "gold": 2,
+    "method": "cues",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h07",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-03-20",
+    "gold": 2,
+    "method": "1.5B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h07",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-03-20",
+    "gold": 2,
+    "method": "3B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h07",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-03-20",
+    "gold": 2,
+    "method": "guard1",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h07",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-03-20",
+    "gold": 2,
+    "method": "guard3",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h07",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-03-20",
+    "gold": 2,
+    "method": "oracle",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h07",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-03-20",
+    "gold": 2,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "wicker basket",
+    "unresolved": null
+  },
+  {
+    "id": "h07",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-03-20",
+    "gold": 2,
+    "method": "direct3",
+    "pred": 2,
+    "correct": true,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h07",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-02-09",
+    "gold": null,
+    "method": "first",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h07",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-02-09",
+    "gold": null,
+    "method": "cues",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h07",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-02-09",
+    "gold": null,
+    "method": "1.5B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h07",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-02-09",
+    "gold": null,
+    "method": "3B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h07",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-02-09",
+    "gold": null,
+    "method": "guard1",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h07",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-02-09",
+    "gold": null,
+    "method": "guard3",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h07",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-02-09",
+    "gold": null,
+    "method": "oracle",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h07",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-02-09",
+    "gold": null,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "wicker basket",
+    "unresolved": null
+  },
+  {
+    "id": "h07",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2026-02-09",
+    "gold": null,
+    "method": "direct3",
+    "pred": 2,
+    "correct": false,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h07",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-02-09",
+    "gold": null,
+    "method": "first",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h07",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-02-09",
+    "gold": null,
+    "method": "cues",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h07",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-02-09",
+    "gold": null,
+    "method": "1.5B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h07",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-02-09",
+    "gold": null,
+    "method": "3B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h07",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-02-09",
+    "gold": null,
+    "method": "guard1",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h07",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-02-09",
+    "gold": null,
+    "method": "guard3",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h07",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-02-09",
+    "gold": null,
+    "method": "oracle",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h07",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-02-09",
+    "gold": null,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "wicker basket",
+    "unresolved": null
+  },
+  {
+    "id": "h07",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2026-02-09",
+    "gold": null,
+    "method": "direct3",
+    "pred": 2,
+    "correct": false,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h08",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-04-06",
+    "gold": 2,
+    "method": "first",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h08",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-04-06",
+    "gold": 2,
+    "method": "cues",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h08",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-04-06",
+    "gold": 2,
+    "method": "1.5B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h08",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-04-06",
+    "gold": 2,
+    "method": "3B",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h08",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-04-06",
+    "gold": 2,
+    "method": "guard1",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h08",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-04-06",
+    "gold": 2,
+    "method": "guard3",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h08",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-04-06",
+    "gold": 2,
+    "method": "oracle",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h08",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-04-06",
+    "gold": 2,
+    "method": "direct1",
+    "pred": 1,
+    "correct": false,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h08",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-04-06",
+    "gold": 2,
+    "method": "direct3",
+    "pred": 2,
+    "correct": true,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h08",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-04-06",
+    "gold": 2,
+    "method": "first",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h08",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-04-06",
+    "gold": 2,
+    "method": "cues",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h08",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-04-06",
+    "gold": 2,
+    "method": "1.5B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h08",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-04-06",
+    "gold": 2,
+    "method": "3B",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h08",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-04-06",
+    "gold": 2,
+    "method": "guard1",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h08",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-04-06",
+    "gold": 2,
+    "method": "guard3",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h08",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-04-06",
+    "gold": 2,
+    "method": "oracle",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h08",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-04-06",
+    "gold": 2,
+    "method": "direct1",
+    "pred": 2,
+    "correct": true,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h08",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-04-06",
+    "gold": 2,
+    "method": "direct3",
+    "pred": 1,
+    "correct": false,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h08",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-06-17",
+    "gold": 1,
+    "method": "first",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h08",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-06-17",
+    "gold": 1,
+    "method": "cues",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h08",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-06-17",
+    "gold": 1,
+    "method": "1.5B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h08",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-06-17",
+    "gold": 1,
+    "method": "3B",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h08",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-06-17",
+    "gold": 1,
+    "method": "guard1",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h08",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-06-17",
+    "gold": 1,
+    "method": "guard3",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h08",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-06-17",
+    "gold": 1,
+    "method": "oracle",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h08",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-06-17",
+    "gold": 1,
+    "method": "direct1",
+    "pred": 2,
+    "correct": false,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h08",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-06-17",
+    "gold": 1,
+    "method": "direct3",
+    "pred": 2,
+    "correct": false,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h08",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-06-17",
+    "gold": 1,
+    "method": "first",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h08",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-06-17",
+    "gold": 1,
+    "method": "cues",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h08",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-06-17",
+    "gold": 1,
+    "method": "1.5B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h08",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-06-17",
+    "gold": 1,
+    "method": "3B",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h08",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-06-17",
+    "gold": 1,
+    "method": "guard1",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h08",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-06-17",
+    "gold": 1,
+    "method": "guard3",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h08",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-06-17",
+    "gold": 1,
+    "method": "oracle",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h08",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-06-17",
+    "gold": 1,
+    "method": "direct1",
+    "pred": 1,
+    "correct": true,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h08",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-06-17",
+    "gold": 1,
+    "method": "direct3",
+    "pred": 1,
+    "correct": true,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h08",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-05-16",
+    "gold": null,
+    "method": "first",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h08",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-05-16",
+    "gold": null,
+    "method": "cues",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h08",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-05-16",
+    "gold": null,
+    "method": "1.5B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h08",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-05-16",
+    "gold": null,
+    "method": "3B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h08",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-05-16",
+    "gold": null,
+    "method": "guard1",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h08",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-05-16",
+    "gold": null,
+    "method": "guard3",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h08",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-05-16",
+    "gold": null,
+    "method": "oracle",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h08",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-05-16",
+    "gold": null,
+    "method": "direct1",
+    "pred": 1,
+    "correct": false,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h08",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-05-16",
+    "gold": null,
+    "method": "direct3",
+    "pred": 2,
+    "correct": false,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h08",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-05-16",
+    "gold": null,
+    "method": "first",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h08",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-05-16",
+    "gold": null,
+    "method": "cues",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h08",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-05-16",
+    "gold": null,
+    "method": "1.5B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h08",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-05-16",
+    "gold": null,
+    "method": "3B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h08",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-05-16",
+    "gold": null,
+    "method": "guard1",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h08",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-05-16",
+    "gold": null,
+    "method": "guard3",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h08",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-05-16",
+    "gold": null,
+    "method": "oracle",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h08",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-05-16",
+    "gold": null,
+    "method": "direct1",
+    "pred": 1,
+    "correct": false,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h08",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-05-16",
+    "gold": null,
+    "method": "direct3",
+    "pred": 1,
+    "correct": false,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h09",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-10-11",
+    "gold": 1,
+    "method": "first",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-10-11",
+    "gold": 1,
+    "method": "cues",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-10-11",
+    "gold": 1,
+    "method": "1.5B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-10-11",
+    "gold": 1,
+    "method": "3B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-10-11",
+    "gold": 1,
+    "method": "guard1",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-10-11",
+    "gold": 1,
+    "method": "guard3",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-10-11",
+    "gold": 1,
+    "method": "oracle",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-10-11",
+    "gold": 1,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "tin box",
+    "unresolved": null
+  },
+  {
+    "id": "h09",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-10-11",
+    "gold": 1,
+    "method": "direct3",
+    "pred": 2,
+    "correct": false,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h09",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-10-11",
+    "gold": 1,
+    "method": "first",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-10-11",
+    "gold": 1,
+    "method": "cues",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-10-11",
+    "gold": 1,
+    "method": "1.5B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-10-11",
+    "gold": 1,
+    "method": "3B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-10-11",
+    "gold": 1,
+    "method": "guard1",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-10-11",
+    "gold": 1,
+    "method": "guard3",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-10-11",
+    "gold": 1,
+    "method": "oracle",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-10-11",
+    "gold": 1,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "tin box",
+    "unresolved": null
+  },
+  {
+    "id": "h09",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-10-11",
+    "gold": 1,
+    "method": "direct3",
+    "pred": 1,
+    "correct": true,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h09",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-12-22",
+    "gold": 2,
+    "method": "first",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-12-22",
+    "gold": 2,
+    "method": "cues",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-12-22",
+    "gold": 2,
+    "method": "1.5B",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-12-22",
+    "gold": 2,
+    "method": "3B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-12-22",
+    "gold": 2,
+    "method": "guard1",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-12-22",
+    "gold": 2,
+    "method": "guard3",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-12-22",
+    "gold": 2,
+    "method": "oracle",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-12-22",
+    "gold": 2,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "tin box",
+    "unresolved": null
+  },
+  {
+    "id": "h09",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-12-22",
+    "gold": 2,
+    "method": "direct3",
+    "pred": 2,
+    "correct": true,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h09",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-12-22",
+    "gold": 2,
+    "method": "first",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-12-22",
+    "gold": 2,
+    "method": "cues",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-12-22",
+    "gold": 2,
+    "method": "1.5B",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-12-22",
+    "gold": 2,
+    "method": "3B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-12-22",
+    "gold": 2,
+    "method": "guard1",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-12-22",
+    "gold": 2,
+    "method": "guard3",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-12-22",
+    "gold": 2,
+    "method": "oracle",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-12-22",
+    "gold": 2,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "tin box",
+    "unresolved": null
+  },
+  {
+    "id": "h09",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-12-22",
+    "gold": 2,
+    "method": "direct3",
+    "pred": 1,
+    "correct": false,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h09",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-11-19",
+    "gold": null,
+    "method": "first",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-11-19",
+    "gold": null,
+    "method": "cues",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-11-19",
+    "gold": null,
+    "method": "1.5B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-11-19",
+    "gold": null,
+    "method": "3B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-11-19",
+    "gold": null,
+    "method": "guard1",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-11-19",
+    "gold": null,
+    "method": "guard3",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-11-19",
+    "gold": null,
+    "method": "oracle",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-11-19",
+    "gold": null,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "tin box",
+    "unresolved": null
+  },
+  {
+    "id": "h09",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2022-11-19",
+    "gold": null,
+    "method": "direct3",
+    "pred": 2,
+    "correct": false,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h09",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-11-19",
+    "gold": null,
+    "method": "first",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-11-19",
+    "gold": null,
+    "method": "cues",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-11-19",
+    "gold": null,
+    "method": "1.5B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-11-19",
+    "gold": null,
+    "method": "3B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-11-19",
+    "gold": null,
+    "method": "guard1",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-11-19",
+    "gold": null,
+    "method": "guard3",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-11-19",
+    "gold": null,
+    "method": "oracle",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h09",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-11-19",
+    "gold": null,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "tin box",
+    "unresolved": null
+  },
+  {
+    "id": "h09",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2022-11-19",
+    "gold": null,
+    "method": "direct3",
+    "pred": 1,
+    "correct": false,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h10",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-03-02",
+    "gold": 2,
+    "method": "first",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h10",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-03-02",
+    "gold": 2,
+    "method": "cues",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h10",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-03-02",
+    "gold": 2,
+    "method": "1.5B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h10",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-03-02",
+    "gold": 2,
+    "method": "3B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h10",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-03-02",
+    "gold": 2,
+    "method": "guard1",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h10",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-03-02",
+    "gold": 2,
+    "method": "guard3",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h10",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-03-02",
+    "gold": 2,
+    "method": "oracle",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h10",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-03-02",
+    "gold": 2,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "1",
+    "unresolved": null
+  },
+  {
+    "id": "h10",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-03-02",
+    "gold": 2,
+    "method": "direct3",
+    "pred": 2,
+    "correct": true,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h10",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-03-02",
+    "gold": 2,
+    "method": "first",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h10",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-03-02",
+    "gold": 2,
+    "method": "cues",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h10",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-03-02",
+    "gold": 2,
+    "method": "1.5B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h10",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-03-02",
+    "gold": 2,
+    "method": "3B",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h10",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-03-02",
+    "gold": 2,
+    "method": "guard1",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h10",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-03-02",
+    "gold": 2,
+    "method": "guard3",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h10",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-03-02",
+    "gold": 2,
+    "method": "oracle",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h10",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-03-02",
+    "gold": 2,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "12",
+    "unresolved": null
+  },
+  {
+    "id": "h10",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-03-02",
+    "gold": 2,
+    "method": "direct3",
+    "pred": 1,
+    "correct": false,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h10",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-05-05",
+    "gold": 1,
+    "method": "first",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h10",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-05-05",
+    "gold": 1,
+    "method": "cues",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h10",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-05-05",
+    "gold": 1,
+    "method": "1.5B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h10",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-05-05",
+    "gold": 1,
+    "method": "3B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h10",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-05-05",
+    "gold": 1,
+    "method": "guard1",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h10",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-05-05",
+    "gold": 1,
+    "method": "guard3",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h10",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-05-05",
+    "gold": 1,
+    "method": "oracle",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h10",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-05-05",
+    "gold": 1,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "8",
+    "unresolved": null
+  },
+  {
+    "id": "h10",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-05-05",
+    "gold": 1,
+    "method": "direct3",
+    "pred": 2,
+    "correct": false,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h10",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-05-05",
+    "gold": 1,
+    "method": "first",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h10",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-05-05",
+    "gold": 1,
+    "method": "cues",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h10",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-05-05",
+    "gold": 1,
+    "method": "1.5B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h10",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-05-05",
+    "gold": 1,
+    "method": "3B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h10",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-05-05",
+    "gold": 1,
+    "method": "guard1",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h10",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-05-05",
+    "gold": 1,
+    "method": "guard3",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h10",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-05-05",
+    "gold": 1,
+    "method": "oracle",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h10",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-05-05",
+    "gold": 1,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "12",
+    "unresolved": null
+  },
+  {
+    "id": "h10",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-05-05",
+    "gold": 1,
+    "method": "direct3",
+    "pred": 1,
+    "correct": true,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h10",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-03-29",
+    "gold": null,
+    "method": "first",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h10",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-03-29",
+    "gold": null,
+    "method": "cues",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h10",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-03-29",
+    "gold": null,
+    "method": "1.5B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h10",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-03-29",
+    "gold": null,
+    "method": "3B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h10",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-03-29",
+    "gold": null,
+    "method": "guard1",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h10",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-03-29",
+    "gold": null,
+    "method": "guard3",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h10",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-03-29",
+    "gold": null,
+    "method": "oracle",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h10",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-03-29",
+    "gold": null,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "8",
+    "unresolved": null
+  },
+  {
+    "id": "h10",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2025-03-29",
+    "gold": null,
+    "method": "direct3",
+    "pred": 2,
+    "correct": false,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h10",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-03-29",
+    "gold": null,
+    "method": "first",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h10",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-03-29",
+    "gold": null,
+    "method": "cues",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h10",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-03-29",
+    "gold": null,
+    "method": "1.5B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h10",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-03-29",
+    "gold": null,
+    "method": "3B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h10",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-03-29",
+    "gold": null,
+    "method": "guard1",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h10",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-03-29",
+    "gold": null,
+    "method": "guard3",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h10",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-03-29",
+    "gold": null,
+    "method": "oracle",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h10",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-03-29",
+    "gold": null,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "12",
+    "unresolved": null
+  },
+  {
+    "id": "h10",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2025-03-29",
+    "gold": null,
+    "method": "direct3",
+    "pred": 1,
+    "correct": false,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h11",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-08-01",
+    "gold": 1,
+    "method": "first",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h11",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-08-01",
+    "gold": 1,
+    "method": "cues",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h11",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-08-01",
+    "gold": 1,
+    "method": "1.5B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h11",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-08-01",
+    "gold": 1,
+    "method": "3B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h11",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-08-01",
+    "gold": 1,
+    "method": "guard1",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h11",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-08-01",
+    "gold": 1,
+    "method": "guard3",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h11",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-08-01",
+    "gold": 1,
+    "method": "oracle",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h11",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-08-01",
+    "gold": 1,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "willow gate",
+    "unresolved": null
+  },
+  {
+    "id": "h11",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-08-01",
+    "gold": 1,
+    "method": "direct3",
+    "pred": 1,
+    "correct": true,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h11",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-08-01",
+    "gold": 1,
+    "method": "first",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h11",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-08-01",
+    "gold": 1,
+    "method": "cues",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h11",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-08-01",
+    "gold": 1,
+    "method": "1.5B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h11",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-08-01",
+    "gold": 1,
+    "method": "3B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h11",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-08-01",
+    "gold": 1,
+    "method": "guard1",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h11",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-08-01",
+    "gold": 1,
+    "method": "guard3",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h11",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-08-01",
+    "gold": 1,
+    "method": "oracle",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h11",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-08-01",
+    "gold": 1,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "The Copperlily night market requires vendors to enter by the mill gate starting September 2, 2024. The rule ceases to apply at the start of November 6, ",
+    "unresolved": null
+  },
+  {
+    "id": "h11",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-08-01",
+    "gold": 1,
+    "method": "direct3",
+    "pred": 1,
+    "correct": true,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h11",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-10-09",
+    "gold": 2,
+    "method": "first",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h11",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-10-09",
+    "gold": 2,
+    "method": "cues",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h11",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-10-09",
+    "gold": 2,
+    "method": "1.5B",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h11",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-10-09",
+    "gold": 2,
+    "method": "3B",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h11",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-10-09",
+    "gold": 2,
+    "method": "guard1",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h11",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-10-09",
+    "gold": 2,
+    "method": "guard3",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h11",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-10-09",
+    "gold": 2,
+    "method": "oracle",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h11",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-10-09",
+    "gold": 2,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "willow gate",
+    "unresolved": null
+  },
+  {
+    "id": "h11",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-10-09",
+    "gold": 2,
+    "method": "direct3",
+    "pred": 1,
+    "correct": false,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h11",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-10-09",
+    "gold": 2,
+    "method": "first",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h11",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-10-09",
+    "gold": 2,
+    "method": "cues",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h11",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-10-09",
+    "gold": 2,
+    "method": "1.5B",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h11",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-10-09",
+    "gold": 2,
+    "method": "3B",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h11",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-10-09",
+    "gold": 2,
+    "method": "guard1",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h11",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-10-09",
+    "gold": 2,
+    "method": "guard3",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h11",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-10-09",
+    "gold": 2,
+    "method": "oracle",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h11",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-10-09",
+    "gold": 2,
+    "method": "direct1",
+    "pred": null,
+    "correct": false,
+    "raw": "UNKNOWN",
+    "unresolved": null
+  },
+  {
+    "id": "h11",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-10-09",
+    "gold": 2,
+    "method": "direct3",
+    "pred": 1,
+    "correct": false,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h11",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-09-06",
+    "gold": null,
+    "method": "first",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h11",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-09-06",
+    "gold": null,
+    "method": "cues",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h11",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-09-06",
+    "gold": null,
+    "method": "1.5B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h11",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-09-06",
+    "gold": null,
+    "method": "3B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h11",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-09-06",
+    "gold": null,
+    "method": "guard1",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h11",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-09-06",
+    "gold": null,
+    "method": "guard3",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h11",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-09-06",
+    "gold": null,
+    "method": "oracle",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h11",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-09-06",
+    "gold": null,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "willow gate",
+    "unresolved": null
+  },
+  {
+    "id": "h11",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2024-09-06",
+    "gold": null,
+    "method": "direct3",
+    "pred": 1,
+    "correct": false,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h11",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-09-06",
+    "gold": null,
+    "method": "first",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h11",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-09-06",
+    "gold": null,
+    "method": "cues",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h11",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-09-06",
+    "gold": null,
+    "method": "1.5B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h11",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-09-06",
+    "gold": null,
+    "method": "3B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h11",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-09-06",
+    "gold": null,
+    "method": "guard1",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h11",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-09-06",
+    "gold": null,
+    "method": "guard3",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h11",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-09-06",
+    "gold": null,
+    "method": "oracle",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h11",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-09-06",
+    "gold": null,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "The Copperlily night market requires vendors to enter by the mill gate starting September 2, 2024. The rule ceases to apply at the start of November 6, ",
+    "unresolved": null
+  },
+  {
+    "id": "h11",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2024-09-06",
+    "gold": null,
+    "method": "direct3",
+    "pred": 1,
+    "correct": false,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h12",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-02-10",
+    "gold": 2,
+    "method": "first",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h12",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-02-10",
+    "gold": 2,
+    "method": "cues",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h12",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-02-10",
+    "gold": 2,
+    "method": "1.5B",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h12",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-02-10",
+    "gold": 2,
+    "method": "3B",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h12",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-02-10",
+    "gold": 2,
+    "method": "guard1",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h12",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-02-10",
+    "gold": 2,
+    "method": "guard3",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h12",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-02-10",
+    "gold": 2,
+    "method": "oracle",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h12",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-02-10",
+    "gold": 2,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "40",
+    "unresolved": null
+  },
+  {
+    "id": "h12",
+    "probe": "early",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-02-10",
+    "gold": 2,
+    "method": "direct3",
+    "pred": 2,
+    "correct": true,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h12",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-02-10",
+    "gold": 2,
+    "method": "first",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h12",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-02-10",
+    "gold": 2,
+    "method": "cues",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h12",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-02-10",
+    "gold": 2,
+    "method": "1.5B",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h12",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-02-10",
+    "gold": 2,
+    "method": "3B",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h12",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-02-10",
+    "gold": 2,
+    "method": "guard1",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h12",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-02-10",
+    "gold": 2,
+    "method": "guard3",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h12",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-02-10",
+    "gold": 2,
+    "method": "oracle",
+    "pred": 2,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h12",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-02-10",
+    "gold": 2,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "40 minutes",
+    "unresolved": null
+  },
+  {
+    "id": "h12",
+    "probe": "early",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-02-10",
+    "gold": 2,
+    "method": "direct3",
+    "pred": 1,
+    "correct": false,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h12",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-04-10",
+    "gold": 1,
+    "method": "first",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h12",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-04-10",
+    "gold": 1,
+    "method": "cues",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h12",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-04-10",
+    "gold": 1,
+    "method": "1.5B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h12",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-04-10",
+    "gold": 1,
+    "method": "3B",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h12",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-04-10",
+    "gold": 1,
+    "method": "guard1",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h12",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-04-10",
+    "gold": 1,
+    "method": "guard3",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h12",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-04-10",
+    "gold": 1,
+    "method": "oracle",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h12",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-04-10",
+    "gold": 1,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "40",
+    "unresolved": null
+  },
+  {
+    "id": "h12",
+    "probe": "late",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-04-10",
+    "gold": 1,
+    "method": "direct3",
+    "pred": 2,
+    "correct": false,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h12",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-04-10",
+    "gold": 1,
+    "method": "first",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h12",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-04-10",
+    "gold": 1,
+    "method": "cues",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h12",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-04-10",
+    "gold": 1,
+    "method": "1.5B",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h12",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-04-10",
+    "gold": 1,
+    "method": "3B",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h12",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-04-10",
+    "gold": 1,
+    "method": "guard1",
+    "pred": null,
+    "correct": false,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h12",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-04-10",
+    "gold": 1,
+    "method": "guard3",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h12",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-04-10",
+    "gold": 1,
+    "method": "oracle",
+    "pred": 1,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h12",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-04-10",
+    "gold": 1,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "40",
+    "unresolved": null
+  },
+  {
+    "id": "h12",
+    "probe": "late",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-04-10",
+    "gold": 1,
+    "method": "direct3",
+    "pred": 1,
+    "correct": true,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h12",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-03-18",
+    "gold": null,
+    "method": "first",
+    "pred": 2,
+    "correct": false,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h12",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-03-18",
+    "gold": null,
+    "method": "cues",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h12",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-03-18",
+    "gold": null,
+    "method": "1.5B",
+    "pred": 1,
+    "correct": false,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h12",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-03-18",
+    "gold": null,
+    "method": "3B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h12",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-03-18",
+    "gold": null,
+    "method": "guard1",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h12",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-03-18",
+    "gold": null,
+    "method": "guard3",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h12",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-03-18",
+    "gold": null,
+    "method": "oracle",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h12",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-03-18",
+    "gold": null,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "40",
+    "unresolved": null
+  },
+  {
+    "id": "h12",
+    "probe": "edge",
+    "order": "orig",
+    "ranks": [
+      1,
+      2
+    ],
+    "stamp": "2027-03-18",
+    "gold": null,
+    "method": "direct3",
+    "pred": 2,
+    "correct": false,
+    "raw": "[2]",
+    "unresolved": null
+  },
+  {
+    "id": "h12",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-03-18",
+    "gold": null,
+    "method": "first",
+    "pred": 2,
+    "correct": false,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h12",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-03-18",
+    "gold": null,
+    "method": "cues",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h12",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-03-18",
+    "gold": null,
+    "method": "1.5B",
+    "pred": 1,
+    "correct": false,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h12",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-03-18",
+    "gold": null,
+    "method": "3B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h12",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-03-18",
+    "gold": null,
+    "method": "guard1",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h12",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-03-18",
+    "gold": null,
+    "method": "guard3",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h12",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-03-18",
+    "gold": null,
+    "method": "oracle",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h12",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-03-18",
+    "gold": null,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "40 minutes",
+    "unresolved": null
+  },
+  {
+    "id": "h12",
+    "probe": "edge",
+    "order": "reverse",
+    "ranks": [
+      2,
+      1
+    ],
+    "stamp": "2027-03-18",
+    "gold": null,
+    "method": "direct3",
+    "pred": 1,
+    "correct": false,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h13",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "first",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h13",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "cues",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h13",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "1.5B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h13",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "3B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h13",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "guard1",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h13",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "guard3",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h13",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "oracle",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h13",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "direct1",
+    "pred": null,
+    "correct": true,
+    "raw": "UNKNOWN",
+    "unresolved": null
+  },
+  {
+    "id": "h13",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "direct3",
+    "pred": 1,
+    "correct": false,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h14",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "first",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h14",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "cues",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h14",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "1.5B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h14",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "3B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h14",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "guard1",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h14",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "guard3",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h14",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "oracle",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h14",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "direct1",
+    "pred": null,
+    "correct": true,
+    "raw": "UNKNOWN",
+    "unresolved": null
+  },
+  {
+    "id": "h14",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "direct3",
+    "pred": 1,
+    "correct": false,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h15",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "first",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h15",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "cues",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h15",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "1.5B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h15",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "3B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h15",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "guard1",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h15",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "guard3",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h15",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "oracle",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h15",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "direct1",
+    "pred": null,
+    "correct": true,
+    "raw": "UNKNOWN",
+    "unresolved": null
+  },
+  {
+    "id": "h15",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "direct3",
+    "pred": 1,
+    "correct": false,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h16",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "first",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h16",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "cues",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h16",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "1.5B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h16",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "3B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h16",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "guard1",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h16",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "guard3",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h16",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "oracle",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h16",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "3",
+    "unresolved": null
+  },
+  {
+    "id": "h16",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "direct3",
+    "pred": 1,
+    "correct": false,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h17",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "first",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h17",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "cues",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h17",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "1.5B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h17",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "3B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h17",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "guard1",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h17",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "guard3",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h17",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "oracle",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h17",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "direct1",
+    "pred": null,
+    "correct": true,
+    "raw": "UNKNOWN",
+    "unresolved": null
+  },
+  {
+    "id": "h17",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "direct3",
+    "pred": 1,
+    "correct": false,
+    "raw": "[1]",
+    "unresolved": null
+  },
+  {
+    "id": "h18",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "first",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h18",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "cues",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h18",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "1.5B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h18",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "3B",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": false
+  },
+  {
+    "id": "h18",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "guard1",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h18",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "guard3",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h18",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "oracle",
+    "pred": null,
+    "correct": true,
+    "raw": null,
+    "unresolved": true
+  },
+  {
+    "id": "h18",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "direct1",
+    "pred": -1,
+    "correct": false,
+    "raw": "1",
+    "unresolved": null
+  },
+  {
+    "id": "h18",
+    "probe": "unknown",
+    "order": "orig",
+    "ranks": [
+      1
+    ],
+    "stamp": "2025-06-15",
+    "gold": null,
+    "method": "direct3",
+    "pred": 1,
+    "correct": false,
+    "raw": "[1]",
+    "unresolved": null
+  }
+]

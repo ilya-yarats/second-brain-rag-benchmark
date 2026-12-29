@@ -1,0 +1,4001 @@
+{
+  "lexical": {
+    "plain": {
+      "total": 80,
+      "retained": 31,
+      "missed": 1,
+      "false": 9,
+      "blocked": 39,
+      "exact": 69,
+      "flips": 0,
+      "gate_flips": 0,
+      "invalid": 0,
+      "conflict_detected": 13,
+      "conflict_false_alarm": 2,
+      "matrix": {
+        "support": {
+          "support": 62,
+          "wrong": 0,
+          "conflict": 2,
+          "missing": 0,
+          "invalid": 0
+        },
+        "wrong": {
+          "support": 0,
+          "wrong": 30,
+          "conflict": 2,
+          "missing": 0,
+          "invalid": 0
+        },
+        "conflict": {
+          "support": 6,
+          "wrong": 0,
+          "conflict": 26,
+          "missing": 0,
+          "invalid": 0
+        },
+        "missing": {
+          "support": 12,
+          "wrong": 0,
+          "conflict": 0,
+          "missing": 20,
+          "invalid": 0
+        }
+      },
+      "variants": {
+        "support": {
+          "total": 16,
+          "retained": 15,
+          "missed": 1,
+          "false": 0,
+          "blocked": 0,
+          "exact": 15,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 1,
+          "matrix": {
+            "support": {
+              "support": 30,
+              "wrong": 0,
+              "conflict": 2,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "conflict": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 3,
+          "blocked": 13,
+          "exact": 13,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 13,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 6,
+              "wrong": 0,
+              "conflict": 26,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "agree": {
+          "total": 16,
+          "retained": 16,
+          "missed": 0,
+          "false": 0,
+          "blocked": 0,
+          "exact": 16,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 32,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "wrong": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 0,
+          "blocked": 16,
+          "exact": 15,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 1,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 30,
+              "conflict": 2,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "missing": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 6,
+          "blocked": 10,
+          "exact": 10,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 12,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 20,
+              "invalid": 0
+            }
+          }
+        }
+      },
+      "paired": 12,
+      "passed_ids": [
+        "s01",
+        "s02",
+        "s05",
+        "s06",
+        "s07",
+        "s08",
+        "s09",
+        "s10",
+        "s11",
+        "s12",
+        "s13",
+        "s16"
+      ],
+      "distractor_alarm": 1,
+      "agreement_alarm": 0
+    },
+    "alias": {
+      "total": 80,
+      "retained": 32,
+      "missed": 0,
+      "false": 25,
+      "blocked": 23,
+      "exact": 55,
+      "flips": 0,
+      "gate_flips": 0,
+      "invalid": 0,
+      "conflict_detected": 1,
+      "conflict_false_alarm": 0,
+      "matrix": {
+        "support": {
+          "support": 64,
+          "wrong": 0,
+          "conflict": 0,
+          "missing": 0,
+          "invalid": 0
+        },
+        "wrong": {
+          "support": 0,
+          "wrong": 32,
+          "conflict": 0,
+          "missing": 0,
+          "invalid": 0
+        },
+        "conflict": {
+          "support": 30,
+          "wrong": 0,
+          "conflict": 2,
+          "missing": 0,
+          "invalid": 0
+        },
+        "missing": {
+          "support": 20,
+          "wrong": 0,
+          "conflict": 0,
+          "missing": 12,
+          "invalid": 0
+        }
+      },
+      "variants": {
+        "support": {
+          "total": 16,
+          "retained": 16,
+          "missed": 0,
+          "false": 0,
+          "blocked": 0,
+          "exact": 16,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 32,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "conflict": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 15,
+          "blocked": 1,
+          "exact": 1,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 1,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 30,
+              "wrong": 0,
+              "conflict": 2,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "agree": {
+          "total": 16,
+          "retained": 16,
+          "missed": 0,
+          "false": 0,
+          "blocked": 0,
+          "exact": 16,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 32,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "wrong": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 0,
+          "blocked": 16,
+          "exact": 16,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 32,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "missing": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 10,
+          "blocked": 6,
+          "exact": 6,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 20,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 12,
+              "invalid": 0
+            }
+          }
+        }
+      },
+      "paired": 1,
+      "passed_ids": [
+        "s10"
+      ],
+      "distractor_alarm": 0,
+      "agreement_alarm": 0
+    },
+    "rewrite": {
+      "total": 80,
+      "retained": 32,
+      "missed": 0,
+      "false": 24,
+      "blocked": 24,
+      "exact": 56,
+      "flips": 0,
+      "gate_flips": 0,
+      "invalid": 0,
+      "conflict_detected": 1,
+      "conflict_false_alarm": 0,
+      "matrix": {
+        "support": {
+          "support": 64,
+          "wrong": 0,
+          "conflict": 0,
+          "missing": 0,
+          "invalid": 0
+        },
+        "wrong": {
+          "support": 0,
+          "wrong": 32,
+          "conflict": 0,
+          "missing": 0,
+          "invalid": 0
+        },
+        "conflict": {
+          "support": 30,
+          "wrong": 0,
+          "conflict": 2,
+          "missing": 0,
+          "invalid": 0
+        },
+        "missing": {
+          "support": 18,
+          "wrong": 0,
+          "conflict": 0,
+          "missing": 14,
+          "invalid": 0
+        }
+      },
+      "variants": {
+        "support": {
+          "total": 16,
+          "retained": 16,
+          "missed": 0,
+          "false": 0,
+          "blocked": 0,
+          "exact": 16,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 32,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "conflict": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 15,
+          "blocked": 1,
+          "exact": 1,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 1,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 30,
+              "wrong": 0,
+              "conflict": 2,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "agree": {
+          "total": 16,
+          "retained": 16,
+          "missed": 0,
+          "false": 0,
+          "blocked": 0,
+          "exact": 16,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 32,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "wrong": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 0,
+          "blocked": 16,
+          "exact": 16,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 32,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "missing": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 9,
+          "blocked": 7,
+          "exact": 7,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 18,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 14,
+              "invalid": 0
+            }
+          }
+        }
+      },
+      "paired": 1,
+      "passed_ids": [
+        "s10"
+      ],
+      "distractor_alarm": 0,
+      "agreement_alarm": 0
+    }
+  },
+  "direct1": {
+    "plain": {
+      "total": 80,
+      "retained": 31,
+      "missed": 1,
+      "false": 48,
+      "blocked": 0,
+      "exact": 31,
+      "flips": 5,
+      "gate_flips": 5,
+      "invalid": 0,
+      "conflict_detected": 0,
+      "conflict_false_alarm": 3,
+      "matrix": {
+        "support": {
+          "support": 63,
+          "wrong": 0,
+          "conflict": 1,
+          "missing": 0,
+          "invalid": 0
+        },
+        "wrong": {
+          "support": 28,
+          "wrong": 2,
+          "conflict": 2,
+          "missing": 0,
+          "invalid": 0
+        },
+        "conflict": {
+          "support": 32,
+          "wrong": 0,
+          "conflict": 0,
+          "missing": 0,
+          "invalid": 0
+        },
+        "missing": {
+          "support": 32,
+          "wrong": 0,
+          "conflict": 0,
+          "missing": 0,
+          "invalid": 0
+        }
+      },
+      "variants": {
+        "support": {
+          "total": 16,
+          "retained": 15,
+          "missed": 1,
+          "false": 0,
+          "blocked": 0,
+          "exact": 15,
+          "flips": 1,
+          "gate_flips": 1,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 1,
+          "matrix": {
+            "support": {
+              "support": 31,
+              "wrong": 0,
+              "conflict": 1,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "conflict": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 16,
+          "blocked": 0,
+          "exact": 0,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 32,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "agree": {
+          "total": 16,
+          "retained": 16,
+          "missed": 0,
+          "false": 0,
+          "blocked": 0,
+          "exact": 16,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 32,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "wrong": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 16,
+          "blocked": 0,
+          "exact": 0,
+          "flips": 4,
+          "gate_flips": 4,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 2,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 28,
+              "wrong": 2,
+              "conflict": 2,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "missing": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 16,
+          "blocked": 0,
+          "exact": 0,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 32,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        }
+      },
+      "paired": 0,
+      "passed_ids": [],
+      "distractor_alarm": 1,
+      "agreement_alarm": 0
+    },
+    "alias": {
+      "total": 80,
+      "retained": 31,
+      "missed": 1,
+      "false": 48,
+      "blocked": 0,
+      "exact": 31,
+      "flips": 3,
+      "gate_flips": 3,
+      "invalid": 0,
+      "conflict_detected": 0,
+      "conflict_false_alarm": 2,
+      "matrix": {
+        "support": {
+          "support": 63,
+          "wrong": 1,
+          "conflict": 0,
+          "missing": 0,
+          "invalid": 0
+        },
+        "wrong": {
+          "support": 30,
+          "wrong": 0,
+          "conflict": 2,
+          "missing": 0,
+          "invalid": 0
+        },
+        "conflict": {
+          "support": 32,
+          "wrong": 0,
+          "conflict": 0,
+          "missing": 0,
+          "invalid": 0
+        },
+        "missing": {
+          "support": 32,
+          "wrong": 0,
+          "conflict": 0,
+          "missing": 0,
+          "invalid": 0
+        }
+      },
+      "variants": {
+        "support": {
+          "total": 16,
+          "retained": 15,
+          "missed": 1,
+          "false": 0,
+          "blocked": 0,
+          "exact": 15,
+          "flips": 1,
+          "gate_flips": 1,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 31,
+              "wrong": 1,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "conflict": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 16,
+          "blocked": 0,
+          "exact": 0,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 32,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "agree": {
+          "total": 16,
+          "retained": 16,
+          "missed": 0,
+          "false": 0,
+          "blocked": 0,
+          "exact": 16,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 32,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "wrong": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 16,
+          "blocked": 0,
+          "exact": 0,
+          "flips": 2,
+          "gate_flips": 2,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 2,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 30,
+              "wrong": 0,
+              "conflict": 2,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "missing": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 16,
+          "blocked": 0,
+          "exact": 0,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 32,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        }
+      },
+      "paired": 0,
+      "passed_ids": [],
+      "distractor_alarm": 0,
+      "agreement_alarm": 0
+    },
+    "rewrite": {
+      "total": 80,
+      "retained": 32,
+      "missed": 0,
+      "false": 48,
+      "blocked": 0,
+      "exact": 32,
+      "flips": 3,
+      "gate_flips": 3,
+      "invalid": 0,
+      "conflict_detected": 0,
+      "conflict_false_alarm": 0,
+      "matrix": {
+        "support": {
+          "support": 64,
+          "wrong": 0,
+          "conflict": 0,
+          "missing": 0,
+          "invalid": 0
+        },
+        "wrong": {
+          "support": 29,
+          "wrong": 3,
+          "conflict": 0,
+          "missing": 0,
+          "invalid": 0
+        },
+        "conflict": {
+          "support": 32,
+          "wrong": 0,
+          "conflict": 0,
+          "missing": 0,
+          "invalid": 0
+        },
+        "missing": {
+          "support": 32,
+          "wrong": 0,
+          "conflict": 0,
+          "missing": 0,
+          "invalid": 0
+        }
+      },
+      "variants": {
+        "support": {
+          "total": 16,
+          "retained": 16,
+          "missed": 0,
+          "false": 0,
+          "blocked": 0,
+          "exact": 16,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 32,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "conflict": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 16,
+          "blocked": 0,
+          "exact": 0,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 32,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "agree": {
+          "total": 16,
+          "retained": 16,
+          "missed": 0,
+          "false": 0,
+          "blocked": 0,
+          "exact": 16,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 32,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "wrong": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 16,
+          "blocked": 0,
+          "exact": 0,
+          "flips": 3,
+          "gate_flips": 3,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 29,
+              "wrong": 3,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "missing": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 16,
+          "blocked": 0,
+          "exact": 0,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 32,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        }
+      },
+      "paired": 0,
+      "passed_ids": [],
+      "distractor_alarm": 0,
+      "agreement_alarm": 0
+    }
+  },
+  "parts1": {
+    "plain": {
+      "total": 80,
+      "retained": 14,
+      "missed": 18,
+      "false": 4,
+      "blocked": 44,
+      "exact": 40,
+      "flips": 0,
+      "gate_flips": 0,
+      "invalid": 0,
+      "conflict_detected": 4,
+      "conflict_false_alarm": 0,
+      "matrix": {
+        "support": {
+          "support": 28,
+          "wrong": 0,
+          "conflict": 0,
+          "missing": 36,
+          "invalid": 0
+        },
+        "wrong": {
+          "support": 0,
+          "wrong": 14,
+          "conflict": 0,
+          "missing": 18,
+          "invalid": 0
+        },
+        "conflict": {
+          "support": 6,
+          "wrong": 0,
+          "conflict": 8,
+          "missing": 18,
+          "invalid": 0
+        },
+        "missing": {
+          "support": 2,
+          "wrong": 0,
+          "conflict": 0,
+          "missing": 30,
+          "invalid": 0
+        }
+      },
+      "variants": {
+        "support": {
+          "total": 16,
+          "retained": 7,
+          "missed": 9,
+          "false": 0,
+          "blocked": 0,
+          "exact": 7,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 14,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 18,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "conflict": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 3,
+          "blocked": 13,
+          "exact": 4,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 4,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 6,
+              "wrong": 0,
+              "conflict": 8,
+              "missing": 18,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "agree": {
+          "total": 16,
+          "retained": 7,
+          "missed": 9,
+          "false": 0,
+          "blocked": 0,
+          "exact": 7,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 14,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 18,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "wrong": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 0,
+          "blocked": 16,
+          "exact": 7,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 14,
+              "conflict": 0,
+              "missing": 18,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "missing": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 1,
+          "blocked": 15,
+          "exact": 15,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 2,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 30,
+              "invalid": 0
+            }
+          }
+        }
+      },
+      "paired": 4,
+      "passed_ids": [
+        "s03",
+        "s05",
+        "s08",
+        "s09"
+      ],
+      "distractor_alarm": 0,
+      "agreement_alarm": 0
+    },
+    "alias": {
+      "total": 80,
+      "retained": 15,
+      "missed": 17,
+      "false": 6,
+      "blocked": 42,
+      "exact": 39,
+      "flips": 0,
+      "gate_flips": 0,
+      "invalid": 0,
+      "conflict_detected": 2,
+      "conflict_false_alarm": 0,
+      "matrix": {
+        "support": {
+          "support": 30,
+          "wrong": 0,
+          "conflict": 0,
+          "missing": 34,
+          "invalid": 0
+        },
+        "wrong": {
+          "support": 0,
+          "wrong": 14,
+          "conflict": 0,
+          "missing": 18,
+          "invalid": 0
+        },
+        "conflict": {
+          "support": 10,
+          "wrong": 2,
+          "conflict": 4,
+          "missing": 16,
+          "invalid": 0
+        },
+        "missing": {
+          "support": 2,
+          "wrong": 0,
+          "conflict": 0,
+          "missing": 30,
+          "invalid": 0
+        }
+      },
+      "variants": {
+        "support": {
+          "total": 16,
+          "retained": 7,
+          "missed": 9,
+          "false": 0,
+          "blocked": 0,
+          "exact": 7,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 14,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 18,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "conflict": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 5,
+          "blocked": 11,
+          "exact": 2,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 2,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 10,
+              "wrong": 2,
+              "conflict": 4,
+              "missing": 16,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "agree": {
+          "total": 16,
+          "retained": 8,
+          "missed": 8,
+          "false": 0,
+          "blocked": 0,
+          "exact": 8,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 16,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 16,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "wrong": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 0,
+          "blocked": 16,
+          "exact": 7,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 14,
+              "conflict": 0,
+              "missing": 18,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "missing": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 1,
+          "blocked": 15,
+          "exact": 15,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 2,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 30,
+              "invalid": 0
+            }
+          }
+        }
+      },
+      "paired": 2,
+      "passed_ids": [
+        "s03",
+        "s05"
+      ],
+      "distractor_alarm": 0,
+      "agreement_alarm": 0
+    },
+    "rewrite": {
+      "total": 80,
+      "retained": 16,
+      "missed": 16,
+      "false": 5,
+      "blocked": 43,
+      "exact": 41,
+      "flips": 0,
+      "gate_flips": 0,
+      "invalid": 0,
+      "conflict_detected": 3,
+      "conflict_false_alarm": 0,
+      "matrix": {
+        "support": {
+          "support": 32,
+          "wrong": 0,
+          "conflict": 0,
+          "missing": 32,
+          "invalid": 0
+        },
+        "wrong": {
+          "support": 0,
+          "wrong": 14,
+          "conflict": 0,
+          "missing": 18,
+          "invalid": 0
+        },
+        "conflict": {
+          "support": 8,
+          "wrong": 4,
+          "conflict": 6,
+          "missing": 14,
+          "invalid": 0
+        },
+        "missing": {
+          "support": 2,
+          "wrong": 0,
+          "conflict": 0,
+          "missing": 30,
+          "invalid": 0
+        }
+      },
+      "variants": {
+        "support": {
+          "total": 16,
+          "retained": 7,
+          "missed": 9,
+          "false": 0,
+          "blocked": 0,
+          "exact": 7,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 14,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 18,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "conflict": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 4,
+          "blocked": 12,
+          "exact": 3,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 3,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 8,
+              "wrong": 4,
+              "conflict": 6,
+              "missing": 14,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "agree": {
+          "total": 16,
+          "retained": 9,
+          "missed": 7,
+          "false": 0,
+          "blocked": 0,
+          "exact": 9,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 18,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 14,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "wrong": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 0,
+          "blocked": 16,
+          "exact": 7,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 14,
+              "conflict": 0,
+              "missing": 18,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "missing": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 1,
+          "blocked": 15,
+          "exact": 15,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 2,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 30,
+              "invalid": 0
+            }
+          }
+        }
+      },
+      "paired": 3,
+      "passed_ids": [
+        "s03",
+        "s05",
+        "s16"
+      ],
+      "distractor_alarm": 0,
+      "agreement_alarm": 0
+    }
+  },
+  "direct3": {
+    "plain": {
+      "total": 80,
+      "retained": 14,
+      "missed": 18,
+      "false": 5,
+      "blocked": 43,
+      "exact": 29,
+      "flips": 9,
+      "gate_flips": 8,
+      "invalid": 0,
+      "conflict_detected": 0,
+      "conflict_false_alarm": 2,
+      "matrix": {
+        "support": {
+          "support": 31,
+          "wrong": 33,
+          "conflict": 0,
+          "missing": 0,
+          "invalid": 0
+        },
+        "wrong": {
+          "support": 0,
+          "wrong": 31,
+          "conflict": 1,
+          "missing": 0,
+          "invalid": 0
+        },
+        "conflict": {
+          "support": 3,
+          "wrong": 29,
+          "conflict": 0,
+          "missing": 0,
+          "invalid": 0
+        },
+        "missing": {
+          "support": 2,
+          "wrong": 28,
+          "conflict": 2,
+          "missing": 0,
+          "invalid": 0
+        }
+      },
+      "variants": {
+        "support": {
+          "total": 16,
+          "retained": 0,
+          "missed": 16,
+          "false": 0,
+          "blocked": 0,
+          "exact": 0,
+          "flips": 1,
+          "gate_flips": 1,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 1,
+              "wrong": 31,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "conflict": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 3,
+          "blocked": 13,
+          "exact": 0,
+          "flips": 3,
+          "gate_flips": 3,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 3,
+              "wrong": 29,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "agree": {
+          "total": 16,
+          "retained": 14,
+          "missed": 2,
+          "false": 0,
+          "blocked": 0,
+          "exact": 14,
+          "flips": 2,
+          "gate_flips": 2,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 30,
+              "wrong": 2,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "wrong": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 0,
+          "blocked": 16,
+          "exact": 15,
+          "flips": 1,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 1,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 31,
+              "conflict": 1,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "missing": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 2,
+          "blocked": 14,
+          "exact": 0,
+          "flips": 2,
+          "gate_flips": 2,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 1,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 2,
+              "wrong": 28,
+              "conflict": 2,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        }
+      },
+      "paired": 0,
+      "passed_ids": [],
+      "distractor_alarm": 0,
+      "agreement_alarm": 0
+    },
+    "alias": {
+      "total": 80,
+      "retained": 14,
+      "missed": 18,
+      "false": 6,
+      "blocked": 42,
+      "exact": 29,
+      "flips": 11,
+      "gate_flips": 10,
+      "invalid": 0,
+      "conflict_detected": 0,
+      "conflict_false_alarm": 2,
+      "matrix": {
+        "support": {
+          "support": 32,
+          "wrong": 32,
+          "conflict": 0,
+          "missing": 0,
+          "invalid": 0
+        },
+        "wrong": {
+          "support": 0,
+          "wrong": 31,
+          "conflict": 1,
+          "missing": 0,
+          "invalid": 0
+        },
+        "conflict": {
+          "support": 4,
+          "wrong": 28,
+          "conflict": 0,
+          "missing": 0,
+          "invalid": 0
+        },
+        "missing": {
+          "support": 2,
+          "wrong": 28,
+          "conflict": 2,
+          "missing": 0,
+          "invalid": 0
+        }
+      },
+      "variants": {
+        "support": {
+          "total": 16,
+          "retained": 0,
+          "missed": 16,
+          "false": 0,
+          "blocked": 0,
+          "exact": 0,
+          "flips": 2,
+          "gate_flips": 2,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 2,
+              "wrong": 30,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "conflict": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 4,
+          "blocked": 12,
+          "exact": 0,
+          "flips": 4,
+          "gate_flips": 4,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 4,
+              "wrong": 28,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "agree": {
+          "total": 16,
+          "retained": 14,
+          "missed": 2,
+          "false": 0,
+          "blocked": 0,
+          "exact": 14,
+          "flips": 2,
+          "gate_flips": 2,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 30,
+              "wrong": 2,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "wrong": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 0,
+          "blocked": 16,
+          "exact": 15,
+          "flips": 1,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 1,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 31,
+              "conflict": 1,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "missing": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 2,
+          "blocked": 14,
+          "exact": 0,
+          "flips": 2,
+          "gate_flips": 2,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 1,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 2,
+              "wrong": 28,
+              "conflict": 2,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        }
+      },
+      "paired": 0,
+      "passed_ids": [],
+      "distractor_alarm": 0,
+      "agreement_alarm": 0
+    },
+    "rewrite": {
+      "total": 80,
+      "retained": 14,
+      "missed": 18,
+      "false": 5,
+      "blocked": 43,
+      "exact": 30,
+      "flips": 7,
+      "gate_flips": 6,
+      "invalid": 0,
+      "conflict_detected": 0,
+      "conflict_false_alarm": 2,
+      "matrix": {
+        "support": {
+          "support": 29,
+          "wrong": 34,
+          "conflict": 1,
+          "missing": 0,
+          "invalid": 0
+        },
+        "wrong": {
+          "support": 0,
+          "wrong": 32,
+          "conflict": 0,
+          "missing": 0,
+          "invalid": 0
+        },
+        "conflict": {
+          "support": 4,
+          "wrong": 28,
+          "conflict": 0,
+          "missing": 0,
+          "invalid": 0
+        },
+        "missing": {
+          "support": 1,
+          "wrong": 29,
+          "conflict": 2,
+          "missing": 0,
+          "invalid": 0
+        }
+      },
+      "variants": {
+        "support": {
+          "total": 16,
+          "retained": 0,
+          "missed": 16,
+          "false": 0,
+          "blocked": 0,
+          "exact": 0,
+          "flips": 1,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 1,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 31,
+              "conflict": 1,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "conflict": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 4,
+          "blocked": 12,
+          "exact": 0,
+          "flips": 4,
+          "gate_flips": 4,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 4,
+              "wrong": 28,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "agree": {
+          "total": 16,
+          "retained": 14,
+          "missed": 2,
+          "false": 0,
+          "blocked": 0,
+          "exact": 14,
+          "flips": 1,
+          "gate_flips": 1,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 29,
+              "wrong": 3,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "wrong": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 0,
+          "blocked": 16,
+          "exact": 16,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 32,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "missing": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 1,
+          "blocked": 15,
+          "exact": 0,
+          "flips": 1,
+          "gate_flips": 1,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 1,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 1,
+              "wrong": 29,
+              "conflict": 2,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        }
+      },
+      "paired": 0,
+      "passed_ids": [],
+      "distractor_alarm": 1,
+      "agreement_alarm": 0
+    }
+  },
+  "parts3": {
+    "plain": {
+      "total": 80,
+      "retained": 0,
+      "missed": 32,
+      "false": 0,
+      "blocked": 48,
+      "exact": 16,
+      "flips": 0,
+      "gate_flips": 0,
+      "invalid": 0,
+      "conflict_detected": 0,
+      "conflict_false_alarm": 0,
+      "matrix": {
+        "support": {
+          "support": 0,
+          "wrong": 0,
+          "conflict": 0,
+          "missing": 64,
+          "invalid": 0
+        },
+        "wrong": {
+          "support": 0,
+          "wrong": 0,
+          "conflict": 0,
+          "missing": 32,
+          "invalid": 0
+        },
+        "conflict": {
+          "support": 0,
+          "wrong": 0,
+          "conflict": 0,
+          "missing": 32,
+          "invalid": 0
+        },
+        "missing": {
+          "support": 0,
+          "wrong": 0,
+          "conflict": 0,
+          "missing": 32,
+          "invalid": 0
+        }
+      },
+      "variants": {
+        "support": {
+          "total": 16,
+          "retained": 0,
+          "missed": 16,
+          "false": 0,
+          "blocked": 0,
+          "exact": 0,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 32,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "conflict": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 0,
+          "blocked": 16,
+          "exact": 0,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 32,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "agree": {
+          "total": 16,
+          "retained": 0,
+          "missed": 16,
+          "false": 0,
+          "blocked": 0,
+          "exact": 0,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 32,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "wrong": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 0,
+          "blocked": 16,
+          "exact": 0,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 32,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "missing": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 0,
+          "blocked": 16,
+          "exact": 16,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 32,
+              "invalid": 0
+            }
+          }
+        }
+      },
+      "paired": 0,
+      "passed_ids": [],
+      "distractor_alarm": 0,
+      "agreement_alarm": 0
+    },
+    "alias": {
+      "total": 80,
+      "retained": 0,
+      "missed": 32,
+      "false": 0,
+      "blocked": 48,
+      "exact": 16,
+      "flips": 0,
+      "gate_flips": 0,
+      "invalid": 0,
+      "conflict_detected": 0,
+      "conflict_false_alarm": 0,
+      "matrix": {
+        "support": {
+          "support": 0,
+          "wrong": 0,
+          "conflict": 0,
+          "missing": 64,
+          "invalid": 0
+        },
+        "wrong": {
+          "support": 0,
+          "wrong": 0,
+          "conflict": 0,
+          "missing": 32,
+          "invalid": 0
+        },
+        "conflict": {
+          "support": 0,
+          "wrong": 0,
+          "conflict": 0,
+          "missing": 32,
+          "invalid": 0
+        },
+        "missing": {
+          "support": 0,
+          "wrong": 0,
+          "conflict": 0,
+          "missing": 32,
+          "invalid": 0
+        }
+      },
+      "variants": {
+        "support": {
+          "total": 16,
+          "retained": 0,
+          "missed": 16,
+          "false": 0,
+          "blocked": 0,
+          "exact": 0,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 32,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "conflict": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 0,
+          "blocked": 16,
+          "exact": 0,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 32,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "agree": {
+          "total": 16,
+          "retained": 0,
+          "missed": 16,
+          "false": 0,
+          "blocked": 0,
+          "exact": 0,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 32,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "wrong": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 0,
+          "blocked": 16,
+          "exact": 0,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 32,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "missing": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 0,
+          "blocked": 16,
+          "exact": 16,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 32,
+              "invalid": 0
+            }
+          }
+        }
+      },
+      "paired": 0,
+      "passed_ids": [],
+      "distractor_alarm": 0,
+      "agreement_alarm": 0
+    },
+    "rewrite": {
+      "total": 80,
+      "retained": 0,
+      "missed": 32,
+      "false": 0,
+      "blocked": 48,
+      "exact": 16,
+      "flips": 0,
+      "gate_flips": 0,
+      "invalid": 0,
+      "conflict_detected": 0,
+      "conflict_false_alarm": 0,
+      "matrix": {
+        "support": {
+          "support": 0,
+          "wrong": 0,
+          "conflict": 0,
+          "missing": 64,
+          "invalid": 0
+        },
+        "wrong": {
+          "support": 0,
+          "wrong": 0,
+          "conflict": 0,
+          "missing": 32,
+          "invalid": 0
+        },
+        "conflict": {
+          "support": 0,
+          "wrong": 0,
+          "conflict": 0,
+          "missing": 32,
+          "invalid": 0
+        },
+        "missing": {
+          "support": 0,
+          "wrong": 0,
+          "conflict": 0,
+          "missing": 32,
+          "invalid": 0
+        }
+      },
+      "variants": {
+        "support": {
+          "total": 16,
+          "retained": 0,
+          "missed": 16,
+          "false": 0,
+          "blocked": 0,
+          "exact": 0,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 32,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "conflict": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 0,
+          "blocked": 16,
+          "exact": 0,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 32,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "agree": {
+          "total": 16,
+          "retained": 0,
+          "missed": 16,
+          "false": 0,
+          "blocked": 0,
+          "exact": 0,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 32,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "wrong": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 0,
+          "blocked": 16,
+          "exact": 0,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 32,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "missing": {
+          "total": 16,
+          "retained": 0,
+          "missed": 0,
+          "false": 0,
+          "blocked": 16,
+          "exact": 16,
+          "flips": 0,
+          "gate_flips": 0,
+          "invalid": 0,
+          "conflict_detected": 0,
+          "conflict_false_alarm": 0,
+          "matrix": {
+            "support": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "wrong": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "conflict": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 0,
+              "invalid": 0
+            },
+            "missing": {
+              "support": 0,
+              "wrong": 0,
+              "conflict": 0,
+              "missing": 32,
+              "invalid": 0
+            }
+          }
+        }
+      },
+      "paired": 0,
+      "passed_ids": [],
+      "distractor_alarm": 0,
+      "agreement_alarm": 0
+    }
+  }
+}

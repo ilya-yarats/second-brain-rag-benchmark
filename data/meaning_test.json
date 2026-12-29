@@ -1,0 +1,322 @@
+[
+  {
+    "id": "s01",
+    "query": "How long does the Glass Heron stop at Alder Junction?",
+    "link": "At Alder Junction the Glass Heron is listed among {key}.",
+    "keys": [
+      "eastbound trains",
+      "westbound trains"
+    ],
+    "aliases": [
+      "trains heading east",
+      "trains heading west"
+    ],
+    "values": [
+      "6 minutes",
+      "11 minutes"
+    ],
+    "first": "At Alder Junction, {key} stop for {value}.",
+    "second": "The scheduled stop at Alder Junction lasts {value} for {key}.",
+    "rewrite": "The timetable allows {value} at Alder Junction between arrival and departure for {key}."
+  },
+  {
+    "id": "s02",
+    "query": "What is the ferry fare for bringing the courier's bicycle aboard?",
+    "link": "The deck crew put the courier's bicycle in the rack for {key}.",
+    "keys": [
+      "folding bicycles",
+      "nonfolding bicycles"
+    ],
+    "aliases": [
+      "bikes that fold",
+      "bikes that cannot fold"
+    ],
+    "values": [
+      "12 credits",
+      "18 credits"
+    ],
+    "first": "The ferry charges {value} per bike for {key}.",
+    "second": "The fare per item in the category of {key} is {value}.",
+    "rewrite": "For {key}, passengers pay {value} apiece to take them on the ferry."
+  },
+  {
+    "id": "s03",
+    "query": "How long before the Starfish cruise departs does boarding start?",
+    "link": "The Starfish cruise appears on the schedule under {key}.",
+    "keys": [
+      "departures before noon",
+      "departures after noon"
+    ],
+    "aliases": [
+      "trips leaving before midday",
+      "trips leaving after midday"
+    ],
+    "values": [
+      "25 minutes",
+      "40 minutes"
+    ],
+    "first": "Boarding for {key} begins {value} before departure.",
+    "second": "For {key}, passengers start boarding {value} ahead of sailing.",
+    "rewrite": "The crew starts letting passengers aboard {value} before the boat leaves on {key}."
+  },
+  {
+    "id": "s04",
+    "query": "How much time is reserved for discussion after the screening of Moon Garden?",
+    "link": "The festival lists Moon Garden among {key}.",
+    "keys": [
+      "films with subtitles",
+      "films without subtitles"
+    ],
+    "aliases": [
+      "subtitled movies",
+      "unsubtitled movies"
+    ],
+    "values": [
+      "15 minutes",
+      "22 minutes"
+    ],
+    "first": "The festival schedules {value} of discussion after each screening of {key}.",
+    "second": "For {key}, the post-screening discussion lasts {value}.",
+    "rewrite": "After showing any of the {key}, the host sets aside {value} for conversation."
+  },
+  {
+    "id": "s05",
+    "query": "How many audience seats will be set out for the Willow Quartet concert?",
+    "link": "The venue has booked the Willow Quartet concert as part of its series of {key}.",
+    "keys": [
+      "outdoor concerts",
+      "indoor concerts"
+    ],
+    "aliases": [
+      "concerts in the open air",
+      "concerts inside the building"
+    ],
+    "values": [
+      "64 seats",
+      "82 seats"
+    ],
+    "first": "The audience seating plan for {key} specifies {value} per event.",
+    "second": "For {key}, staff arrange {value} for the audience at each performance.",
+    "rewrite": "Each of the {key} gets {value} for listeners."
+  },
+  {
+    "id": "s06",
+    "query": "How long does the Mallow lift take to travel between the lobby and the gallery?",
+    "link": "On this trip the Mallow lift is in the group of {key}.",
+    "keys": [
+      "ascending elevators",
+      "descending elevators"
+    ],
+    "aliases": [
+      "lifts going up",
+      "lifts going down"
+    ],
+    "values": [
+      "24 seconds",
+      "32 seconds"
+    ],
+    "first": "The journey between the lobby and gallery takes {value} for {key}.",
+    "second": "For {key}, the travel time between the gallery and lobby is {value}.",
+    "rewrite": "The journey log assigns {value} to {key} for the trip between these floors."
+  },
+  {
+    "id": "s07",
+    "query": "How many packages are assigned to the Birch Yard trolley per trip?",
+    "link": "The Birch Yard trolley is on duty for {key}.",
+    "keys": [
+      "inbound parcels",
+      "outbound parcels"
+    ],
+    "aliases": [
+      "packages arriving at the yard",
+      "packages leaving the yard"
+    ],
+    "values": [
+      "14 packages",
+      "28 packages"
+    ],
+    "first": "Each trolley trip for {key} carries {value}.",
+    "second": "The load per trolley run is {value} for {key}.",
+    "rewrite": "When handling {key}, workers put {value} on the trolley for each journey."
+  },
+  {
+    "id": "s08",
+    "query": "How long will the costume archive keep the recording of the mask maker's interview?",
+    "link": "The mask maker's interview belongs to the collection of {key}.",
+    "keys": [
+      "telephone interviews",
+      "in-person interviews"
+    ],
+    "aliases": [
+      "interviews conducted by phone",
+      "face-to-face interviews"
+    ],
+    "values": [
+      "18 months",
+      "36 months"
+    ],
+    "first": "The archive retains recordings of {key} for {value}.",
+    "second": "For {key}, the retention period for each recording is {value}.",
+    "rewrite": "Each recording of the {key} stays on file at the archive for {value}."
+  },
+  {
+    "id": "s09",
+    "query": "What is the training allowance per person for the stage crew at Fern Theatre?",
+    "link": "Fern Theatre classifies the entire stage crew as {key}.",
+    "keys": [
+      "full-time employees",
+      "part-time employees"
+    ],
+    "aliases": [
+      "staff working full time",
+      "staff working part time"
+    ],
+    "values": [
+      "26 credits",
+      "48 credits"
+    ],
+    "first": "The training allowance for {key} is {value} per person.",
+    "second": "Each member of the group of {key} receives {value} for training.",
+    "rewrite": "For {key}, the theatre gives each worker {value} to spend on training."
+  },
+  {
+    "id": "s10",
+    "query": "What deposit is due on each bottle in the apricot juice shipment?",
+    "link": "The apricot juice shipment uses {key}.",
+    "keys": [
+      "glass bottles",
+      "plastic bottles"
+    ],
+    "aliases": [
+      "bottles made of glass",
+      "bottles made of plastic"
+    ],
+    "values": [
+      "8 cents",
+      "14 cents"
+    ],
+    "first": "The bottling plant charges a deposit of {value} per bottle for {key}.",
+    "second": "For {key}, the refundable deposit is {value} apiece.",
+    "rewrite": "Every bottle in the {key} category carries a returnable charge of {value}."
+  },
+  {
+    "id": "s11",
+    "query": "What is the inspection interval for the hinged gate beside the orchard?",
+    "link": "The maintenance chart places the orchard gate among {key}.",
+    "keys": [
+      "inward-opening gates",
+      "outward-opening gates"
+    ],
+    "aliases": [
+      "gates that swing inward",
+      "gates that swing outward"
+    ],
+    "values": [
+      "21 days",
+      "35 days"
+    ],
+    "first": "An inspection is due every {value} for {key}.",
+    "second": "The scheduled gap between checks for {key} is {value}.",
+    "rewrite": "Inspectors revisit {key} at intervals of {value}."
+  },
+  {
+    "id": "s12",
+    "query": "How many minutes are allocated to the opening remarks at the harbor council meeting?",
+    "link": "The harbor council meeting is on the agenda under {key}.",
+    "keys": [
+      "public meetings",
+      "private meetings"
+    ],
+    "aliases": [
+      "sessions open to the public",
+      "sessions closed to the public"
+    ],
+    "values": [
+      "7 minutes",
+      "12 minutes"
+    ],
+    "first": "Opening remarks at {key} are allocated {value}.",
+    "second": "The allotted time for introductory comments at {key} is {value}.",
+    "rewrite": "At {key}, the chair has {value} for the opening address."
+  },
+  {
+    "id": "s13",
+    "query": "What fee does the depot charge to wash the van used by the puppet troupe?",
+    "link": "The puppet troupe's van belongs to the depot's fleet of {key}.",
+    "keys": [
+      "petrol vans",
+      "diesel vans"
+    ],
+    "aliases": [
+      "vans powered by gasoline",
+      "vans powered by diesel"
+    ],
+    "values": [
+      "19 credits",
+      "27 credits"
+    ],
+    "first": "The washing fee for {key} is {value} per vehicle.",
+    "second": "For {key}, the depot charges {value} per wash per vehicle.",
+    "rewrite": "It costs {value} to have the depot wash any of the {key}."
+  },
+  {
+    "id": "s14",
+    "query": "How much time is allowed for inspecting luggage on the Skylark flight?",
+    "link": "The airport board lists the Skylark flight under {key}.",
+    "keys": [
+      "domestic flights",
+      "international flights"
+    ],
+    "aliases": [
+      "flights within the country",
+      "flights between countries"
+    ],
+    "values": [
+      "20 minutes",
+      "45 minutes"
+    ],
+    "first": "The airport allows {value} for luggage inspections on {key}.",
+    "second": "For {key}, the allotted baggage inspection time is {value}.",
+    "rewrite": "The schedule reserves {value} to examine luggage on {key}."
+  },
+  {
+    "id": "s15",
+    "query": "How many pages does the museum print for each copy of the moss exhibit guide?",
+    "link": "The museum produces the moss exhibit guide in the series of {key}.",
+    "keys": [
+      "hardcover books",
+      "paperback books"
+    ],
+    "aliases": [
+      "volumes with rigid covers",
+      "volumes with flexible paper covers"
+    ],
+    "values": [
+      "56 pages",
+      "72 pages"
+    ],
+    "first": "Each title in the series of {key} is printed with {value} per copy.",
+    "second": "The page count per printed copy for {key} is {value}.",
+    "rewrite": "For {key}, the museum prints {value} in each volume."
+  },
+  {
+    "id": "s16",
+    "query": "How long is the practice session for the River Otters swimming club?",
+    "link": "The River Otters swimming club trains in the time slot for {key}.",
+    "keys": [
+      "adult swimmers",
+      "child swimmers"
+    ],
+    "aliases": [
+      "swimmers who are adults",
+      "swimmers who are children"
+    ],
+    "values": [
+      "38 minutes",
+      "52 minutes"
+    ],
+    "first": "The practice session for {key} lasts {value}.",
+    "second": "The pool allots {value} per training session to {key}.",
+    "rewrite": "For {key}, each scheduled workout runs for {value}."
+  }
+]

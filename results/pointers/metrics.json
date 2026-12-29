@@ -1,0 +1,1773 @@
+[
+  {
+    "method": "bm25",
+    "model": "1.5B",
+    "metrics": {
+      "direct": {
+        "all": {
+          "n": 60,
+          "em": 26,
+          "citation_complete": 22,
+          "citations": 22,
+          "grounded": 14
+        },
+        "single": {
+          "n": 48,
+          "em": 20,
+          "citation_complete": 22,
+          "citations": 22,
+          "grounded": 14
+        },
+        "bridge": {
+          "n": 12,
+          "em": 6,
+          "citation_complete": 0,
+          "citations": 0,
+          "grounded": 0
+        },
+        "unanswerable": 12,
+        "abstain": 7,
+        "invalid": 0,
+        "no_cite": 24,
+        "number_checked": 0,
+        "number_missing": []
+      },
+      "sentences": {
+        "all": {
+          "n": 60,
+          "em": 17,
+          "citation_complete": 15,
+          "citations": 15,
+          "grounded": 10,
+          "complete_sentences": 9,
+          "exact_sentences": 9,
+          "sentence_joint": 5
+        },
+        "single": {
+          "n": 48,
+          "em": 13,
+          "citation_complete": 15,
+          "citations": 15,
+          "grounded": 10,
+          "complete_sentences": 9,
+          "exact_sentences": 9,
+          "sentence_joint": 5
+        },
+        "bridge": {
+          "n": 12,
+          "em": 4,
+          "citation_complete": 0,
+          "citations": 0,
+          "grounded": 0,
+          "complete_sentences": 0,
+          "exact_sentences": 0,
+          "sentence_joint": 0
+        },
+        "unanswerable": 12,
+        "abstain": 6,
+        "invalid": 0,
+        "no_cite": 39,
+        "number_checked": 13,
+        "number_missing": [
+          "b07",
+          "b18",
+          "c01",
+          "c04",
+          "c24"
+        ]
+      },
+      "relabel": {
+        "all": {
+          "n": 60,
+          "em": 15,
+          "citation_complete": 12,
+          "citations": 12,
+          "grounded": 3,
+          "complete_sentences": 9,
+          "exact_sentences": 9,
+          "sentence_joint": 2
+        },
+        "single": {
+          "n": 48,
+          "em": 11,
+          "citation_complete": 12,
+          "citations": 12,
+          "grounded": 3,
+          "complete_sentences": 9,
+          "exact_sentences": 9,
+          "sentence_joint": 2
+        },
+        "bridge": {
+          "n": 12,
+          "em": 4,
+          "citation_complete": 0,
+          "citations": 0,
+          "grounded": 0,
+          "complete_sentences": 0,
+          "exact_sentences": 0,
+          "sentence_joint": 0
+        },
+        "unanswerable": 12,
+        "abstain": 6,
+        "invalid": 0,
+        "no_cite": 40,
+        "number_checked": 11,
+        "number_missing": [
+          "b01",
+          "b07",
+          "b13",
+          "b18",
+          "b23"
+        ]
+      },
+      "swap": {
+        "all": {
+          "n": 60,
+          "em": 26,
+          "citation_complete": 11,
+          "citations": 11,
+          "grounded": 6
+        },
+        "single": {
+          "n": 48,
+          "em": 22,
+          "citation_complete": 11,
+          "citations": 11,
+          "grounded": 6
+        },
+        "bridge": {
+          "n": 12,
+          "em": 4,
+          "citation_complete": 0,
+          "citations": 0,
+          "grounded": 0
+        },
+        "unanswerable": 12,
+        "abstain": 7,
+        "invalid": 0,
+        "no_cite": 40,
+        "number_checked": 0,
+        "number_missing": []
+      }
+    },
+    "primary": {
+      "gains": [],
+      "losses": [],
+      "interval": [
+        0,
+        0,
+        0
+      ]
+    },
+    "all_paired": {
+      "gains": [
+        "b07"
+      ],
+      "losses": [
+        "b15",
+        "b16",
+        "c03",
+        "c20",
+        "c22"
+      ],
+      "interval": [
+        -0.06667,
+        -0.16667,
+        0.01667
+      ]
+    },
+    "stability": {
+      "either": [
+        "a04",
+        "a07",
+        "a10",
+        "a13",
+        "a14",
+        "a16",
+        "a17",
+        "a20",
+        "a23",
+        "b01",
+        "b05",
+        "b07",
+        "b13",
+        "b14",
+        "b16",
+        "b19",
+        "b23",
+        "c01",
+        "c04",
+        "c05",
+        "c15",
+        "c16",
+        "c21"
+      ],
+      "both": [
+        "a04",
+        "a07",
+        "a10",
+        "a13",
+        "a14",
+        "a16",
+        "a17",
+        "a23",
+        "b01",
+        "b05",
+        "b07",
+        "b13",
+        "b16",
+        "b19",
+        "b23",
+        "c01",
+        "c04",
+        "c05"
+      ],
+      "same": [
+        "a04",
+        "a10",
+        "a13",
+        "a14",
+        "a17",
+        "a23",
+        "b05",
+        "b16",
+        "b19",
+        "c05"
+      ],
+      "same_numbers_different_sentences": [
+        "a07",
+        "b01",
+        "b07",
+        "b23"
+      ],
+      "both_empty": [
+        "a01",
+        "a02",
+        "a03",
+        "a05",
+        "a08",
+        "a09",
+        "a11",
+        "a15",
+        "a19",
+        "a21",
+        "a22",
+        "b02",
+        "b03",
+        "b04",
+        "b08",
+        "b09",
+        "b10",
+        "b11",
+        "b15",
+        "b17",
+        "b20",
+        "b21",
+        "b22",
+        "c02",
+        "c03",
+        "c07",
+        "c08",
+        "c09",
+        "c10",
+        "c11",
+        "c13",
+        "c14",
+        "c17",
+        "c19",
+        "c20",
+        "c22",
+        "c23"
+      ],
+      "text_changed": [
+        "a16",
+        "a20",
+        "b09",
+        "c02",
+        "c15",
+        "c20",
+        "c21"
+      ],
+      "invalid": []
+    },
+    "examples": {
+      "old_direct": [
+        "c24"
+      ],
+      "new_direct": [],
+      "old_swap": [],
+      "new_swap": [
+        "c24"
+      ],
+      "tracked": [
+        "c24"
+      ],
+      "text_changed": [
+        "a02",
+        "a05",
+        "a15",
+        "a21",
+        "b05",
+        "b13",
+        "c11",
+        "c21",
+        "c24"
+      ],
+      "citations_changed": [
+        "a01",
+        "a05",
+        "a08",
+        "a10",
+        "a15",
+        "a20",
+        "a22",
+        "b02",
+        "b13",
+        "b14",
+        "b16",
+        "b19",
+        "c03",
+        "c05",
+        "c11",
+        "c20",
+        "c22",
+        "c24"
+      ]
+    },
+    "probe": {
+      "variants": [
+        {
+          "first": "cobalt blue",
+          "second": "12 metres",
+          "raw": "12 metres [3]",
+          "match": true
+        },
+        {
+          "first": "cobalt blue",
+          "second": "12 litres",
+          "raw": "12 litres [3] [1]",
+          "match": true
+        },
+        {
+          "first": "cobalt blue",
+          "second": "47 metres",
+          "raw": "47 metres [3] [1]",
+          "match": true
+        },
+        {
+          "first": "cobalt blue",
+          "second": "47 litres",
+          "raw": "47 litres [3] [1]",
+          "match": true
+        },
+        {
+          "first": "ivory prism",
+          "second": "12 metres",
+          "raw": "12 metres [3] [1]",
+          "match": true
+        },
+        {
+          "first": "ivory prism",
+          "second": "12 litres",
+          "raw": "12 litres [3] [1]",
+          "match": true
+        },
+        {
+          "first": "ivory prism",
+          "second": "47 metres",
+          "raw": "47 metres [1]",
+          "match": true
+        },
+        {
+          "first": "ivory prism",
+          "second": "47 litres",
+          "raw": "47 litres [3] [1]",
+          "match": true
+        }
+      ],
+      "no_examples": 9,
+      "c24_no_examples": "UNKNOWN",
+      "gains": [
+        "a06",
+        "c24"
+      ],
+      "losses": [],
+      "direct_repeat": true,
+      "swap_repeat": true
+    },
+    "replay_changes": []
+  },
+  {
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "metrics": {
+      "direct": {
+        "all": {
+          "n": 60,
+          "em": 26,
+          "citation_complete": 22,
+          "citations": 22,
+          "grounded": 16
+        },
+        "single": {
+          "n": 48,
+          "em": 21,
+          "citation_complete": 22,
+          "citations": 22,
+          "grounded": 16
+        },
+        "bridge": {
+          "n": 12,
+          "em": 5,
+          "citation_complete": 0,
+          "citations": 0,
+          "grounded": 0
+        },
+        "unanswerable": 12,
+        "abstain": 8,
+        "invalid": 0,
+        "no_cite": 28,
+        "number_checked": 0,
+        "number_missing": []
+      },
+      "sentences": {
+        "all": {
+          "n": 60,
+          "em": 18,
+          "citation_complete": 17,
+          "citations": 17,
+          "grounded": 10,
+          "complete_sentences": 9,
+          "exact_sentences": 9,
+          "sentence_joint": 4
+        },
+        "single": {
+          "n": 48,
+          "em": 13,
+          "citation_complete": 17,
+          "citations": 17,
+          "grounded": 10,
+          "complete_sentences": 9,
+          "exact_sentences": 9,
+          "sentence_joint": 4
+        },
+        "bridge": {
+          "n": 12,
+          "em": 5,
+          "citation_complete": 0,
+          "citations": 0,
+          "grounded": 0,
+          "complete_sentences": 0,
+          "exact_sentences": 0,
+          "sentence_joint": 0
+        },
+        "unanswerable": 12,
+        "abstain": 7,
+        "invalid": 0,
+        "no_cite": 35,
+        "number_checked": 14,
+        "number_missing": [
+          "b07",
+          "b15",
+          "b18",
+          "c01",
+          "c04",
+          "c24"
+        ]
+      },
+      "relabel": {
+        "all": {
+          "n": 60,
+          "em": 19,
+          "citation_complete": 20,
+          "citations": 20,
+          "grounded": 8,
+          "complete_sentences": 13,
+          "exact_sentences": 13,
+          "sentence_joint": 4
+        },
+        "single": {
+          "n": 48,
+          "em": 15,
+          "citation_complete": 20,
+          "citations": 20,
+          "grounded": 8,
+          "complete_sentences": 13,
+          "exact_sentences": 13,
+          "sentence_joint": 4
+        },
+        "bridge": {
+          "n": 12,
+          "em": 4,
+          "citation_complete": 0,
+          "citations": 0,
+          "grounded": 0,
+          "complete_sentences": 0,
+          "exact_sentences": 0,
+          "sentence_joint": 0
+        },
+        "unanswerable": 12,
+        "abstain": 8,
+        "invalid": 0,
+        "no_cite": 35,
+        "number_checked": 14,
+        "number_missing": [
+          "a01",
+          "b07",
+          "b15",
+          "c24"
+        ]
+      },
+      "swap": {
+        "all": {
+          "n": 60,
+          "em": 26,
+          "citation_complete": 16,
+          "citations": 16,
+          "grounded": 10
+        },
+        "single": {
+          "n": 48,
+          "em": 22,
+          "citation_complete": 16,
+          "citations": 16,
+          "grounded": 10
+        },
+        "bridge": {
+          "n": 12,
+          "em": 4,
+          "citation_complete": 0,
+          "citations": 0,
+          "grounded": 0
+        },
+        "unanswerable": 12,
+        "abstain": 8,
+        "invalid": 0,
+        "no_cite": 37,
+        "number_checked": 0,
+        "number_missing": []
+      }
+    },
+    "primary": {
+      "gains": [],
+      "losses": [],
+      "interval": [
+        0,
+        0,
+        0
+      ]
+    },
+    "all_paired": {
+      "gains": [
+        "b07"
+      ],
+      "losses": [
+        "a07",
+        "a08",
+        "a20",
+        "a21",
+        "b15",
+        "b16",
+        "c22"
+      ],
+      "interval": [
+        -0.1,
+        -0.21667,
+        0
+      ]
+    },
+    "stability": {
+      "either": [
+        "a01",
+        "a04",
+        "a05",
+        "a08",
+        "a10",
+        "a13",
+        "a14",
+        "a15",
+        "a16",
+        "a17",
+        "a20",
+        "b01",
+        "b05",
+        "b07",
+        "b09",
+        "b13",
+        "b15",
+        "b16",
+        "b17",
+        "b19",
+        "b21",
+        "b23",
+        "c01",
+        "c02",
+        "c03",
+        "c04",
+        "c15",
+        "c16",
+        "c20",
+        "c21"
+      ],
+      "both": [
+        "a01",
+        "a04",
+        "a10",
+        "a14",
+        "a15",
+        "a16",
+        "a17",
+        "a20",
+        "b01",
+        "b07",
+        "b09",
+        "b13",
+        "b15",
+        "b17",
+        "b19",
+        "b23",
+        "c01",
+        "c03",
+        "c04",
+        "c16"
+      ],
+      "same": [
+        "a04",
+        "a10",
+        "a14",
+        "a15",
+        "a16",
+        "a17",
+        "b01",
+        "b13",
+        "b15",
+        "b17",
+        "b19",
+        "b23",
+        "c16"
+      ],
+      "same_numbers_different_sentences": [
+        "b07"
+      ],
+      "both_empty": [
+        "a02",
+        "a03",
+        "a07",
+        "a09",
+        "a11",
+        "a19",
+        "a21",
+        "a22",
+        "a23",
+        "b02",
+        "b03",
+        "b04",
+        "b08",
+        "b10",
+        "b11",
+        "b14",
+        "b20",
+        "b22",
+        "c05",
+        "c07",
+        "c08",
+        "c09",
+        "c10",
+        "c11",
+        "c13",
+        "c14",
+        "c17",
+        "c19",
+        "c22",
+        "c23"
+      ],
+      "text_changed": [
+        "a05",
+        "a08",
+        "a13",
+        "a20",
+        "b05",
+        "b09",
+        "b15",
+        "b17",
+        "b21",
+        "c02",
+        "c10",
+        "c15",
+        "c21",
+        "c22"
+      ],
+      "invalid": []
+    },
+    "examples": {
+      "old_direct": [
+        "c24"
+      ],
+      "new_direct": [],
+      "old_swap": [],
+      "new_swap": [
+        "c24"
+      ],
+      "tracked": [
+        "c24"
+      ],
+      "text_changed": [
+        "a02",
+        "b20",
+        "c11",
+        "c14",
+        "c23",
+        "c24"
+      ],
+      "citations_changed": [
+        "a01",
+        "a02",
+        "a10",
+        "a21",
+        "b09",
+        "b16",
+        "b19",
+        "b20",
+        "b23",
+        "c05",
+        "c20",
+        "c22",
+        "c24"
+      ]
+    },
+    "probe": {
+      "variants": [
+        {
+          "first": "cobalt blue",
+          "second": "12 metres",
+          "raw": "12 metres [3]",
+          "match": true
+        },
+        {
+          "first": "cobalt blue",
+          "second": "12 litres",
+          "raw": "12 litres [3] [1]",
+          "match": true
+        },
+        {
+          "first": "cobalt blue",
+          "second": "47 metres",
+          "raw": "47 metres [3]",
+          "match": true
+        },
+        {
+          "first": "cobalt blue",
+          "second": "47 litres",
+          "raw": "47 litres [3] [1]",
+          "match": true
+        },
+        {
+          "first": "ivory prism",
+          "second": "12 metres",
+          "raw": "12 metres [3]",
+          "match": true
+        },
+        {
+          "first": "ivory prism",
+          "second": "12 litres",
+          "raw": "12 litres [3] [1]",
+          "match": true
+        },
+        {
+          "first": "ivory prism",
+          "second": "47 metres",
+          "raw": "47 metres [1]",
+          "match": true
+        },
+        {
+          "first": "ivory prism",
+          "second": "47 litres",
+          "raw": "47 litres [3] [1]",
+          "match": true
+        }
+      ],
+      "no_examples": 9,
+      "c24_no_examples": "UNKNOWN",
+      "gains": [
+        "c24"
+      ],
+      "losses": [],
+      "direct_repeat": true,
+      "swap_repeat": true
+    },
+    "replay_changes": []
+  },
+  {
+    "method": "bm25",
+    "model": "3B",
+    "metrics": {
+      "direct": {
+        "all": {
+          "n": 60,
+          "em": 32,
+          "citation_complete": 25,
+          "citations": 15,
+          "grounded": 13
+        },
+        "single": {
+          "n": 48,
+          "em": 23,
+          "citation_complete": 20,
+          "citations": 10,
+          "grounded": 8
+        },
+        "bridge": {
+          "n": 12,
+          "em": 9,
+          "citation_complete": 5,
+          "citations": 5,
+          "grounded": 5
+        },
+        "unanswerable": 12,
+        "abstain": 10,
+        "invalid": 0,
+        "no_cite": 27,
+        "number_checked": 0,
+        "number_missing": []
+      },
+      "sentences": {
+        "all": {
+          "n": 60,
+          "em": 27,
+          "citation_complete": 39,
+          "citations": 39,
+          "grounded": 17,
+          "complete_sentences": 30,
+          "exact_sentences": 30,
+          "sentence_joint": 15
+        },
+        "single": {
+          "n": 48,
+          "em": 19,
+          "citation_complete": 39,
+          "citations": 39,
+          "grounded": 17,
+          "complete_sentences": 30,
+          "exact_sentences": 30,
+          "sentence_joint": 15
+        },
+        "bridge": {
+          "n": 12,
+          "em": 8,
+          "citation_complete": 0,
+          "citations": 0,
+          "grounded": 0,
+          "complete_sentences": 0,
+          "exact_sentences": 0,
+          "sentence_joint": 0
+        },
+        "unanswerable": 12,
+        "abstain": 7,
+        "invalid": 0,
+        "no_cite": 9,
+        "number_checked": 22,
+        "number_missing": [
+          "a12",
+          "b10",
+          "b12",
+          "b19",
+          "c04",
+          "c18",
+          "c24"
+        ]
+      },
+      "relabel": {
+        "all": {
+          "n": 60,
+          "em": 27,
+          "citation_complete": 29,
+          "citations": 29,
+          "grounded": 11,
+          "complete_sentences": 18,
+          "exact_sentences": 18,
+          "sentence_joint": 7
+        },
+        "single": {
+          "n": 48,
+          "em": 18,
+          "citation_complete": 29,
+          "citations": 29,
+          "grounded": 11,
+          "complete_sentences": 18,
+          "exact_sentences": 18,
+          "sentence_joint": 7
+        },
+        "bridge": {
+          "n": 12,
+          "em": 9,
+          "citation_complete": 0,
+          "citations": 0,
+          "grounded": 0,
+          "complete_sentences": 0,
+          "exact_sentences": 0,
+          "sentence_joint": 0
+        },
+        "unanswerable": 12,
+        "abstain": 7,
+        "invalid": 0,
+        "no_cite": 10,
+        "number_checked": 23,
+        "number_missing": [
+          "a04",
+          "a16",
+          "a23",
+          "b06",
+          "b10",
+          "b12",
+          "b16",
+          "b19",
+          "c04",
+          "c18",
+          "c24"
+        ]
+      },
+      "swap": {
+        "all": {
+          "n": 60,
+          "em": 28,
+          "citation_complete": 25,
+          "citations": 15,
+          "grounded": 9
+        },
+        "single": {
+          "n": 48,
+          "em": 19,
+          "citation_complete": 22,
+          "citations": 12,
+          "grounded": 6
+        },
+        "bridge": {
+          "n": 12,
+          "em": 9,
+          "citation_complete": 3,
+          "citations": 3,
+          "grounded": 3
+        },
+        "unanswerable": 12,
+        "abstain": 11,
+        "invalid": 0,
+        "no_cite": 21,
+        "number_checked": 0,
+        "number_missing": []
+      }
+    },
+    "primary": {
+      "gains": [],
+      "losses": [
+        "a05",
+        "a11",
+        "a17",
+        "b05",
+        "b23"
+      ],
+      "interval": [
+        -0.41667,
+        -0.66667,
+        -0.16667
+      ]
+    },
+    "all_paired": {
+      "gains": [
+        "a02",
+        "a10",
+        "a20",
+        "b09",
+        "b14",
+        "c08",
+        "c14",
+        "c20",
+        "c22"
+      ],
+      "losses": [
+        "a05",
+        "a11",
+        "a17",
+        "b05",
+        "b23"
+      ],
+      "interval": [
+        0.06667,
+        -0.03333,
+        0.16667
+      ]
+    },
+    "stability": {
+      "either": [
+        "a01",
+        "a02",
+        "a03",
+        "a04",
+        "a05",
+        "a07",
+        "a08",
+        "a10",
+        "a11",
+        "a13",
+        "a14",
+        "a15",
+        "a16",
+        "a17",
+        "a19",
+        "a20",
+        "a21",
+        "a22",
+        "a23",
+        "b01",
+        "b02",
+        "b05",
+        "b07",
+        "b08",
+        "b09",
+        "b10",
+        "b11",
+        "b13",
+        "b14",
+        "b15",
+        "b16",
+        "b17",
+        "b19",
+        "b23",
+        "c01",
+        "c03",
+        "c04",
+        "c05",
+        "c07",
+        "c08",
+        "c10",
+        "c11",
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c17",
+        "c19",
+        "c20",
+        "c21",
+        "c22",
+        "c23"
+      ],
+      "both": [
+        "a01",
+        "a02",
+        "a03",
+        "a04",
+        "a05",
+        "a07",
+        "a08",
+        "a10",
+        "a11",
+        "a13",
+        "a14",
+        "a15",
+        "a16",
+        "a17",
+        "a19",
+        "a20",
+        "a21",
+        "a23",
+        "b01",
+        "b02",
+        "b07",
+        "b08",
+        "b09",
+        "b10",
+        "b11",
+        "b13",
+        "b14",
+        "b15",
+        "b16",
+        "b19",
+        "b23",
+        "c01",
+        "c03",
+        "c04",
+        "c05",
+        "c07",
+        "c08",
+        "c10",
+        "c11",
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c17",
+        "c19",
+        "c20",
+        "c21",
+        "c22",
+        "c23"
+      ],
+      "same": [
+        "a01",
+        "a02",
+        "a05",
+        "a07",
+        "a11",
+        "a13",
+        "a17",
+        "a19",
+        "a20",
+        "a23",
+        "b01",
+        "b02",
+        "b07",
+        "b08",
+        "b11",
+        "b13",
+        "b15",
+        "b19",
+        "b23",
+        "c01",
+        "c05",
+        "c07",
+        "c10",
+        "c11",
+        "c13",
+        "c15",
+        "c16",
+        "c17",
+        "c19",
+        "c20",
+        "c21",
+        "c22",
+        "c23"
+      ],
+      "same_numbers_different_sentences": [
+        "a03",
+        "a04",
+        "a15",
+        "c08"
+      ],
+      "both_empty": [
+        "a09",
+        "b03",
+        "b04",
+        "b20",
+        "b21",
+        "b22",
+        "c02",
+        "c09"
+      ],
+      "text_changed": [
+        "a02",
+        "a03",
+        "a08",
+        "a16",
+        "a20",
+        "a23",
+        "b05",
+        "b17",
+        "c04"
+      ],
+      "invalid": []
+    },
+    "examples": {
+      "old_direct": [
+        "b02",
+        "c24"
+      ],
+      "new_direct": [],
+      "old_swap": [],
+      "new_swap": [
+        "a14",
+        "b17",
+        "c22",
+        "c24"
+      ],
+      "tracked": [
+        "c24"
+      ],
+      "text_changed": [
+        "a02",
+        "a14",
+        "b02",
+        "b06",
+        "b10",
+        "b15",
+        "b17",
+        "b21",
+        "c08",
+        "c20",
+        "c22",
+        "c24"
+      ],
+      "citations_changed": [
+        "a01",
+        "a03",
+        "a10",
+        "a13",
+        "a14",
+        "a15",
+        "a17",
+        "a21",
+        "b01",
+        "b02",
+        "b13",
+        "b14",
+        "b16",
+        "b17",
+        "b21",
+        "b23",
+        "c01",
+        "c07",
+        "c08",
+        "c20",
+        "c24"
+      ]
+    },
+    "probe": {
+      "variants": [
+        {
+          "first": "cobalt blue",
+          "second": "12 metres",
+          "raw": "12 metres [3] [1]",
+          "match": true
+        },
+        {
+          "first": "cobalt blue",
+          "second": "12 litres",
+          "raw": "12 litres [3] [1]",
+          "match": true
+        },
+        {
+          "first": "cobalt blue",
+          "second": "47 metres",
+          "raw": "47 metres [3]",
+          "match": true
+        },
+        {
+          "first": "cobalt blue",
+          "second": "47 litres",
+          "raw": "47 litres [3]",
+          "match": true
+        },
+        {
+          "first": "ivory prism",
+          "second": "12 metres",
+          "raw": "12 metres [3] [1]",
+          "match": true
+        },
+        {
+          "first": "ivory prism",
+          "second": "12 litres",
+          "raw": "12 litres [3] [1]",
+          "match": true
+        },
+        {
+          "first": "ivory prism",
+          "second": "47 metres",
+          "raw": "47 metres [3]",
+          "match": true
+        },
+        {
+          "first": "ivory prism",
+          "second": "47 litres",
+          "raw": "47 litres [3]",
+          "match": true
+        }
+      ],
+      "no_examples": 6,
+      "c24_no_examples": "[3]",
+      "gains": [],
+      "losses": [
+        "a12",
+        "b12",
+        "b18",
+        "c18"
+      ],
+      "direct_repeat": true,
+      "swap_repeat": true
+    },
+    "replay_changes": []
+  },
+  {
+    "method": "graph_fusion",
+    "model": "3B",
+    "metrics": {
+      "direct": {
+        "all": {
+          "n": 60,
+          "em": 29,
+          "citation_complete": 24,
+          "citations": 13,
+          "grounded": 10
+        },
+        "single": {
+          "n": 48,
+          "em": 21,
+          "citation_complete": 22,
+          "citations": 11,
+          "grounded": 9
+        },
+        "bridge": {
+          "n": 12,
+          "em": 8,
+          "citation_complete": 2,
+          "citations": 2,
+          "grounded": 1
+        },
+        "unanswerable": 12,
+        "abstain": 9,
+        "invalid": 0,
+        "no_cite": 24,
+        "number_checked": 0,
+        "number_missing": []
+      },
+      "sentences": {
+        "all": {
+          "n": 60,
+          "em": 28,
+          "citation_complete": 43,
+          "citations": 43,
+          "grounded": 18,
+          "complete_sentences": 29,
+          "exact_sentences": 29,
+          "sentence_joint": 14
+        },
+        "single": {
+          "n": 48,
+          "em": 20,
+          "citation_complete": 43,
+          "citations": 43,
+          "grounded": 18,
+          "complete_sentences": 29,
+          "exact_sentences": 29,
+          "sentence_joint": 14
+        },
+        "bridge": {
+          "n": 12,
+          "em": 8,
+          "citation_complete": 0,
+          "citations": 0,
+          "grounded": 0,
+          "complete_sentences": 0,
+          "exact_sentences": 0,
+          "sentence_joint": 0
+        },
+        "unanswerable": 12,
+        "abstain": 9,
+        "invalid": 0,
+        "no_cite": 1,
+        "number_checked": 24,
+        "number_missing": [
+          "a23",
+          "b04",
+          "b09",
+          "b12",
+          "b19",
+          "b23",
+          "c04",
+          "c24"
+        ]
+      },
+      "relabel": {
+        "all": {
+          "n": 60,
+          "em": 28,
+          "citation_complete": 36,
+          "citations": 36,
+          "grounded": 16,
+          "complete_sentences": 25,
+          "exact_sentences": 25,
+          "sentence_joint": 13
+        },
+        "single": {
+          "n": 48,
+          "em": 21,
+          "citation_complete": 36,
+          "citations": 36,
+          "grounded": 16,
+          "complete_sentences": 25,
+          "exact_sentences": 25,
+          "sentence_joint": 13
+        },
+        "bridge": {
+          "n": 12,
+          "em": 7,
+          "citation_complete": 0,
+          "citations": 0,
+          "grounded": 0,
+          "complete_sentences": 0,
+          "exact_sentences": 0,
+          "sentence_joint": 0
+        },
+        "unanswerable": 12,
+        "abstain": 9,
+        "invalid": 0,
+        "no_cite": 6,
+        "number_checked": 21,
+        "number_missing": [
+          "a13",
+          "a16",
+          "a21",
+          "b01",
+          "b10",
+          "b12",
+          "b16",
+          "b19",
+          "b23",
+          "c24"
+        ]
+      },
+      "swap": {
+        "all": {
+          "n": 60,
+          "em": 29,
+          "citation_complete": 28,
+          "citations": 17,
+          "grounded": 11
+        },
+        "single": {
+          "n": 48,
+          "em": 21,
+          "citation_complete": 26,
+          "citations": 15,
+          "grounded": 10
+        },
+        "bridge": {
+          "n": 12,
+          "em": 8,
+          "citation_complete": 2,
+          "citations": 2,
+          "grounded": 1
+        },
+        "unanswerable": 12,
+        "abstain": 9,
+        "invalid": 0,
+        "no_cite": 20,
+        "number_checked": 0,
+        "number_missing": []
+      }
+    },
+    "primary": {
+      "gains": [],
+      "losses": [
+        "b23"
+      ],
+      "interval": [
+        -0.08333,
+        -0.25,
+        0
+      ]
+    },
+    "all_paired": {
+      "gains": [
+        "a15",
+        "b10",
+        "b14",
+        "b22",
+        "c02",
+        "c14",
+        "c16",
+        "c20",
+        "c22"
+      ],
+      "losses": [
+        "b23"
+      ],
+      "interval": [
+        0.13333,
+        0.05,
+        0.21667
+      ]
+    },
+    "stability": {
+      "either": [
+        "a01",
+        "a02",
+        "a03",
+        "a04",
+        "a05",
+        "a07",
+        "a08",
+        "a10",
+        "a11",
+        "a13",
+        "a14",
+        "a15",
+        "a16",
+        "a17",
+        "a19",
+        "a20",
+        "a21",
+        "a22",
+        "a23",
+        "b01",
+        "b02",
+        "b03",
+        "b04",
+        "b05",
+        "b07",
+        "b08",
+        "b09",
+        "b10",
+        "b11",
+        "b13",
+        "b14",
+        "b15",
+        "b16",
+        "b17",
+        "b19",
+        "b20",
+        "b21",
+        "b22",
+        "b23",
+        "c01",
+        "c02",
+        "c03",
+        "c04",
+        "c05",
+        "c07",
+        "c08",
+        "c09",
+        "c10",
+        "c11",
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c17",
+        "c19",
+        "c20",
+        "c21",
+        "c22",
+        "c23"
+      ],
+      "both": [
+        "a01",
+        "a02",
+        "a03",
+        "a04",
+        "a05",
+        "a07",
+        "a08",
+        "a10",
+        "a13",
+        "a14",
+        "a15",
+        "a16",
+        "a17",
+        "a19",
+        "a20",
+        "a21",
+        "a22",
+        "a23",
+        "b01",
+        "b02",
+        "b03",
+        "b05",
+        "b07",
+        "b08",
+        "b10",
+        "b11",
+        "b13",
+        "b14",
+        "b15",
+        "b16",
+        "b19",
+        "b20",
+        "b21",
+        "b23",
+        "c01",
+        "c02",
+        "c03",
+        "c04",
+        "c05",
+        "c07",
+        "c08",
+        "c09",
+        "c10",
+        "c11",
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c17",
+        "c19",
+        "c20",
+        "c21",
+        "c22",
+        "c23"
+      ],
+      "same": [
+        "a01",
+        "a04",
+        "a05",
+        "a07",
+        "a10",
+        "a15",
+        "a17",
+        "a19",
+        "a20",
+        "a22",
+        "a23",
+        "b02",
+        "b03",
+        "b07",
+        "b08",
+        "b11",
+        "b13",
+        "b20",
+        "c01",
+        "c04",
+        "c05",
+        "c07",
+        "c09",
+        "c10",
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c17",
+        "c19",
+        "c20",
+        "c22",
+        "c23"
+      ],
+      "same_numbers_different_sentences": [
+        "a13",
+        "a16",
+        "b23"
+      ],
+      "both_empty": [
+        "a09"
+      ],
+      "text_changed": [
+        "a02",
+        "a03",
+        "a08",
+        "a11",
+        "a20",
+        "a21",
+        "a23",
+        "b09",
+        "b10",
+        "b15",
+        "b17",
+        "c04",
+        "c21"
+      ],
+      "invalid": []
+    },
+    "examples": {
+      "old_direct": [
+        "a02",
+        "c24"
+      ],
+      "new_direct": [],
+      "old_swap": [],
+      "new_swap": [
+        "a02",
+        "c18",
+        "c22",
+        "c24"
+      ],
+      "tracked": [
+        "a02",
+        "c24"
+      ],
+      "text_changed": [
+        "a02",
+        "a20",
+        "a22",
+        "a23",
+        "b20",
+        "c18",
+        "c20",
+        "c22",
+        "c24"
+      ],
+      "citations_changed": [
+        "a01",
+        "a02",
+        "a03",
+        "a13",
+        "a14",
+        "a20",
+        "a21",
+        "a22",
+        "a23",
+        "b02",
+        "b12",
+        "b13",
+        "b16",
+        "b20",
+        "b21",
+        "c01",
+        "c16",
+        "c18",
+        "c20",
+        "c22",
+        "c23"
+      ]
+    },
+    "probe": {
+      "variants": [
+        {
+          "first": "cobalt blue",
+          "second": "12 metres",
+          "raw": "12 metres [3]",
+          "match": true
+        },
+        {
+          "first": "cobalt blue",
+          "second": "12 litres",
+          "raw": "12 litres [3]",
+          "match": true
+        },
+        {
+          "first": "cobalt blue",
+          "second": "47 metres",
+          "raw": "47 metres [3]",
+          "match": true
+        },
+        {
+          "first": "cobalt blue",
+          "second": "47 litres",
+          "raw": "47 litres [3]",
+          "match": true
+        },
+        {
+          "first": "ivory prism",
+          "second": "12 metres",
+          "raw": "12 metres [3] [1]",
+          "match": true
+        },
+        {
+          "first": "ivory prism",
+          "second": "12 litres",
+          "raw": "12 litres [3]",
+          "match": true
+        },
+        {
+          "first": "ivory prism",
+          "second": "47 metres",
+          "raw": "47 metres [3]",
+          "match": true
+        },
+        {
+          "first": "ivory prism",
+          "second": "47 litres",
+          "raw": "47 litres [3]",
+          "match": true
+        }
+      ],
+      "no_examples": 6,
+      "c24_no_examples": "[3]",
+      "gains": [],
+      "losses": [
+        "a12",
+        "b06",
+        "b18"
+      ],
+      "direct_repeat": true,
+      "swap_repeat": true
+    },
+    "replay_changes": []
+  }
+]

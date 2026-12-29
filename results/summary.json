@@ -360,5 +360,83 @@
       -0.03333,
       0.1
     ]
+  },
+  "diagnostics": {
+    "bridge": {
+      "logtf": {
+        "n": 12,
+        "all2": 5,
+        "all3": 5,
+        "all5": 9
+      },
+      "bm25": {
+        "n": 12,
+        "all2": 9,
+        "all3": 11,
+        "all5": 11
+      },
+      "weighted": {
+        "n": 12,
+        "all2": 1,
+        "all3": 2,
+        "all5": 3
+      },
+      "linked": {
+        "n": 12,
+        "all2": 2,
+        "all3": 3,
+        "all5": 3
+      },
+      "dense": {
+        "n": 12,
+        "all2": 1,
+        "all3": 3,
+        "all5": 9
+      },
+      "fusion": {
+        "n": 12,
+        "all2": 5,
+        "all3": 10,
+        "all5": 11
+      },
+      "graph_fusion": {
+        "n": 12,
+        "all2": 3,
+        "all3": 4,
+        "all5": 11
+      }
+    },
+    "numerals": {
+      "bm25": {
+        "n": 60,
+        "matches": 34,
+        "with_exact_citations": 18,
+        "changed": [
+          "a01",
+          "a04",
+          "b10",
+          "b13",
+          "c01",
+          "c04",
+          "c13",
+          "c19"
+        ]
+      },
+      "graph_fusion": {
+        "n": 60,
+        "matches": 34,
+        "with_exact_citations": 20,
+        "changed": [
+          "a01",
+          "a04",
+          "b10",
+          "b13",
+          "c01",
+          "c04",
+          "c13",
+          "c19"
+        ]
+      }
+    }
   }
 }

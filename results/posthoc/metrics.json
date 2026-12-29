@@ -1,0 +1,847 @@
+{
+  "1.5B": {
+    "graph_fusion": {
+      "original": {
+        "em": 18,
+        "citation_complete": 17,
+        "citations": 17,
+        "grounded": 10,
+        "sentence_joint": 4,
+        "abstain": 7,
+        "single_joint": 10,
+        "bridge_joint": 0,
+        "bridge_em": 5,
+        "bridge_complete": 0,
+        "bridge_sentence_joint": 0,
+        "cited_mismatch": 12,
+        "newly_cited_mismatch": [],
+        "cited_unsupported": 2,
+        "invalid": 0,
+        "skipped": 0,
+        "gains": [],
+        "losses": [],
+        "delta": [
+          0,
+          0,
+          0
+        ]
+      },
+      "literal": {
+        "em": 18,
+        "citation_complete": 20,
+        "citations": 20,
+        "grounded": 13,
+        "sentence_joint": 8,
+        "abstain": 7,
+        "single_joint": 13,
+        "bridge_joint": 0,
+        "bridge_em": 5,
+        "bridge_complete": 0,
+        "bridge_sentence_joint": 0,
+        "cited_mismatch": 17,
+        "newly_cited_mismatch": [
+          "a07",
+          "a11",
+          "a21",
+          "b03",
+          "b08",
+          "b11",
+          "b14",
+          "b21",
+          "c07",
+          "c10",
+          "c17",
+          "c23"
+        ],
+        "cited_unsupported": 0,
+        "invalid": 0,
+        "skipped": 18,
+        "gains": [
+          "b04",
+          "b22",
+          "c08"
+        ],
+        "losses": [],
+        "delta": [
+          0.05,
+          0,
+          0.1
+        ],
+        "missing": {
+          "link": {
+            "total": 11,
+            "offered": 11,
+            "multiple": 0,
+            "correct": 5,
+            "offered_correct": 5,
+            "skipped": 0,
+            "invalid": 0,
+            "unknown": 0,
+            "no_match": 0
+          },
+          "fact": {
+            "total": 11,
+            "offered": 1,
+            "multiple": 0,
+            "correct": 5,
+            "offered_correct": 0,
+            "skipped": 0,
+            "invalid": 0,
+            "unknown": 0,
+            "no_match": 10
+          }
+        }
+      },
+      "pair": {
+        "em": 18,
+        "citation_complete": 30,
+        "citations": 30,
+        "grounded": 18,
+        "sentence_joint": 13,
+        "abstain": 7,
+        "single_joint": 13,
+        "bridge_joint": 5,
+        "bridge_em": 5,
+        "bridge_complete": 10,
+        "bridge_sentence_joint": 5,
+        "cited_mismatch": 17,
+        "newly_cited_mismatch": [
+          "a07",
+          "a11",
+          "a21",
+          "b03",
+          "b08",
+          "b11",
+          "b14",
+          "b21",
+          "c07",
+          "c10",
+          "c17",
+          "c23"
+        ],
+        "cited_unsupported": 0,
+        "invalid": 0,
+        "skipped": 18,
+        "gains": [
+          "a05",
+          "a17",
+          "b04",
+          "b22",
+          "b23",
+          "c05",
+          "c08",
+          "c11"
+        ],
+        "losses": [],
+        "delta": [
+          0.13333,
+          0.05,
+          0.21667
+        ],
+        "missing": {
+          "link": {
+            "total": 11,
+            "offered": 11,
+            "multiple": 1,
+            "correct": 5,
+            "offered_correct": 5,
+            "skipped": 0,
+            "invalid": 0,
+            "unknown": 0,
+            "no_match": 0
+          },
+          "fact": {
+            "total": 11,
+            "offered": 1,
+            "multiple": 0,
+            "correct": 5,
+            "offered_correct": 0,
+            "skipped": 0,
+            "invalid": 0,
+            "unknown": 0,
+            "no_match": 10
+          }
+        }
+      },
+      "reader": {
+        "em": 18,
+        "citation_complete": 27,
+        "citations": 27,
+        "grounded": 11,
+        "sentence_joint": 7,
+        "abstain": 7,
+        "single_joint": 11,
+        "bridge_joint": 0,
+        "bridge_em": 5,
+        "bridge_complete": 0,
+        "bridge_sentence_joint": 0,
+        "cited_mismatch": 22,
+        "newly_cited_mismatch": [
+          "a13",
+          "a19",
+          "a21",
+          "a22",
+          "a23",
+          "b08",
+          "b10",
+          "b11",
+          "b14",
+          "c07",
+          "c10",
+          "c17",
+          "c19",
+          "c23"
+        ],
+        "cited_unsupported": 3,
+        "invalid": 10,
+        "skipped": 18,
+        "gains": [
+          "b04",
+          "b22",
+          "c08"
+        ],
+        "losses": [
+          "a15",
+          "c03"
+        ],
+        "delta": [
+          0.01667,
+          -0.05,
+          0.08333
+        ],
+        "missing": {
+          "link": {
+            "total": 11,
+            "offered": 3,
+            "multiple": 0,
+            "correct": 5,
+            "offered_correct": 1,
+            "skipped": 0,
+            "invalid": 2,
+            "unknown": 6,
+            "no_match": 0
+          },
+          "fact": {
+            "total": 11,
+            "offered": 0,
+            "multiple": 0,
+            "correct": 5,
+            "offered_correct": 0,
+            "skipped": 0,
+            "invalid": 1,
+            "unknown": 10,
+            "no_match": 0
+          }
+        }
+      }
+    },
+    "bm25": {
+      "original": {
+        "em": 17,
+        "citation_complete": 15,
+        "citations": 15,
+        "grounded": 10,
+        "sentence_joint": 5,
+        "abstain": 6,
+        "single_joint": 10,
+        "bridge_joint": 0,
+        "bridge_em": 4,
+        "bridge_complete": 0,
+        "bridge_sentence_joint": 0,
+        "cited_mismatch": 8,
+        "newly_cited_mismatch": [],
+        "cited_unsupported": 2,
+        "invalid": 0,
+        "skipped": 0,
+        "gains": [],
+        "losses": [],
+        "delta": [
+          0,
+          0,
+          0
+        ]
+      },
+      "literal": {
+        "em": 17,
+        "citation_complete": 18,
+        "citations": 18,
+        "grounded": 13,
+        "sentence_joint": 10,
+        "abstain": 6,
+        "single_joint": 13,
+        "bridge_joint": 0,
+        "bridge_em": 4,
+        "bridge_complete": 0,
+        "bridge_sentence_joint": 0,
+        "cited_mismatch": 11,
+        "newly_cited_mismatch": [
+          "a05",
+          "a11",
+          "a21",
+          "b08",
+          "b11",
+          "b17",
+          "c07",
+          "c10",
+          "c17"
+        ],
+        "cited_unsupported": 0,
+        "invalid": 0,
+        "skipped": 21,
+        "gains": [
+          "b04",
+          "b22",
+          "c08"
+        ],
+        "losses": [],
+        "delta": [
+          0.05,
+          0,
+          0.1
+        ],
+        "missing": {
+          "link": {
+            "total": 11,
+            "offered": 10,
+            "multiple": 0,
+            "correct": 4,
+            "offered_correct": 4,
+            "skipped": 0,
+            "invalid": 0,
+            "unknown": 0,
+            "no_match": 1
+          },
+          "fact": {
+            "total": 11,
+            "offered": 2,
+            "multiple": 0,
+            "correct": 4,
+            "offered_correct": 0,
+            "skipped": 0,
+            "invalid": 0,
+            "unknown": 0,
+            "no_match": 9
+          }
+        }
+      },
+      "pair": {
+        "em": 17,
+        "citation_complete": 27,
+        "citations": 27,
+        "grounded": 17,
+        "sentence_joint": 14,
+        "abstain": 6,
+        "single_joint": 13,
+        "bridge_joint": 4,
+        "bridge_em": 4,
+        "bridge_complete": 9,
+        "bridge_sentence_joint": 4,
+        "cited_mismatch": 11,
+        "newly_cited_mismatch": [
+          "a05",
+          "a11",
+          "a21",
+          "b08",
+          "b11",
+          "b17",
+          "c07",
+          "c10",
+          "c17"
+        ],
+        "cited_unsupported": 0,
+        "invalid": 0,
+        "skipped": 21,
+        "gains": [
+          "a17",
+          "b04",
+          "b22",
+          "b23",
+          "c05",
+          "c08",
+          "c11"
+        ],
+        "losses": [],
+        "delta": [
+          0.11667,
+          0.03333,
+          0.2
+        ],
+        "missing": {
+          "link": {
+            "total": 11,
+            "offered": 10,
+            "multiple": 1,
+            "correct": 4,
+            "offered_correct": 4,
+            "skipped": 0,
+            "invalid": 0,
+            "unknown": 0,
+            "no_match": 1
+          },
+          "fact": {
+            "total": 11,
+            "offered": 2,
+            "multiple": 0,
+            "correct": 4,
+            "offered_correct": 0,
+            "skipped": 0,
+            "invalid": 0,
+            "unknown": 0,
+            "no_match": 9
+          }
+        }
+      },
+      "reader": {
+        "em": 17,
+        "citation_complete": 27,
+        "citations": 27,
+        "grounded": 13,
+        "sentence_joint": 10,
+        "abstain": 6,
+        "single_joint": 13,
+        "bridge_joint": 0,
+        "bridge_em": 4,
+        "bridge_complete": 0,
+        "bridge_sentence_joint": 0,
+        "cited_mismatch": 20,
+        "newly_cited_mismatch": [
+          "a01",
+          "a11",
+          "a19",
+          "a21",
+          "a22",
+          "b08",
+          "b10",
+          "b17",
+          "c07",
+          "c17",
+          "c19",
+          "c20",
+          "c23"
+        ],
+        "cited_unsupported": 5,
+        "invalid": 10,
+        "skipped": 21,
+        "gains": [
+          "b04",
+          "b22",
+          "c08"
+        ],
+        "losses": [],
+        "delta": [
+          0.05,
+          0,
+          0.1
+        ],
+        "missing": {
+          "link": {
+            "total": 11,
+            "offered": 5,
+            "multiple": 0,
+            "correct": 4,
+            "offered_correct": 2,
+            "skipped": 0,
+            "invalid": 2,
+            "unknown": 4,
+            "no_match": 0
+          },
+          "fact": {
+            "total": 11,
+            "offered": 1,
+            "multiple": 0,
+            "correct": 4,
+            "offered_correct": 0,
+            "skipped": 0,
+            "invalid": 1,
+            "unknown": 9,
+            "no_match": 0
+          }
+        }
+      }
+    }
+  },
+  "3B": {
+    "graph_fusion": {
+      "original": {
+        "em": 28,
+        "citation_complete": 43,
+        "citations": 43,
+        "grounded": 18,
+        "sentence_joint": 14,
+        "abstain": 9,
+        "single_joint": 18,
+        "bridge_joint": 0,
+        "bridge_em": 8,
+        "bridge_complete": 0,
+        "bridge_sentence_joint": 0,
+        "cited_mismatch": 31,
+        "newly_cited_mismatch": [],
+        "cited_unsupported": 2,
+        "invalid": 0,
+        "skipped": 0,
+        "gains": [],
+        "losses": [],
+        "delta": [
+          0,
+          0,
+          0
+        ]
+      },
+      "literal": {
+        "em": 28,
+        "citation_complete": 27,
+        "citations": 27,
+        "grounded": 20,
+        "sentence_joint": 17,
+        "abstain": 9,
+        "single_joint": 20,
+        "bridge_joint": 0,
+        "bridge_em": 8,
+        "bridge_complete": 0,
+        "bridge_sentence_joint": 0,
+        "cited_mismatch": 12,
+        "newly_cited_mismatch": [],
+        "cited_unsupported": 0,
+        "invalid": 0,
+        "skipped": 12,
+        "gains": [
+          "b04",
+          "b21"
+        ],
+        "losses": [],
+        "delta": [
+          0.03333,
+          0,
+          0.08333
+        ],
+        "missing": {
+          "link": {
+            "total": 11,
+            "offered": 10,
+            "multiple": 0,
+            "correct": 8,
+            "offered_correct": 8,
+            "skipped": 0,
+            "invalid": 0,
+            "unknown": 0,
+            "no_match": 1
+          },
+          "fact": {
+            "total": 11,
+            "offered": 1,
+            "multiple": 0,
+            "correct": 8,
+            "offered_correct": 0,
+            "skipped": 0,
+            "invalid": 0,
+            "unknown": 0,
+            "no_match": 10
+          }
+        }
+      },
+      "pair": {
+        "em": 28,
+        "citation_complete": 36,
+        "citations": 36,
+        "grounded": 28,
+        "sentence_joint": 25,
+        "abstain": 9,
+        "single_joint": 20,
+        "bridge_joint": 8,
+        "bridge_em": 8,
+        "bridge_complete": 9,
+        "bridge_sentence_joint": 8,
+        "cited_mismatch": 12,
+        "newly_cited_mismatch": [],
+        "cited_unsupported": 0,
+        "invalid": 0,
+        "skipped": 12,
+        "gains": [
+          "a05",
+          "a11",
+          "a17",
+          "b04",
+          "b05",
+          "b11",
+          "b21",
+          "c11",
+          "c17",
+          "c23"
+        ],
+        "losses": [],
+        "delta": [
+          0.16667,
+          0.1,
+          0.23333
+        ],
+        "missing": {
+          "link": {
+            "total": 11,
+            "offered": 10,
+            "multiple": 2,
+            "correct": 8,
+            "offered_correct": 8,
+            "skipped": 0,
+            "invalid": 0,
+            "unknown": 0,
+            "no_match": 1
+          },
+          "fact": {
+            "total": 11,
+            "offered": 1,
+            "multiple": 0,
+            "correct": 8,
+            "offered_correct": 0,
+            "skipped": 0,
+            "invalid": 0,
+            "unknown": 0,
+            "no_match": 10
+          }
+        }
+      },
+      "reader": {
+        "em": 28,
+        "citation_complete": 43,
+        "citations": 42,
+        "grounded": 19,
+        "sentence_joint": 11,
+        "abstain": 9,
+        "single_joint": 19,
+        "bridge_joint": 0,
+        "bridge_em": 8,
+        "bridge_complete": 0,
+        "bridge_sentence_joint": 0,
+        "cited_mismatch": 28,
+        "newly_cited_mismatch": [],
+        "cited_unsupported": 2,
+        "invalid": 2,
+        "skipped": 12,
+        "gains": [
+          "b21"
+        ],
+        "losses": [],
+        "delta": [
+          0.01667,
+          0,
+          0.05
+        ],
+        "missing": {
+          "link": {
+            "total": 11,
+            "offered": 10,
+            "multiple": 0,
+            "correct": 8,
+            "offered_correct": 8,
+            "skipped": 0,
+            "invalid": 0,
+            "unknown": 1,
+            "no_match": 0
+          },
+          "fact": {
+            "total": 11,
+            "offered": 10,
+            "multiple": 0,
+            "correct": 8,
+            "offered_correct": 7,
+            "skipped": 0,
+            "invalid": 0,
+            "unknown": 1,
+            "no_match": 0
+          }
+        }
+      }
+    },
+    "bm25": {
+      "original": {
+        "em": 27,
+        "citation_complete": 39,
+        "citations": 39,
+        "grounded": 17,
+        "sentence_joint": 15,
+        "abstain": 7,
+        "single_joint": 17,
+        "bridge_joint": 0,
+        "bridge_em": 8,
+        "bridge_complete": 0,
+        "bridge_sentence_joint": 0,
+        "cited_mismatch": 26,
+        "newly_cited_mismatch": [],
+        "cited_unsupported": 4,
+        "invalid": 0,
+        "skipped": 0,
+        "gains": [],
+        "losses": [],
+        "delta": [
+          0,
+          0,
+          0
+        ]
+      },
+      "literal": {
+        "em": 27,
+        "citation_complete": 26,
+        "citations": 26,
+        "grounded": 19,
+        "sentence_joint": 17,
+        "abstain": 7,
+        "single_joint": 19,
+        "bridge_joint": 0,
+        "bridge_em": 8,
+        "bridge_complete": 0,
+        "bridge_sentence_joint": 0,
+        "cited_mismatch": 9,
+        "newly_cited_mismatch": [],
+        "cited_unsupported": 1,
+        "invalid": 0,
+        "skipped": 14,
+        "gains": [
+          "b04",
+          "b22"
+        ],
+        "losses": [],
+        "delta": [
+          0.03333,
+          0,
+          0.08333
+        ],
+        "missing": {
+          "link": {
+            "total": 11,
+            "offered": 10,
+            "multiple": 0,
+            "correct": 8,
+            "offered_correct": 8,
+            "skipped": 1,
+            "invalid": 0,
+            "unknown": 0,
+            "no_match": 0
+          },
+          "fact": {
+            "total": 11,
+            "offered": 1,
+            "multiple": 0,
+            "correct": 8,
+            "offered_correct": 0,
+            "skipped": 1,
+            "invalid": 0,
+            "unknown": 0,
+            "no_match": 9
+          }
+        }
+      },
+      "pair": {
+        "em": 27,
+        "citation_complete": 35,
+        "citations": 35,
+        "grounded": 27,
+        "sentence_joint": 25,
+        "abstain": 7,
+        "single_joint": 19,
+        "bridge_joint": 8,
+        "bridge_em": 8,
+        "bridge_complete": 9,
+        "bridge_sentence_joint": 8,
+        "cited_mismatch": 9,
+        "newly_cited_mismatch": [],
+        "cited_unsupported": 1,
+        "invalid": 0,
+        "skipped": 14,
+        "gains": [
+          "a05",
+          "a11",
+          "a17",
+          "b04",
+          "b11",
+          "b22",
+          "b23",
+          "c11",
+          "c17",
+          "c23"
+        ],
+        "losses": [],
+        "delta": [
+          0.16667,
+          0.1,
+          0.23333
+        ],
+        "missing": {
+          "link": {
+            "total": 11,
+            "offered": 10,
+            "multiple": 2,
+            "correct": 8,
+            "offered_correct": 8,
+            "skipped": 1,
+            "invalid": 0,
+            "unknown": 0,
+            "no_match": 0
+          },
+          "fact": {
+            "total": 11,
+            "offered": 1,
+            "multiple": 0,
+            "correct": 8,
+            "offered_correct": 0,
+            "skipped": 1,
+            "invalid": 0,
+            "unknown": 0,
+            "no_match": 9
+          }
+        }
+      },
+      "reader": {
+        "em": 27,
+        "citation_complete": 41,
+        "citations": 40,
+        "grounded": 20,
+        "sentence_joint": 12,
+        "abstain": 7,
+        "single_joint": 18,
+        "bridge_joint": 2,
+        "bridge_em": 8,
+        "bridge_complete": 2,
+        "bridge_sentence_joint": 0,
+        "cited_mismatch": 25,
+        "newly_cited_mismatch": [],
+        "cited_unsupported": 4,
+        "invalid": 3,
+        "skipped": 14,
+        "gains": [
+          "a11",
+          "a17",
+          "b22"
+        ],
+        "losses": [],
+        "delta": [
+          0.05,
+          0,
+          0.1
+        ],
+        "missing": {
+          "link": {
+            "total": 11,
+            "offered": 9,
+            "multiple": 1,
+            "correct": 8,
+            "offered_correct": 7,
+            "skipped": 1,
+            "invalid": 1,
+            "unknown": 0,
+            "no_match": 0
+          },
+          "fact": {
+            "total": 11,
+            "offered": 7,
+            "multiple": 0,
+            "correct": 8,
+            "offered_correct": 5,
+            "skipped": 1,
+            "invalid": 2,
+            "unknown": 1,
+            "no_match": 0
+          }
+        }
+      }
+    }
+  }
+}

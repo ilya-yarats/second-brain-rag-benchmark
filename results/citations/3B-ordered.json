@@ -1,0 +1,3608 @@
+{
+  "dataset": "9dc417644950294ecca1f6a53eea55bea6ee97def646c4a5d45eb7d246969911",
+  "frozen": {
+    "answers": "e903447d85f63424f3cddb25f798f6e443c0e7874cbe537e78bda79ced44f1e8",
+    "retrieval": "2fe20290fcb83cacec1ac05f6c8ba1d565490cd26ed91a03a16195608851a8c4"
+  },
+  "size": "3B",
+  "model": [
+    "mlx-community/Qwen2.5-3B-Instruct-4bit",
+    "4f83f8f146fdf28b512a06562b671d7af4fab457"
+  ],
+  "assets": "1494839f302bdee8c72add4a0105a61f033fb18b08eece2ab75b145515d947b6",
+  "sentence_key": "f094f8f6c85359b821ce458ee046079deff66e8baf25aa81551b6eedebfc7dc8",
+  "limits": {
+    "ordered": 32
+  },
+  "batch": 16,
+  "temperature": 0,
+  "seed": 0,
+  "rows": [
+    {
+      "scope": "full",
+      "id": "a01",
+      "method": "bm25",
+      "context": [
+        "A01",
+        "A03",
+        "A05",
+        "A04",
+        "B08"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "23dfbf6241d882f135e162879e6c6390079f52a985a4ded1a74ba0f4d6c5ba20",
+      "raw": "18 metres [1]"
+    },
+    {
+      "scope": "full",
+      "id": "a01",
+      "method": "graph_fusion",
+      "context": [
+        "A01",
+        "A03",
+        "A04",
+        "A05",
+        "A11"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "b768cb5f2904b63a5f3db9b5b8e2ec9930d6e446fb3537e8b07c2a42a3620c9e",
+      "raw": "18 metres [1]"
+    },
+    {
+      "scope": "full",
+      "id": "a02",
+      "method": "graph_fusion",
+      "context": [
+        "A03",
+        "A01",
+        "A04",
+        "A05",
+        "A07"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "a044cfbb456f13443385677930e8ebcc950ee0c3e4b3175f74afb72c09f2bcbf",
+      "raw": "UNKNOWN"
+    },
+    {
+      "scope": "full",
+      "id": "a02",
+      "method": "bm25",
+      "context": [
+        "A03",
+        "A04",
+        "A01",
+        "A05",
+        "A16"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "8ee83a986210f715b58bc560ac13771d2774f6ef72fda0f39085b4a7293dbec5",
+      "raw": "chalk triangle [1]"
+    },
+    {
+      "scope": "full",
+      "id": "a03",
+      "method": "bm25",
+      "context": [
+        "A03",
+        "A01",
+        "C03",
+        "A05",
+        "A04"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "145c867f3592c04062abae3b6a0159bb9b6e354cf89c2179e3cd28698074d583",
+      "raw": "blue folio [1] [1]"
+    },
+    {
+      "scope": "full",
+      "id": "a03",
+      "method": "graph_fusion",
+      "context": [
+        "A03",
+        "A01",
+        "A05",
+        "A04",
+        "A20"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "d0bdd80b90838af170c1a2a427ae2a6d1bd73eb877ea128bbd111475a88fff12",
+      "raw": "blue folio [1]"
+    },
+    {
+      "scope": "full",
+      "id": "a04",
+      "method": "graph_fusion",
+      "context": [
+        "A05",
+        "A04",
+        "A01",
+        "A03",
+        "C14"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "4ce830deb8ae679839ea23da73e6e5b685a2e7be1ece9a66353eb83a3dedf594",
+      "raw": "30 days [1]"
+    },
+    {
+      "scope": "full",
+      "id": "a04",
+      "method": "bm25",
+      "context": [
+        "A05",
+        "A04",
+        "A01",
+        "A03",
+        "C07"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "3eebbb48c76cfde91a8e6a8e2b179766fd2b29d1435b1f7d54b11ac54328c24e",
+      "raw": "30 days [1]"
+    },
+    {
+      "scope": "full",
+      "id": "a05",
+      "method": "bm25",
+      "context": [
+        "A01",
+        "A03",
+        "A02",
+        "A05",
+        "A04"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "55834ee98c42592685abc9e794ef4576fcdb57422ae1580af3fc2740982235ff",
+      "raw": "Juniper shed [3] [1]"
+    },
+    {
+      "scope": "full",
+      "id": "a05",
+      "method": "graph_fusion",
+      "context": [
+        "A01",
+        "A04",
+        "A05",
+        "A03",
+        "A02"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "78bb6c71054f6d76c6766dcb09e87ef18bc7513700ec95275a4fb516ac397be8",
+      "raw": "Juniper shed [5] [4] [1]"
+    },
+    {
+      "scope": "full",
+      "id": "a06",
+      "method": "graph_fusion",
+      "context": [
+        "A01",
+        "A05",
+        "A04",
+        "A03",
+        "C13"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "8df785d3dca7edf43a663d8c0465b9d7d3eb7571711b003db205f5df590b6498",
+      "raw": "UNKNOWN"
+    },
+    {
+      "scope": "full",
+      "id": "a06",
+      "method": "bm25",
+      "context": [
+        "A01",
+        "A05",
+        "A04",
+        "A03",
+        "C09"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "b7699c55ea42d5d2cea6214147ae24a6efadc53f0294ceb5ceeab1b8c3fbd003",
+      "raw": "UNKNOWN"
+    },
+    {
+      "scope": "full",
+      "id": "a07",
+      "method": "bm25",
+      "context": [
+        "A06",
+        "A10",
+        "A08",
+        "A09",
+        "A11"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "e6f498a3cf6f8d088578372fbde17caa96cd28820cb56bf14c5f98599fbf1493",
+      "raw": "eastern pier [1]"
+    },
+    {
+      "scope": "full",
+      "id": "a07",
+      "method": "graph_fusion",
+      "context": [
+        "A06",
+        "A10",
+        "A08",
+        "A09",
+        "C03"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "da2326f910f4525ee087b147afe49f239c628b8c290eedc4a9661ebe24295c51",
+      "raw": "eastern pier [1]"
+    },
+    {
+      "scope": "full",
+      "id": "a08",
+      "method": "graph_fusion",
+      "context": [
+        "A08",
+        "A09",
+        "A06",
+        "A10",
+        "A11"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "656d7c6788ea66bcbba6085b27febb63197af668d2255a8f4b51d48c3b93a7d1",
+      "raw": "under the canopy [4]"
+    },
+    {
+      "scope": "full",
+      "id": "a08",
+      "method": "bm25",
+      "context": [
+        "A09",
+        "A06",
+        "A08",
+        "A10",
+        "A11"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "ee2f982bdbdbc1e1d0ee36c5d5e6e45a3aef9eefa7867dba86a52d8115ed22e8",
+      "raw": "canopy [4]"
+    },
+    {
+      "scope": "full",
+      "id": "a09",
+      "method": "bm25",
+      "context": [
+        "A08",
+        "A09",
+        "A10",
+        "A06",
+        "A15"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "46ff8b1acb0e5c8ab9f795b9af9cda4b9365dc1f6a163eab696f8a5d28891f2d",
+      "raw": "UNKNOWN [5]"
+    },
+    {
+      "scope": "full",
+      "id": "a09",
+      "method": "graph_fusion",
+      "context": [
+        "A08",
+        "A10",
+        "A06",
+        "A09",
+        "A07"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "e5ee410f68d99280a4f82a17e0716450b6016a3b09d4937654ce1028b097ef55",
+      "raw": "UNKNOWN"
+    },
+    {
+      "scope": "full",
+      "id": "a10",
+      "method": "graph_fusion",
+      "context": [
+        "A10",
+        "A09",
+        "A06",
+        "A08",
+        "B13"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "f912c51a977b5c165ce7595a81fb849b34db9f4408a7ef2285fd3260f366eb26",
+      "raw": "orchard lane [1]"
+    },
+    {
+      "scope": "full",
+      "id": "a10",
+      "method": "bm25",
+      "context": [
+        "A10",
+        "A09",
+        "A06",
+        "A08",
+        "B18"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "89c418ccc5481298d21b7c0f23d27c9f3433e2d49068718dc5c07f4840d5f497",
+      "raw": "orchard lane [1]"
+    },
+    {
+      "scope": "full",
+      "id": "a11",
+      "method": "bm25",
+      "context": [
+        "A06",
+        "A07",
+        "A09",
+        "A10",
+        "A08"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "ea7f6f4b208a6b538f0cc51e028e63eaaf0429ef73f40c71567434389d40e25c",
+      "raw": "Willow locker [2]"
+    },
+    {
+      "scope": "full",
+      "id": "a11",
+      "method": "graph_fusion",
+      "context": [
+        "A06",
+        "A09",
+        "A08",
+        "A10",
+        "A07"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "0d1f6631f2608845db145fcd6ba6c5e2c9d147dac857870d1fb3a5bbe58d5b65",
+      "raw": "Willow locker [5] [4] [1]"
+    },
+    {
+      "scope": "full",
+      "id": "a12",
+      "method": "graph_fusion",
+      "context": [
+        "A10",
+        "A09",
+        "A08",
+        "A06",
+        "C18"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "2d85aeae6423c444717f485f323ba7ed43cf69d2e1eb9b320ddc0f3fad649954",
+      "raw": "12 metres [3]"
+    },
+    {
+      "scope": "full",
+      "id": "a12",
+      "method": "bm25",
+      "context": [
+        "A10",
+        "A09",
+        "A06",
+        "C03",
+        "C18"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "00c21cfda0c0a4a076e2f389d8f357c4286ec87943db2049b3466e527ac55d7c",
+      "raw": "80"
+    },
+    {
+      "scope": "full",
+      "id": "a13",
+      "method": "bm25",
+      "context": [
+        "A11",
+        "A13",
+        "A15",
+        "A14",
+        "C13"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "70a91e5a44a5f74c2400b080057e264ef1909506b687a92d7156eb3fadb9a1ed",
+      "raw": "Veil [1] [4]"
+    },
+    {
+      "scope": "full",
+      "id": "a13",
+      "method": "graph_fusion",
+      "context": [
+        "A11",
+        "A13",
+        "A15",
+        "A14",
+        "B19"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "4e79655f6bceae34cfce4166b8dc2bacfdcd31e0feb7e3e9a3a4601b6cdab083",
+      "raw": "Veil [1] [4]"
+    },
+    {
+      "scope": "full",
+      "id": "a14",
+      "method": "graph_fusion",
+      "context": [
+        "A13",
+        "A11",
+        "A15",
+        "A12",
+        "A14"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "8629d6afea80c5b31df2ba2cb6b74713b167737f4ea637f7522520f1b6f8575f",
+      "raw": "striped card [1]"
+    },
+    {
+      "scope": "full",
+      "id": "a14",
+      "method": "bm25",
+      "context": [
+        "A13",
+        "A11",
+        "A15",
+        "A14",
+        "B19"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "ab751e021be6aaf3101d741eee5cbc00d31b9d2ba5d307884135d2ec4774f9c4",
+      "raw": "striped card [1]"
+    },
+    {
+      "scope": "full",
+      "id": "a15",
+      "method": "bm25",
+      "context": [
+        "A13",
+        "A15",
+        "A14",
+        "A11",
+        "B18"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "c09958bce3c5948bcf6b548e2f6dd84803d1d36ceb8c1f56bee618c43ddaeec5",
+      "raw": "14 verified snapshots [5]"
+    },
+    {
+      "scope": "full",
+      "id": "a15",
+      "method": "graph_fusion",
+      "context": [
+        "A13",
+        "A15",
+        "A14",
+        "A11",
+        "B19"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "387e7eb464b85a93a09f2030e299f9908f1f5baeeb69d22ef36d6185fc3b5ed4",
+      "raw": "linen sleeve [2]"
+    },
+    {
+      "scope": "full",
+      "id": "a16",
+      "method": "graph_fusion",
+      "context": [
+        "A15",
+        "A13",
+        "A14",
+        "A11",
+        "B19"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "c7bd9b31bf4830016c20e1f7e45dfa9bfef634f4fe190b96ff6de7aab6fe3368",
+      "raw": "twenty trips [1] [3]"
+    },
+    {
+      "scope": "full",
+      "id": "a16",
+      "method": "bm25",
+      "context": [
+        "A15",
+        "A14",
+        "A13",
+        "A11",
+        "C05"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "d9433067197ea29fc3c3795e0435ef6dc9de0ac03da386e3fb8e0e3e5189f884",
+      "raw": "twenty trips [1] [2]"
+    },
+    {
+      "scope": "full",
+      "id": "a17",
+      "method": "bm25",
+      "context": [
+        "A11",
+        "A12",
+        "A13",
+        "A15",
+        "B17"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "0728acd205fb77e0a60db792f0d82db7aa7da92341ae9793c464b360c07e2cda",
+      "raw": "copper binder [2] [1]"
+    },
+    {
+      "scope": "full",
+      "id": "a17",
+      "method": "graph_fusion",
+      "context": [
+        "A11",
+        "A13",
+        "A12",
+        "A15",
+        "A14"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "4c59cc95f4d7d5d6f1a6ad33e0a78e3cdc99373d98916863ccc626d16b76db4a",
+      "raw": "copper binder [3] [1]"
+    },
+    {
+      "scope": "full",
+      "id": "a18",
+      "method": "graph_fusion",
+      "context": [
+        "A11",
+        "A15",
+        "A13",
+        "A14",
+        "B19"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "797f8f5c0d29d783134b7b7f8c736fd4f34c57ef9a5c4b698b43ebbbc2827ac5",
+      "raw": "UNKNOWN"
+    },
+    {
+      "scope": "full",
+      "id": "a18",
+      "method": "bm25",
+      "context": [
+        "A11",
+        "A14",
+        "A15",
+        "A13",
+        "B19"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "0b780a8b7ad9ca593d0c8978cbb34bfd2af6b0a1df6db0d271e89a2ce0779c47",
+      "raw": "UNKNOWN"
+    },
+    {
+      "scope": "full",
+      "id": "a19",
+      "method": "bm25",
+      "context": [
+        "A16",
+        "A18",
+        "A20",
+        "A19",
+        "A13"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "c42dedc67c1080217e8337703a2d043a7970912b3fb4edc7f5fc3bc1ae5d0939",
+      "raw": "4"
+    },
+    {
+      "scope": "full",
+      "id": "a19",
+      "method": "graph_fusion",
+      "context": [
+        "A16",
+        "A18",
+        "A20",
+        "A19",
+        "A07"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "5e307c30f42bfde84b6b39e576db775ad124a05f2ca41f995201d6b13c318dea",
+      "raw": "4"
+    },
+    {
+      "scope": "full",
+      "id": "a20",
+      "method": "graph_fusion",
+      "context": [
+        "A16",
+        "A18",
+        "A20",
+        "A19",
+        "A07"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "8b694dd0331b902225ef4ea515e146ea8eb6801c291488b720afd75aa92e9129",
+      "raw": "UNKNOWN"
+    },
+    {
+      "scope": "full",
+      "id": "a20",
+      "method": "bm25",
+      "context": [
+        "A16",
+        "A07",
+        "A20",
+        "A18",
+        "A19"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "c3cfa8537839617cd11d70ed724722a45dfc6bd65b4465d26fee7a5c8efbb75b",
+      "raw": "mezzanine [4]"
+    },
+    {
+      "scope": "full",
+      "id": "a21",
+      "method": "bm25",
+      "context": [
+        "A18",
+        "A16",
+        "A19",
+        "A20",
+        "B06"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "a46aab7f88bd44e321ad90cbf59fcfecd9f0c6814815683ee3d7864164ecd931",
+      "raw": "12 metres [3] [1]"
+    },
+    {
+      "scope": "full",
+      "id": "a21",
+      "method": "graph_fusion",
+      "context": [
+        "A18",
+        "A16",
+        "A20",
+        "A19",
+        "A02"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "ce597ae21c719079eea9013abf00ff65cd12e7bb0d15af24ef51f0778b51c172",
+      "raw": "12 metres [3] [1]"
+    },
+    {
+      "scope": "full",
+      "id": "a22",
+      "method": "graph_fusion",
+      "context": [
+        "A20",
+        "A19",
+        "A18",
+        "A16",
+        "C13"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "c3e86158f7e0461abe9a91e3328ab177f2720b80c3f8d749fb5538a706532e97",
+      "raw": "1 signature [1]"
+    },
+    {
+      "scope": "full",
+      "id": "a22",
+      "method": "bm25",
+      "context": [
+        "A19",
+        "A20",
+        "A18",
+        "A16",
+        "C13"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "a6c40f347600d0cc8c8d462157c7c42752a18274050a2b8f6e43fb4cd95a387a",
+      "raw": "one"
+    },
+    {
+      "scope": "full",
+      "id": "a23",
+      "method": "bm25",
+      "context": [
+        "A16",
+        "A18",
+        "A19",
+        "A20",
+        "A13"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "6999a0a3f579cd4103e5f7460cf0363942bbff505dfbb91e8195a4853498ef57",
+      "raw": "[1]"
+    },
+    {
+      "scope": "full",
+      "id": "a23",
+      "method": "graph_fusion",
+      "context": [
+        "A16",
+        "A18",
+        "A20",
+        "A19",
+        "C12"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "708d0042ae363883135e875e2f7f13499069e8f373743548c6dedab06626935d",
+      "raw": "ferns [1]"
+    },
+    {
+      "scope": "full",
+      "id": "a24",
+      "method": "graph_fusion",
+      "context": [
+        "A16",
+        "A18",
+        "A20",
+        "A19",
+        "C18"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "5cd2157d77e3105e922a11afeff0c95dbb552cc31fd31cc542b95574abdd1b1a",
+      "raw": "UNKNOWN"
+    },
+    {
+      "scope": "full",
+      "id": "a24",
+      "method": "bm25",
+      "context": [
+        "A16",
+        "A19",
+        "A20",
+        "A18",
+        "B04"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "70f516eb3785dbfa8af37d2a16009df90d94deff184e5f42b1abf6f9b5cc168f",
+      "raw": "UNKNOWN"
+    },
+    {
+      "scope": "full",
+      "id": "b01",
+      "method": "bm25",
+      "context": [
+        "B01",
+        "B07",
+        "C13",
+        "B02",
+        "B03"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "eb16cb74f24ac7f7b4537349c6623d5e9b0f5097beef152ca4674bebbb4f918b",
+      "raw": "36 hours [1]"
+    },
+    {
+      "scope": "full",
+      "id": "b01",
+      "method": "graph_fusion",
+      "context": [
+        "B01",
+        "B02",
+        "B05",
+        "B03",
+        "B04"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "dc3dbe05a36b7723ea5cd195083413475cca5430d8537b366445197faab684ff",
+      "raw": "36 hours [1]"
+    },
+    {
+      "scope": "full",
+      "id": "b02",
+      "method": "graph_fusion",
+      "context": [
+        "B05",
+        "B03",
+        "B01",
+        "B19",
+        "B02"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "830da7139349bd8e2a7bbb23bc85ce02a3918dc77ceff913a75c3bd5952ed8a9",
+      "raw": "amber queue [5]"
+    },
+    {
+      "scope": "full",
+      "id": "b02",
+      "method": "bm25",
+      "context": [
+        "B02",
+        "B01",
+        "A07",
+        "B03",
+        "B05"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "c89a12b576c3e5226dcd1d4a3d7ae11b588bc0c24d2843dd9a2ab05bfdf33c11",
+      "raw": "last committed offset [1]"
+    },
+    {
+      "scope": "full",
+      "id": "b03",
+      "method": "bm25",
+      "context": [
+        "B05",
+        "C06",
+        "B01",
+        "B04",
+        "C12"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "68f8705a53ffb3353a07689a9f2a390337cbf391019bbe2983c935532042ef25",
+      "raw": "UNKNOWN"
+    },
+    {
+      "scope": "full",
+      "id": "b03",
+      "method": "graph_fusion",
+      "context": [
+        "B05",
+        "B01",
+        "B03",
+        "B02",
+        "A07"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "04e491c77aeb977d2c2ee857cafd0c65dc15d735683d93ce3546d9f5d491845b",
+      "raw": "UNKNOWN"
+    },
+    {
+      "scope": "full",
+      "id": "b04",
+      "method": "graph_fusion",
+      "context": [
+        "B03",
+        "B05",
+        "B01",
+        "B02",
+        "B13"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "24c528a2f57c6fbcadb22bb34c6980ff99256d4c71fc49221a0fc68d9f0d9366",
+      "raw": "240"
+    },
+    {
+      "scope": "full",
+      "id": "b04",
+      "method": "bm25",
+      "context": [
+        "B03",
+        "B05",
+        "C05",
+        "B01",
+        "B02"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "a27f74ca2cea90ca8928f48e052f71677a717fa5efd413927bf8ab13a0b26a72",
+      "raw": "240"
+    },
+    {
+      "scope": "full",
+      "id": "b05",
+      "method": "bm25",
+      "context": [
+        "B01",
+        "B02",
+        "B04",
+        "A09",
+        "B18"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "79f2966bd670c15b70433baeae92141284d1becfd387c29d6fd8c86e6d9d6a48",
+      "raw": "dispatch supervisor [3] [2]"
+    },
+    {
+      "scope": "full",
+      "id": "b05",
+      "method": "graph_fusion",
+      "context": [
+        "B01",
+        "B03",
+        "B02",
+        "B05",
+        "B04"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "b1591f27caa1ab7319565b499bc3faa0c37f7d0e11bb285fa7b1fa832370790e",
+      "raw": "dispatch supervisor [3] [5]"
+    },
+    {
+      "scope": "full",
+      "id": "b06",
+      "method": "graph_fusion",
+      "context": [
+        "B05",
+        "B01",
+        "B03",
+        "B02",
+        "A18"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "689dcba08e63487e015d110924db43ad6d029e7d367bfd792a4445d43ce9d463",
+      "raw": "UNKNOWN"
+    },
+    {
+      "scope": "full",
+      "id": "b06",
+      "method": "bm25",
+      "context": [
+        "B05",
+        "B03",
+        "B01",
+        "C18",
+        "C13"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "fef42efd67e8e67eb5984e7710dc62575ac55d60eefb29b84179f386b35dc86a",
+      "raw": "6 [1]"
+    },
+    {
+      "scope": "full",
+      "id": "b07",
+      "method": "bm25",
+      "context": [
+        "B06",
+        "B16",
+        "C13",
+        "B07",
+        "B10"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "8336d52c9d256eca97e6f5cef79636feb3988dc6b863d28de169e5a0af063a08",
+      "raw": "15 seconds [1]"
+    },
+    {
+      "scope": "full",
+      "id": "b07",
+      "method": "graph_fusion",
+      "context": [
+        "B06",
+        "B07",
+        "B10",
+        "B08",
+        "B16"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "b7fd532bac494994ee6c9a201098f834940775ff7ca8af55a857eddea92ef3ae",
+      "raw": "15 seconds [1]"
+    },
+    {
+      "scope": "full",
+      "id": "b08",
+      "method": "graph_fusion",
+      "context": [
+        "B07",
+        "B06",
+        "B08",
+        "B10",
+        "A17"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "fc507667ef4e633568366379a70ba6c2de74e0b07a760cc0addc71a7e3a041c2",
+      "raw": "cedar pool [2]"
+    },
+    {
+      "scope": "full",
+      "id": "b08",
+      "method": "bm25",
+      "context": [
+        "B07",
+        "B12",
+        "C05",
+        "B18",
+        "B08"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "665686fce52a4f819c18a683cf1e90f0669a2d64e10c9e572f7d6b266e2deba8",
+      "raw": "cedar pool [2] [1]"
+    },
+    {
+      "scope": "full",
+      "id": "b09",
+      "method": "bm25",
+      "context": [
+        "C13",
+        "B06",
+        "C15",
+        "C06",
+        "B08"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "b17fae1d9c294840b2f430486cc5190c4dde2944ff52e12fe1a57e78cad43f4a",
+      "raw": "commit watermark [3] [2]"
+    },
+    {
+      "scope": "full",
+      "id": "b09",
+      "method": "graph_fusion",
+      "context": [
+        "B06",
+        "B10",
+        "B08",
+        "B07",
+        "C15"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "3ae218eae4c6e9777de04ef873b7d2e0b5dc4181864cd1393336e953f90c6827",
+      "raw": "UNKNOWN"
+    },
+    {
+      "scope": "full",
+      "id": "b10",
+      "method": "graph_fusion",
+      "context": [
+        "B08",
+        "B10",
+        "B07",
+        "B06",
+        "A19"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "6d5513b6238f5e14de70759020e2fa2e69362bc83a5394e3069c2eca96ad386f",
+      "raw": "3"
+    },
+    {
+      "scope": "full",
+      "id": "b10",
+      "method": "bm25",
+      "context": [
+        "B08",
+        "B10",
+        "A19",
+        "C13",
+        "B07"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "605bd11e43d507b36dc1506a067e9f74df2a0dc0800de7c75432872f0de864f3",
+      "raw": "three"
+    },
+    {
+      "scope": "full",
+      "id": "b11",
+      "method": "bm25",
+      "context": [
+        "B07",
+        "B09",
+        "B05",
+        "B04",
+        "A09"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "9bd73dfea76d7db7bf6f533b8a6cfe8cc54597ae6fd98b3b05711d29d9778cbf",
+      "raw": "12"
+    },
+    {
+      "scope": "full",
+      "id": "b11",
+      "method": "graph_fusion",
+      "context": [
+        "B07",
+        "B05",
+        "B13",
+        "B06",
+        "B09"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "8dfc6cbc8dfbb96791f094c2508a0552b40b0ae38cac0e39b21361de107b4517",
+      "raw": "12"
+    },
+    {
+      "scope": "full",
+      "id": "b12",
+      "method": "graph_fusion",
+      "context": [
+        "B06",
+        "B07",
+        "B08",
+        "B10",
+        "C15"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "e413d896cd91831f90c6841dcf228741804bda294ca28417ea70774d40cb9d84",
+      "raw": "[1]"
+    },
+    {
+      "scope": "full",
+      "id": "b12",
+      "method": "bm25",
+      "context": [
+        "B06",
+        "C13",
+        "C15",
+        "B07",
+        "B08"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "b3d905f2485cdb63e88e828fc911ce8d905901cdb6ff7c52d48ecb037c493ae9",
+      "raw": "[4]"
+    },
+    {
+      "scope": "full",
+      "id": "b13",
+      "method": "bm25",
+      "context": [
+        "B11",
+        "C13",
+        "A14",
+        "B01",
+        "B15"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "01194fa22a15dbe6512a5df22e3a5ea909608946ba41afd482eb705286c33a30",
+      "raw": "8 minutes [1]"
+    },
+    {
+      "scope": "full",
+      "id": "b13",
+      "method": "graph_fusion",
+      "context": [
+        "B11",
+        "B13",
+        "B12",
+        "B15",
+        "A13"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "4d7e7d1ba39660c0e63457d06b7045ac9a6b8d29784cc052fc8236fc2a7eb5ee",
+      "raw": "8 minutes [1]"
+    },
+    {
+      "scope": "full",
+      "id": "b14",
+      "method": "graph_fusion",
+      "context": [
+        "B12",
+        "B11",
+        "B15",
+        "B13",
+        "B17"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "63fa166446b1a009e084e54010c8136219177158a43030740b50e385520cbf7e",
+      "raw": "intermittent [3]"
+    },
+    {
+      "scope": "full",
+      "id": "b14",
+      "method": "bm25",
+      "context": [
+        "B12",
+        "B11",
+        "B15",
+        "A13",
+        "B03"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "6d6d615512fb4de4b17597512aee23a78aa774578832650379d7109083dbf19c",
+      "raw": "intermittent [5]"
+    },
+    {
+      "scope": "full",
+      "id": "b15",
+      "method": "bm25",
+      "context": [
+        "B11",
+        "B15",
+        "B13",
+        "B12",
+        "C13"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "dc8ca59f161514e0d7708c1dd8960dd11566b7a1a5605225bb8719e1f937f081",
+      "raw": "elapsed interval and the destination rotation [3]"
+    },
+    {
+      "scope": "full",
+      "id": "b15",
+      "method": "graph_fusion",
+      "context": [
+        "B11",
+        "B13",
+        "B15",
+        "B12",
+        "A12"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "fdc329dd6747f212f006590dda50ad091c7a992cbe080c2e3652ce245a138866",
+      "raw": "[1]"
+    },
+    {
+      "scope": "full",
+      "id": "b16",
+      "method": "graph_fusion",
+      "context": [
+        "B13",
+        "B15",
+        "B11",
+        "B03",
+        "B18"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "de9e1a452a5d66a88a64c0de3538960ccb7db4b96aa096c4ad717bd80aeb3c12",
+      "raw": "4 minutes [1]"
+    },
+    {
+      "scope": "full",
+      "id": "b16",
+      "method": "bm25",
+      "context": [
+        "B13",
+        "B15",
+        "B12",
+        "B11",
+        "B03"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "2a4c9626ce85163046a58daa2f1141a9d613f3810e0407e95593a984dc51044e",
+      "raw": "4 minutes [1]"
+    },
+    {
+      "scope": "full",
+      "id": "b17",
+      "method": "bm25",
+      "context": [
+        "B14",
+        "B12",
+        "B13",
+        "B15",
+        "B04"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "dc2fc1b843d685e427fbd2bd102c348f4468b7fc0a958f05fb17bfaa37340493",
+      "raw": "12 metres [3] [1]"
+    },
+    {
+      "scope": "full",
+      "id": "b17",
+      "method": "graph_fusion",
+      "context": [
+        "B12",
+        "B14",
+        "B13",
+        "B15",
+        "B11"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "484a9e24e5eb96717b0e1574828a90011ec3f3c3f83294b965e9e891b9c669e4",
+      "raw": "Flintmere watch journal [3] [1]"
+    },
+    {
+      "scope": "full",
+      "id": "b18",
+      "method": "graph_fusion",
+      "context": [
+        "B15",
+        "B11",
+        "B13",
+        "B12",
+        "B04"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "fff5b92d7969daade23efeb25fb2b75f886f36e7e9cbe820d907b5987825802c",
+      "raw": "UNKNOWN"
+    },
+    {
+      "scope": "full",
+      "id": "b18",
+      "method": "bm25",
+      "context": [
+        "B15",
+        "B12",
+        "B13",
+        "B11",
+        "B01"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "6d22ab2128b8f81812256815bf2ad76ad6d9cd9b5b0b946d3f6166e1a7c70f78",
+      "raw": "36 hours [5]"
+    },
+    {
+      "scope": "full",
+      "id": "b19",
+      "method": "bm25",
+      "context": [
+        "B16",
+        "C13",
+        "A09",
+        "B04",
+        "B17"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "8bd985b647ae9daf8ea8f96b24acd089c8120fb0198c9ad7fa8042f8991216f3",
+      "raw": "80 rows"
+    },
+    {
+      "scope": "full",
+      "id": "b19",
+      "method": "graph_fusion",
+      "context": [
+        "B16",
+        "B17",
+        "B20",
+        "B18",
+        "B19"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "a65ba74acc74203df5f9df3b7ae434039e9cdc30cefb360f3ebfd9b6c3242613",
+      "raw": "80 rows"
+    },
+    {
+      "scope": "full",
+      "id": "b20",
+      "method": "graph_fusion",
+      "context": [
+        "B18",
+        "B17",
+        "B16",
+        "B20",
+        "C06"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "04542a05739f3e03767072e4180894c16db460efda1c408a26b2a4ea433b18de",
+      "raw": "manifest"
+    },
+    {
+      "scope": "full",
+      "id": "b20",
+      "method": "bm25",
+      "context": [
+        "B18",
+        "C17",
+        "B17",
+        "A07",
+        "B08"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "e079dbdb42faca13a38bc4559262b07b212d8be7a4350d676bf183fc6a3f9e8e",
+      "raw": "UNKNOWN"
+    },
+    {
+      "scope": "full",
+      "id": "b21",
+      "method": "bm25",
+      "context": [
+        "B17",
+        "B16",
+        "C13",
+        "B18",
+        "B20"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "db6d37b5cef2aed68cba6eef75c49c4ea1823e32d1c0646d00be9e572e619b22",
+      "raw": "suspect"
+    },
+    {
+      "scope": "full",
+      "id": "b21",
+      "method": "graph_fusion",
+      "context": [
+        "B17",
+        "B16",
+        "B18",
+        "B20",
+        "B04"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "67e1c515db2e9b26f6922debe5907296634e16f44dea0dc40f5716d688d8bc30",
+      "raw": "suspect [2]"
+    },
+    {
+      "scope": "full",
+      "id": "b22",
+      "method": "graph_fusion",
+      "context": [
+        "B18",
+        "B20",
+        "B16",
+        "B03",
+        "A05"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "9dda13883ec498ce4b3c9da487c566a972330088106190820bef73e1404618ca",
+      "raw": "14"
+    },
+    {
+      "scope": "full",
+      "id": "b22",
+      "method": "bm25",
+      "context": [
+        "B18",
+        "B20",
+        "A05",
+        "B13",
+        "B03"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "cee266a6432e30173c9c5d8d28269f06e352f57dd8b20c4d6d40c4b89646b675",
+      "raw": "14"
+    },
+    {
+      "scope": "full",
+      "id": "b23",
+      "method": "bm25",
+      "context": [
+        "B19",
+        "B17",
+        "B18",
+        "B10",
+        "B01"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "336aaac0c4b675b72b091421f4b1eb1b859e3417f3627e193c077c4d288eef00",
+      "raw": "90 minutes [3]"
+    },
+    {
+      "scope": "full",
+      "id": "b23",
+      "method": "graph_fusion",
+      "context": [
+        "B17",
+        "B19",
+        "B15",
+        "B18",
+        "B16"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "4d7dd781a03ef820ebbb88b885a23f98184050afe5c9ee414d1b4ad3df288f2c",
+      "raw": "90 minutes [1]"
+    },
+    {
+      "scope": "full",
+      "id": "b24",
+      "method": "graph_fusion",
+      "context": [
+        "B16",
+        "B17",
+        "B18",
+        "B20",
+        "A15"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "162c3d26259da04bb9ac462dcf96ce00cb6dcb50612a61de09e059aef7441332",
+      "raw": "UNKNOWN"
+    },
+    {
+      "scope": "full",
+      "id": "b24",
+      "method": "bm25",
+      "context": [
+        "B16",
+        "B17",
+        "C13",
+        "A15",
+        "B18"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "d69fe26c820f3ee7d9c501e4c09cee608762f27bbfbda9b187536a88d2e5f995",
+      "raw": "UNKNOWN"
+    },
+    {
+      "scope": "full",
+      "id": "c01",
+      "method": "bm25",
+      "context": [
+        "C01",
+        "C05",
+        "C03",
+        "C04",
+        "C13"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "8c556c45e44f87610489f0cd6481f3cb74b81c21da5a7c67a39ef6efedf3c34d",
+      "raw": "12 metres [1]"
+    },
+    {
+      "scope": "full",
+      "id": "c01",
+      "method": "graph_fusion",
+      "context": [
+        "C01",
+        "C05",
+        "C03",
+        "C04",
+        "A11"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "742efb0353f0521d156e42eb7b586f28d6cf555e9f7a824d3547e01446f4fde6",
+      "raw": "12 metres [1]"
+    },
+    {
+      "scope": "full",
+      "id": "c02",
+      "method": "graph_fusion",
+      "context": [
+        "C01",
+        "C03",
+        "C05",
+        "C04",
+        "B07"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "43d36c85f11f5e34581c100c0d454bf542e418a4a4266bb1db1b53e7916a097f",
+      "raw": "UNKNOWN"
+    },
+    {
+      "scope": "full",
+      "id": "c02",
+      "method": "bm25",
+      "context": [
+        "C01",
+        "C06",
+        "C04",
+        "C03",
+        "C12"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "03daa15bb8c52734357864d510372043b160d39a644590576842ca8f1cafd7fa",
+      "raw": "UNKNOWN"
+    },
+    {
+      "scope": "full",
+      "id": "c03",
+      "method": "bm25",
+      "context": [
+        "C03",
+        "C05",
+        "C04",
+        "C01",
+        "A15"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "3c5541cdb8f02e8a06a95127c48a8c47a64804f9920d057321f61b109ff44d19",
+      "raw": "tinted wax [3]"
+    },
+    {
+      "scope": "full",
+      "id": "c03",
+      "method": "graph_fusion",
+      "context": [
+        "C03",
+        "C04",
+        "C05",
+        "C01",
+        "A11"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "d8792470963f328934c745be10a1a2382c5624a7ba34f01d68a930a804345a81",
+      "raw": "tinted wax [3]"
+    },
+    {
+      "scope": "full",
+      "id": "c04",
+      "method": "graph_fusion",
+      "context": [
+        "C03",
+        "C05",
+        "C01",
+        "C04",
+        "C08"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "1983724cc4e8a3964fb146d5d5658c5fe461c5d8d670235c6a58ef5257f5816c",
+      "raw": "40 lux [2]"
+    },
+    {
+      "scope": "full",
+      "id": "c04",
+      "method": "bm25",
+      "context": [
+        "C03",
+        "C05",
+        "C01",
+        "A14",
+        "C04"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "c54f099e0890237b88d9c2166cc8423677ec7de51cb4fc28a3dcf9dd851fd807",
+      "raw": "4 lux [2]"
+    },
+    {
+      "scope": "full",
+      "id": "c05",
+      "method": "bm25",
+      "context": [
+        "C01",
+        "C02",
+        "C05",
+        "C11",
+        "A13"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "7cd2ee37a443d1397f5b8a272fe197dfc42a9a6d45a9ba6699ae5e4667757bde",
+      "raw": "charcoal felt [2]"
+    },
+    {
+      "scope": "full",
+      "id": "c05",
+      "method": "graph_fusion",
+      "context": [
+        "C01",
+        "C05",
+        "C03",
+        "C02",
+        "C04"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "8855d1abbdb31d7366a6833f03941de7be47cae9a220617ce290810d068f90ff",
+      "raw": "charcoal felt [4]"
+    },
+    {
+      "scope": "full",
+      "id": "c06",
+      "method": "graph_fusion",
+      "context": [
+        "C05",
+        "C01",
+        "C03",
+        "C04",
+        "C06"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "e4cab88cc346daeb5b45e8e71fe0b6b1fee3c2f3fc1ec1280312641be8e60d93",
+      "raw": "UNKNOWN"
+    },
+    {
+      "scope": "full",
+      "id": "c06",
+      "method": "bm25",
+      "context": [
+        "C05",
+        "C03",
+        "C01",
+        "A05",
+        "A03"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "8271a5147295b43c3a63729920aee4f0360a7a19b6f1804fd2d6062aeadb3621",
+      "raw": "UNKNOWN"
+    },
+    {
+      "scope": "full",
+      "id": "c07",
+      "method": "bm25",
+      "context": [
+        "C06",
+        "C08",
+        "C10",
+        "C09",
+        "A13"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "72e82b5df17c89e8a2cf661282562398886df7151eeb20d092dae3a8960086e3",
+      "raw": "cobalt bead [1]"
+    },
+    {
+      "scope": "full",
+      "id": "c07",
+      "method": "graph_fusion",
+      "context": [
+        "C06",
+        "C10",
+        "C08",
+        "C09",
+        "A13"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "ad59ac4b372d01d84e3656c46dc9165dd7c38e396d3f7ce75ad04ce34a36516b",
+      "raw": "cobalt bead [1]"
+    },
+    {
+      "scope": "full",
+      "id": "c08",
+      "method": "graph_fusion",
+      "context": [
+        "C06",
+        "C09",
+        "C10",
+        "C08",
+        "A03"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "0db18da5c49c07ec20c66ed1e14ebab50055c9b5fefa84e50b40e4d3e723c27e",
+      "raw": "star fracture [1]"
+    },
+    {
+      "scope": "full",
+      "id": "c08",
+      "method": "bm25",
+      "context": [
+        "C06",
+        "C08",
+        "C09",
+        "C10",
+        "C17"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "95459516e1f8bdb308ce515e50036984fbbfac35ab93a231e80a2fbe22149b98",
+      "raw": "star fracture [1]"
+    },
+    {
+      "scope": "full",
+      "id": "c09",
+      "method": "bm25",
+      "context": [
+        "A07",
+        "B18",
+        "A05",
+        "A04",
+        "C14"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "dd6392f0b2066fa65bdb85ab10b0993b17e7d26084a75cc47a20f97c7ed03496",
+      "raw": "UNKNOWN"
+    },
+    {
+      "scope": "full",
+      "id": "c09",
+      "method": "graph_fusion",
+      "context": [
+        "C09",
+        "C14",
+        "C06",
+        "C08",
+        "C10"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "664100d07bd449cfe16a0e46a281786e94da477b366c62cf02c1da86f425550e",
+      "raw": "thin leather washer [2]"
+    },
+    {
+      "scope": "full",
+      "id": "c10",
+      "method": "graph_fusion",
+      "context": [
+        "C08",
+        "C10",
+        "C09",
+        "C11",
+        "C06"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "d00fde34443d82c9d202724c0f8a8f4492afe348107a06595e1d984b9cfeb2c9",
+      "raw": "directional horns [2]"
+    },
+    {
+      "scope": "full",
+      "id": "c10",
+      "method": "bm25",
+      "context": [
+        "C08",
+        "C10",
+        "A02",
+        "A10",
+        "A04"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "dbca900af6af36735ad2c1404506b09fc0a2a9249236c056b663f291b84d385b",
+      "raw": "directional horns [2]"
+    },
+    {
+      "scope": "full",
+      "id": "c11",
+      "method": "bm25",
+      "context": [
+        "C07",
+        "C06",
+        "A11",
+        "C10",
+        "C09"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "2741d1a59d53a792327d49dc0169648116e10004879084b8504f3b23c6b19fce",
+      "raw": "cork wedges [2]"
+    },
+    {
+      "scope": "full",
+      "id": "c11",
+      "method": "graph_fusion",
+      "context": [
+        "C07",
+        "C06",
+        "C10",
+        "C09",
+        "A11"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "f405fa6b97592a7c6a2da7863e110aecb094c96a8daa7ffe3e0421bc00c3e18d",
+      "raw": "cork wedges [2]"
+    },
+    {
+      "scope": "full",
+      "id": "c12",
+      "method": "graph_fusion",
+      "context": [
+        "C06",
+        "C10",
+        "C09",
+        "C08",
+        "A01"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "4ca0b2b8ec57df7b1bc593553470fc2834ae80dfbd9ef02777858d2bf79c2892",
+      "raw": "UNKNOWN"
+    },
+    {
+      "scope": "full",
+      "id": "c12",
+      "method": "bm25",
+      "context": [
+        "C06",
+        "A10",
+        "C08",
+        "C09",
+        "C10"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "c5b99a44366ea0c1068c71e7ebe1b0293895131870f0a821d5092878f6e3257a",
+      "raw": "UNKNOWN"
+    },
+    {
+      "scope": "full",
+      "id": "c13",
+      "method": "bm25",
+      "context": [
+        "C11",
+        "C13",
+        "C15",
+        "C14",
+        "A07"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "40b2bf32926560e034cc119faade6266d89503a3d861499f3131fd4d84dc9fe4",
+      "raw": "9"
+    },
+    {
+      "scope": "full",
+      "id": "c13",
+      "method": "graph_fusion",
+      "context": [
+        "C11",
+        "C13",
+        "C15",
+        "C14",
+        "A07"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "40b2bf32926560e034cc119faade6266d89503a3d861499f3131fd4d84dc9fe4",
+      "raw": "9"
+    },
+    {
+      "scope": "full",
+      "id": "c14",
+      "method": "graph_fusion",
+      "context": [
+        "C13",
+        "C14",
+        "C15",
+        "C11",
+        "A11"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "f742022ea008b0767bf1bc661bedf21b95f99d0ce1c4944c2f3eee1e80436a03",
+      "raw": "bittern"
+    },
+    {
+      "scope": "full",
+      "id": "c14",
+      "method": "bm25",
+      "context": [
+        "C13",
+        "C15",
+        "B18",
+        "C11",
+        "C14"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "108425bd74f760653913c69c99fb7297f8a591a0b2d1ab502ce6913a985d5992",
+      "raw": "bittern"
+    },
+    {
+      "scope": "full",
+      "id": "c15",
+      "method": "bm25",
+      "context": [
+        "C14",
+        "C15",
+        "C13",
+        "C11",
+        "A01"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "7cb2266a83d0ea35edde8b5ad8c376c4e3ab9d38338971a43cd893701a534be6",
+      "raw": "stiff splice [1]"
+    },
+    {
+      "scope": "full",
+      "id": "c15",
+      "method": "graph_fusion",
+      "context": [
+        "C14",
+        "C11",
+        "C13",
+        "C15",
+        "A01"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "6f06e61fae6a4eeaeef77fcbbf2eac80672247cd0497a87f1318e253c5cab25f",
+      "raw": "stiff splice [1]"
+    },
+    {
+      "scope": "full",
+      "id": "c16",
+      "method": "graph_fusion",
+      "context": [
+        "C15",
+        "C13",
+        "C11",
+        "C14",
+        "B11"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "18aa76bd4dbf2a84cc370d02a7ab12301af5608179e822fd13bfe7facf2a38cb",
+      "raw": "habitat type [1]"
+    },
+    {
+      "scope": "full",
+      "id": "c16",
+      "method": "bm25",
+      "context": [
+        "C13",
+        "C15",
+        "B13",
+        "C11",
+        "C05"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "b818111be9914419672b6d598ed8b9786d2084a5d4e0c861d172de10252d63ec",
+      "raw": "habitat type [2]"
+    },
+    {
+      "scope": "full",
+      "id": "c17",
+      "method": "bm25",
+      "context": [
+        "C11",
+        "C12",
+        "C14",
+        "C13",
+        "A02"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "cb5d61184c84f773970fc64c4d67130061cd3c67a9d5976980cab08d3b1d55d0",
+      "raw": "sapphire guide [2]"
+    },
+    {
+      "scope": "full",
+      "id": "c17",
+      "method": "graph_fusion",
+      "context": [
+        "C11",
+        "C13",
+        "C14",
+        "C12",
+        "C15"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "6fdf27c2a4e8a91ce35006cdcc09583fbae16c60ac0217935beff0af2c128383",
+      "raw": "sapphire guide [4]"
+    },
+    {
+      "scope": "full",
+      "id": "c18",
+      "method": "graph_fusion",
+      "context": [
+        "C11",
+        "C13",
+        "C14",
+        "C15",
+        "B15"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "75d15dbd2485d8bcd52c8228b5166180496e807393e10eed968e9e7a43cb2a02",
+      "raw": "7"
+    },
+    {
+      "scope": "full",
+      "id": "c18",
+      "method": "bm25",
+      "context": [
+        "C11",
+        "C13",
+        "C15",
+        "C14",
+        "A07"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "5f6a95de3fd34f0e2ab64d286a3b52d1f5ee79ee9bd7f565eed4115712747ece",
+      "raw": "UNKNOWN"
+    },
+    {
+      "scope": "full",
+      "id": "c19",
+      "method": "bm25",
+      "context": [
+        "C16",
+        "C19",
+        "C18",
+        "C20",
+        "C13"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "94b9d9db7ea37f57eefd37c0cc3ff15eef4bc334c22a4aed04c9a74870c7bb7a",
+      "raw": "6 [1]"
+    },
+    {
+      "scope": "full",
+      "id": "c19",
+      "method": "graph_fusion",
+      "context": [
+        "C16",
+        "C19",
+        "C18",
+        "C20",
+        "B16"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "a8c5bb2b06f3fb874b9f0331760f13aa42610a6e6a1020dfbf55d98ae786b593",
+      "raw": "6"
+    },
+    {
+      "scope": "full",
+      "id": "c20",
+      "method": "graph_fusion",
+      "context": [
+        "C19",
+        "C16",
+        "C18",
+        "C20",
+        "A07"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "e87742cf5a5416e9ea4054a863c53875e9a42e2da654b9bee75221d379ff6fbf",
+      "raw": "chain stitch [1]"
+    },
+    {
+      "scope": "full",
+      "id": "c20",
+      "method": "bm25",
+      "context": [
+        "C19",
+        "C18",
+        "C16",
+        "C20",
+        "A07"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "6892309172d992f7657cec4a70761b6e2a6cb2e8edf1fcf20d52cab4586e380d",
+      "raw": "chain stitch [1]"
+    },
+    {
+      "scope": "full",
+      "id": "c21",
+      "method": "bm25",
+      "context": [
+        "C18",
+        "C19",
+        "C16",
+        "C20",
+        "A07"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "6fac154b221fcedf6027741d457ae6a017b9168b0bf38d049c56af6759a73820",
+      "raw": "UNKNOWN"
+    },
+    {
+      "scope": "full",
+      "id": "c21",
+      "method": "graph_fusion",
+      "context": [
+        "C18",
+        "C19",
+        "C16",
+        "C20",
+        "B14"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "94285cc072621cee90f15f8ca0759c2b8e42e696538d79ed2eeff627a63ff85f",
+      "raw": "UNKNOWN"
+    },
+    {
+      "scope": "full",
+      "id": "c22",
+      "method": "graph_fusion",
+      "context": [
+        "C20",
+        "C18",
+        "C19",
+        "C16",
+        "B07"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "a015e53197fccdf137bbae09eda9c9b690bee51029a768bf7a12aaefddb353d0",
+      "raw": "rigid panel [1]"
+    },
+    {
+      "scope": "full",
+      "id": "c22",
+      "method": "bm25",
+      "context": [
+        "C20",
+        "C18",
+        "C19",
+        "C16",
+        "B14"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "1102baf9c748d7e2cae681c7a2dd0ec89e125e5c9639693e1d5f4d8610ad0fbb",
+      "raw": "rigid panel [1]"
+    },
+    {
+      "scope": "full",
+      "id": "c23",
+      "method": "bm25",
+      "context": [
+        "C16",
+        "C17",
+        "C19",
+        "C18",
+        "C20"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "d2ad2284a34b51a3502186c9498370b5361ed0d106dcc22af45f6e5eb59c0c5d",
+      "raw": "green filter [2]"
+    },
+    {
+      "scope": "full",
+      "id": "c23",
+      "method": "graph_fusion",
+      "context": [
+        "C16",
+        "C19",
+        "C18",
+        "C20",
+        "C17"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "74d38d07f9235c028498ed7f5afaa4f1d2f897d30b163e9420cba67bf3e1f127",
+      "raw": "green filter [5]"
+    },
+    {
+      "scope": "full",
+      "id": "c24",
+      "method": "graph_fusion",
+      "context": [
+        "C19",
+        "C18",
+        "C16",
+        "C20",
+        "B12"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "d95e722fe9a770b9bdd374aa6946d06372426be68566f9fa8a4204fe7daef525",
+      "raw": "12 metres [3]"
+    },
+    {
+      "scope": "full",
+      "id": "c24",
+      "method": "bm25",
+      "context": [
+        "C19",
+        "C18",
+        "C16",
+        "C20",
+        "A06"
+      ],
+      "visible": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "900b2a4e15fbc51e9428b17a7eee37ed33954b1fd35efa403aa011f13923a89b",
+      "raw": "12 metres [3]"
+    },
+    {
+      "scope": "diagnostic",
+      "id": "a05",
+      "method": "bm25",
+      "context": [
+        "A01",
+        "A03",
+        "A02",
+        "A05",
+        "A04"
+      ],
+      "visible": [
+        1,
+        3
+      ],
+      "condition": "ordered",
+      "prompt": "36bed7d4fe749d0b1adc39f00f850e202f0792ecaeaef9ec25d5f2c5adcee23e",
+      "raw": "Juniper [3] [1]"
+    },
+    {
+      "scope": "diagnostic",
+      "id": "a05",
+      "method": "graph_fusion",
+      "context": [
+        "A01",
+        "A04",
+        "A05",
+        "A03",
+        "A02"
+      ],
+      "visible": [
+        1,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "11aec410460a58edc224f27ceb7a39d2998d8e523be1a59c66256e47cdcc5908",
+      "raw": "Juniper [5] [1]"
+    },
+    {
+      "scope": "diagnostic",
+      "id": "a11",
+      "method": "bm25",
+      "context": [
+        "A06",
+        "A07",
+        "A09",
+        "A10",
+        "A08"
+      ],
+      "visible": [
+        1,
+        2
+      ],
+      "condition": "ordered",
+      "prompt": "cc8b5f309c71b25d81ef6431cb80f582088c752dabf367b040b527311e2a6f99",
+      "raw": "Willow locker [2] [1]"
+    },
+    {
+      "scope": "diagnostic",
+      "id": "a11",
+      "method": "graph_fusion",
+      "context": [
+        "A06",
+        "A09",
+        "A08",
+        "A10",
+        "A07"
+      ],
+      "visible": [
+        1,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "4a4112fed5ddeebd2956a7cc3a7fdb8c1702f1c83fa9528018a73dedf47a9f94",
+      "raw": "Willow locker [5] [1]"
+    },
+    {
+      "scope": "diagnostic",
+      "id": "a17",
+      "method": "bm25",
+      "context": [
+        "A11",
+        "A12",
+        "A13",
+        "A15",
+        "B17"
+      ],
+      "visible": [
+        1,
+        2
+      ],
+      "condition": "ordered",
+      "prompt": "1bb1a31a9fe2683c47e4201f57953916b4ed2ffc7972798d42cc17ee89d0dda2",
+      "raw": "copper binder [3] [1]"
+    },
+    {
+      "scope": "diagnostic",
+      "id": "a17",
+      "method": "graph_fusion",
+      "context": [
+        "A11",
+        "A13",
+        "A12",
+        "A15",
+        "A14"
+      ],
+      "visible": [
+        1,
+        3
+      ],
+      "condition": "ordered",
+      "prompt": "15a4af8c5a74fe1b3c0b39f677a5d7dc5272bec952c5a9e880ceaf1dfabbefce",
+      "raw": "copper binder [3] [1]"
+    },
+    {
+      "scope": "diagnostic",
+      "id": "b05",
+      "method": "bm25",
+      "context": [
+        "B01",
+        "B02",
+        "B04",
+        "A09",
+        "B18"
+      ],
+      "visible": [
+        2,
+        3
+      ],
+      "condition": "ordered",
+      "prompt": "88e219699ac2a2ebdc35fc27614fab2e267a867b117ef3bb843dbc79cc94e56b",
+      "raw": "dispatch supervisor [3] [2]"
+    },
+    {
+      "scope": "diagnostic",
+      "id": "b05",
+      "method": "graph_fusion",
+      "context": [
+        "B01",
+        "B03",
+        "B02",
+        "B05",
+        "B04"
+      ],
+      "visible": [
+        3,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "2a9c97a6da177800b65aae5b56a6ec4e7e87e9ff37eb44490d918de5028fc13c",
+      "raw": "dispatch supervisor [5] [3]"
+    },
+    {
+      "scope": "diagnostic",
+      "id": "b11",
+      "method": "bm25",
+      "context": [
+        "B07",
+        "B09",
+        "B05",
+        "B04",
+        "A09"
+      ],
+      "visible": [
+        1,
+        2
+      ],
+      "condition": "ordered",
+      "prompt": "4b7874999069fb6902bd111b9b79270c2762b4a8ae420d69dd4516f372555d8f",
+      "raw": "12 workers"
+    },
+    {
+      "scope": "diagnostic",
+      "id": "b11",
+      "method": "graph_fusion",
+      "context": [
+        "B07",
+        "B05",
+        "B13",
+        "B06",
+        "B09"
+      ],
+      "visible": [
+        1,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "78c4e2cb4d68cb295e5d8612176d6e56d530736c4c3db4e9287c392e48e04832",
+      "raw": "12 workers"
+    },
+    {
+      "scope": "diagnostic",
+      "id": "b17",
+      "method": "bm25",
+      "context": [
+        "B14",
+        "B12",
+        "B13",
+        "B15",
+        "B04"
+      ],
+      "visible": [
+        1,
+        2
+      ],
+      "condition": "ordered",
+      "prompt": "d0071ac0355e9e55e898093e4349e8e3ad0c7305747ff50c62f3dfbf3bb6a519",
+      "raw": "watch journal [2] [1]"
+    },
+    {
+      "scope": "diagnostic",
+      "id": "b17",
+      "method": "graph_fusion",
+      "context": [
+        "B12",
+        "B14",
+        "B13",
+        "B15",
+        "B11"
+      ],
+      "visible": [
+        1,
+        2
+      ],
+      "condition": "ordered",
+      "prompt": "8355096a2abf4e3bc24cd92a2fcbed579c82f7c93757a341f5a00492126bb6ff",
+      "raw": "watch journal [4] [2]"
+    },
+    {
+      "scope": "diagnostic",
+      "id": "b23",
+      "method": "bm25",
+      "context": [
+        "B19",
+        "B17",
+        "B18",
+        "B10",
+        "B01"
+      ],
+      "visible": [
+        1,
+        2
+      ],
+      "condition": "ordered",
+      "prompt": "d74c826c9049a9c490fe3a16cc3970bab039b2638f91fe077af3bbbf9ac7e785",
+      "raw": "90 minutes [1]"
+    },
+    {
+      "scope": "diagnostic",
+      "id": "b23",
+      "method": "graph_fusion",
+      "context": [
+        "B17",
+        "B19",
+        "B15",
+        "B18",
+        "B16"
+      ],
+      "visible": [
+        1,
+        2
+      ],
+      "condition": "ordered",
+      "prompt": "071631b1bd29ea1cf1c38881a166cb8d416b173b9714657e1c4995ecd2267769",
+      "raw": "90 minutes [2] [1]"
+    },
+    {
+      "scope": "diagnostic",
+      "id": "c05",
+      "method": "bm25",
+      "context": [
+        "C01",
+        "C02",
+        "C05",
+        "C11",
+        "A13"
+      ],
+      "visible": [
+        1,
+        2
+      ],
+      "condition": "ordered",
+      "prompt": "fabd088143e95404ef422790983d75337fcec152d01ec5bd3772eda9eb9427c2",
+      "raw": " charcoal felt [2] [1]"
+    },
+    {
+      "scope": "diagnostic",
+      "id": "c05",
+      "method": "graph_fusion",
+      "context": [
+        "C01",
+        "C05",
+        "C03",
+        "C02",
+        "C04"
+      ],
+      "visible": [
+        1,
+        4
+      ],
+      "condition": "ordered",
+      "prompt": "680354912db4d59634a8d77a3ad9c6a68b420fd9a4e29603e191a42609ef7ffe",
+      "raw": "charcoal felt [4] [1]"
+    },
+    {
+      "scope": "diagnostic",
+      "id": "c11",
+      "method": "bm25",
+      "context": [
+        "C07",
+        "C06",
+        "A11",
+        "C10",
+        "C09"
+      ],
+      "visible": [
+        1,
+        2
+      ],
+      "condition": "ordered",
+      "prompt": "e9b08599a27737856660aa0a5643daa9fac90f163adec373e4026c0cf3881887",
+      "raw": "cork wedges [1]"
+    },
+    {
+      "scope": "diagnostic",
+      "id": "c11",
+      "method": "graph_fusion",
+      "context": [
+        "C07",
+        "C06",
+        "C10",
+        "C09",
+        "A11"
+      ],
+      "visible": [
+        1,
+        2
+      ],
+      "condition": "ordered",
+      "prompt": "e9b08599a27737856660aa0a5643daa9fac90f163adec373e4026c0cf3881887",
+      "raw": "cork wedges [1]"
+    },
+    {
+      "scope": "diagnostic",
+      "id": "c17",
+      "method": "bm25",
+      "context": [
+        "C11",
+        "C12",
+        "C14",
+        "C13",
+        "A02"
+      ],
+      "visible": [
+        1,
+        2
+      ],
+      "condition": "ordered",
+      "prompt": "3447bcdea8fc35a9a24c3a980cbbfb8393dcde29fa5283e426d57eeec0f63824",
+      "raw": "sapphire [2]"
+    },
+    {
+      "scope": "diagnostic",
+      "id": "c17",
+      "method": "graph_fusion",
+      "context": [
+        "C11",
+        "C13",
+        "C14",
+        "C12",
+        "C15"
+      ],
+      "visible": [
+        1,
+        4
+      ],
+      "condition": "ordered",
+      "prompt": "37ae6716b1bf232896cc326b73ac09404507ed68842a94dd040c2f40ffafa53a",
+      "raw": "sapphire [4]"
+    },
+    {
+      "scope": "diagnostic",
+      "id": "c23",
+      "method": "bm25",
+      "context": [
+        "C16",
+        "C17",
+        "C19",
+        "C18",
+        "C20"
+      ],
+      "visible": [
+        1,
+        2
+      ],
+      "condition": "ordered",
+      "prompt": "d21b05ac2eb501b8cc4455efb858de79e6391d91459be3186e041e35e9dba331",
+      "raw": "green filter [2]"
+    },
+    {
+      "scope": "diagnostic",
+      "id": "c23",
+      "method": "graph_fusion",
+      "context": [
+        "C16",
+        "C19",
+        "C18",
+        "C20",
+        "C17"
+      ],
+      "visible": [
+        1,
+        5
+      ],
+      "condition": "ordered",
+      "prompt": "67b002b34372f7b579cbc061c39b0ab54e1c9ba3c4bdf6eaeb0843b7ed04de2a",
+      "raw": "green filter [5]"
+    }
+  ]
+}

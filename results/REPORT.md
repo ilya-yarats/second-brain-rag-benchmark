@@ -26,6 +26,20 @@
 | fusion | 100.0% | 100.0% | 100.0% | 91.7% |
 | graph_fusion | 100.0% | 100.0% | 100.0% | 91.7% |
 
+## Two-source questions by retrieval depth
+
+All@k counts questions with both required notes in the first k results. These counts describe the saved rankings. The reader always received five notes.
+
+| Method | All@2 | All@3 | All@5 |
+|:--|--:|--:|--:|
+| logtf | 5/12 | 5/12 | 9/12 |
+| bm25 | 9/12 | 11/12 | 11/12 |
+| weighted | 1/12 | 2/12 | 3/12 |
+| linked | 2/12 | 3/12 | 3/12 |
+| dense | 1/12 | 3/12 | 9/12 |
+| fusion | 5/12 | 10/12 | 11/12 |
+| graph_fusion | 3/12 | 4/12 | 11/12 |
+
 ## Local reader · Qwen2.5 1.5B Instruct, 4-bit
 
 Answer match and citation completeness are independent checks on the same 60 questions. Answer match compares normalized text. Completeness requires every reference note, even if the answer differs or the reader cites extra notes. The exact set check also rejects extra or invalid citations. Strict pass requires an answer match and the exact set.
@@ -34,6 +48,15 @@ Answer match and citation completeness are independent checks on the same 60 que
 |:--|--:|--:|--:|--:|--:|--:|--:|
 | bm25 | 26/60 (43.3%) | 22/60 (36.7%) | 22/60 (36.7%) | 14/60 (23.3%) | 7/12 (58.3%) | 593.964 | 717.304 |
 | graph_fusion | 26/60 (43.3%) | 22/60 (36.7%) | 22/60 (36.7%) | 16/60 (26.7%) | 8/12 (66.7%) | 587.882 | 666.885 |
+
+## Integer spelling sensitivity
+
+This separate check treats a leading English number word (zero through twenty or multiples of ten from thirty through ninety) like its digits. For numeric references it preserves signs, punctuation and units. Other references use the original text check. The exact citation check and all strict scores stay unchanged.
+
+| Context | Text match | Text match with exact citations | Changed text matches |
+|:--|--:|--:|:--|
+| bm25 | 34/60 | 18/60 | a01, a04, b10, b13, c01, c04, c13, c19 |
+| graph_fusion | 34/60 | 20/60 | a01, a04, b10, b13, c01, c04, c13, c19 |
 
 ## Paired differences
 

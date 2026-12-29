@@ -1,0 +1,4228 @@
+{
+  "docs": {
+    "d001": {
+      "title": "Ochre Bassoon · Woodwind shop",
+      "body": "A practice flute requires 50 minutes of polishing."
+    },
+    "d002": {
+      "title": "Trail office register at Granite Whorl",
+      "body": "The main hut has 24 beds for overnight visitors."
+    },
+    "d003": {
+      "title": "Print queue at Gull Broadside",
+      "body": "Under the rule in force from July 1, 2032 through December 31, 2032, each poster design has a run of 240 copies."
+    },
+    "d004": {
+      "title": "Buttercup Tor seasonal field guide",
+      "body": "Wildflower researchers use paper forms during the survey."
+    },
+    "d005": {
+      "title": "Kelp Brocade — Booking desk guide",
+      "body": "The morning outing has room for no more than 6 paddlers."
+    },
+    "d006": {
+      "title": "Stake placement | Beryl Crevasse",
+      "body": "The sled crew checks the flags after each storm."
+    },
+    "d007": {
+      "title": "Winter field guide | Beryl Crevasse",
+      "body": "The sled route uses the ice shelf standard for flags."
+    },
+    "d008": {
+      "title": "Hut directory at Driftglass Pass",
+      "body": "A cabin reserved for trail workers has 6 beds."
+    },
+    "d009": {
+      "title": "Bramble Wick | Wax station",
+      "body": "The festival candle comes in a bell jar."
+    },
+    "d010": {
+      "title": "Ivory Bezel | Quality room",
+      "body": "The extended plan allots 78 minutes to each inspection. A basic plan inspection takes 75 minutes."
+    },
+    "d011": {
+      "title": "Nesting season guide at Razorbill Canopy",
+      "body": "The nesting survey repeats every 14 days from 2030-01-01 through 2030-06-30."
+    },
+    "d012": {
+      "title": "Lichen Quill — Marbling bench",
+      "body": "There are 32 sheets left in the stockroom."
+    },
+    "d013": {
+      "title": "Guide reference | Cormorant Keel",
+      "body": "Seal groups depart from the south slipway."
+    },
+    "d014": {
+      "title": "Dock briefing | Murrel Cove",
+      "body": "The lighthouse itinerary follows the Inside Passage route."
+    },
+    "d015": {
+      "title": "Underground tours | Feldspar Hollow",
+      "body": "The photographer tour permits handheld cameras only."
+    },
+    "d016": {
+      "title": "Canvas Minnow · Run sheet",
+      "body": "The main troupe rehearses for 40 minutes."
+    },
+    "d017": {
+      "title": "Slip Lantern / Tile makers",
+      "body": "The dolphin mold weighs 125 grams."
+    },
+    "d018": {
+      "title": "Bluebell Verge — Field station memo",
+      "body": "Hillside packets use the jasper size."
+    },
+    "d019": {
+      "title": "Check schedule at Jade Winder",
+      "body": "Inspection of a granite collection watch takes 20 minutes. Each watch in the marble collection takes 28 minutes to inspect."
+    },
+    "d020": {
+      "title": "Dome reference at Moth Lantern",
+      "body": "The camera takes 12 seconds to save each mosaic frame after the shutter closes."
+    },
+    "d021": {
+      "title": "Tern Amberway booking desk guide",
+      "body": "At sunset the cap rises to 20 paddlers per departure."
+    },
+    "d022": {
+      "title": "Cave route list at Raven Dripstone",
+      "body": "The guided visit to the crystal gallery lasts 55 minutes."
+    },
+    "d023": {
+      "title": "Storage handbook at Paintbrush Arch",
+      "body": "Each sample bag for the grass collection must contain 36 seeds."
+    },
+    "d024": {
+      "title": "Finch Imprint · Printing floor",
+      "body": "We make 670 copies of the pocket map per run."
+    },
+    "d025": {
+      "title": "Marble patterns at Umber Swirl",
+      "body": "Under the rule in force from January 1, 2034 through June 30, 2034, the studio makes marbled book wraps in batches of 35 sheets."
+    },
+    "d026": {
+      "title": "Lemon Basting / Gallery notes",
+      "body": "Effective January 1, 2032 through June 30, 2032, the patchwork display includes 28 panels."
+    },
+    "d027": {
+      "title": "Beryl Chalice · Annealing book",
+      "body": "An annealing cycle in the dawn kiln takes 360 minutes. An annealing cycle in the ember kiln lasts 160 minutes."
+    },
+    "d028": {
+      "title": "Mellow Key · Instrument makers",
+      "body": "Under the rule in force from July 1, 2027 through December 31, 2027, assembling a student clarinet takes 12 minutes."
+    },
+    "d029": {
+      "title": "Marigold Bluff — Ecology team log",
+      "body": "Each autumn census includes 15 plots."
+    },
+    "d030": {
+      "title": "Gannet Lozenge nesting season guide",
+      "body": "Cliff nests are surveyed every 15 days."
+    },
+    "d031": {
+      "title": "Hall register at Plaid Sorrel",
+      "body": "The machine-woven quilt display comprises 27 panels."
+    },
+    "d032": {
+      "title": "Quartz Petal / Glass studio",
+      "body": "The shop tour lasts 155 minutes."
+    },
+    "d033": {
+      "title": "Garnet Stitch · Textile gallery",
+      "body": "The canal quilt exhibit features 38 panels."
+    },
+    "d034": {
+      "title": "Pearwood Piper — Woodwind shop",
+      "body": "An alto recorder takes 30 minutes to assemble."
+    },
+    "d035": {
+      "title": "Outfitter circular at Shale Fenwick",
+      "body": "The maximum party for a crossing is 18 paddlers from 1 July 2031 through 31 December 2031."
+    },
+    "d036": {
+      "title": "Torch Nectar · Cooling log",
+      "body": "Each mold takes 135 minutes to prepare."
+    },
+    "d037": {
+      "title": "Ranger handbook | Eider Saddle",
+      "body": "Overnight visitors have access to 26 beds in the refuge from 1 January 2034 through 30 June 2034."
+    },
+    "d038": {
+      "title": "Maple Coyote — Puppet company",
+      "body": "A full rigging check takes 80 minutes."
+    },
+    "d039": {
+      "title": "Collection manual at Rosefinch Bower",
+      "body": "A meadow restoration envelope holds 75 seeds."
+    },
+    "d040": {
+      "title": "Plant nursery notes at Cottonwood Flint",
+      "body": "The pollinator garden packets use the warbler packing standard."
+    },
+    "d041": {
+      "title": "Kestrel Inlet — Guide reference",
+      "body": "An independent group may include up to 8 paddlers."
+    },
+    "d042": {
+      "title": "Frosted Caldera — Pole installation",
+      "body": "Depth poles stand 50 metres apart from July 1, 2033 through December 31, 2033."
+    },
+    "d043": {
+      "title": "Company schedule at Porcelain Otter",
+      "body": "The morning cast gets 68 minutes to rehearse."
+    },
+    "d044": {
+      "title": "Bench records for Whistle Crane",
+      "body": "The lacquer team assembles one whistle in 58 minutes. The polish team assembles one whistle in 24 minutes."
+    },
+    "d045": {
+      "title": "Lichen Stair — Listening schedule",
+      "body": "Leave the batteries on charge for 4 hours before a recording."
+    },
+    "d046": {
+      "title": "Golden Pendulum · Inspection table",
+      "body": "At the gull desk an inspection runs for 30 minutes. An inspection at the kestrel desk runs for 53 minutes."
+    },
+    "d047": {
+      "title": "Field briefing | Hazel Gloam",
+      "body": "Under the canopy, the recorder runs 8 hours a night."
+    },
+    "d048": {
+      "title": "Frigatebird Pool field station log",
+      "body": "Observers visit the gull colony by boat."
+    },
+    "d049": {
+      "title": "Volunteer schedule | Gannet Lozenge",
+      "body": "The interval between inspections of nests on the cliff is 10 days."
+    },
+    "d050": {
+      "title": "Maple Coyote | Company schedule",
+      "body": "The chorus troupe rehearses each scene for 39 minutes. The solo troupe takes 34 minutes per scene in rehearsal."
+    },
+    "d051": {
+      "title": "Watch protocol at Osprey Torrent",
+      "body": "Record the number of unmated birds every 6 days."
+    },
+    "d052": {
+      "title": "Apricot Flare | Casting guide",
+      "body": "Under the rule in force from January 1, 2033 through June 30, 2033, each pillar candle takes 215 grams of wax."
+    },
+    "d053": {
+      "title": "Bonewhite Strait paddle club guide",
+      "body": "Each excursion for beginners takes up to 12 paddlers."
+    },
+    "d054": {
+      "title": "Reedplume Tor ecology team log",
+      "body": "The pasture census covers 11 plots from 2032-01-01 through 2032-06-30."
+    },
+    "d055": {
+      "title": "Grassland survey at Thyme Horseshoe",
+      "body": "The moth census covers the Swallowtail sector in full."
+    },
+    "d056": {
+      "title": "Screening room at Pine Cameo",
+      "body": "The press conference before the preview has 450 seats."
+    },
+    "d057": {
+      "title": "Polished Overture — Woodwind shop",
+      "body": "For the period from 1 January 2034 through 30 June 2034, a pocket pipe takes 81 minutes to assemble."
+    },
+    "d058": {
+      "title": "Catkin Ring — Census guidance",
+      "body": "The researchers examine 12 plots outside the fence."
+    },
+    "d059": {
+      "title": "Pottery notes for Ochre Dune",
+      "body": "A gloss finish takes 145 grams of glaze per basin. One basin with a satin finish requires 200 grams of glaze."
+    },
+    "d060": {
+      "title": "Burnished Cress / Glaze desk",
+      "body": "We use 180 grams of glaze on a tabletop planter."
+    },
+    "d061": {
+      "title": "Frigatebird Pool — Island census notes",
+      "body": "The gull colony is on the cedar visit schedule."
+    },
+    "d062": {
+      "title": "Mica Ballroom excursion handbook",
+      "body": "The standard cave tour runs for 70 minutes from 2030-01-01 through 2030-06-30."
+    },
+    "d063": {
+      "title": "Research station notes | Catkin Ring",
+      "body": "The survey includes 16 plots inside the fence."
+    },
+    "d064": {
+      "title": "Limewood Tune / Instrument assembly",
+      "body": "A caprice line instrument takes 74 minutes to assemble. The rondo line requires 20 minutes of assembly per instrument."
+    },
+    "d065": {
+      "title": "Petal Rise — Study protocol",
+      "body": "The survey of meadow grasses uses 18 plots."
+    },
+    "d066": {
+      "title": "Sorrel Lantern — Field sampling plan",
+      "body": "The buttercup survey uses 24 plots."
+    },
+    "d067": {
+      "title": "Basalt Lace — Tour programme",
+      "body": "The children's cave tour lasts 35 minutes."
+    },
+    "d068": {
+      "title": "Olive Trill / Woodwind shop",
+      "body": "Once assembled, the piccolo gets 65 minutes of testing."
+    },
+    "d069": {
+      "title": "Candle studio for Fern Taper",
+      "body": "The pinecone candle uses the fluted mold."
+    },
+    "d070": {
+      "title": "Acoustic protocol | Beech Chimney",
+      "body": "The recorder runs 10 hours nightly from 2032-07-01 through 2032-12-31."
+    },
+    "d071": {
+      "title": "Velvet Reed | Instrument assembly",
+      "body": "A maker spends 13 minutes putting together one concert flute."
+    },
+    "d072": {
+      "title": "Buttercup Tor monitoring plan",
+      "body": "The wildflower team has the thicket sampling plan."
+    },
+    "d073": {
+      "title": "Cedar Binding · Exhibition floor",
+      "body": "Displays in the pinwheel layout have 40 panels. Each rosette layout uses 55 panels."
+    },
+    "d074": {
+      "title": "Larkspur Type — Printer notes",
+      "body": "A separate backlist sale cleared 730 copies of the garden handbook."
+    },
+    "d075": {
+      "title": "Seating ledger for Nickel Panorama",
+      "body": "The film club screening has 165 seats."
+    },
+    "d076": {
+      "title": "Fern Clapper — Audio team memo",
+      "body": "The gully cycle records 7 hours each night. The open slope cycle records 11 hours nightly."
+    },
+    "d077": {
+      "title": "Tern Amberway — Guide reference",
+      "body": "Sunrise departures are limited to 12 paddlers each."
+    },
+    "d078": {
+      "title": "Glaze recipes at Cobalt Teasel",
+      "body": "One large oval plaque takes 165 grams of glaze."
+    },
+    "d079": {
+      "title": "Silver Drone / Woodwind shop",
+      "body": "The tenor oboe goes through 31 minutes of tuning."
+    },
+    "d080": {
+      "title": "Enamel Orbit | Watch workshop",
+      "body": "From 2034-07-01 through 2034-12-31, each pocket watch needs 29 minutes of inspection."
+    },
+    "d081": {
+      "title": "Bramble Wick · Candle studio",
+      "body": "A bell jar candle uses 380 grams of wax. A dome jar candle needs 485 grams of wax."
+    },
+    "d082": {
+      "title": "Brindle Spire night shift log",
+      "body": "Each exposure in the comet sequence at Brindle Spire lasts 35 seconds."
+    },
+    "d083": {
+      "title": "Linen Fig · Run sheet",
+      "body": "For dates from 2033-07-01 through 2033-12-31 inclusive, hand puppet rehearsals run for 56 minutes."
+    },
+    "d084": {
+      "title": "Film house for Mercury Montage",
+      "body": "For the period from 1 January 2027 through 30 June 2027, each newsreel screening offers 145 seats."
+    },
+    "d085": {
+      "title": "Acoustic protocol at Sycamore Gale",
+      "body": "The river station stores 5 hours of sound a night."
+    },
+    "d086": {
+      "title": "Violet Sinkhole — Trip details",
+      "body": "Guides escort the underground river party along the Garnet Arch circuit."
+    },
+    "d087": {
+      "title": "Porcelain Otter — Rehearsal log",
+      "body": "The afternoon cast gets 84 minutes to rehearse."
+    },
+    "d088": {
+      "title": "Limestone Fernery guide notebook",
+      "body": "A tour of the grotto with a guide takes 85 minutes."
+    },
+    "d089": {
+      "title": "Periwinkle Tides harbour memo",
+      "body": "The ceiling for a party on an island tour is 16 paddlers from January 1, 2032 through June 30, 2032."
+    },
+    "d090": {
+      "title": "Service notes at Golden Pendulum",
+      "body": "A bracelet fitting lasts 45 minutes."
+    },
+    "d091": {
+      "title": "Moth Carousel | Film house",
+      "body": "Seating capacity in the main auditorium is 130 seats."
+    },
+    "d092": {
+      "title": "Golden Pendulum | Watchmaker bench",
+      "body": "The marine watch goes to the kestrel desk."
+    },
+    "d093": {
+      "title": "Nimbus Bench — Pole installation",
+      "body": "The north line follows the frost layout for survey stakes."
+    },
+    "d094": {
+      "title": "Textile gallery for Cedar Binding",
+      "body": "The shop sells a kit with 19 panels."
+    },
+    "d095": {
+      "title": "Burnished Cress · Finishing bench",
+      "body": "The glaze sample jar holds 190 grams."
+    },
+    "d096": {
+      "title": "Expedition notes | Spindrift Dome",
+      "body": "Markers on the crossing must be 40 metres apart from 1 January 2032 through 30 June 2032."
+    },
+    "d097": {
+      "title": "Yew Resonance · Instrument assembly",
+      "body": "Instruments with the spiral joint take 35 minutes to assemble. Instruments with the slide joint take 62 minutes to assemble."
+    },
+    "d098": {
+      "title": "Camera settings at Falcon Eclipse",
+      "body": "During infrared imaging leave the shutter open for 55 seconds per frame."
+    },
+    "d099": {
+      "title": "Botanical reference | Waxwing Glen",
+      "body": "The oak collection uses 32 seeds per packet from 1 January 2034 through 30 June 2034."
+    },
+    "d100": {
+      "title": "Waxflower Bowl — Chandler notes",
+      "body": "The owl candle comes with a ceramic saucer weighing 175 grams."
+    },
+    "d101": {
+      "title": "Rehearsal log at Tin Nightingale",
+      "body": "The curtain call rehearsal lasts 75 minutes."
+    },
+    "d102": {
+      "title": "Chestnut Veilway — Listening schedule",
+      "body": "A single night of sound sampling lasts 9 hours."
+    },
+    "d103": {
+      "title": "Russet Glow | Casting guide",
+      "body": "The sunflower candle comes in a pot weighing 445 grams."
+    },
+    "d104": {
+      "title": "Watch workshop for Herringbone Dial",
+      "body": "A dress watch needs 37 minutes of inspection."
+    },
+    "d105": {
+      "title": "Cobalt Teasel · Kiln room",
+      "body": "A small oval plaque takes 210 grams of glaze."
+    },
+    "d106": {
+      "title": "Banded Dew | Bench notes",
+      "body": "We set aside 385 minutes to bevel the faceted mirror."
+    },
+    "d107": {
+      "title": "Bevel Star — Pressroom",
+      "body": "The winter almanac has a print run of 170 copies."
+    },
+    "d108": {
+      "title": "Glass Intertitle — Cinema notes",
+      "body": "The prism hall has 290 seats. The lantern hall has 120 seats."
+    },
+    "d109": {
+      "title": "Printer notes for Poppy Galley",
+      "body": "The cylinder press produces 270 copies per run. The treadle press produces 680 copies per run."
+    },
+    "d110": {
+      "title": "Assembly manual at Yew Resonance",
+      "body": "A tool inspection takes 59 minutes."
+    },
+    "d111": {
+      "title": "Dovetail Opera / Rehearsal log",
+      "body": "Effective January 1, 2035 through June 30, 2035, the opening scene is rehearsed for 95 minutes."
+    },
+    "d112": {
+      "title": "Barnacle Mosaic mapping manual",
+      "body": "A fan layout calls for a line of 48 metres. A ladder layout takes a measuring line of 28 metres."
+    },
+    "d113": {
+      "title": "Packing sheet | Oriole Heath",
+      "body": "Each flax packet should contain 60 seeds."
+    },
+    "d114": {
+      "title": "Willow Dapple / Workroom notes",
+      "body": "Marbled envelopes go to the cedar bench."
+    },
+    "d115": {
+      "title": "Gilt Mainspring · Watchmaker bench",
+      "body": "An inspection of a racing watch takes 73 minutes."
+    },
+    "d116": {
+      "title": "Cinnamon Prism / Chandler notes",
+      "body": "For every square candle we pour 165 grams of wax."
+    },
+    "d117": {
+      "title": "Plot layout | Dunlin Terrace",
+      "body": "Crews need a measuring rope of 20 metres for salt marsh transects."
+    },
+    "d118": {
+      "title": "Patch Dahlia · Gallery notes",
+      "body": "The orchard quilt exhibit contains 50 panels."
+    },
+    "d119": {
+      "title": "Propagation notes | Honeybell Wash",
+      "body": "A large packet takes 56 seeds."
+    },
+    "d120": {
+      "title": "Cottonwood Flint botanical reference",
+      "body": "The garden team stamps a flower on every pollinator packet."
+    },
+    "d121": {
+      "title": "Peridot Ember — Pouring table",
+      "body": "Each cube candle takes 260 grams of wax."
+    },
+    "d122": {
+      "title": "Audience services at Indigo Reel",
+      "body": "The lobby has 190 seats near the entrance."
+    },
+    "d123": {
+      "title": "Limpet Tapestry — Field pack",
+      "body": "Each reef survey requires a rope of 55 metres from 2034-07-01 through 2034-12-31."
+    },
+    "d124": {
+      "title": "Birchstone Gap — Guest facilities",
+      "body": "The stone annex contains 6 beds."
+    },
+    "d125": {
+      "title": "Apricot Flare — Mold book",
+      "body": "For the period from 1 July 2033 through 31 December 2033, the wax allowance is 455 grams per pillar candle."
+    },
+    "d126": {
+      "title": "Screening room at Indigo Reel",
+      "body": "Silent films play on the cloud screen."
+    },
+    "d127": {
+      "title": "Cooling log for Tangerine Shard",
+      "body": "Door medallions get an annealing cycle of 290 minutes."
+    },
+    "d128": {
+      "title": "Glass studio for Petrel Glass",
+      "body": "A floor lamp shade needs 325 minutes of annealing."
+    },
+    "d129": {
+      "title": "Editions desk at Gull Broadside",
+      "body": "Starting 1 January 2032 and ending on 30 June 2032, the press makes 210 copies per poster design."
+    },
+    "d130": {
+      "title": "Murrel Cove — Launch plan",
+      "body": "The keeper meets lighthouse visitors at the boathouse."
+    },
+    "d131": {
+      "title": "Shale Fenwick paddle club guide",
+      "body": "Each crossing is limited to 14 paddlers from 1 January 2031 through 30 June 2031."
+    },
+    "d132": {
+      "title": "Transect memo at Thyme Horseshoe",
+      "body": "Census staff photograph the moths before release."
+    },
+    "d133": {
+      "title": "Velvet Reed — Woodwind shop",
+      "body": "Assembly of a concert flute takes 87 minutes."
+    },
+    "d134": {
+      "title": "Ice survey manual | Slate Icefall",
+      "body": "Leave 25 metres between consecutive ascent flags."
+    },
+    "d135": {
+      "title": "Thyme Horseshoe botany notebook",
+      "body": "The Swallowtail sector contains 30 plots. The Copperwing sector has 36 plots."
+    },
+    "d136": {
+      "title": "Night Celluloid | Screen program",
+      "body": "The afternoon screening offers 405 seats."
+    },
+    "d137": {
+      "title": "Bird count manual at Skua Rampart",
+      "body": "Perform a tern count every 10 days."
+    },
+    "d138": {
+      "title": "Umber Swirl / Production log",
+      "body": "From 2034-07-01 through 2034-12-31, a batch of marbled book wraps consists of 40 sheets."
+    },
+    "d139": {
+      "title": "Cerulean Spit — Marine fieldbook",
+      "body": "Each winter transect requires a survey rope of 60 metres."
+    },
+    "d140": {
+      "title": "Hut directory | Twilight Scree",
+      "body": "There are 16 beds in the sleeping space directly under the roof, known as the loft."
+    },
+    "d141": {
+      "title": "Shore team notes | Dunlin Terrace",
+      "body": "A survey line 50 metres long is mandatory for each transect in the salt marsh."
+    },
+    "d142": {
+      "title": "Coastal transects | Brass Mussel",
+      "body": "For plots above the tide line use a measuring line of 35 metres."
+    },
+    "d143": {
+      "title": "Call board at Canvas Minnow",
+      "body": "Allow 86 minutes for the understudy costume fitting."
+    },
+    "d144": {
+      "title": "Harbour memo at Citrine Bar",
+      "body": "The maximum for any lagoon outing is 13 paddlers."
+    },
+    "d145": {
+      "title": "Dovetail Opera — Company schedule",
+      "body": "For the period from 1 July 2035 through 31 December 2035, the opening scene rehearsal takes 70 minutes."
+    },
+    "d146": {
+      "title": "Transect memo at Gorse Harp",
+      "body": "In total, researchers sample 48 plots when counting daisies."
+    },
+    "d147": {
+      "title": "Candle studio for Peridot Ember",
+      "body": "A globe candle takes 255 grams of wax."
+    },
+    "d148": {
+      "title": "Opal Juniper — Glaze recipes",
+      "body": "A ribbed mug takes 115 grams of glaze."
+    },
+    "d149": {
+      "title": "Dome reference | Starling Ledge",
+      "body": "Nimbus specifies 25 seconds per exposure. Allow 46 seconds per exposure on Cirrus."
+    },
+    "d150": {
+      "title": "Starling Ledge telescope manual",
+      "body": "The halo survey on this telescope runs under the Cirrus preset."
+    },
+    "d151": {
+      "title": "Pottery notes at Shell Crocus",
+      "body": "Starting 1 January 2030 and ending on 30 June 2030, glaze consumption is 225 grams per ice bucket."
+    },
+    "d152": {
+      "title": "Nimbus Bench — Station reference",
+      "body": "Survey stakes on the north line have reflective paint."
+    },
+    "d153": {
+      "title": "Instrument notes at Juniper Meridian",
+      "body": "The exposure time toward the western sky is 24 seconds per frame."
+    },
+    "d154": {
+      "title": "Sky survey guide | Barley Zenith",
+      "body": "The broad field profile opens the shutter for 65 seconds per image. The deep field profile holds it open for 40 seconds per image."
+    },
+    "d155": {
+      "title": "Recorder plan | Lichen Stair",
+      "body": "Each nightly recording of the frog chorus lasts 9 hours."
+    },
+    "d156": {
+      "title": "Screen program at Moss Cinema",
+      "body": "The roof terrace has 295 seats."
+    },
+    "d157": {
+      "title": "Shelter guide at Larkspur Notch",
+      "body": "The upper hut has a shared kitchen overlooking the lake."
+    },
+    "d158": {
+      "title": "Skua Rampart watch protocol",
+      "body": "The gap between puffin counts is 14 days."
+    },
+    "d159": {
+      "title": "Quality room at Lacquer Tick",
+      "body": "One digital watch needs 65 minutes for inspection."
+    },
+    "d160": {
+      "title": "Hut directory | Birchstone Gap",
+      "body": "Guests in the timber annex share 8 beds."
+    },
+    "d161": {
+      "title": "Russet Pollen / Workroom notes",
+      "body": "For a batch of spotted paper, set out 55 sheets."
+    },
+    "d162": {
+      "title": "Cabin inspection | Quartz Pasture",
+      "body": "Hikers staying the night at the shelter have 34 beds in total."
+    },
+    "d163": {
+      "title": "Outfitter circular | Murrel Cove",
+      "body": "The Inside Passage route has a cap of 10 paddlers per trip. The Outer Reach route allows at most 14 paddlers."
+    },
+    "d164": {
+      "title": "Call board for Thimble Waltz",
+      "body": "Rehearsals on the pulley stage last 82 minutes. A shadow stage rehearsal runs for 93 minutes."
+    },
+    "d165": {
+      "title": "Copper Escapement / Check schedule",
+      "body": "For the period from 1 January 2030 through 30 June 2030, the workshop inspects each diving watch in 27 minutes."
+    },
+    "d166": {
+      "title": "Reedplume Tor — Research station notes",
+      "body": "Observers survey 18 plots in the pasture census from 2032-07-01 through 2032-12-31."
+    },
+    "d167": {
+      "title": "Glass Intertitle / Seating ledger",
+      "body": "The animation screening takes place in the prism hall."
+    },
+    "d168": {
+      "title": "Pebble Quilt / Exhibition floor",
+      "body": "The bookshop has a sample quilt with 22 panels."
+    },
+    "d169": {
+      "title": "Marbling bench at Willow Dapple",
+      "body": "The birch bench takes 33 sheets per batch. At the cedar bench we use 44 sheets per batch."
+    },
+    "d170": {
+      "title": "Marigold Bluff transect memo",
+      "body": "The spring census takes in 25 plots."
+    },
+    "d171": {
+      "title": "Gallery notes for Garnet Stitch",
+      "body": "The railway quilt exhibit contains 42 panels."
+    },
+    "d172": {
+      "title": "Opal Juniper · Tile makers",
+      "body": "The studio applies 235 grams of glaze to a smooth jug."
+    },
+    "d173": {
+      "title": "Observer handbook | Flint Parallax",
+      "body": "Each frame of the dust survey must collect light for 45 seconds."
+    },
+    "d174": {
+      "title": "Pine Cameo · Seating ledger",
+      "body": "The opening night screening has 345 seats."
+    },
+    "d175": {
+      "title": "Frosted Caldera ice survey manual",
+      "body": "Maintain a gap of 75 metres between adjacent depth poles from January 1, 2033 through June 30, 2033."
+    },
+    "d176": {
+      "title": "Russet Understory sensor guide",
+      "body": "Nightly recordings for the owl study last 3 hours."
+    },
+    "d177": {
+      "title": "Patch Dahlia | Display plan",
+      "body": "The panel count for the orchard quilt display is 21 panels."
+    },
+    "d178": {
+      "title": "Wheat Lantern · Wax station",
+      "body": "Under the rule in force from July 1, 2027 through December 31, 2027, the hexagonal candle takes 325 grams of wax."
+    },
+    "d179": {
+      "title": "Lacquer Tick · Service notes",
+      "body": "An analog watch needs 79 minutes for inspection."
+    },
+    "d180": {
+      "title": "Service notes at Jade Winder",
+      "body": "A battery swap takes 70 minutes."
+    },
+    "d181": {
+      "title": "Indigo Reel — Screen program",
+      "body": "The comet screen has 485 seats. The audience area for the cloud screen has 415 seats."
+    },
+    "d182": {
+      "title": "Hushed Vermilion | Marbling bench",
+      "body": "A batch of combed endpapers takes 31 sheets."
+    },
+    "d183": {
+      "title": "Trip office notes | Citrine Bar",
+      "body": "A trip on the lagoon has a strict cap of 17 paddlers."
+    },
+    "d184": {
+      "title": "Printing floor for Anchor Verso",
+      "body": "The city atlas has a print run of 780 copies."
+    },
+    "d185": {
+      "title": "Milk Agate · Glaze desk",
+      "body": "Under the rule in force from January 1, 2033 through June 30, 2033, dry glaze is measured at 220 grams per frieze panel."
+    },
+    "d186": {
+      "title": "Teal Flagon | Glaze desk",
+      "body": "A single serving platter receives 120 grams of glaze."
+    },
+    "d187": {
+      "title": "Marker layout | Glacier Petrel",
+      "body": "Guide poles in the southern basin stand 18 metres apart."
+    },
+    "d188": {
+      "title": "Quality room for Herringbone Dial",
+      "body": "A travel watch takes 54 minutes to assemble."
+    },
+    "d189": {
+      "title": "Exposure chart | Orchid Anvil",
+      "body": "With the red filter in place, expose each frame for 90 seconds."
+    },
+    "d190": {
+      "title": "Waxwing Glen field station memo",
+      "body": "Oak packets hold 48 seeds each from 1 July 2034 through 31 December 2034."
+    },
+    "d191": {
+      "title": "Tin Nightingale — Company schedule",
+      "body": "The prologue needs 21 minutes for lighting setup."
+    },
+    "d192": {
+      "title": "Opal Cathedral — Ranger briefing",
+      "body": "A beginner cave walk takes 45 minutes from start to finish."
+    },
+    "d193": {
+      "title": "Poppy Gait — Study protocol",
+      "body": "The pollinator count requires inspection of 12 plots."
+    },
+    "d194": {
+      "title": "Casting guide at Cinnamon Prism",
+      "body": "The square candle requires 145 grams of wax."
+    },
+    "d195": {
+      "title": "Whistle Crane — Work order",
+      "body": "The parade whistle belongs to the lacquer team."
+    },
+    "d196": {
+      "title": "Excursion handbook at Raven Dripstone",
+      "body": "Allow a further 20 minutes for the optional film after the visit."
+    },
+    "d197": {
+      "title": "Roan Selvage — Gallery notes",
+      "body": "The visiting tapestry exhibit has 43 panels."
+    },
+    "d198": {
+      "title": "Foxglove Ripple · Paper handling",
+      "body": "River is a slow-dip pattern."
+    },
+    "d199": {
+      "title": "Ranger briefing at Ember Karst",
+      "body": "The scheduled duration of the echo chamber walk is 25 minutes from 1 July 2031 through 31 December 2031."
+    },
+    "d200": {
+      "title": "Foam Harrow — Mapping manual",
+      "body": "The shore survey uses a line 24 metres long from July 1, 2033 through December 31, 2033."
+    },
+    "d201": {
+      "title": "Falcon Eclipse — Night shift log",
+      "body": "The required exposure time for each infrared image is 75 seconds."
+    },
+    "d202": {
+      "title": "Ivory Bezel | Inspection table",
+      "body": "The moon phase watch is on the extended plan."
+    },
+    "d203": {
+      "title": "Silver Drone / Instrument makers",
+      "body": "The alto oboe takes 25 minutes to assemble."
+    },
+    "d204": {
+      "title": "Poppy Galley | Editions desk",
+      "body": "The concert program goes through the treadle press."
+    },
+    "d205": {
+      "title": "Silica Briar — Cooling log",
+      "body": "Effective July 1, 2035 through December 31, 2035, each glass brick requires 295 minutes of annealing."
+    },
+    "d206": {
+      "title": "Razorbill Canopy island census notes",
+      "body": "Survey the nesting sites every 7 days from 2030-07-01 through 2030-12-31."
+    },
+    "d207": {
+      "title": "Comet Folio · Impressions",
+      "body": "The poetry collection has a second printing of 140 copies."
+    },
+    "d208": {
+      "title": "Production log for Lichen Quill",
+      "body": "The studio uses the narrow trough for pinstripe paper."
+    },
+    "d209": {
+      "title": "Lupine Spring / Watchmaker bench",
+      "body": "A pilot watch takes 11 minutes to inspect."
+    },
+    "d210": {
+      "title": "Basalt Lace cavern office notes",
+      "body": "For adults the tour duration is 60 minutes."
+    },
+    "d211": {
+      "title": "Outfitter circular at Seagrass Needle",
+      "body": "The harbour tour accepts up to 18 paddlers."
+    },
+    "d212": {
+      "title": "Shelter guide at Driftglass Pass",
+      "body": "The hikers' cabin is fitted with 16 beds."
+    },
+    "d213": {
+      "title": "Cabin inspection at Twilight Scree",
+      "body": "The loft is furnished with 12 beds."
+    },
+    "d214": {
+      "title": "Cinema notes at Nickel Panorama",
+      "body": "The cinema workshop gets 315 seats."
+    },
+    "d215": {
+      "title": "Ranger circular at Osprey Torrent",
+      "body": "Count breeding pairs every 12 days."
+    },
+    "d216": {
+      "title": "Hemlock Moonbow audio team memo",
+      "body": "The stream microphone records 7 hours of sound every night."
+    },
+    "d217": {
+      "title": "Acoustic protocol at Ochre Wildwood",
+      "body": "The bark schedule captures 7 hours a night. Allow 5 hours of recording per night on the moss schedule."
+    },
+    "d218": {
+      "title": "Brass Mussel — Survey kit list",
+      "body": "Intertidal plots require a measuring line 18 metres long."
+    },
+    "d219": {
+      "title": "Listening schedule | Beech Chimney",
+      "body": "The audio crew records 6 hours per night from 2032-01-01 through 2032-06-30."
+    },
+    "d220": {
+      "title": "Nettle Matinee — Screening room",
+      "body": "The circle arrangement provides 425 seats. The crescent arrangement provides 305 seats."
+    },
+    "d221": {
+      "title": "Gorse Harp monitoring plan",
+      "body": "The daisy survey uses 40 plots overall."
+    },
+    "d222": {
+      "title": "Fern Clapper — Sensor guide",
+      "body": "The fox study stores each file on a removable card."
+    },
+    "d223": {
+      "title": "Storage handbook at Bluebell Verge",
+      "body": "The nursery crew seals hillside packets by hand."
+    },
+    "d224": {
+      "title": "Velour Frame — Screen program",
+      "body": "Effective July 1, 2029 through December 31, 2029, the late show offers 360 seats."
+    },
+    "d225": {
+      "title": "Puppet company at Thimble Waltz",
+      "body": "It takes 76 minutes to pack the costumes."
+    },
+    "d226": {
+      "title": "Flint Jubilee / Cooling log",
+      "body": "One glass paperweight has an annealing time of 140 minutes."
+    },
+    "d227": {
+      "title": "Albatross Mantle — Nesting season guide",
+      "body": "Survey the upper cliff nests every 8 days."
+    },
+    "d228": {
+      "title": "Larkspur Notch hut directory",
+      "body": "Those with the willow floor plan contain 22 beds each. Huts with the alder floor plan contain 14 beds each."
+    },
+    "d229": {
+      "title": "Glassworks at Robin Crucible",
+      "body": "From 2028-07-01 through 2028-12-31, a blown vase is annealed for 195 minutes."
+    },
+    "d230": {
+      "title": "Torch Nectar · Annealing book",
+      "body": "The glass fishing float follows the ripple program."
+    },
+    "d231": {
+      "title": "Buttercup Ash / Kiln room",
+      "body": "Each finished clock comes with a brass key weighing 205 grams."
+    },
+    "d232": {
+      "title": "Russet Pollen · Studio desk",
+      "body": "Each batch of feather paper uses 17 sheets."
+    },
+    "d233": {
+      "title": "Coastal transects at Pearly Escarpment",
+      "body": "Dune team measurements follow the ripple pattern."
+    },
+    "d234": {
+      "title": "Field station log at Penguin Lattice",
+      "body": "Observers count chicks from a screened platform."
+    },
+    "d235": {
+      "title": "Ochre Dune / Glaze recipes",
+      "body": "A package of sample clay weighs 240 grams."
+    },
+    "d236": {
+      "title": "Pepper Votive / Mold book",
+      "body": "The spiral candle follows the solstice recipe."
+    },
+    "d237": {
+      "title": "Milk Agate | Pottery notes",
+      "body": "From 2033-07-01 through 2033-12-31, each frieze panel gets 250 grams of dry glaze."
+    },
+    "d238": {
+      "title": "Cinema notes at Moss Cinema",
+      "body": "The courtyard has 435 seats."
+    },
+    "d239": {
+      "title": "Barley Zenith — Control desk memo",
+      "body": "Silver Coil has been assigned the broad field profile for all its images."
+    },
+    "d240": {
+      "title": "Clouded Prism | Annealing book",
+      "body": "A cut crystal plate needs 245 minutes of annealing."
+    },
+    "d241": {
+      "title": "Velour Frame · Film house",
+      "body": "Starting 1 January 2029 and ending on 30 June 2029, there are 115 seats at each late show."
+    },
+    "d242": {
+      "title": "Cavern office notes at Opal Cathedral",
+      "body": "The advanced cave walk lasts 75 minutes."
+    },
+    "d243": {
+      "title": "Silk Rivulet | Marbling bench",
+      "body": "Under the rule in force from January 1, 2028 through June 30, 2028, the marbled card batch size is 15 sheets."
+    },
+    "d244": {
+      "title": "Quartz Petal — Kiln schedule",
+      "body": "The perfume bottle is made of rose glass."
+    },
+    "d245": {
+      "title": "Ochre Wildwood forest crew notes",
+      "body": "At the pine stand the microphone uses the moss schedule."
+    },
+    "d246": {
+      "title": "Textile gallery at Almond Chevron",
+      "body": "The mending team has 23 panels awaiting repairs."
+    },
+    "d247": {
+      "title": "Pearly Escarpment sampling guide",
+      "body": "The dune team stores its measuring equipment in the beach shed."
+    },
+    "d248": {
+      "title": "Beryl Chalice — Glass studio",
+      "body": "Goblet engraving takes 255 minutes."
+    },
+    "d249": {
+      "title": "Island census notes at Fulmar Causeway",
+      "body": "The interval between checks on the colony is 12 days from July 1, 2034 through December 31, 2034."
+    },
+    "d250": {
+      "title": "Mellow Key · Work order",
+      "body": "For dates from 2027-01-01 through 2027-06-30 inclusive, the assembly time per student clarinet is 78 minutes."
+    },
+    "d251": {
+      "title": "Stake placement | Silver Rime",
+      "body": "Place flags at intervals of 60 metres along the ridge."
+    },
+    "d252": {
+      "title": "Chestnut Veilway deployment rota",
+      "body": "Every overnight audio survey has a duration of 6 hours."
+    },
+    "d253": {
+      "title": "Frigatebird Pool volunteer schedule",
+      "body": "The cedar schedule calls for visits every 18 days. The spruce schedule calls for visits every 21 days."
+    },
+    "d254": {
+      "title": "Petal Rise — Census guidance",
+      "body": "The clover census covers 26 plots across the meadow."
+    },
+    "d255": {
+      "title": "Mica Ballroom — Visitor leaflet",
+      "body": "Visitors spend 90 minutes on the standard tour from 2030-07-01 through 2030-12-31."
+    },
+    "d256": {
+      "title": "Comet Folio | Pressroom",
+      "body": "The first printing of the essay collection is 370 copies."
+    },
+    "d257": {
+      "title": "Kestrel Inlet — Trip office notes",
+      "body": "The upper limit for a guided trip here is 16 paddlers."
+    },
+    "d258": {
+      "title": "Fern Clapper — Monitoring guide",
+      "body": "All fox study microphones follow the gully cycle."
+    },
+    "d259": {
+      "title": "Dome reference | Barley Zenith",
+      "body": "Silver Coil uses a cooled camera mounted above the focus wheel."
+    },
+    "d260": {
+      "title": "Buttercup Tor transect memo",
+      "body": "The hedge plan calls for a census of 14 plots. The thicket plan calls for a census of 21 plots."
+    },
+    "d261": {
+      "title": "Night Celluloid · Film house",
+      "body": "The dinner screening has 350 seats."
+    },
+    "d262": {
+      "title": "Pepper Votive / Pouring table",
+      "body": "Each reusable stand weighs 435 grams."
+    },
+    "d263": {
+      "title": "Quince Halo / Candle studio",
+      "body": "The summer wreath candle takes 405 grams of wax."
+    },
+    "d264": {
+      "title": "Run sheet at Hickory Masque",
+      "body": "The finale rehearsal lasts 46 minutes."
+    },
+    "d265": {
+      "title": "Copper Escapement / Watch workshop",
+      "body": "Under the rule in force from July 1, 2030 through December 31, 2030, a diving watch inspection takes 71 minutes."
+    },
+    "d266": {
+      "title": "Bramble Wick | Chandler notes",
+      "body": "The brass lid of the festival candle weighs 210 grams."
+    },
+    "d267": {
+      "title": "Slate Chime · Inspection table",
+      "body": "Checking one officer watch takes 23 minutes."
+    },
+    "d268": {
+      "title": "Quince Halo / Casting guide",
+      "body": "The winter wreath candle requires 400 grams of wax."
+    },
+    "d269": {
+      "title": "Rowan Turret ranger handbook",
+      "body": "The west dormitory holds 12 beds."
+    },
+    "d270": {
+      "title": "Pole installation | Beryl Crevasse",
+      "body": "The moraine standard sets it at 35 metres. The ice shelf standard sets flag spacing at 18 metres."
+    },
+    "d271": {
+      "title": "Starling Ledge — Exposure chart",
+      "body": "The halo survey takes place in the smaller dome."
+    },
+    "d272": {
+      "title": "Camera settings at Amber Equator",
+      "body": "The observatory uses 32 seconds per guide star exposure from January 1, 2030 through June 30, 2030."
+    },
+    "d273": {
+      "title": "Instrument assembly at Ochre Bassoon",
+      "body": "The concert flute takes 75 minutes to assemble."
+    },
+    "d274": {
+      "title": "Marker layout at Slate Icefall",
+      "body": "The descent flags must be 15 metres apart."
+    },
+    "d275": {
+      "title": "Marine fieldbook at Saltwind Basin",
+      "body": "The shoreline crew needs a measuring tape of 42 metres."
+    },
+    "d276": {
+      "title": "Beach survey guide at Saltwind Basin",
+      "body": "The team surveying the water's edge must carry a tape 36 metres long."
+    },
+    "d277": {
+      "title": "Cerulean Spit coastal transects",
+      "body": "For the summer transects take a rope 40 metres long."
+    },
+    "d278": {
+      "title": "Harvest instructions | Cottonwood Flint",
+      "body": "The finch standard specifies 35 seeds per packet. Under the warbler standard each packet holds 65 seeds."
+    },
+    "d279": {
+      "title": "Mapping manual at Pearly Escarpment",
+      "body": "The ripple pattern requires a tape of 45 metres. The crest pattern uses a tape of 30 metres."
+    },
+    "d280": {
+      "title": "Whitecap Tooth — Pole installation",
+      "body": "The west ice line uses a marker spacing of 80 metres."
+    },
+    "d281": {
+      "title": "Banded Dew · Cooling log",
+      "body": "The plain uncut mirror needs 230 minutes in the annealer."
+    },
+    "d282": {
+      "title": "Torch Nectar | Bench notes",
+      "body": "The tide program anneals for 355 minutes. Annealing on the ripple program takes 345 minutes."
+    },
+    "d283": {
+      "title": "Copper Treeline booking notes",
+      "body": "Each lodge built to the ridge design has 20 beds. A basin design lodge has 10 beds."
+    },
+    "d284": {
+      "title": "Storage handbook at Bracken Wisp",
+      "body": "An envelope of pine seeds holds 24 seeds."
+    },
+    "d285": {
+      "title": "Thimble Waltz | Rehearsal log",
+      "body": "The flying scene uses the pulley stage."
+    },
+    "d286": {
+      "title": "Copper Treeline — Shelter guide",
+      "body": "Visitors at the lodge bring their own sleeping bags."
+    },
+    "d287": {
+      "title": "Moonmilk Door excursion handbook",
+      "body": "Allow 25 minutes for the guided walk through the salt gallery."
+    },
+    "d288": {
+      "title": "Almond Chevron — Display plan",
+      "body": "The arrow quilt exhibit is in the satin wing."
+    },
+    "d289": {
+      "title": "Route plan | Nimbus Bench",
+      "body": "In the frost layout, consecutive stakes are 30 metres apart. In the drift layout, stakes are 55 metres apart."
+    },
+    "d290": {
+      "title": "Linen Fig / Call board",
+      "body": "For the period from 1 January 2033 through 30 June 2033, hand puppet rehearsals last 94 minutes."
+    },
+    "d291": {
+      "title": "Propagation notes at Sunburst Fen",
+      "body": "Each iris packet gets 30 seeds."
+    },
+    "d292": {
+      "title": "Russet Understory — Audio team memo",
+      "body": "The bat microphones run for 6 hours each night."
+    },
+    "d293": {
+      "title": "Candle studio for Pepper Votive",
+      "body": "The equinox recipe uses 305 grams of wax per candle. The solstice recipe calls for 300 grams of wax per candle."
+    },
+    "d294": {
+      "title": "Ochre Wildwood audio team memo",
+      "body": "The pine stand microphone is mounted on the tallest tree."
+    },
+    "d295": {
+      "title": "Papier Waltzer — Call board",
+      "body": "The lantern scene has a rehearsal slot of 36 minutes."
+    },
+    "d296": {
+      "title": "Assembly manual at Whistle Crane",
+      "body": "The inspection bench checks a batch of whistles in 49 minutes."
+    },
+    "d297": {
+      "title": "Roan Selvage | Quilt exhibition",
+      "body": "The permanent quilt display features 20 panels."
+    },
+    "d298": {
+      "title": "Cactus Trellis plant nursery notes",
+      "body": "The count per field envelope is 70 seeds from 2033-01-01 through 2033-06-30."
+    },
+    "d299": {
+      "title": "Pearwood Piper / Bench records",
+      "body": "The soprano recorder has an assembly time of 88 minutes."
+    },
+    "d300": {
+      "title": "Ginger Platen · Print queue",
+      "body": "The shop window promotes the last 480 copies of a songbook."
+    },
+    "d301": {
+      "title": "Fleet handbook at Bonewhite Strait",
+      "body": "The maximum party size on a novice trip is 9 paddlers."
+    },
+    "d302": {
+      "title": "Juniper Meridian camera settings",
+      "body": "For frames taken due south the telescope uses 41 seconds per exposure."
+    },
+    "d303": {
+      "title": "Seam Tulip | Quilt exhibition",
+      "body": "For the period from 1 January 2027 through 30 June 2027, visitors see 14 panels in the maple quilt exhibit."
+    },
+    "d304": {
+      "title": "Observer handbook at Brindle Spire",
+      "body": "The nebula sequence uses 70 seconds per exposure."
+    },
+    "d305": {
+      "title": "Willow Dapple | Studio desk",
+      "body": "The last order of plain writing paper included 16 sheets."
+    },
+    "d306": {
+      "title": "Blue Firn glacier handbook",
+      "body": "Set successive snow stakes 45 metres apart."
+    },
+    "d307": {
+      "title": "Otter Striation plot layout",
+      "body": "A separate line of 8 metres secures the measuring pole to the cart."
+    },
+    "d308": {
+      "title": "Mercury Montage · Screen program",
+      "body": "Starting 1 July 2027 and ending on 31 December 2027, there are 180 seats for each newsreel screening."
+    },
+    "d309": {
+      "title": "Chalk Pinnacle — Pole installation",
+      "body": "Ice stakes must be separated by 28 metres."
+    },
+    "d310": {
+      "title": "Impressions for Kestrel Serif",
+      "body": "Effective January 1, 2031 through June 30, 2031, the print run for each bulletin is 250 copies."
+    },
+    "d311": {
+      "title": "Tangerine Shard — Annealing book",
+      "body": "Window medallions get an annealing cycle of 220 minutes."
+    },
+    "d312": {
+      "title": "Copper Fleck · Marbling bench",
+      "body": "We make each regular run of marbled liners with 25 sheets."
+    },
+    "d313": {
+      "title": "Larkspur Notch trail office register",
+      "body": "The upper hut was built to the alder floor plan."
+    },
+    "d314": {
+      "title": "Research station notes at Primrose Steppe",
+      "body": "The meadow survey must include 28 plots from January 1, 2031 through June 30, 2031."
+    },
+    "d315": {
+      "title": "Ginger Platen · Printing floor",
+      "body": "A willow edition has a run of 450 copies. A fern edition is printed in runs of 330 copies."
+    },
+    "d316": {
+      "title": "Moth Carousel | Audience services",
+      "body": "The main auditorium has 225 seats."
+    },
+    "d317": {
+      "title": "Russet Glow / Pouring table",
+      "body": "The daisy candle requires 140 grams of wax."
+    },
+    "d318": {
+      "title": "Coral Shingle mapping manual",
+      "body": "The tape used on gravel banks is 22 metres long."
+    },
+    "d319": {
+      "title": "Primrose Steppe — Census guidance",
+      "body": "Meadow surveyors must examine 20 plots from July 1, 2031 through December 31, 2031."
+    },
+    "d320": {
+      "title": "Cooling log for Clouded Prism",
+      "body": "A plain uncut glass bowl stays in the annealer for 125 minutes."
+    },
+    "d321": {
+      "title": "Night register at Copper Treeline",
+      "body": "The visitor lodge belongs to the ridge design family."
+    },
+    "d322": {
+      "title": "Foam Harrow sampling guide",
+      "body": "Shore crews must use a measuring line of 32 metres from January 1, 2033 through June 30, 2033."
+    },
+    "d323": {
+      "title": "Paper handling at Silk Rivulet",
+      "body": "For dates from 2028-07-01 through 2028-12-31 inclusive, one batch of marbled cards uses 46 sheets."
+    },
+    "d324": {
+      "title": "Coral Shingle marine fieldbook",
+      "body": "Use a tape of 14 metres on the rocky ledges."
+    },
+    "d325": {
+      "title": "Display plan for Pebble Quilt",
+      "body": "The maritime quilt display occupies the curved bay."
+    },
+    "d326": {
+      "title": "Cedar Binding / Quilt exhibition",
+      "body": "The harvest quilt display follows the pinwheel layout."
+    },
+    "d327": {
+      "title": "Run sheet for Thread Carnival",
+      "body": "The moon dance is on the violet call sheet."
+    },
+    "d328": {
+      "title": "Sensor guide | Hemlock Moonbow",
+      "body": "The audio capture time beside the creek is 5 hours per night."
+    },
+    "d329": {
+      "title": "Larkspur Type / Print queue",
+      "body": "Each title in the linen series runs to 540 copies. The burlap series has 520 copies per title."
+    },
+    "d330": {
+      "title": "Audience services for Glass Intertitle",
+      "body": "The outdoor stage has 285 seats for concerts."
+    },
+    "d331": {
+      "title": "Finishing bench at Fired Peony",
+      "body": "Each mosaic panel also needs 140 grams of grout."
+    },
+    "d332": {
+      "title": "Monitoring guide | Sycamore Gale",
+      "body": "At the valley station the recording lasts 9 hours each night."
+    },
+    "d333": {
+      "title": "Paper handling for Dyed Bracken",
+      "body": "Use 39 sheets for a single batch of wave prints."
+    },
+    "d334": {
+      "title": "Cormorant Keel launch plan",
+      "body": "The seal trip uses the quiet water permit."
+    },
+    "d335": {
+      "title": "Ivory Bezel / Watchmaker bench",
+      "body": "The engraving station takes 34 minutes per dial."
+    },
+    "d336": {
+      "title": "Instrument notes at Velvet Azimuth",
+      "body": "An exposure of 80 seconds per galaxy frame applies from 2031-01-01 through 2031-06-30."
+    },
+    "d337": {
+      "title": "Plover Lookout watch protocol",
+      "body": "The tern count takes place every 9 days."
+    },
+    "d338": {
+      "title": "Marker layout at Spindrift Dome",
+      "body": "Spacing between successive markers on the crossing is 20 metres from 1 July 2032 through 31 December 2032."
+    },
+    "d339": {
+      "title": "Blue Firn — Route plan",
+      "body": "The wind flags stand 70 metres apart."
+    },
+    "d340": {
+      "title": "Chalk Pinnacle — Route plan",
+      "body": "On the ice leave 42 metres between each stake and the next."
+    },
+    "d341": {
+      "title": "Impressions at Anchor Verso",
+      "body": "The landscape atlas runs to 430 copies."
+    },
+    "d342": {
+      "title": "Feldspar Hollow — Tour programme",
+      "body": "The photographer tour follows the lantern itinerary."
+    },
+    "d343": {
+      "title": "Sampling guide at Otter Striation",
+      "body": "The measuring line for sand profiles is 25 metres long."
+    },
+    "d344": {
+      "title": "Guillemot Steps — Colony handbook",
+      "body": "Count the adult birds every 6 days."
+    },
+    "d345": {
+      "title": "Telescope manual | Amber Equator",
+      "body": "The guide star exposure is 22 seconds per image from July 1, 2030 through December 31, 2030."
+    },
+    "d346": {
+      "title": "Outfitter circular | Cormorant Keel",
+      "body": "A wave water permit allows up to 15 paddlers. A quiet water permit allows at most 8 paddlers on a trip."
+    },
+    "d347": {
+      "title": "Booking notes | Rowan Turret",
+      "body": "The east dormitory contains 18 beds."
+    },
+    "d348": {
+      "title": "Plant nursery notes at Rosefinch Bower",
+      "body": "The woodland restoration envelope requires 45 seeds."
+    },
+    "d349": {
+      "title": "Thread Carnival / Company schedule",
+      "body": "Each scene on the violet call sheet gets 55 minutes of rehearsal. The amber call sheet allows 60 minutes per scene for rehearsal."
+    },
+    "d350": {
+      "title": "Trip details at Moonmilk Door",
+      "body": "The bell chamber tour lasts 40 minutes."
+    },
+    "d351": {
+      "title": "Telescope manual at Moth Lantern",
+      "body": "A frame for the lunar mosaic needs an exposure of 28 seconds."
+    },
+    "d352": {
+      "title": "Orchid Anvil — Control desk memo",
+      "body": "Use 15 seconds per frame with the blue filter."
+    },
+    "d353": {
+      "title": "Penguin Lattice colony handbook",
+      "body": "Under the cliff rotation it repeats every 16 days. Under the sandbar rotation the count repeats every 9 days."
+    },
+    "d354": {
+      "title": "Ember Karst — Visitor leaflet",
+      "body": "The trip through the echo chamber lasts 35 minutes from 1 January 2031 through 30 June 2031."
+    },
+    "d355": {
+      "title": "Hut directory | Aspen Ochre",
+      "body": "The total for overnight guests is 19 beds from July 1, 2030 through December 31, 2030."
+    },
+    "d356": {
+      "title": "Limewood Tune | Instrument makers",
+      "body": "The soprano flute is part of the caprice line."
+    },
+    "d357": {
+      "title": "Equipment briefing at Limpet Tapestry",
+      "body": "The specified length of the reef survey rope is 70 metres from 2034-01-01 through 2034-06-30."
+    },
+    "d358": {
+      "title": "Enamel Orbit · Watchmaker bench",
+      "body": "For the period from 1 January 2034 through 30 June 2034, pocket watch inspections take 67 minutes."
+    },
+    "d359": {
+      "title": "Kelp Brocade — Outfitter circular",
+      "body": "The afternoon tour can take at most 15 paddlers."
+    },
+    "d360": {
+      "title": "Aspen Ochre ranger handbook",
+      "body": "The guest accommodation has 15 beds in total from January 1, 2030 through June 30, 2030."
+    },
+    "d361": {
+      "title": "Pressroom for Finch Imprint",
+      "body": "The large print guidebook runs to 320 copies."
+    },
+    "d362": {
+      "title": "Hushed Vermilion | Workroom notes",
+      "body": "The stone pattern uses 61 sheets per batch."
+    },
+    "d363": {
+      "title": "Gilt Mainspring | Watch workshop",
+      "body": "We test each stopwatch for 22 minutes."
+    },
+    "d364": {
+      "title": "Guillemot Steps bird count manual",
+      "body": "A gap of 8 days is required between counts of mature birds."
+    },
+    "d365": {
+      "title": "Barnacle Mosaic survey kit list",
+      "body": "The eelgrass study uses a ladder layout."
+    },
+    "d366": {
+      "title": "Packet labels | Bluebell Verge",
+      "body": "Each jasper packet contains 50 seeds. Each amber packet contains 80 seeds."
+    },
+    "d367": {
+      "title": "Lupine Spring · Check schedule",
+      "body": "The railway watch requires 36 minutes of polishing."
+    },
+    "d368": {
+      "title": "Poppy Galley | Print queue",
+      "body": "The bindery has room for 530 copies of uncut calendars."
+    },
+    "d369": {
+      "title": "Hall register for Lemon Basting",
+      "body": "For the period from 1 July 2032 through 31 December 2032, the patchwork display uses 26 panels."
+    },
+    "d370": {
+      "title": "Dock briefing | Periwinkle Tides",
+      "body": "Each island tour admits at most 11 paddlers from July 1, 2032 through December 31, 2032."
+    },
+    "d371": {
+      "title": "Marbling bench for Foxglove Ripple",
+      "body": "The rack stores up to 64 sheets of blank paper."
+    },
+    "d372": {
+      "title": "Copper Fleck — Marble patterns",
+      "body": "At Copper Fleck the standard batch for marbled liners is 63 sheets."
+    },
+    "d373": {
+      "title": "Glacier Petrel stake placement",
+      "body": "In the northern basin, crews must leave 24 metres between guide poles."
+    },
+    "d374": {
+      "title": "Almond Chevron | Exhibition floor",
+      "body": "Every velvet wing exhibit shows 41 panels. Each satin wing exhibit shows 39 panels."
+    },
+    "d375": {
+      "title": "Shell Crocus — Glaze desk",
+      "body": "For the period from 1 July 2030 through 31 December 2030, one ice bucket takes 195 grams of glaze."
+    },
+    "d376": {
+      "title": "Hickory Masque | Rehearsal log",
+      "body": "The company rehearses the finale for 54 minutes."
+    },
+    "d377": {
+      "title": "Seagrass Needle paddle club guide",
+      "body": "A reef tour may carry at most 9 paddlers."
+    },
+    "d378": {
+      "title": "Whitecap Tooth marker layout",
+      "body": "Markers on the east ice line are spaced 65 metres apart."
+    },
+    "d379": {
+      "title": "Honeybell Wash — Seed store guide",
+      "body": "Pack 28 seeds in each small packet."
+    },
+    "d380": {
+      "title": "Hazel Wadding | Hall register",
+      "body": "The floral sampler has 29 panels."
+    },
+    "d381": {
+      "title": "Plaid Sorrel — Quilt exhibition",
+      "body": "The handwoven quilt display has 12 panels."
+    },
+    "d382": {
+      "title": "Trailhead notice at Eider Saddle",
+      "body": "The refuge offers 32 beds from 1 July 2034 through 31 December 2034."
+    },
+    "d383": {
+      "title": "Print queue for Hollow Ligature",
+      "body": "There are exactly 350 copies in the signed edition of the dance annual."
+    },
+    "d384": {
+      "title": "Buttercup Ash | Tile makers",
+      "body": "Allow 160 grams of glaze for a case with the fan motif. A case with the thorn motif takes 110 grams of glaze."
+    },
+    "d385": {
+      "title": "Quartz Petal · Annealing book",
+      "body": "Annealing rose glass takes 310 minutes. Annealing sea glass takes 215 minutes."
+    },
+    "d386": {
+      "title": "Casting guide at Wheat Lantern",
+      "body": "From 2027-01-01 through 2027-06-30, we pour 505 grams of wax per hexagonal candle."
+    },
+    "d387": {
+      "title": "Bench records at Olive Trill",
+      "body": "The piccolo has an assembly time of 15 minutes."
+    },
+    "d388": {
+      "title": "Ginger Platen | Editions desk",
+      "body": "The illustrated fable book is a willow edition."
+    },
+    "d389": {
+      "title": "Poplar Cipher audio team memo",
+      "body": "The listening period for the dusk recorder is 8 hours nightly from 1 July 2033 through 31 December 2033."
+    },
+    "d390": {
+      "title": "Paper handling at Lilac Sieve",
+      "body": "The machine-dipped bookmarks are made in batches of 19 sheets."
+    },
+    "d391": {
+      "title": "Sable Stalactite excursion handbook",
+      "body": "The torchlight tour lasts 38 minutes."
+    },
+    "d392": {
+      "title": "Finishing bench for Buttercup Ash",
+      "body": "The mantel clock cases use the fan motif."
+    },
+    "d393": {
+      "title": "Cactus Trellis harvest instructions",
+      "body": "Each field envelope requires 90 seeds from 2033-07-01 through 2033-12-31."
+    },
+    "d394": {
+      "title": "Lilac Sieve — Workroom notes",
+      "body": "One hand-dipped batch for gift tags takes 24 sheets."
+    },
+    "d395": {
+      "title": "Rehearsal log for Maple Coyote",
+      "body": "The storm scene goes to the chorus troupe."
+    },
+    "d396": {
+      "title": "Seam Tulip / Textile gallery",
+      "body": "Starting 1 July 2027 and ending on 31 December 2027, the maple quilt exhibit shows 49 panels."
+    },
+    "d397": {
+      "title": "Foxglove Ripple / Production log",
+      "body": "Quick-dip patterns use 50 sheets in one batch. A slow-dip pattern uses 69 sheets per batch."
+    },
+    "d398": {
+      "title": "Harvest instructions at Sunburst Fen",
+      "body": "The nursery packs 42 seeds in each lily packet."
+    },
+    "d399": {
+      "title": "Limestone Fernery — Visitor leaflet",
+      "body": "The duration of a guided grotto walk is 60 minutes."
+    },
+    "d400": {
+      "title": "Poplar Cipher acoustic protocol",
+      "body": "The dusk recorder collects 4 hours per night from 1 January 2033 through 30 June 2033."
+    },
+    "d401": {
+      "title": "Dyed Bracken / Workroom notes",
+      "body": "Shell prints need 42 sheets per batch."
+    },
+    "d402": {
+      "title": "Textile gallery at Hazel Wadding",
+      "body": "There are 32 panels in the morning garden quilt display."
+    },
+    "d403": {
+      "title": "Plover Lookout nesting season guide",
+      "body": "The survey of petrels runs every 13 days."
+    },
+    "d404": {
+      "title": "Robin Crucible | Kiln schedule",
+      "body": "Starting 1 January 2028 and ending on 30 June 2028, the annealing time for a blown vase is 365 minutes."
+    },
+    "d405": {
+      "title": "Bench records for Yew Resonance",
+      "body": "The bass recorder uses the spiral joint."
+    },
+    "d406": {
+      "title": "Recorder plan at Hazel Gloam",
+      "body": "On the ridge outside the forest, nightly recording lasts 10 hours."
+    },
+    "d407": {
+      "title": "Kiln room for Fired Peony",
+      "body": "Use 185 grams of clear glaze per mosaic panel."
+    },
+    "d408": {
+      "title": "Flint Jubilee — Glassworks",
+      "body": "Each glass paperweight spends 350 minutes in the annealing cycle."
+    },
+    "d409": {
+      "title": "Shelter guide at Quartz Pasture",
+      "body": "The trail shelter has 28 beds for overnight guests."
+    },
+    "d410": {
+      "title": "Thread Carnival · Puppet company",
+      "body": "Each matinee is followed by a break of 53 minutes."
+    },
+    "d411": {
+      "title": "Bevel Star / Printing floor",
+      "body": "The press prints 180 copies of the winter almanac in its only run."
+    },
+    "d412": {
+      "title": "Gallery notes for Pebble Quilt",
+      "body": "A display in the curved bay uses 35 panels. The straight bay holds a display of 46 panels."
+    },
+    "d413": {
+      "title": "Slip Lantern | Kiln room",
+      "body": "Every tile in the relief series takes 130 grams of glaze. The flat series calls for 175 grams of glaze per tile."
+    },
+    "d414": {
+      "title": "Kestrel Serif / Printer notes",
+      "body": "Starting 1 July 2031 and ending on 31 December 2031, the bulletin has a run of 300 copies per issue."
+    },
+    "d415": {
+      "title": "Fulmar Causeway — Observation rota",
+      "body": "Colony checks take place every 20 days from January 1, 2034 through June 30, 2034."
+    },
+    "d416": {
+      "title": "Hollow Ligature / Editions desk",
+      "body": "The unsigned edition includes 870 copies."
+    },
+    "d417": {
+      "title": "Mold book for Fern Taper",
+      "body": "An empty pouring jug weighs 245 grams."
+    },
+    "d418": {
+      "title": "Petrel Glass · Bench notes",
+      "body": "A pendant lamp shade needs 250 minutes of annealing."
+    },
+    "d419": {
+      "title": "Oriole Heath — Harvest instructions",
+      "body": "Fill each lupine packet with 40 seeds."
+    },
+    "d420": {
+      "title": "Camera settings at Velvet Azimuth",
+      "body": "The galaxy program requires 60 seconds for each frame from 2031-07-01 through 2031-12-31."
+    },
+    "d421": {
+      "title": "Pressroom for Larkspur Type",
+      "body": "The harbor chapbook belongs to the linen series."
+    },
+    "d422": {
+      "title": "Poppy Gait ecology team log",
+      "body": "The survey team must visit 18 plots to count pollinating insects."
+    },
+    "d423": {
+      "title": "Silver Rime — Expedition notes",
+      "body": "The gap between neighbouring flags on the ridge must be 90 metres."
+    },
+    "d424": {
+      "title": "Jade Winder / Inspection table",
+      "body": "The field watch belongs to the granite collection."
+    },
+    "d425": {
+      "title": "Casting guide at Fern Taper",
+      "body": "One candle in the fluted mold takes 225 grams of wax. The ribbed mold takes 395 grams of wax per candle."
+    },
+    "d426": {
+      "title": "Casting guide at Waxflower Bowl",
+      "body": "The fox candle takes 290 grams of wax."
+    },
+    "d427": {
+      "title": "Lodging inventory at Granite Whorl",
+      "body": "The detached bunkhouse provides 8 beds."
+    },
+    "d428": {
+      "title": "Lichen Quill | Studio desk",
+      "body": "A broad trough takes 28 sheets per batch. One batch in a narrow trough takes 67 sheets."
+    },
+    "d429": {
+      "title": "Silica Briar | Annealing book",
+      "body": "Under the rule in force from January 1, 2035 through June 30, 2035, the glass brick annealing cycle runs for 205 minutes."
+    },
+    "d430": {
+      "title": "Polished Overture · Instrument assembly",
+      "body": "Under the rule in force from July 1, 2034 through December 31, 2034, the assembly time for one pocket pipe is 55 minutes."
+    },
+    "d431": {
+      "title": "Ochre Dune / Kiln room",
+      "body": "Our terracotta basins have a satin finish."
+    },
+    "d432": {
+      "title": "Study protocol | Sorrel Lantern",
+      "body": "The field team checks 32 plots for gentians."
+    },
+    "d433": {
+      "title": "Albatross Mantle — Ranger circular",
+      "body": "The lower cliff nests are checked every 15 days."
+    },
+    "d434": {
+      "title": "Bracken Wisp — Seed store guide",
+      "body": "Pack exactly 40 seeds in every envelope for the pine collection."
+    },
+    "d435": {
+      "title": "Barnacle Mosaic — Beach survey guide",
+      "body": "The eelgrass team starts work at low tide."
+    },
+    "d436": {
+      "title": "Tour programme at Violet Sinkhole",
+      "body": "Walks around the Garnet Arch circuit take 80 minutes. The Pearl Vault circuit takes 50 minutes."
+    },
+    "d437": {
+      "title": "Cavern office notes | Feldspar Hollow",
+      "body": "The mirror itinerary takes 40 minutes. Tours on the lantern itinerary last 65 minutes."
+    },
+    "d438": {
+      "title": "Slate Chime / Check schedule",
+      "body": "The officer watch inspection takes 24 minutes."
+    },
+    "d439": {
+      "title": "Penguin Lattice — Observation rota",
+      "body": "Chick counts follow the sandbar rotation."
+    },
+    "d440": {
+      "title": "Limewood Tune | Assembly manual",
+      "body": "Flute cleaning takes 82 minutes."
+    },
+    "d441": {
+      "title": "Violet Sinkhole guide notebook",
+      "body": "The underground river walk begins by the lift."
+    },
+    "d442": {
+      "title": "Screen program at Nettle Matinee",
+      "body": "The festival lounge has 235 seats."
+    },
+    "d443": {
+      "title": "Teal Flagon | Finishing bench",
+      "body": "We spread 215 grams of glaze on each serving platter."
+    },
+    "d444": {
+      "title": "Flint Parallax — Imaging instructions",
+      "body": "The dust survey calls for 30 seconds of exposure per image."
+    },
+    "d445": {
+      "title": "Sable Stalactite guide notebook",
+      "body": "Allow exactly 48 minutes for a tour by torchlight."
+    },
+    "d446": {
+      "title": "Nettle Matinee / Film house",
+      "body": "The documentary premiere uses a crescent arrangement."
+    },
+    "d447": {
+      "title": "Slip Lantern — Pottery notes",
+      "body": "The dolphin tile is in the relief series."
+    },
+    "d448": {
+      "title": "Beryl Chalice / Kiln schedule",
+      "body": "The ribbed goblet uses the ember kiln."
+    },
+    "d449": {
+      "title": "Papier Waltzer — Run sheet",
+      "body": "The carriage scene rehearses for 44 minutes."
+    },
+    "d450": {
+      "title": "Paintbrush Arch — Plant nursery notes",
+      "body": "Put 55 seeds in each grass sample bag."
+    }
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "query": "At Driftglass Pass how many beds are in the hikers' cabin?"
+    },
+    {
+      "id": "q002",
+      "query": "What is the print run for the Bevel Star winter almanac?"
+    },
+    {
+      "id": "q003",
+      "query": "What is the duration of the standard Mica Ballroom cave tour on 2030-02-14?"
+    },
+    {
+      "id": "q004",
+      "query": "How much time does the underground river walk take at Violet Sinkhole?"
+    },
+    {
+      "id": "q005",
+      "query": "How long does Lacquer Tick take to inspect a digital watch?"
+    },
+    {
+      "id": "q006",
+      "query": "How much wax goes into one Waxflower Bowl owl candle?"
+    },
+    {
+      "id": "q007",
+      "query": "How many copies are in one Poppy Galley run of the concert program?"
+    },
+    {
+      "id": "q008",
+      "query": "How long does Enamel Orbit inspect each pocket watch on 2034-05-25?"
+    },
+    {
+      "id": "q009",
+      "query": "What is the required spacing between snow stakes at Blue Firn?"
+    },
+    {
+      "id": "q010",
+      "query": "How many hours of sound does Fern Clapper collect nightly for the fox study?"
+    },
+    {
+      "id": "q011",
+      "query": "How long does Limewood Tune spend assembling one soprano flute?"
+    },
+    {
+      "id": "q012",
+      "query": "At Bracken Wisp what is the seed count per pine envelope?"
+    },
+    {
+      "id": "q013",
+      "query": "What is the maximum number of paddlers on a Kelp Brocade night tour?"
+    },
+    {
+      "id": "q014",
+      "query": "What group size limit applies to paddlers taking the seal trip at Cormorant Keel?"
+    },
+    {
+      "id": "q015",
+      "query": "How many plots does the Reedplume Tor pasture census include on 2032-06-01?"
+    },
+    {
+      "id": "q016",
+      "query": "How many plots must the Buttercup Tor wildflower team survey?"
+    },
+    {
+      "id": "q017",
+      "query": "How far apart should the Silver Rime ridge flags be?"
+    },
+    {
+      "id": "q018",
+      "query": "How many seats does Nickel Panorama provide for the film club screening?"
+    },
+    {
+      "id": "q019",
+      "query": "At Ember Karst how long is the echo chamber walk on 2031-12-01?"
+    },
+    {
+      "id": "q020",
+      "query": "How much time does Maple Coyote schedule for the storm scene rehearsal?"
+    },
+    {
+      "id": "q021",
+      "query": "How much glaze does Ochre Dune use on each terracotta basin?"
+    },
+    {
+      "id": "q022",
+      "query": "What size batch does Lilac Sieve use for hand-dipped bookmarks?"
+    },
+    {
+      "id": "q023",
+      "query": "How many seeds go into each Cottonwood Flint pollinator garden packet?"
+    },
+    {
+      "id": "q024",
+      "query": "How many minutes does Jade Winder take to inspect a field watch?"
+    },
+    {
+      "id": "q025",
+      "query": "How many seats does Night Celluloid offer for the morning screening?"
+    },
+    {
+      "id": "q026",
+      "query": "How many beds are in the upper hut at Larkspur Notch?"
+    },
+    {
+      "id": "q027",
+      "query": "What is the total number of plots in the Gorse Harp daisy survey?"
+    },
+    {
+      "id": "q028",
+      "query": "What is the glaze weight per Buttercup Ash mantel clock case?"
+    },
+    {
+      "id": "q029",
+      "query": "How many minutes does Thread Carnival reserve to rehearse the moon dance?"
+    },
+    {
+      "id": "q030",
+      "query": "How long is the beginner cave walk at Opal Cathedral?"
+    },
+    {
+      "id": "q031",
+      "query": "What is the number of beds in the Twilight Scree loft?"
+    },
+    {
+      "id": "q032",
+      "query": "On 2027-10-07, how long does Mellow Key take to assemble a student clarinet?"
+    },
+    {
+      "id": "q033",
+      "query": "How long is the nightly recording at the summit station of Sycamore Gale?"
+    },
+    {
+      "id": "q034",
+      "query": "How many grams of glaze cover a large oval plaque at Cobalt Teasel?"
+    },
+    {
+      "id": "q035",
+      "query": "How much rehearsal time is set aside for the Papier Waltzer lantern scene?"
+    },
+    {
+      "id": "q036",
+      "query": "What is the number of plots in a Marigold Bluff autumn census?"
+    },
+    {
+      "id": "q037",
+      "query": "How much wax does Cinnamon Prism use in each square candle?"
+    },
+    {
+      "id": "q038",
+      "query": "How long must the Limpet Tapestry reef survey rope be on 2034-07-25?"
+    },
+    {
+      "id": "q039",
+      "query": "How long is the exposure for each Flint Parallax dust survey image?"
+    },
+    {
+      "id": "q040",
+      "query": "How long does Herringbone Dial take to inspect a travel watch?"
+    },
+    {
+      "id": "q041",
+      "query": "How many days separate successive surveys of Gannet Lozenge cliff nests?"
+    },
+    {
+      "id": "q042",
+      "query": "What is the gap in days between chick counts at Penguin Lattice?"
+    },
+    {
+      "id": "q043",
+      "query": "How many minutes does Ivory Bezel allow for a moon phase watch inspection?"
+    },
+    {
+      "id": "q044",
+      "query": "How many minutes are allotted to the Hickory Masque finale rehearsal?"
+    },
+    {
+      "id": "q045",
+      "query": "How many days separate visits to the gull colony at Frigatebird Pool?"
+    },
+    {
+      "id": "q046",
+      "query": "On 2035-05-07, how long is the Dovetail Opera opening scene rehearsal?"
+    },
+    {
+      "id": "q047",
+      "query": "How many minutes does Tin Nightingale give the prologue for rehearsal?"
+    },
+    {
+      "id": "q048",
+      "query": "How many paddlers can a single Citrine Bar lagoon outing accommodate at most?"
+    },
+    {
+      "id": "q049",
+      "query": "How many panels make up the Lemon Basting patchwork display on 2032-05-07?"
+    },
+    {
+      "id": "q050",
+      "query": "How many seats does Mercury Montage have for each newsreel screening on 2027-04-25?"
+    },
+    {
+      "id": "q051",
+      "query": "At Plover Lookout how many days are there between counts of cormorants?"
+    },
+    {
+      "id": "q052",
+      "query": "Which measuring line length applies to the Foam Harrow shore survey on 2033-05-09?"
+    },
+    {
+      "id": "q053",
+      "query": "How much glaze goes on one Teal Flagon serving platter?"
+    },
+    {
+      "id": "q054",
+      "query": "How long does Banded Dew anneal the faceted mirror?"
+    },
+    {
+      "id": "q055",
+      "query": "How many seats are available for the Pine Cameo preview screening?"
+    },
+    {
+      "id": "q056",
+      "query": "On 2033-02-09, how many grams of wax go into one Apricot Flare pillar candle?"
+    },
+    {
+      "id": "q057",
+      "query": "How many minutes does Yew Resonance need to assemble a bass recorder?"
+    },
+    {
+      "id": "q058",
+      "query": "How many paddlers may take the Murrel Cove lighthouse trip together at most?"
+    },
+    {
+      "id": "q059",
+      "query": "At Willow Dapple, how many sheets does a batch of marbled envelopes require?"
+    },
+    {
+      "id": "q060",
+      "query": "What is the Anchor Verso print run for the landscape atlas?"
+    },
+    {
+      "id": "q061",
+      "query": "On 2032-05-22 what is the marker spacing along the Spindrift Dome crossing?"
+    },
+    {
+      "id": "q062",
+      "query": "According to the rules for 2032-08-21, what is the paddler limit per Periwinkle Tides island tour?"
+    },
+    {
+      "id": "q063",
+      "query": "How long is the Canvas Minnow rehearsal for the understudy troupe?"
+    },
+    {
+      "id": "q064",
+      "query": "What is the assembly time for the Olive Trill piccolo?"
+    },
+    {
+      "id": "q065",
+      "query": "On 2030-09-27, how long does Amber Equator expose each guide star image?"
+    },
+    {
+      "id": "q066",
+      "query": "On 2034-05-26, what is the batch size for Umber Swirl marbled book wraps?"
+    },
+    {
+      "id": "q067",
+      "query": "For the Silver Coil project at Barley Zenith, how much time is the shutter open per image?"
+    },
+    {
+      "id": "q068",
+      "query": "How many copies of the Ginger Platen illustrated fable book are printed per run?"
+    },
+    {
+      "id": "q069",
+      "query": "How many plots are in the Thyme Horseshoe moth census?"
+    },
+    {
+      "id": "q070",
+      "query": "What is the Pearwood Piper assembly time per alto recorder?"
+    },
+    {
+      "id": "q071",
+      "query": "How many seconds is the exposure per frame for the eastern sky at Juniper Meridian?"
+    },
+    {
+      "id": "q072",
+      "query": "How many seeds must a Cactus Trellis field envelope contain on 2033-10-04?"
+    },
+    {
+      "id": "q073",
+      "query": "How far apart are the markers on the east ice line at Whitecap Tooth?"
+    },
+    {
+      "id": "q074",
+      "query": "What interval between Razorbill Canopy nesting surveys applies on 2030-08-13?"
+    },
+    {
+      "id": "q075",
+      "query": "How many paddlers at most may join a Shale Fenwick crossing on 2031-02-28?"
+    },
+    {
+      "id": "q076",
+      "query": "What length of line do surveyors use to measure sand profiles at Otter Striation?"
+    },
+    {
+      "id": "q077",
+      "query": "How long is the inspection of an officer watch at Slate Chime?"
+    },
+    {
+      "id": "q078",
+      "query": "How many paddlers can join a single Seagrass Needle reef tour at most?"
+    },
+    {
+      "id": "q079",
+      "query": "How long is a Linen Fig hand puppet rehearsal on 2033-08-19?"
+    },
+    {
+      "id": "q080",
+      "query": "How much dry glaze goes onto one Milk Agate frieze panel on 2033-11-21?"
+    },
+    {
+      "id": "q081",
+      "query": "What is the bed count of the visitor lodge at Copper Treeline?"
+    },
+    {
+      "id": "q082",
+      "query": "How many panels are in the Roan Selvage visiting quilt display?"
+    },
+    {
+      "id": "q083",
+      "query": "How many seats are available for the Glass Intertitle animation screening?"
+    },
+    {
+      "id": "q084",
+      "query": "At Sorrel Lantern how many plots are included in the orchid survey?"
+    },
+    {
+      "id": "q085",
+      "query": "How long is each exposure for the halo survey at Starling Ledge?"
+    },
+    {
+      "id": "q086",
+      "query": "How many copies does Kestrel Serif print per issue of the bulletin on 2031-03-12?"
+    },
+    {
+      "id": "q087",
+      "query": "How many grams of wax are needed for one Russet Glow sunflower candle?"
+    },
+    {
+      "id": "q088",
+      "query": "How many grams of wax go into a Bramble Wick festival candle?"
+    },
+    {
+      "id": "q089",
+      "query": "At Nimbus Bench what spacing do the survey stakes on the north line use?"
+    },
+    {
+      "id": "q090",
+      "query": "How many seeds belong in a lupine packet at Oriole Heath?"
+    },
+    {
+      "id": "q091",
+      "query": "How many beds does the Quartz Pasture trail shelter provide?"
+    },
+    {
+      "id": "q092",
+      "query": "On 2034-03-29 what is the required interval between Fulmar Causeway colony checks?"
+    },
+    {
+      "id": "q093",
+      "query": "How much wax is required for one Pepper Votive spiral candle?"
+    },
+    {
+      "id": "q094",
+      "query": "How many grams of glaze are needed for one Burnished Cress hanging planter?"
+    },
+    {
+      "id": "q095",
+      "query": "What is the standard exposure per galaxy frame at Velvet Azimuth on 2031-01-27?"
+    },
+    {
+      "id": "q096",
+      "query": "How long is the annealing cycle for a Tangerine Shard window medallion?"
+    },
+    {
+      "id": "q097",
+      "query": "How many minutes does the Limestone Fernery guided grotto walk take?"
+    },
+    {
+      "id": "q098",
+      "query": "How many minutes does Ochre Bassoon need to assemble a practice flute?"
+    },
+    {
+      "id": "q099",
+      "query": "What length of measuring line is required for the Brass Mussel intertidal plots?"
+    },
+    {
+      "id": "q100",
+      "query": "What seed count is required for a Rosefinch Bower meadow restoration envelope?"
+    },
+    {
+      "id": "q101",
+      "query": "How long is a single exposure of the comet at Brindle Spire?"
+    },
+    {
+      "id": "q102",
+      "query": "How many sheets does Dyed Bracken use for a batch of wave prints?"
+    },
+    {
+      "id": "q103",
+      "query": "What length of measuring tape does the Saltwind Basin shoreline crew require?"
+    },
+    {
+      "id": "q104",
+      "query": "What weight of wax does Peridot Ember pour into one globe candle?"
+    },
+    {
+      "id": "q105",
+      "query": "At Poplar Cipher how long does the dusk recorder run on the night of 2033-02-18?"
+    },
+    {
+      "id": "q106",
+      "query": "At Albatross Mantle what is the interval between nest surveys on the upper cliff?"
+    },
+    {
+      "id": "q107",
+      "query": "How many sheets go into one Hushed Vermilion batch of combed endpapers?"
+    },
+    {
+      "id": "q108",
+      "query": "What is the number of beds available in the east dormitory at Rowan Turret?"
+    },
+    {
+      "id": "q109",
+      "query": "How many minutes is the photographer tour at Feldspar Hollow?"
+    },
+    {
+      "id": "q110",
+      "query": "How many sheets are in a Silk Rivulet batch of marbled cards on 2028-11-22?"
+    },
+    {
+      "id": "q111",
+      "query": "At Orchid Anvil what exposure time does the red filter require per frame?"
+    },
+    {
+      "id": "q112",
+      "query": "What is the limit on paddlers per beginner excursion at Bonewhite Strait?"
+    },
+    {
+      "id": "q113",
+      "query": "How long does Robin Crucible anneal a blown vase on 2028-03-04?"
+    },
+    {
+      "id": "q114",
+      "query": "How long is the Moonmilk Door fossil gallery tour?"
+    },
+    {
+      "id": "q115",
+      "query": "How often in days are Osprey Torrent breeding pairs counted?"
+    },
+    {
+      "id": "q116",
+      "query": "At Sable Stalactite what is the length in minutes of the torchlight tour?"
+    },
+    {
+      "id": "q117",
+      "query": "How many minutes does Gilt Mainspring need to inspect a racing watch?"
+    },
+    {
+      "id": "q118",
+      "query": "On 2029-08-14, how many seats are available for a Velour Frame late show?"
+    },
+    {
+      "id": "q119",
+      "query": "How many seconds does Moth Lantern expose each lunar mosaic frame?"
+    },
+    {
+      "id": "q120",
+      "query": "How far apart should the Frosted Caldera depth poles be on 2033-11-05?"
+    },
+    {
+      "id": "q121",
+      "query": "How many panels go into the Hazel Wadding night garden quilt display?"
+    },
+    {
+      "id": "q122",
+      "query": "How many seeds does a Sunburst Fen violet packet require?"
+    },
+    {
+      "id": "q123",
+      "query": "How much clear glaze does Fired Peony use on one mosaic panel?"
+    },
+    {
+      "id": "q124",
+      "query": "How many hours per night does Russet Understory record bat calls?"
+    },
+    {
+      "id": "q125",
+      "query": "How long does it take to assemble a Polished Overture pocket pipe on 2034-05-14?"
+    },
+    {
+      "id": "q126",
+      "query": "At Falcon Eclipse how long must the shutter stay open for a single infrared frame?"
+    },
+    {
+      "id": "q127",
+      "query": "What is the seating capacity of the roof terrace at Moss Cinema?"
+    },
+    {
+      "id": "q128",
+      "query": "How many panels does the Pebble Quilt maritime quilt display use?"
+    },
+    {
+      "id": "q129",
+      "query": "What is the seating capacity of the Moth Carousel main auditorium?"
+    },
+    {
+      "id": "q130",
+      "query": "At Catkin Ring how many plots are surveyed in the fenced section?"
+    },
+    {
+      "id": "q131",
+      "query": "How many minutes does the guided Raven Dripstone crystal gallery visit take?"
+    },
+    {
+      "id": "q132",
+      "query": "How long does Beryl Chalice anneal the ribbed goblet?"
+    },
+    {
+      "id": "q133",
+      "query": "What is the seed count per Bluebell Verge hillside packet?"
+    },
+    {
+      "id": "q134",
+      "query": "How many beds does the main hut at Granite Whorl have?"
+    },
+    {
+      "id": "q135",
+      "query": "At Pearly Escarpment what length of measuring tape does the dune team need?"
+    },
+    {
+      "id": "q136",
+      "query": "How many copies does Gull Broadside run per poster design on 2032-09-16?"
+    },
+    {
+      "id": "q137",
+      "query": "How long must the survey rope be for the Cerulean Spit winter transects?"
+    },
+    {
+      "id": "q138",
+      "query": "For a guided trip at Kestrel Inlet, how many paddlers may join at most?"
+    },
+    {
+      "id": "q139",
+      "query": "How many seats are there at the Nettle Matinee documentary premiere?"
+    },
+    {
+      "id": "q140",
+      "query": "On 2027-10-12, what is the panel count in the Seam Tulip maple quilt exhibit?"
+    },
+    {
+      "id": "q141",
+      "query": "At Basalt Lace how long is a children's tour of the caves?"
+    },
+    {
+      "id": "q142",
+      "query": "How long is the required measuring rope for Dunlin Terrace salt marsh transects?"
+    },
+    {
+      "id": "q143",
+      "query": "How many copies make up the signed edition of the Hollow Ligature dance annual?"
+    },
+    {
+      "id": "q144",
+      "query": "How many minutes of assembly does a Whistle Crane parade whistle take?"
+    },
+    {
+      "id": "q145",
+      "query": "At Chalk Pinnacle what spacing is required between neighbouring ice stakes?"
+    },
+    {
+      "id": "q146",
+      "query": "How many sheets does Russet Pollen put in one batch of spiral paper?"
+    },
+    {
+      "id": "q147",
+      "query": "At Chestnut Veilway how long does each overnight audio survey last?"
+    },
+    {
+      "id": "q148",
+      "query": "How long does the Ochre Wildwood pine stand recorder run each night?"
+    },
+    {
+      "id": "q149",
+      "query": "At Honeybell Wash how many seeds go into a small packet?"
+    },
+    {
+      "id": "q150",
+      "query": "How many panels does the Patch Dahlia orchard quilt exhibit include?"
+    },
+    {
+      "id": "q151",
+      "query": "How long does Clouded Prism anneal a cut crystal bowl?"
+    },
+    {
+      "id": "q152",
+      "query": "On 2034-11-17 how many beds are available in the Eider Saddle refuge?"
+    },
+    {
+      "id": "q153",
+      "query": "How long does Silver Drone need to assemble a tenor oboe?"
+    },
+    {
+      "id": "q154",
+      "query": "How many plots does the Petal Rise clover census cover?"
+    },
+    {
+      "id": "q155",
+      "query": "On 2031-08-06 how many plots are required for the Primrose Steppe meadow survey?"
+    },
+    {
+      "id": "q156",
+      "query": "How long does it take to assemble a concert flute at Velvet Reed?"
+    },
+    {
+      "id": "q157",
+      "query": "What mass of glaze does Opal Juniper use for one ribbed jug?"
+    },
+    {
+      "id": "q158",
+      "query": "What is the interval between Guillemot Steps adult bird counts?"
+    },
+    {
+      "id": "q159",
+      "query": "How much wax goes into one Quince Halo winter wreath candle?"
+    },
+    {
+      "id": "q160",
+      "query": "How much wax does Fern Taper use per pinecone candle?"
+    },
+    {
+      "id": "q161",
+      "query": "What is the seating capacity for a silent film at Indigo Reel?"
+    },
+    {
+      "id": "q162",
+      "query": "How many minutes of annealing does a Silica Briar glass brick need on 2035-11-06?"
+    },
+    {
+      "id": "q163",
+      "query": "How many copies are in the Comet Folio first printing of the poetry collection?"
+    },
+    {
+      "id": "q164",
+      "query": "How many sheets go into the pinstripe batch at Lichen Quill?"
+    },
+    {
+      "id": "q165",
+      "query": "What is the annealing time for a Torch Nectar glass fishing float?"
+    },
+    {
+      "id": "q166",
+      "query": "What is the nightly recording duration at Beech Chimney on 2032-09-06?"
+    },
+    {
+      "id": "q167",
+      "query": "How far apart are the flags along the Beryl Crevasse sled route?"
+    },
+    {
+      "id": "q168",
+      "query": "What is the inspection time for a Copper Escapement diving watch on 2030-11-05?"
+    },
+    {
+      "id": "q169",
+      "query": "How long does the flying scene rehearsal last at Thimble Waltz?"
+    },
+    {
+      "id": "q170",
+      "query": "How many grams of wax does Wheat Lantern need per hexagonal candle on 2027-10-13?"
+    },
+    {
+      "id": "q171",
+      "query": "At Coral Shingle what length of measuring tape is required for the mudflats?"
+    },
+    {
+      "id": "q172",
+      "query": "At Lichen Stair how long is each nightly frog recording?"
+    },
+    {
+      "id": "q173",
+      "query": "How many beds are in the glass annex at Birchstone Gap?"
+    },
+    {
+      "id": "q174",
+      "query": "How many panels appear in the Garnet Stitch railway quilt exhibit?"
+    },
+    {
+      "id": "q175",
+      "query": "What is the required gap between guide poles in the central basin at Glacier Petrel?"
+    },
+    {
+      "id": "q176",
+      "query": "How many panels make up the Plaid Sorrel handwoven quilt display?"
+    },
+    {
+      "id": "q177",
+      "query": "What batch size applies to the river pattern at Foxglove Ripple?"
+    },
+    {
+      "id": "q178",
+      "query": "How many hours per night is the Hemlock Moonbow stream microphone recording?"
+    },
+    {
+      "id": "q179",
+      "query": "What is the required seed count for each Waxwing Glen oak packet on 2034-04-25?"
+    },
+    {
+      "id": "q180",
+      "query": "How long does Golden Pendulum spend inspecting a marine watch?"
+    },
+    {
+      "id": "q181",
+      "query": "How far apart should guides place the Slate Icefall ascent flags?"
+    },
+    {
+      "id": "q182",
+      "query": "How many minutes does Petrel Glass spend annealing a pendant lamp shade?"
+    },
+    {
+      "id": "q183",
+      "query": "What is the total number of guest beds at Aspen Ochre on 2030-03-11?"
+    },
+    {
+      "id": "q184",
+      "query": "What is the panel count for the Cedar Binding harvest quilt display?"
+    },
+    {
+      "id": "q185",
+      "query": "What is the print run for the large print map at Finch Imprint?"
+    },
+    {
+      "id": "q186",
+      "query": "How much time does Flint Jubilee allow for annealing one glass paperweight?"
+    },
+    {
+      "id": "q187",
+      "query": "How many grams of glaze does Slip Lantern need for a dolphin tile?"
+    },
+    {
+      "id": "q188",
+      "query": "How many plots must be inspected for the Poppy Gait pollinator count?"
+    },
+    {
+      "id": "q189",
+      "query": "What is the length of the nightly recording under the canopy at Hazel Gloam?"
+    },
+    {
+      "id": "q190",
+      "query": "What is the rehearsal length for the afternoon cast at Porcelain Otter?"
+    },
+    {
+      "id": "q191",
+      "query": "What is the inspection time for the Lupine Spring railway watch?"
+    },
+    {
+      "id": "q192",
+      "query": "How many panels are on view in the Almond Chevron arrow quilt exhibit?"
+    },
+    {
+      "id": "q193",
+      "query": "How many seeds are in each Paintbrush Arch grass sample bag?"
+    },
+    {
+      "id": "q194",
+      "query": "How many minutes does annealing a Quartz Petal perfume bottle take?"
+    },
+    {
+      "id": "q195",
+      "query": "What is the print run of the Larkspur Type harbor chapbook?"
+    },
+    {
+      "id": "q196",
+      "query": "How long is the measuring line for the eelgrass study at Barnacle Mosaic?"
+    },
+    {
+      "id": "q197",
+      "query": "What is the maximum number of paddlers on a Tern Amberway sunrise departure?"
+    },
+    {
+      "id": "q198",
+      "query": "What is the standard batch size for Copper Fleck marbled liners?"
+    },
+    {
+      "id": "q199",
+      "query": "How many days separate successive puffin counts at Skua Rampart?"
+    },
+    {
+      "id": "q200",
+      "query": "How many grams of glaze go on each Shell Crocus ice bucket on 2030-03-12?"
+    }
+  ],
+  "labels": {
+    "q001": {
+      "kind": "single",
+      "theme": "Backcountry lodging",
+      "answer": "16 beds",
+      "gold": [
+        "d212"
+      ]
+    },
+    "q002": {
+      "kind": "conflict",
+      "theme": "Letterpress editions",
+      "answer": null,
+      "gold": [
+        "d107",
+        "d411"
+      ]
+    },
+    "q003": {
+      "kind": "dated",
+      "theme": "Cavern walks",
+      "answer": "70 minutes",
+      "gold": [
+        "d062"
+      ]
+    },
+    "q004": {
+      "kind": "linked",
+      "theme": "Cavern walks",
+      "answer": "80 minutes",
+      "gold": [
+        "d086",
+        "d436"
+      ]
+    },
+    "q005": {
+      "kind": "single",
+      "theme": "Watch inspection",
+      "answer": "65 minutes",
+      "gold": [
+        "d159"
+      ]
+    },
+    "q006": {
+      "kind": "missing",
+      "theme": "Candle casting",
+      "answer": null,
+      "gold": []
+    },
+    "q007": {
+      "kind": "linked",
+      "theme": "Letterpress editions",
+      "answer": "680 copies",
+      "gold": [
+        "d109",
+        "d204"
+      ]
+    },
+    "q008": {
+      "kind": "dated",
+      "theme": "Watch inspection",
+      "answer": "67 minutes",
+      "gold": [
+        "d358"
+      ]
+    },
+    "q009": {
+      "kind": "single",
+      "theme": "Ice field markers",
+      "answer": "45 metres",
+      "gold": [
+        "d306"
+      ]
+    },
+    "q010": {
+      "kind": "linked",
+      "theme": "Forest sound surveys",
+      "answer": "7 hours",
+      "gold": [
+        "d076",
+        "d258"
+      ]
+    },
+    "q011": {
+      "kind": "linked",
+      "theme": "Woodwind assembly",
+      "answer": "74 minutes",
+      "gold": [
+        "d064",
+        "d356"
+      ]
+    },
+    "q012": {
+      "kind": "conflict",
+      "theme": "Native seed collection",
+      "answer": null,
+      "gold": [
+        "d284",
+        "d434"
+      ]
+    },
+    "q013": {
+      "kind": "missing",
+      "theme": "Sea kayak tours",
+      "answer": null,
+      "gold": []
+    },
+    "q014": {
+      "kind": "linked",
+      "theme": "Sea kayak tours",
+      "answer": "8 paddlers",
+      "gold": [
+        "d334",
+        "d346"
+      ]
+    },
+    "q015": {
+      "kind": "dated",
+      "theme": "Meadow censuses",
+      "answer": "11 plots",
+      "gold": [
+        "d054"
+      ]
+    },
+    "q016": {
+      "kind": "linked",
+      "theme": "Meadow censuses",
+      "answer": "21 plots",
+      "gold": [
+        "d072",
+        "d260"
+      ]
+    },
+    "q017": {
+      "kind": "conflict",
+      "theme": "Ice field markers",
+      "answer": null,
+      "gold": [
+        "d251",
+        "d423"
+      ]
+    },
+    "q018": {
+      "kind": "single",
+      "theme": "Cinema seating",
+      "answer": "165 seats",
+      "gold": [
+        "d075"
+      ]
+    },
+    "q019": {
+      "kind": "dated",
+      "theme": "Cavern walks",
+      "answer": "25 minutes",
+      "gold": [
+        "d199"
+      ]
+    },
+    "q020": {
+      "kind": "linked",
+      "theme": "Puppet stage",
+      "answer": "39 minutes",
+      "gold": [
+        "d050",
+        "d395"
+      ]
+    },
+    "q021": {
+      "kind": "linked",
+      "theme": "Ceramic glazing",
+      "answer": "200 grams",
+      "gold": [
+        "d059",
+        "d431"
+      ]
+    },
+    "q022": {
+      "kind": "missing",
+      "theme": "Paper marbling",
+      "answer": null,
+      "gold": []
+    },
+    "q023": {
+      "kind": "linked",
+      "theme": "Native seed collection",
+      "answer": "65 seeds",
+      "gold": [
+        "d040",
+        "d278"
+      ]
+    },
+    "q024": {
+      "kind": "linked",
+      "theme": "Watch inspection",
+      "answer": "20 minutes",
+      "gold": [
+        "d019",
+        "d424"
+      ]
+    },
+    "q025": {
+      "kind": "missing",
+      "theme": "Cinema seating",
+      "answer": null,
+      "gold": []
+    },
+    "q026": {
+      "kind": "linked",
+      "theme": "Backcountry lodging",
+      "answer": "14 beds",
+      "gold": [
+        "d228",
+        "d313"
+      ]
+    },
+    "q027": {
+      "kind": "conflict",
+      "theme": "Meadow censuses",
+      "answer": null,
+      "gold": [
+        "d146",
+        "d221"
+      ]
+    },
+    "q028": {
+      "kind": "linked",
+      "theme": "Ceramic glazing",
+      "answer": "160 grams",
+      "gold": [
+        "d384",
+        "d392"
+      ]
+    },
+    "q029": {
+      "kind": "linked",
+      "theme": "Puppet stage",
+      "answer": "55 minutes",
+      "gold": [
+        "d327",
+        "d349"
+      ]
+    },
+    "q030": {
+      "kind": "single",
+      "theme": "Cavern walks",
+      "answer": "45 minutes",
+      "gold": [
+        "d192"
+      ]
+    },
+    "q031": {
+      "kind": "conflict",
+      "theme": "Backcountry lodging",
+      "answer": null,
+      "gold": [
+        "d140",
+        "d213"
+      ]
+    },
+    "q032": {
+      "kind": "dated",
+      "theme": "Woodwind assembly",
+      "answer": "12 minutes",
+      "gold": [
+        "d028"
+      ]
+    },
+    "q033": {
+      "kind": "missing",
+      "theme": "Forest sound surveys",
+      "answer": null,
+      "gold": []
+    },
+    "q034": {
+      "kind": "single",
+      "theme": "Ceramic glazing",
+      "answer": "165 grams",
+      "gold": [
+        "d078"
+      ]
+    },
+    "q035": {
+      "kind": "single",
+      "theme": "Puppet stage",
+      "answer": "36 minutes",
+      "gold": [
+        "d295"
+      ]
+    },
+    "q036": {
+      "kind": "single",
+      "theme": "Meadow censuses",
+      "answer": "15 plots",
+      "gold": [
+        "d029"
+      ]
+    },
+    "q037": {
+      "kind": "conflict",
+      "theme": "Candle casting",
+      "answer": null,
+      "gold": [
+        "d116",
+        "d194"
+      ]
+    },
+    "q038": {
+      "kind": "dated",
+      "theme": "Coastal mapping",
+      "answer": "55 metres",
+      "gold": [
+        "d123"
+      ]
+    },
+    "q039": {
+      "kind": "conflict",
+      "theme": "Night sky imaging",
+      "answer": null,
+      "gold": [
+        "d173",
+        "d444"
+      ]
+    },
+    "q040": {
+      "kind": "missing",
+      "theme": "Watch inspection",
+      "answer": null,
+      "gold": []
+    },
+    "q041": {
+      "kind": "conflict",
+      "theme": "Seabird monitoring",
+      "answer": null,
+      "gold": [
+        "d030",
+        "d049"
+      ]
+    },
+    "q042": {
+      "kind": "linked",
+      "theme": "Seabird monitoring",
+      "answer": "9 days",
+      "gold": [
+        "d353",
+        "d439"
+      ]
+    },
+    "q043": {
+      "kind": "linked",
+      "theme": "Watch inspection",
+      "answer": "78 minutes",
+      "gold": [
+        "d010",
+        "d202"
+      ]
+    },
+    "q044": {
+      "kind": "conflict",
+      "theme": "Puppet stage",
+      "answer": null,
+      "gold": [
+        "d264",
+        "d376"
+      ]
+    },
+    "q045": {
+      "kind": "linked",
+      "theme": "Seabird monitoring",
+      "answer": "18 days",
+      "gold": [
+        "d061",
+        "d253"
+      ]
+    },
+    "q046": {
+      "kind": "dated",
+      "theme": "Puppet stage",
+      "answer": "95 minutes",
+      "gold": [
+        "d111"
+      ]
+    },
+    "q047": {
+      "kind": "missing",
+      "theme": "Puppet stage",
+      "answer": null,
+      "gold": []
+    },
+    "q048": {
+      "kind": "conflict",
+      "theme": "Sea kayak tours",
+      "answer": null,
+      "gold": [
+        "d144",
+        "d183"
+      ]
+    },
+    "q049": {
+      "kind": "dated",
+      "theme": "Quilt display",
+      "answer": "28 panels",
+      "gold": [
+        "d026"
+      ]
+    },
+    "q050": {
+      "kind": "dated",
+      "theme": "Cinema seating",
+      "answer": "145 seats",
+      "gold": [
+        "d084"
+      ]
+    },
+    "q051": {
+      "kind": "missing",
+      "theme": "Seabird monitoring",
+      "answer": null,
+      "gold": []
+    },
+    "q052": {
+      "kind": "dated",
+      "theme": "Coastal mapping",
+      "answer": "32 metres",
+      "gold": [
+        "d322"
+      ]
+    },
+    "q053": {
+      "kind": "conflict",
+      "theme": "Ceramic glazing",
+      "answer": null,
+      "gold": [
+        "d186",
+        "d443"
+      ]
+    },
+    "q054": {
+      "kind": "missing",
+      "theme": "Glass annealing",
+      "answer": null,
+      "gold": []
+    },
+    "q055": {
+      "kind": "missing",
+      "theme": "Cinema seating",
+      "answer": null,
+      "gold": []
+    },
+    "q056": {
+      "kind": "dated",
+      "theme": "Candle casting",
+      "answer": "215 grams",
+      "gold": [
+        "d052"
+      ]
+    },
+    "q057": {
+      "kind": "linked",
+      "theme": "Woodwind assembly",
+      "answer": "35 minutes",
+      "gold": [
+        "d097",
+        "d405"
+      ]
+    },
+    "q058": {
+      "kind": "linked",
+      "theme": "Sea kayak tours",
+      "answer": "10 paddlers",
+      "gold": [
+        "d014",
+        "d163"
+      ]
+    },
+    "q059": {
+      "kind": "linked",
+      "theme": "Paper marbling",
+      "answer": "44 sheets",
+      "gold": [
+        "d114",
+        "d169"
+      ]
+    },
+    "q060": {
+      "kind": "single",
+      "theme": "Letterpress editions",
+      "answer": "430 copies",
+      "gold": [
+        "d341"
+      ]
+    },
+    "q061": {
+      "kind": "dated",
+      "theme": "Ice field markers",
+      "answer": "40 metres",
+      "gold": [
+        "d096"
+      ]
+    },
+    "q062": {
+      "kind": "dated",
+      "theme": "Sea kayak tours",
+      "answer": "11 paddlers",
+      "gold": [
+        "d370"
+      ]
+    },
+    "q063": {
+      "kind": "missing",
+      "theme": "Puppet stage",
+      "answer": null,
+      "gold": []
+    },
+    "q064": {
+      "kind": "single",
+      "theme": "Woodwind assembly",
+      "answer": "15 minutes",
+      "gold": [
+        "d387"
+      ]
+    },
+    "q065": {
+      "kind": "dated",
+      "theme": "Night sky imaging",
+      "answer": "22 seconds",
+      "gold": [
+        "d345"
+      ]
+    },
+    "q066": {
+      "kind": "dated",
+      "theme": "Paper marbling",
+      "answer": "35 sheets",
+      "gold": [
+        "d025"
+      ]
+    },
+    "q067": {
+      "kind": "linked",
+      "theme": "Night sky imaging",
+      "answer": "65 seconds",
+      "gold": [
+        "d154",
+        "d239"
+      ]
+    },
+    "q068": {
+      "kind": "linked",
+      "theme": "Letterpress editions",
+      "answer": "450 copies",
+      "gold": [
+        "d315",
+        "d388"
+      ]
+    },
+    "q069": {
+      "kind": "linked",
+      "theme": "Meadow censuses",
+      "answer": "30 plots",
+      "gold": [
+        "d055",
+        "d135"
+      ]
+    },
+    "q070": {
+      "kind": "single",
+      "theme": "Woodwind assembly",
+      "answer": "30 minutes",
+      "gold": [
+        "d034"
+      ]
+    },
+    "q071": {
+      "kind": "missing",
+      "theme": "Night sky imaging",
+      "answer": null,
+      "gold": []
+    },
+    "q072": {
+      "kind": "dated",
+      "theme": "Native seed collection",
+      "answer": "90 seeds",
+      "gold": [
+        "d393"
+      ]
+    },
+    "q073": {
+      "kind": "single",
+      "theme": "Ice field markers",
+      "answer": "65 metres",
+      "gold": [
+        "d378"
+      ]
+    },
+    "q074": {
+      "kind": "dated",
+      "theme": "Seabird monitoring",
+      "answer": "7 days",
+      "gold": [
+        "d206"
+      ]
+    },
+    "q075": {
+      "kind": "dated",
+      "theme": "Sea kayak tours",
+      "answer": "14 paddlers",
+      "gold": [
+        "d131"
+      ]
+    },
+    "q076": {
+      "kind": "single",
+      "theme": "Coastal mapping",
+      "answer": "25 metres",
+      "gold": [
+        "d343"
+      ]
+    },
+    "q077": {
+      "kind": "conflict",
+      "theme": "Watch inspection",
+      "answer": null,
+      "gold": [
+        "d267",
+        "d438"
+      ]
+    },
+    "q078": {
+      "kind": "single",
+      "theme": "Sea kayak tours",
+      "answer": "9 paddlers",
+      "gold": [
+        "d377"
+      ]
+    },
+    "q079": {
+      "kind": "dated",
+      "theme": "Puppet stage",
+      "answer": "56 minutes",
+      "gold": [
+        "d083"
+      ]
+    },
+    "q080": {
+      "kind": "dated",
+      "theme": "Ceramic glazing",
+      "answer": "250 grams",
+      "gold": [
+        "d237"
+      ]
+    },
+    "q081": {
+      "kind": "linked",
+      "theme": "Backcountry lodging",
+      "answer": "20 beds",
+      "gold": [
+        "d283",
+        "d321"
+      ]
+    },
+    "q082": {
+      "kind": "missing",
+      "theme": "Quilt display",
+      "answer": null,
+      "gold": []
+    },
+    "q083": {
+      "kind": "linked",
+      "theme": "Cinema seating",
+      "answer": "290 seats",
+      "gold": [
+        "d108",
+        "d167"
+      ]
+    },
+    "q084": {
+      "kind": "missing",
+      "theme": "Meadow censuses",
+      "answer": null,
+      "gold": []
+    },
+    "q085": {
+      "kind": "linked",
+      "theme": "Night sky imaging",
+      "answer": "46 seconds",
+      "gold": [
+        "d149",
+        "d150"
+      ]
+    },
+    "q086": {
+      "kind": "dated",
+      "theme": "Letterpress editions",
+      "answer": "250 copies",
+      "gold": [
+        "d310"
+      ]
+    },
+    "q087": {
+      "kind": "missing",
+      "theme": "Candle casting",
+      "answer": null,
+      "gold": []
+    },
+    "q088": {
+      "kind": "linked",
+      "theme": "Candle casting",
+      "answer": "380 grams",
+      "gold": [
+        "d009",
+        "d081"
+      ]
+    },
+    "q089": {
+      "kind": "linked",
+      "theme": "Ice field markers",
+      "answer": "30 metres",
+      "gold": [
+        "d093",
+        "d289"
+      ]
+    },
+    "q090": {
+      "kind": "single",
+      "theme": "Native seed collection",
+      "answer": "40 seeds",
+      "gold": [
+        "d419"
+      ]
+    },
+    "q091": {
+      "kind": "conflict",
+      "theme": "Backcountry lodging",
+      "answer": null,
+      "gold": [
+        "d162",
+        "d409"
+      ]
+    },
+    "q092": {
+      "kind": "dated",
+      "theme": "Seabird monitoring",
+      "answer": "20 days",
+      "gold": [
+        "d415"
+      ]
+    },
+    "q093": {
+      "kind": "linked",
+      "theme": "Candle casting",
+      "answer": "300 grams",
+      "gold": [
+        "d236",
+        "d293"
+      ]
+    },
+    "q094": {
+      "kind": "missing",
+      "theme": "Ceramic glazing",
+      "answer": null,
+      "gold": []
+    },
+    "q095": {
+      "kind": "dated",
+      "theme": "Night sky imaging",
+      "answer": "80 seconds",
+      "gold": [
+        "d336"
+      ]
+    },
+    "q096": {
+      "kind": "single",
+      "theme": "Glass annealing",
+      "answer": "220 minutes",
+      "gold": [
+        "d311"
+      ]
+    },
+    "q097": {
+      "kind": "conflict",
+      "theme": "Cavern walks",
+      "answer": null,
+      "gold": [
+        "d088",
+        "d399"
+      ]
+    },
+    "q098": {
+      "kind": "missing",
+      "theme": "Woodwind assembly",
+      "answer": null,
+      "gold": []
+    },
+    "q099": {
+      "kind": "single",
+      "theme": "Coastal mapping",
+      "answer": "18 metres",
+      "gold": [
+        "d218"
+      ]
+    },
+    "q100": {
+      "kind": "single",
+      "theme": "Native seed collection",
+      "answer": "75 seeds",
+      "gold": [
+        "d039"
+      ]
+    },
+    "q101": {
+      "kind": "single",
+      "theme": "Night sky imaging",
+      "answer": "35 seconds",
+      "gold": [
+        "d082"
+      ]
+    },
+    "q102": {
+      "kind": "single",
+      "theme": "Paper marbling",
+      "answer": "39 sheets",
+      "gold": [
+        "d333"
+      ]
+    },
+    "q103": {
+      "kind": "conflict",
+      "theme": "Coastal mapping",
+      "answer": null,
+      "gold": [
+        "d275",
+        "d276"
+      ]
+    },
+    "q104": {
+      "kind": "single",
+      "theme": "Candle casting",
+      "answer": "255 grams",
+      "gold": [
+        "d147"
+      ]
+    },
+    "q105": {
+      "kind": "dated",
+      "theme": "Forest sound surveys",
+      "answer": "4 hours",
+      "gold": [
+        "d400"
+      ]
+    },
+    "q106": {
+      "kind": "single",
+      "theme": "Seabird monitoring",
+      "answer": "8 days",
+      "gold": [
+        "d227"
+      ]
+    },
+    "q107": {
+      "kind": "single",
+      "theme": "Paper marbling",
+      "answer": "31 sheets",
+      "gold": [
+        "d182"
+      ]
+    },
+    "q108": {
+      "kind": "single",
+      "theme": "Backcountry lodging",
+      "answer": "18 beds",
+      "gold": [
+        "d347"
+      ]
+    },
+    "q109": {
+      "kind": "linked",
+      "theme": "Cavern walks",
+      "answer": "65 minutes",
+      "gold": [
+        "d342",
+        "d437"
+      ]
+    },
+    "q110": {
+      "kind": "dated",
+      "theme": "Paper marbling",
+      "answer": "46 sheets",
+      "gold": [
+        "d323"
+      ]
+    },
+    "q111": {
+      "kind": "single",
+      "theme": "Night sky imaging",
+      "answer": "90 seconds",
+      "gold": [
+        "d189"
+      ]
+    },
+    "q112": {
+      "kind": "conflict",
+      "theme": "Sea kayak tours",
+      "answer": null,
+      "gold": [
+        "d053",
+        "d301"
+      ]
+    },
+    "q113": {
+      "kind": "dated",
+      "theme": "Glass annealing",
+      "answer": "365 minutes",
+      "gold": [
+        "d404"
+      ]
+    },
+    "q114": {
+      "kind": "missing",
+      "theme": "Cavern walks",
+      "answer": null,
+      "gold": []
+    },
+    "q115": {
+      "kind": "single",
+      "theme": "Seabird monitoring",
+      "answer": "12 days",
+      "gold": [
+        "d215"
+      ]
+    },
+    "q116": {
+      "kind": "conflict",
+      "theme": "Cavern walks",
+      "answer": null,
+      "gold": [
+        "d391",
+        "d445"
+      ]
+    },
+    "q117": {
+      "kind": "single",
+      "theme": "Watch inspection",
+      "answer": "73 minutes",
+      "gold": [
+        "d115"
+      ]
+    },
+    "q118": {
+      "kind": "dated",
+      "theme": "Cinema seating",
+      "answer": "360 seats",
+      "gold": [
+        "d224"
+      ]
+    },
+    "q119": {
+      "kind": "single",
+      "theme": "Night sky imaging",
+      "answer": "28 seconds",
+      "gold": [
+        "d351"
+      ]
+    },
+    "q120": {
+      "kind": "dated",
+      "theme": "Ice field markers",
+      "answer": "50 metres",
+      "gold": [
+        "d042"
+      ]
+    },
+    "q121": {
+      "kind": "missing",
+      "theme": "Quilt display",
+      "answer": null,
+      "gold": []
+    },
+    "q122": {
+      "kind": "missing",
+      "theme": "Native seed collection",
+      "answer": null,
+      "gold": []
+    },
+    "q123": {
+      "kind": "single",
+      "theme": "Ceramic glazing",
+      "answer": "185 grams",
+      "gold": [
+        "d407"
+      ]
+    },
+    "q124": {
+      "kind": "single",
+      "theme": "Forest sound surveys",
+      "answer": "6 hours",
+      "gold": [
+        "d292"
+      ]
+    },
+    "q125": {
+      "kind": "dated",
+      "theme": "Woodwind assembly",
+      "answer": "81 minutes",
+      "gold": [
+        "d057"
+      ]
+    },
+    "q126": {
+      "kind": "conflict",
+      "theme": "Night sky imaging",
+      "answer": null,
+      "gold": [
+        "d098",
+        "d201"
+      ]
+    },
+    "q127": {
+      "kind": "single",
+      "theme": "Cinema seating",
+      "answer": "295 seats",
+      "gold": [
+        "d156"
+      ]
+    },
+    "q128": {
+      "kind": "linked",
+      "theme": "Quilt display",
+      "answer": "35 panels",
+      "gold": [
+        "d325",
+        "d412"
+      ]
+    },
+    "q129": {
+      "kind": "conflict",
+      "theme": "Cinema seating",
+      "answer": null,
+      "gold": [
+        "d091",
+        "d316"
+      ]
+    },
+    "q130": {
+      "kind": "single",
+      "theme": "Meadow censuses",
+      "answer": "16 plots",
+      "gold": [
+        "d063"
+      ]
+    },
+    "q131": {
+      "kind": "single",
+      "theme": "Cavern walks",
+      "answer": "55 minutes",
+      "gold": [
+        "d022"
+      ]
+    },
+    "q132": {
+      "kind": "linked",
+      "theme": "Glass annealing",
+      "answer": "160 minutes",
+      "gold": [
+        "d027",
+        "d448"
+      ]
+    },
+    "q133": {
+      "kind": "linked",
+      "theme": "Native seed collection",
+      "answer": "50 seeds",
+      "gold": [
+        "d018",
+        "d366"
+      ]
+    },
+    "q134": {
+      "kind": "single",
+      "theme": "Backcountry lodging",
+      "answer": "24 beds",
+      "gold": [
+        "d002"
+      ]
+    },
+    "q135": {
+      "kind": "linked",
+      "theme": "Coastal mapping",
+      "answer": "45 metres",
+      "gold": [
+        "d233",
+        "d279"
+      ]
+    },
+    "q136": {
+      "kind": "dated",
+      "theme": "Letterpress editions",
+      "answer": "240 copies",
+      "gold": [
+        "d003"
+      ]
+    },
+    "q137": {
+      "kind": "single",
+      "theme": "Coastal mapping",
+      "answer": "60 metres",
+      "gold": [
+        "d139"
+      ]
+    },
+    "q138": {
+      "kind": "single",
+      "theme": "Sea kayak tours",
+      "answer": "16 paddlers",
+      "gold": [
+        "d257"
+      ]
+    },
+    "q139": {
+      "kind": "linked",
+      "theme": "Cinema seating",
+      "answer": "305 seats",
+      "gold": [
+        "d220",
+        "d446"
+      ]
+    },
+    "q140": {
+      "kind": "dated",
+      "theme": "Quilt display",
+      "answer": "49 panels",
+      "gold": [
+        "d396"
+      ]
+    },
+    "q141": {
+      "kind": "single",
+      "theme": "Cavern walks",
+      "answer": "35 minutes",
+      "gold": [
+        "d067"
+      ]
+    },
+    "q142": {
+      "kind": "conflict",
+      "theme": "Coastal mapping",
+      "answer": null,
+      "gold": [
+        "d117",
+        "d141"
+      ]
+    },
+    "q143": {
+      "kind": "single",
+      "theme": "Letterpress editions",
+      "answer": "350 copies",
+      "gold": [
+        "d383"
+      ]
+    },
+    "q144": {
+      "kind": "linked",
+      "theme": "Woodwind assembly",
+      "answer": "58 minutes",
+      "gold": [
+        "d044",
+        "d195"
+      ]
+    },
+    "q145": {
+      "kind": "conflict",
+      "theme": "Ice field markers",
+      "answer": null,
+      "gold": [
+        "d309",
+        "d340"
+      ]
+    },
+    "q146": {
+      "kind": "missing",
+      "theme": "Paper marbling",
+      "answer": null,
+      "gold": []
+    },
+    "q147": {
+      "kind": "conflict",
+      "theme": "Forest sound surveys",
+      "answer": null,
+      "gold": [
+        "d102",
+        "d252"
+      ]
+    },
+    "q148": {
+      "kind": "linked",
+      "theme": "Forest sound surveys",
+      "answer": "5 hours",
+      "gold": [
+        "d217",
+        "d245"
+      ]
+    },
+    "q149": {
+      "kind": "single",
+      "theme": "Native seed collection",
+      "answer": "28 seeds",
+      "gold": [
+        "d379"
+      ]
+    },
+    "q150": {
+      "kind": "conflict",
+      "theme": "Quilt display",
+      "answer": null,
+      "gold": [
+        "d118",
+        "d177"
+      ]
+    },
+    "q151": {
+      "kind": "missing",
+      "theme": "Glass annealing",
+      "answer": null,
+      "gold": []
+    },
+    "q152": {
+      "kind": "dated",
+      "theme": "Backcountry lodging",
+      "answer": "32 beds",
+      "gold": [
+        "d382"
+      ]
+    },
+    "q153": {
+      "kind": "missing",
+      "theme": "Woodwind assembly",
+      "answer": null,
+      "gold": []
+    },
+    "q154": {
+      "kind": "single",
+      "theme": "Meadow censuses",
+      "answer": "26 plots",
+      "gold": [
+        "d254"
+      ]
+    },
+    "q155": {
+      "kind": "dated",
+      "theme": "Meadow censuses",
+      "answer": "20 plots",
+      "gold": [
+        "d319"
+      ]
+    },
+    "q156": {
+      "kind": "conflict",
+      "theme": "Woodwind assembly",
+      "answer": null,
+      "gold": [
+        "d071",
+        "d133"
+      ]
+    },
+    "q157": {
+      "kind": "missing",
+      "theme": "Ceramic glazing",
+      "answer": null,
+      "gold": []
+    },
+    "q158": {
+      "kind": "conflict",
+      "theme": "Seabird monitoring",
+      "answer": null,
+      "gold": [
+        "d344",
+        "d364"
+      ]
+    },
+    "q159": {
+      "kind": "single",
+      "theme": "Candle casting",
+      "answer": "400 grams",
+      "gold": [
+        "d268"
+      ]
+    },
+    "q160": {
+      "kind": "linked",
+      "theme": "Candle casting",
+      "answer": "225 grams",
+      "gold": [
+        "d069",
+        "d425"
+      ]
+    },
+    "q161": {
+      "kind": "linked",
+      "theme": "Cinema seating",
+      "answer": "415 seats",
+      "gold": [
+        "d126",
+        "d181"
+      ]
+    },
+    "q162": {
+      "kind": "dated",
+      "theme": "Glass annealing",
+      "answer": "295 minutes",
+      "gold": [
+        "d205"
+      ]
+    },
+    "q163": {
+      "kind": "missing",
+      "theme": "Letterpress editions",
+      "answer": null,
+      "gold": []
+    },
+    "q164": {
+      "kind": "linked",
+      "theme": "Paper marbling",
+      "answer": "67 sheets",
+      "gold": [
+        "d208",
+        "d428"
+      ]
+    },
+    "q165": {
+      "kind": "linked",
+      "theme": "Glass annealing",
+      "answer": "345 minutes",
+      "gold": [
+        "d230",
+        "d282"
+      ]
+    },
+    "q166": {
+      "kind": "dated",
+      "theme": "Forest sound surveys",
+      "answer": "10 hours",
+      "gold": [
+        "d070"
+      ]
+    },
+    "q167": {
+      "kind": "linked",
+      "theme": "Ice field markers",
+      "answer": "18 metres",
+      "gold": [
+        "d007",
+        "d270"
+      ]
+    },
+    "q168": {
+      "kind": "dated",
+      "theme": "Watch inspection",
+      "answer": "71 minutes",
+      "gold": [
+        "d265"
+      ]
+    },
+    "q169": {
+      "kind": "linked",
+      "theme": "Puppet stage",
+      "answer": "82 minutes",
+      "gold": [
+        "d164",
+        "d285"
+      ]
+    },
+    "q170": {
+      "kind": "dated",
+      "theme": "Candle casting",
+      "answer": "325 grams",
+      "gold": [
+        "d178"
+      ]
+    },
+    "q171": {
+      "kind": "missing",
+      "theme": "Coastal mapping",
+      "answer": null,
+      "gold": []
+    },
+    "q172": {
+      "kind": "single",
+      "theme": "Forest sound surveys",
+      "answer": "9 hours",
+      "gold": [
+        "d155"
+      ]
+    },
+    "q173": {
+      "kind": "missing",
+      "theme": "Backcountry lodging",
+      "answer": null,
+      "gold": []
+    },
+    "q174": {
+      "kind": "single",
+      "theme": "Quilt display",
+      "answer": "42 panels",
+      "gold": [
+        "d171"
+      ]
+    },
+    "q175": {
+      "kind": "missing",
+      "theme": "Ice field markers",
+      "answer": null,
+      "gold": []
+    },
+    "q176": {
+      "kind": "single",
+      "theme": "Quilt display",
+      "answer": "12 panels",
+      "gold": [
+        "d381"
+      ]
+    },
+    "q177": {
+      "kind": "linked",
+      "theme": "Paper marbling",
+      "answer": "69 sheets",
+      "gold": [
+        "d198",
+        "d397"
+      ]
+    },
+    "q178": {
+      "kind": "conflict",
+      "theme": "Forest sound surveys",
+      "answer": null,
+      "gold": [
+        "d216",
+        "d328"
+      ]
+    },
+    "q179": {
+      "kind": "dated",
+      "theme": "Native seed collection",
+      "answer": "32 seeds",
+      "gold": [
+        "d099"
+      ]
+    },
+    "q180": {
+      "kind": "linked",
+      "theme": "Watch inspection",
+      "answer": "53 minutes",
+      "gold": [
+        "d046",
+        "d092"
+      ]
+    },
+    "q181": {
+      "kind": "single",
+      "theme": "Ice field markers",
+      "answer": "25 metres",
+      "gold": [
+        "d134"
+      ]
+    },
+    "q182": {
+      "kind": "single",
+      "theme": "Glass annealing",
+      "answer": "250 minutes",
+      "gold": [
+        "d418"
+      ]
+    },
+    "q183": {
+      "kind": "dated",
+      "theme": "Backcountry lodging",
+      "answer": "15 beds",
+      "gold": [
+        "d360"
+      ]
+    },
+    "q184": {
+      "kind": "linked",
+      "theme": "Quilt display",
+      "answer": "40 panels",
+      "gold": [
+        "d073",
+        "d326"
+      ]
+    },
+    "q185": {
+      "kind": "missing",
+      "theme": "Letterpress editions",
+      "answer": null,
+      "gold": []
+    },
+    "q186": {
+      "kind": "conflict",
+      "theme": "Glass annealing",
+      "answer": null,
+      "gold": [
+        "d226",
+        "d408"
+      ]
+    },
+    "q187": {
+      "kind": "linked",
+      "theme": "Ceramic glazing",
+      "answer": "130 grams",
+      "gold": [
+        "d413",
+        "d447"
+      ]
+    },
+    "q188": {
+      "kind": "conflict",
+      "theme": "Meadow censuses",
+      "answer": null,
+      "gold": [
+        "d193",
+        "d422"
+      ]
+    },
+    "q189": {
+      "kind": "single",
+      "theme": "Forest sound surveys",
+      "answer": "8 hours",
+      "gold": [
+        "d047"
+      ]
+    },
+    "q190": {
+      "kind": "single",
+      "theme": "Puppet stage",
+      "answer": "84 minutes",
+      "gold": [
+        "d087"
+      ]
+    },
+    "q191": {
+      "kind": "missing",
+      "theme": "Watch inspection",
+      "answer": null,
+      "gold": []
+    },
+    "q192": {
+      "kind": "linked",
+      "theme": "Quilt display",
+      "answer": "39 panels",
+      "gold": [
+        "d288",
+        "d374"
+      ]
+    },
+    "q193": {
+      "kind": "conflict",
+      "theme": "Native seed collection",
+      "answer": null,
+      "gold": [
+        "d023",
+        "d450"
+      ]
+    },
+    "q194": {
+      "kind": "linked",
+      "theme": "Glass annealing",
+      "answer": "310 minutes",
+      "gold": [
+        "d244",
+        "d385"
+      ]
+    },
+    "q195": {
+      "kind": "linked",
+      "theme": "Letterpress editions",
+      "answer": "540 copies",
+      "gold": [
+        "d329",
+        "d421"
+      ]
+    },
+    "q196": {
+      "kind": "linked",
+      "theme": "Coastal mapping",
+      "answer": "28 metres",
+      "gold": [
+        "d112",
+        "d365"
+      ]
+    },
+    "q197": {
+      "kind": "single",
+      "theme": "Sea kayak tours",
+      "answer": "12 paddlers",
+      "gold": [
+        "d077"
+      ]
+    },
+    "q198": {
+      "kind": "conflict",
+      "theme": "Paper marbling",
+      "answer": null,
+      "gold": [
+        "d312",
+        "d372"
+      ]
+    },
+    "q199": {
+      "kind": "single",
+      "theme": "Seabird monitoring",
+      "answer": "14 days",
+      "gold": [
+        "d158"
+      ]
+    },
+    "q200": {
+      "kind": "dated",
+      "theme": "Ceramic glazing",
+      "answer": "225 grams",
+      "gold": [
+        "d151"
+      ]
+    }
+  }
+}

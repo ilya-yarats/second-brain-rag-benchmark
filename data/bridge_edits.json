@@ -1,0 +1,74 @@
+{
+  "a05": {
+    "keys": ["Amber Reed", "Grey Leaf"],
+    "alternate": "Alder shed",
+    "title": "Workshop directory | Acoustic labels",
+    "row": "{answer} handles the {key} queue."
+  },
+  "a11": {
+    "keys": ["silver pennant", "white pennant"],
+    "alternate": "Sedge locker",
+    "title": "Marine stores | Pennant routing",
+    "row": "The {key} routes a repair request to the {answer}."
+  },
+  "a17": {
+    "keys": ["Veil", "Glass"],
+    "alternate": "slate binder",
+    "title": "Archive key for visibility observations",
+    "row": "The archive stores {key} observations in the {answer}."
+  },
+  "a23": {
+    "keys": ["fern stamp", "pebble stamp"],
+    "alternate": "finishing bench",
+    "title": "Repair desk | Stamp register",
+    "row": "Cards bearing the {key} go to the {answer}."
+  },
+  "b05": {
+    "keys": ["amber queue", "violet queue"],
+    "alternate": "routing manager",
+    "title": "Queue ownership | Release procedures",
+    "row": "For the {key}, the {answer} authorizes release."
+  },
+  "b11": {
+    "keys": ["cedar pool", "maple pool"],
+    "alternate": "28 workers",
+    "title": "Pool capacity | Staffing records",
+    "row": "The {key} reserves {answer} for overflow."
+  },
+  "b17": {
+    "keys": ["harbor rotation", "coastal rotation"],
+    "alternate": "shift diary",
+    "title": "Rotation handoff | Incident records",
+    "row": "Responders on the {key} record outstanding incidents in the {answer}."
+  },
+  "b23": {
+    "keys": ["thistle enclave", "clover enclave"],
+    "alternate": "45 minutes",
+    "title": "Enclave cleanup | Temporary volumes",
+    "row": "The {key} releases temporary volumes after a grace period of {answer}."
+  },
+  "c05": {
+    "keys": ["Kestrel cradle", "Falcon cradle"],
+    "alternate": "linen tape",
+    "title": "Cradle fittings | Liners",
+    "row": "The support rails of the {key} carry a removable liner of {answer}."
+  },
+  "c11": {
+    "keys": ["Sedge cabinet", "Rush cabinet"],
+    "alternate": "rubber blocks",
+    "title": "Cabinet inventory | Drawer fittings",
+    "row": "The upper compartment of the {key} uses {answer} to keep curved objects from rolling."
+  },
+  "c17": {
+    "keys": ["Lantern transfer bench", "Beacon transfer bench"],
+    "alternate": "ceramic guide",
+    "title": "Transfer benches | Calibration log",
+    "row": "The deck on the {key} uses a {answer} on the supply side."
+  },
+  "c23": {
+    "keys": ["Juniper microscope", "Cypress microscope"],
+    "alternate": "red filter",
+    "title": "Microscopes | Optical setup",
+    "row": "A {answer} under the stage of the {key} improves contrast in pale fibers."
+  }
+}

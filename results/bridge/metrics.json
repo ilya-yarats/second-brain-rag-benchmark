@@ -1,0 +1,3774 @@
+{
+  "1.5B": {
+    "original": {
+      "bm25": {
+        "n": 12,
+        "reproduced": 12,
+        "baseline": {
+          "n": 11,
+          "valid": 11,
+          "invalid": 0,
+          "match": 6,
+          "complete": 0,
+          "exact": 0,
+          "joint": 0,
+          "refusal": 0,
+          "roles_ok": 0,
+          "role_ids": 0,
+          "key_match": 0,
+          "span": 6
+        },
+        "missing": [
+          "a23"
+        ],
+        "drops": {
+          "no_link": {
+            "n": 11,
+            "refused": [],
+            "old": [
+              "a05",
+              "b23",
+              "c05"
+            ],
+            "invalid_rank": [],
+            "valid": [
+              "a05",
+              "a11",
+              "a17",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "previously_right": [
+              "a05",
+              "a17",
+              "b23",
+              "c05",
+              "c11",
+              "c17"
+            ],
+            "still_old": [
+              "a05",
+              "b23",
+              "c05"
+            ],
+            "now_refused": []
+          },
+          "no_first": {
+            "n": 11,
+            "refused": [
+              "c05"
+            ],
+            "old": [
+              "a05",
+              "b23",
+              "c17"
+            ],
+            "invalid_rank": [
+              "a17"
+            ],
+            "valid": [
+              "a05",
+              "a11",
+              "a17",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "previously_right": [
+              "a05",
+              "a17",
+              "b23",
+              "c05",
+              "c11",
+              "c17"
+            ],
+            "still_old": [
+              "a05",
+              "b23",
+              "c17"
+            ],
+            "now_refused": [
+              "c05"
+            ]
+          },
+          "no_second": {
+            "n": 11,
+            "refused": [
+              "a11",
+              "b05",
+              "b23",
+              "c05",
+              "c11",
+              "c17"
+            ],
+            "old": [],
+            "invalid_rank": [
+              "b17"
+            ],
+            "valid": [
+              "a05",
+              "a11",
+              "a17",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "previously_right": [
+              "a05",
+              "a17",
+              "b23",
+              "c05",
+              "c11",
+              "c17"
+            ],
+            "still_old": [],
+            "now_refused": [
+              "b23",
+              "c05",
+              "c11",
+              "c17"
+            ]
+          }
+        }
+      },
+      "graph_fusion": {
+        "n": 12,
+        "reproduced": 12,
+        "baseline": {
+          "n": 11,
+          "valid": 11,
+          "invalid": 0,
+          "match": 5,
+          "complete": 0,
+          "exact": 0,
+          "joint": 0,
+          "refusal": 0,
+          "roles_ok": 0,
+          "role_ids": 0,
+          "key_match": 0,
+          "span": 4
+        },
+        "missing": [
+          "a23"
+        ],
+        "drops": {
+          "no_link": {
+            "n": 11,
+            "refused": [
+              "a05"
+            ],
+            "old": [
+              "a17",
+              "b23",
+              "c05"
+            ],
+            "invalid_rank": [],
+            "valid": [
+              "a05",
+              "a11",
+              "a17",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "previously_right": [
+              "a05",
+              "a17",
+              "b23",
+              "c05",
+              "c11"
+            ],
+            "still_old": [
+              "a17",
+              "b23",
+              "c05"
+            ],
+            "now_refused": [
+              "a05"
+            ]
+          },
+          "no_first": {
+            "n": 11,
+            "refused": [
+              "a05"
+            ],
+            "old": [
+              "b23",
+              "c05",
+              "c11"
+            ],
+            "invalid_rank": [],
+            "valid": [
+              "a05",
+              "a11",
+              "a17",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "previously_right": [
+              "a05",
+              "a17",
+              "b23",
+              "c05",
+              "c11"
+            ],
+            "still_old": [
+              "b23",
+              "c05",
+              "c11"
+            ],
+            "now_refused": [
+              "a05"
+            ]
+          },
+          "no_second": {
+            "n": 11,
+            "refused": [
+              "a11",
+              "b05",
+              "b23",
+              "c05",
+              "c11",
+              "c17"
+            ],
+            "old": [],
+            "invalid_rank": [],
+            "valid": [
+              "a05",
+              "a11",
+              "a17",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "previously_right": [
+              "a05",
+              "a17",
+              "b23",
+              "c05",
+              "c11"
+            ],
+            "still_old": [],
+            "now_refused": [
+              "b23",
+              "c05",
+              "c11"
+            ]
+          }
+        }
+      }
+    },
+    "focus": {
+      "n": 4,
+      "reproduced": 4,
+      "baseline": {
+        "n": 4,
+        "valid": 4,
+        "invalid": 0,
+        "match": 4,
+        "complete": 0,
+        "exact": 0,
+        "joint": 0,
+        "refusal": 0,
+        "roles_ok": 0,
+        "role_ids": 0,
+        "key_match": 0,
+        "span": 4
+      },
+      "missing": [],
+      "drops": {
+        "no_first": {
+          "n": 4,
+          "refused": [],
+          "old": [
+            "a05",
+            "c05",
+            "c11"
+          ],
+          "invalid_rank": [
+            "c05"
+          ],
+          "valid": [
+            "a05",
+            "a17",
+            "c05",
+            "c11"
+          ],
+          "previously_right": [
+            "a05",
+            "a17",
+            "c05",
+            "c11"
+          ],
+          "still_old": [
+            "a05",
+            "c05",
+            "c11"
+          ],
+          "now_refused": []
+        },
+        "no_second": {
+          "n": 4,
+          "refused": [
+            "c05"
+          ],
+          "old": [],
+          "invalid_rank": [],
+          "valid": [
+            "a05",
+            "a17",
+            "c05",
+            "c11"
+          ],
+          "previously_right": [
+            "a05",
+            "a17",
+            "c05",
+            "c11"
+          ],
+          "still_old": [],
+          "now_refused": [
+            "c05"
+          ]
+        }
+      }
+    },
+    "control": {
+      "direct": {
+        "n": 12,
+        "core": {
+          "n": 48,
+          "valid": 48,
+          "invalid": 0,
+          "match": 16,
+          "complete": 0,
+          "exact": 0,
+          "joint": 0,
+          "refusal": 0,
+          "roles_ok": 0,
+          "role_ids": 0,
+          "key_match": 0,
+          "span": 18
+        },
+        "by_arm": {
+          "base": {
+            "n": 12,
+            "valid": 12,
+            "invalid": 0,
+            "match": 5,
+            "complete": 0,
+            "exact": 0,
+            "joint": 0,
+            "refusal": 0,
+            "roles_ok": 0,
+            "role_ids": 0,
+            "key_match": 0,
+            "span": 4
+          },
+          "link": {
+            "n": 12,
+            "valid": 12,
+            "invalid": 0,
+            "match": 3,
+            "complete": 0,
+            "exact": 0,
+            "joint": 0,
+            "refusal": 0,
+            "roles_ok": 0,
+            "role_ids": 0,
+            "key_match": 0,
+            "span": 5
+          },
+          "map": {
+            "n": 12,
+            "valid": 12,
+            "invalid": 0,
+            "match": 4,
+            "complete": 0,
+            "exact": 0,
+            "joint": 0,
+            "refusal": 0,
+            "roles_ok": 0,
+            "role_ids": 0,
+            "key_match": 0,
+            "span": 4
+          },
+          "both": {
+            "n": 12,
+            "valid": 12,
+            "invalid": 0,
+            "match": 4,
+            "complete": 0,
+            "exact": 0,
+            "joint": 0,
+            "refusal": 0,
+            "roles_ok": 0,
+            "role_ids": 0,
+            "key_match": 0,
+            "span": 5
+          },
+          "sham": {
+            "n": 12,
+            "valid": 12,
+            "invalid": 0,
+            "match": 5,
+            "complete": 0,
+            "exact": 0,
+            "joint": 0,
+            "refusal": 0,
+            "roles_ok": 0,
+            "role_ids": 0,
+            "key_match": 0,
+            "span": 4
+          },
+          "no_link": {
+            "n": 12,
+            "valid": 12,
+            "invalid": 0,
+            "match": 1,
+            "complete": 0,
+            "exact": 3,
+            "joint": 1,
+            "refusal": 1,
+            "roles_ok": 0,
+            "role_ids": 0,
+            "key_match": 0,
+            "span": 5
+          },
+          "no_first": {
+            "n": 12,
+            "valid": 12,
+            "invalid": 0,
+            "match": 2,
+            "complete": 0,
+            "exact": 3,
+            "joint": 2,
+            "refusal": 2,
+            "roles_ok": 0,
+            "role_ids": 0,
+            "key_match": 0,
+            "span": 7
+          },
+          "no_second": {
+            "n": 12,
+            "valid": 12,
+            "invalid": 0,
+            "match": 6,
+            "complete": 0,
+            "exact": 7,
+            "joint": 6,
+            "refusal": 6,
+            "roles_ok": 0,
+            "role_ids": 0,
+            "key_match": 0,
+            "span": 3
+          }
+        },
+        "four": [],
+        "four_joint": [],
+        "four_roles": [],
+        "robust": [],
+        "pair_counts": {
+          "link": 3,
+          "map": 6
+        },
+        "edits": {
+          "link": {
+            "comparable": [
+              "a05",
+              "a11",
+              "a17",
+              "a23",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "changed": [
+              "c11"
+            ],
+            "same": [
+              "a05",
+              "a11",
+              "a17",
+              "a23",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c05",
+              "c17",
+              "c23"
+            ],
+            "both_right": [
+              "c11"
+            ],
+            "old": [
+              "a05",
+              "a23",
+              "b23",
+              "c05"
+            ],
+            "reached": [
+              "a17",
+              "b05",
+              "c11"
+            ]
+          },
+          "map": {
+            "comparable": [
+              "a05",
+              "a11",
+              "a17",
+              "a23",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "changed": [
+              "a05",
+              "a17",
+              "a23",
+              "b05",
+              "b11",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "same": [
+              "a11",
+              "b17"
+            ],
+            "both_right": [
+              "a05",
+              "b23",
+              "c05",
+              "c11"
+            ],
+            "old": [
+              "a17",
+              "b05"
+            ],
+            "reached": [
+              "a05",
+              "b23",
+              "c05",
+              "c11"
+            ]
+          },
+          "sham": {
+            "comparable": [
+              "a05",
+              "a11",
+              "a17",
+              "a23",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "changed": [],
+            "same": [
+              "a05",
+              "a11",
+              "a17",
+              "a23",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "both_right": [
+              "a05",
+              "a23",
+              "b23",
+              "c05",
+              "c11"
+            ],
+            "old": [
+              "a05",
+              "a23",
+              "b23",
+              "c05",
+              "c11"
+            ],
+            "reached": [
+              "a05",
+              "a23",
+              "b23",
+              "c05",
+              "c11"
+            ]
+          }
+        },
+        "drops": {
+          "no_link": {
+            "n": 12,
+            "refused": [
+              "b05"
+            ],
+            "old": [
+              "a23",
+              "b23",
+              "c05",
+              "c11"
+            ],
+            "invalid_rank": [],
+            "valid": [
+              "a05",
+              "a11",
+              "a17",
+              "a23",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "previously_right": [
+              "a05",
+              "a23",
+              "b23",
+              "c05",
+              "c11"
+            ],
+            "still_old": [
+              "a23",
+              "b23",
+              "c05",
+              "c11"
+            ],
+            "now_refused": []
+          },
+          "no_first": {
+            "n": 12,
+            "refused": [
+              "a05",
+              "b05"
+            ],
+            "old": [
+              "a23",
+              "b23",
+              "c05",
+              "c11"
+            ],
+            "invalid_rank": [],
+            "valid": [
+              "a05",
+              "a11",
+              "a17",
+              "a23",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "previously_right": [
+              "a05",
+              "a23",
+              "b23",
+              "c05",
+              "c11"
+            ],
+            "still_old": [
+              "a23",
+              "b23",
+              "c05",
+              "c11"
+            ],
+            "now_refused": [
+              "a05"
+            ]
+          },
+          "no_second": {
+            "n": 12,
+            "refused": [
+              "a11",
+              "b05",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "old": [],
+            "invalid_rank": [],
+            "valid": [
+              "a05",
+              "a11",
+              "a17",
+              "a23",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "previously_right": [
+              "a05",
+              "a23",
+              "b23",
+              "c05",
+              "c11"
+            ],
+            "still_old": [],
+            "now_refused": [
+              "c05",
+              "c11"
+            ]
+          }
+        },
+        "span_wrong": [
+          "a17/map",
+          "a23/link",
+          "b05/base",
+          "b05/map",
+          "b17/base",
+          "b17/link",
+          "b17/map",
+          "b17/both",
+          "b23/link",
+          "b23/both",
+          "c11/both"
+        ],
+        "numeric": {
+          "n": 8,
+          "valid": 8,
+          "invalid": 0,
+          "match": 2,
+          "complete": 0,
+          "exact": 0,
+          "joint": 0,
+          "refusal": 0,
+          "roles_ok": 0,
+          "role_ids": 0,
+          "key_match": 0,
+          "span": 2
+        },
+        "missing_link": [
+          "a17/both",
+          "a23/base",
+          "b05/link",
+          "b05/both",
+          "b23/base",
+          "b23/map",
+          "c11/base",
+          "c11/link",
+          "c11/map"
+        ]
+      },
+      "roles": {
+        "n": 12,
+        "core": {
+          "n": 48,
+          "valid": 4,
+          "invalid": 0,
+          "match": 0,
+          "complete": 0,
+          "exact": 0,
+          "joint": 0,
+          "refusal": 4,
+          "roles_ok": 0,
+          "role_ids": 0,
+          "key_match": 0,
+          "span": 0
+        },
+        "by_arm": {
+          "base": {
+            "n": 12,
+            "valid": 1,
+            "invalid": 0,
+            "match": 0,
+            "complete": 0,
+            "exact": 0,
+            "joint": 0,
+            "refusal": 1,
+            "roles_ok": 0,
+            "role_ids": 0,
+            "key_match": 0,
+            "span": 0
+          },
+          "link": {
+            "n": 12,
+            "valid": 1,
+            "invalid": 0,
+            "match": 0,
+            "complete": 0,
+            "exact": 0,
+            "joint": 0,
+            "refusal": 1,
+            "roles_ok": 0,
+            "role_ids": 0,
+            "key_match": 0,
+            "span": 0
+          },
+          "map": {
+            "n": 12,
+            "valid": 1,
+            "invalid": 0,
+            "match": 0,
+            "complete": 0,
+            "exact": 0,
+            "joint": 0,
+            "refusal": 1,
+            "roles_ok": 0,
+            "role_ids": 0,
+            "key_match": 0,
+            "span": 0
+          },
+          "both": {
+            "n": 12,
+            "valid": 1,
+            "invalid": 0,
+            "match": 0,
+            "complete": 0,
+            "exact": 0,
+            "joint": 0,
+            "refusal": 1,
+            "roles_ok": 0,
+            "role_ids": 0,
+            "key_match": 0,
+            "span": 0
+          },
+          "sham": {
+            "n": 12,
+            "valid": 1,
+            "invalid": 0,
+            "match": 0,
+            "complete": 0,
+            "exact": 0,
+            "joint": 0,
+            "refusal": 1,
+            "roles_ok": 0,
+            "role_ids": 0,
+            "key_match": 0,
+            "span": 0
+          },
+          "no_link": {
+            "n": 12,
+            "valid": 1,
+            "invalid": 0,
+            "match": 1,
+            "complete": 0,
+            "exact": 1,
+            "joint": 1,
+            "refusal": 1,
+            "roles_ok": 0,
+            "role_ids": 0,
+            "key_match": 0,
+            "span": 0
+          },
+          "no_first": {
+            "n": 12,
+            "valid": 2,
+            "invalid": 0,
+            "match": 2,
+            "complete": 0,
+            "exact": 2,
+            "joint": 2,
+            "refusal": 2,
+            "roles_ok": 0,
+            "role_ids": 0,
+            "key_match": 0,
+            "span": 0
+          },
+          "no_second": {
+            "n": 12,
+            "valid": 1,
+            "invalid": 0,
+            "match": 1,
+            "complete": 0,
+            "exact": 1,
+            "joint": 1,
+            "refusal": 1,
+            "roles_ok": 0,
+            "role_ids": 0,
+            "key_match": 0,
+            "span": 0
+          }
+        },
+        "four": [],
+        "four_joint": [],
+        "four_roles": [],
+        "robust": [],
+        "pair_counts": {
+          "link": 0,
+          "map": 0
+        },
+        "edits": {
+          "link": {
+            "comparable": [
+              "b05"
+            ],
+            "changed": [],
+            "same": [
+              "b05"
+            ],
+            "both_right": [],
+            "old": [],
+            "reached": []
+          },
+          "map": {
+            "comparable": [
+              "b05"
+            ],
+            "changed": [],
+            "same": [
+              "b05"
+            ],
+            "both_right": [],
+            "old": [],
+            "reached": []
+          },
+          "sham": {
+            "comparable": [
+              "b05"
+            ],
+            "changed": [],
+            "same": [
+              "b05"
+            ],
+            "both_right": [],
+            "old": [],
+            "reached": []
+          }
+        },
+        "drops": {
+          "no_link": {
+            "n": 12,
+            "refused": [
+              "b05"
+            ],
+            "old": [],
+            "invalid_rank": [],
+            "valid": [
+              "b05"
+            ],
+            "previously_right": [],
+            "still_old": [],
+            "now_refused": []
+          },
+          "no_first": {
+            "n": 12,
+            "refused": [
+              "a05",
+              "b05"
+            ],
+            "old": [],
+            "invalid_rank": [],
+            "valid": [
+              "a05",
+              "b05"
+            ],
+            "previously_right": [],
+            "still_old": [],
+            "now_refused": []
+          },
+          "no_second": {
+            "n": 12,
+            "refused": [
+              "b05"
+            ],
+            "old": [],
+            "invalid_rank": [],
+            "valid": [
+              "b05"
+            ],
+            "previously_right": [],
+            "still_old": [],
+            "now_refused": []
+          }
+        },
+        "span_wrong": [],
+        "numeric": {
+          "n": 8,
+          "valid": 0,
+          "invalid": 0,
+          "match": 0,
+          "complete": 0,
+          "exact": 0,
+          "joint": 0,
+          "refusal": 0,
+          "roles_ok": 0,
+          "role_ids": 0,
+          "key_match": 0,
+          "span": 0
+        },
+        "missing_link": []
+      },
+      "unwrapped": {
+        "n": 12,
+        "core": {
+          "n": 48,
+          "valid": 48,
+          "invalid": 4,
+          "match": 16,
+          "complete": 13,
+          "exact": 13,
+          "joint": 8,
+          "refusal": 4,
+          "roles_ok": 0,
+          "role_ids": 10,
+          "key_match": 0,
+          "span": 34
+        },
+        "by_arm": {
+          "base": {
+            "n": 12,
+            "valid": 12,
+            "invalid": 1,
+            "match": 5,
+            "complete": 4,
+            "exact": 4,
+            "joint": 2,
+            "refusal": 1,
+            "roles_ok": 0,
+            "role_ids": 3,
+            "key_match": 0,
+            "span": 8
+          },
+          "link": {
+            "n": 12,
+            "valid": 12,
+            "invalid": 1,
+            "match": 3,
+            "complete": 4,
+            "exact": 4,
+            "joint": 2,
+            "refusal": 1,
+            "roles_ok": 0,
+            "role_ids": 2,
+            "key_match": 0,
+            "span": 9
+          },
+          "map": {
+            "n": 12,
+            "valid": 12,
+            "invalid": 1,
+            "match": 5,
+            "complete": 3,
+            "exact": 3,
+            "joint": 3,
+            "refusal": 1,
+            "roles_ok": 0,
+            "role_ids": 3,
+            "key_match": 0,
+            "span": 9
+          },
+          "both": {
+            "n": 12,
+            "valid": 12,
+            "invalid": 1,
+            "match": 3,
+            "complete": 2,
+            "exact": 2,
+            "joint": 1,
+            "refusal": 1,
+            "roles_ok": 0,
+            "role_ids": 2,
+            "key_match": 0,
+            "span": 8
+          },
+          "sham": {
+            "n": 12,
+            "valid": 12,
+            "invalid": 1,
+            "match": 5,
+            "complete": 5,
+            "exact": 5,
+            "joint": 3,
+            "refusal": 1,
+            "roles_ok": 0,
+            "role_ids": 3,
+            "key_match": 0,
+            "span": 8
+          },
+          "no_link": {
+            "n": 12,
+            "valid": 10,
+            "invalid": 2,
+            "match": 1,
+            "complete": 0,
+            "exact": 1,
+            "joint": 1,
+            "refusal": 1,
+            "roles_ok": 0,
+            "role_ids": 0,
+            "key_match": 0,
+            "span": 7
+          },
+          "no_first": {
+            "n": 12,
+            "valid": 11,
+            "invalid": 1,
+            "match": 2,
+            "complete": 0,
+            "exact": 2,
+            "joint": 2,
+            "refusal": 2,
+            "roles_ok": 0,
+            "role_ids": 0,
+            "key_match": 0,
+            "span": 7
+          },
+          "no_second": {
+            "n": 12,
+            "valid": 12,
+            "invalid": 1,
+            "match": 1,
+            "complete": 0,
+            "exact": 1,
+            "joint": 1,
+            "refusal": 1,
+            "roles_ok": 0,
+            "role_ids": 0,
+            "key_match": 0,
+            "span": 9
+          }
+        },
+        "four": [
+          "b23"
+        ],
+        "four_joint": [
+          "b23"
+        ],
+        "four_roles": [],
+        "robust": [],
+        "pair_counts": {
+          "link": 4,
+          "map": 6
+        },
+        "edits": {
+          "link": {
+            "comparable": [
+              "a05",
+              "a11",
+              "a17",
+              "a23",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "changed": [
+              "a05",
+              "a23",
+              "b23",
+              "c05"
+            ],
+            "same": [
+              "a11",
+              "a17",
+              "b05",
+              "b11",
+              "b17",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "both_right": [
+              "b23",
+              "c05"
+            ],
+            "old": [
+              "a17",
+              "c11"
+            ],
+            "reached": [
+              "a11",
+              "b23",
+              "c05"
+            ]
+          },
+          "map": {
+            "comparable": [
+              "a05",
+              "a11",
+              "a17",
+              "a23",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "changed": [
+              "a05",
+              "a11",
+              "a17",
+              "a23",
+              "b11",
+              "b23",
+              "c05",
+              "c11",
+              "c23"
+            ],
+            "same": [
+              "b05",
+              "b17",
+              "c17"
+            ],
+            "both_right": [
+              "a17",
+              "b23",
+              "c05",
+              "c11"
+            ],
+            "old": [
+              "a11"
+            ],
+            "reached": [
+              "a05",
+              "a17",
+              "b23",
+              "c05",
+              "c11"
+            ]
+          },
+          "sham": {
+            "comparable": [
+              "a05",
+              "a11",
+              "a17",
+              "a23",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "changed": [],
+            "same": [
+              "a05",
+              "a11",
+              "a17",
+              "a23",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "both_right": [
+              "a17",
+              "a23",
+              "b23",
+              "c05",
+              "c11"
+            ],
+            "old": [
+              "a17",
+              "a23",
+              "b23",
+              "c05",
+              "c11"
+            ],
+            "reached": [
+              "a17",
+              "a23",
+              "b23",
+              "c05",
+              "c11"
+            ]
+          }
+        },
+        "drops": {
+          "no_link": {
+            "n": 12,
+            "refused": [
+              "b05"
+            ],
+            "old": [
+              "a17",
+              "c05",
+              "c11"
+            ],
+            "invalid_rank": [
+              "a05",
+              "b11"
+            ],
+            "valid": [
+              "a05",
+              "a11",
+              "a17",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c05",
+              "c11",
+              "c17"
+            ],
+            "previously_right": [
+              "a17",
+              "a23",
+              "b23",
+              "c05",
+              "c11"
+            ],
+            "still_old": [
+              "a17",
+              "c05",
+              "c11"
+            ],
+            "now_refused": []
+          },
+          "no_first": {
+            "n": 12,
+            "refused": [
+              "a05",
+              "b05"
+            ],
+            "old": [
+              "a17",
+              "c11"
+            ],
+            "invalid_rank": [
+              "b11"
+            ],
+            "valid": [
+              "a05",
+              "a11",
+              "a17",
+              "a23",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c05",
+              "c11",
+              "c17"
+            ],
+            "previously_right": [
+              "a17",
+              "a23",
+              "b23",
+              "c05",
+              "c11"
+            ],
+            "still_old": [
+              "a17",
+              "c11"
+            ],
+            "now_refused": []
+          },
+          "no_second": {
+            "n": 12,
+            "refused": [
+              "b05"
+            ],
+            "old": [],
+            "invalid_rank": [
+              "b11"
+            ],
+            "valid": [
+              "a05",
+              "a11",
+              "a17",
+              "a23",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "previously_right": [
+              "a17",
+              "a23",
+              "b23",
+              "c05",
+              "c11"
+            ],
+            "still_old": [],
+            "now_refused": []
+          }
+        },
+        "span_wrong": [
+          "a05/base",
+          "a05/link",
+          "a11/base",
+          "a11/map",
+          "a17/link",
+          "a17/both",
+          "a23/link",
+          "a23/map",
+          "a23/both",
+          "c05/both",
+          "c11/link",
+          "c11/both",
+          "c17/base",
+          "c17/link",
+          "c17/map",
+          "c17/both",
+          "c23/base",
+          "c23/link",
+          "c23/map",
+          "c23/both"
+        ],
+        "numeric": {
+          "n": 8,
+          "valid": 8,
+          "invalid": 4,
+          "match": 4,
+          "complete": 4,
+          "exact": 4,
+          "joint": 4,
+          "refusal": 0,
+          "roles_ok": 0,
+          "role_ids": 4,
+          "key_match": 0,
+          "span": 4
+        },
+        "missing_link": [
+          "a11/link",
+          "a11/both",
+          "a17/base",
+          "a17/map",
+          "c11/base",
+          "c11/map"
+        ]
+      }
+    },
+    "choice": {
+      "token_four": [],
+      "exact_fixed": {
+        "a17": 2,
+        "b05": 2,
+        "b23": 2
+      },
+      "token_fixed": {
+        "a17": 2,
+        "a23": 2,
+        "b05": 2,
+        "b11": 2,
+        "b23": 2,
+        "c17": 1,
+        "c23": 1
+      },
+      "cells": {
+        "a05": {
+          "base": {
+            "token_match": true,
+            "position": 1,
+            "exact_position": 1
+          },
+          "link": {
+            "token_match": false,
+            "position": 1,
+            "exact_position": 1
+          },
+          "map": {
+            "token_match": true,
+            "position": 1,
+            "exact_position": 1
+          },
+          "both": {
+            "token_match": true,
+            "position": 2,
+            "exact_position": 2
+          }
+        },
+        "a11": {
+          "base": {
+            "token_match": false,
+            "position": 1,
+            "exact_position": null
+          },
+          "link": {
+            "token_match": true,
+            "position": 1,
+            "exact_position": null
+          },
+          "map": {
+            "token_match": true,
+            "position": 2,
+            "exact_position": null
+          },
+          "both": {
+            "token_match": true,
+            "position": 1,
+            "exact_position": null
+          }
+        },
+        "a17": {
+          "base": {
+            "token_match": false,
+            "position": 2,
+            "exact_position": 2
+          },
+          "link": {
+            "token_match": true,
+            "position": 2,
+            "exact_position": 2
+          },
+          "map": {
+            "token_match": false,
+            "position": 2,
+            "exact_position": 2
+          },
+          "both": {
+            "token_match": true,
+            "position": 2,
+            "exact_position": 2
+          }
+        },
+        "a23": {
+          "base": {
+            "token_match": true,
+            "position": 2,
+            "exact_position": 2
+          },
+          "link": {
+            "token_match": false,
+            "position": 2,
+            "exact_position": 2
+          },
+          "map": {
+            "token_match": true,
+            "position": 2,
+            "exact_position": null
+          },
+          "both": {
+            "token_match": false,
+            "position": 2,
+            "exact_position": null
+          }
+        },
+        "b05": {
+          "base": {
+            "token_match": false,
+            "position": 2,
+            "exact_position": 2
+          },
+          "link": {
+            "token_match": true,
+            "position": 2,
+            "exact_position": 2
+          },
+          "map": {
+            "token_match": false,
+            "position": 2,
+            "exact_position": 2
+          },
+          "both": {
+            "token_match": true,
+            "position": 2,
+            "exact_position": 2
+          }
+        },
+        "b11": {
+          "base": {
+            "token_match": true,
+            "position": 2,
+            "exact_position": null
+          },
+          "link": {
+            "token_match": false,
+            "position": 2,
+            "exact_position": null
+          },
+          "map": {
+            "token_match": true,
+            "position": 2,
+            "exact_position": null
+          },
+          "both": {
+            "token_match": false,
+            "position": 2,
+            "exact_position": null
+          }
+        },
+        "b17": {
+          "base": {
+            "token_match": false,
+            "position": null,
+            "exact_position": null
+          },
+          "link": {
+            "token_match": false,
+            "position": null,
+            "exact_position": null
+          },
+          "map": {
+            "token_match": false,
+            "position": null,
+            "exact_position": null
+          },
+          "both": {
+            "token_match": false,
+            "position": null,
+            "exact_position": null
+          }
+        },
+        "b23": {
+          "base": {
+            "token_match": true,
+            "position": 2,
+            "exact_position": 2
+          },
+          "link": {
+            "token_match": false,
+            "position": 2,
+            "exact_position": 2
+          },
+          "map": {
+            "token_match": true,
+            "position": 2,
+            "exact_position": 2
+          },
+          "both": {
+            "token_match": false,
+            "position": 2,
+            "exact_position": 2
+          }
+        },
+        "c05": {
+          "base": {
+            "token_match": true,
+            "position": 1,
+            "exact_position": 1
+          },
+          "link": {
+            "token_match": false,
+            "position": 1,
+            "exact_position": 1
+          },
+          "map": {
+            "token_match": true,
+            "position": 1,
+            "exact_position": 1
+          },
+          "both": {
+            "token_match": true,
+            "position": 2,
+            "exact_position": 2
+          }
+        },
+        "c11": {
+          "base": {
+            "token_match": true,
+            "position": 2,
+            "exact_position": 2
+          },
+          "link": {
+            "token_match": true,
+            "position": 1,
+            "exact_position": 1
+          },
+          "map": {
+            "token_match": true,
+            "position": 2,
+            "exact_position": 2
+          },
+          "both": {
+            "token_match": false,
+            "position": 2,
+            "exact_position": 2
+          }
+        },
+        "c17": {
+          "base": {
+            "token_match": true,
+            "position": 1,
+            "exact_position": null
+          },
+          "link": {
+            "token_match": false,
+            "position": 1,
+            "exact_position": null
+          },
+          "map": {
+            "token_match": true,
+            "position": 1,
+            "exact_position": null
+          },
+          "both": {
+            "token_match": false,
+            "position": 1,
+            "exact_position": null
+          }
+        },
+        "c23": {
+          "base": {
+            "token_match": false,
+            "position": 1,
+            "exact_position": null
+          },
+          "link": {
+            "token_match": true,
+            "position": 1,
+            "exact_position": null
+          },
+          "map": {
+            "token_match": false,
+            "position": 1,
+            "exact_position": null
+          },
+          "both": {
+            "token_match": true,
+            "position": 1,
+            "exact_position": null
+          }
+        }
+      }
+    }
+  },
+  "3B": {
+    "original": {
+      "bm25": {
+        "n": 12,
+        "reproduced": 12,
+        "baseline": {
+          "n": 11,
+          "valid": 11,
+          "invalid": 0,
+          "match": 9,
+          "complete": 5,
+          "exact": 5,
+          "joint": 5,
+          "refusal": 0,
+          "roles_ok": 0,
+          "role_ids": 0,
+          "key_match": 0,
+          "span": 9
+        },
+        "missing": [
+          "a23"
+        ],
+        "drops": {
+          "no_link": {
+            "n": 11,
+            "refused": [
+              "a05",
+              "b05",
+              "b17"
+            ],
+            "old": [
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "invalid_rank": [],
+            "valid": [
+              "a05",
+              "a11",
+              "a17",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "previously_right": [
+              "a05",
+              "a11",
+              "a17",
+              "b05",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "still_old": [
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "now_refused": [
+              "a05",
+              "b05"
+            ]
+          },
+          "no_first": {
+            "n": 11,
+            "refused": [
+              "a11",
+              "b05",
+              "b17",
+              "c05"
+            ],
+            "old": [
+              "b11",
+              "b23",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "invalid_rank": [
+              "a17",
+              "b11"
+            ],
+            "valid": [
+              "a05",
+              "a11",
+              "a17",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "previously_right": [
+              "a05",
+              "a11",
+              "a17",
+              "b05",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "still_old": [
+              "b23",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "now_refused": [
+              "a11",
+              "b05",
+              "c05"
+            ]
+          },
+          "no_second": {
+            "n": 11,
+            "refused": [
+              "a11",
+              "b05",
+              "b11",
+              "b23",
+              "c05",
+              "c11"
+            ],
+            "old": [],
+            "invalid_rank": [
+              "b17"
+            ],
+            "valid": [
+              "a05",
+              "a11",
+              "a17",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "previously_right": [
+              "a05",
+              "a11",
+              "a17",
+              "b05",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "still_old": [],
+            "now_refused": [
+              "a11",
+              "b05",
+              "b23",
+              "c05",
+              "c11"
+            ]
+          }
+        }
+      },
+      "graph_fusion": {
+        "n": 12,
+        "reproduced": 12,
+        "baseline": {
+          "n": 11,
+          "valid": 11,
+          "invalid": 0,
+          "match": 8,
+          "complete": 2,
+          "exact": 2,
+          "joint": 1,
+          "refusal": 0,
+          "roles_ok": 0,
+          "role_ids": 0,
+          "key_match": 0,
+          "span": 5
+        },
+        "missing": [
+          "a23"
+        ],
+        "drops": {
+          "no_link": {
+            "n": 11,
+            "refused": [
+              "a05",
+              "a11",
+              "b05",
+              "b17",
+              "c17"
+            ],
+            "old": [
+              "b23",
+              "c05",
+              "c11",
+              "c23"
+            ],
+            "invalid_rank": [],
+            "valid": [
+              "a05",
+              "a11",
+              "a17",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "previously_right": [
+              "a05",
+              "a11",
+              "b05",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "still_old": [
+              "b23",
+              "c05",
+              "c11",
+              "c23"
+            ],
+            "now_refused": [
+              "a05",
+              "a11",
+              "b05",
+              "c17"
+            ]
+          },
+          "no_first": {
+            "n": 11,
+            "refused": [
+              "a05",
+              "a11",
+              "b05"
+            ],
+            "old": [
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "invalid_rank": [
+              "a17",
+              "b23"
+            ],
+            "valid": [
+              "a05",
+              "a11",
+              "a17",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "previously_right": [
+              "a05",
+              "a11",
+              "b05",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "still_old": [
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "now_refused": [
+              "a05",
+              "a11",
+              "b05"
+            ]
+          },
+          "no_second": {
+            "n": 11,
+            "refused": [
+              "a11",
+              "b11",
+              "b23",
+              "c05",
+              "c17"
+            ],
+            "old": [],
+            "invalid_rank": [
+              "c11"
+            ],
+            "valid": [
+              "a05",
+              "a11",
+              "a17",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "previously_right": [
+              "a05",
+              "a11",
+              "b05",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "still_old": [],
+            "now_refused": [
+              "a11",
+              "b23",
+              "c05",
+              "c17"
+            ]
+          }
+        }
+      }
+    },
+    "focus": {
+      "n": 4,
+      "reproduced": 4,
+      "baseline": {
+        "n": 4,
+        "valid": 4,
+        "invalid": 0,
+        "match": 1,
+        "complete": 1,
+        "exact": 1,
+        "joint": 0,
+        "refusal": 0,
+        "roles_ok": 0,
+        "role_ids": 0,
+        "key_match": 0,
+        "span": 1
+      },
+      "missing": [],
+      "drops": {
+        "no_first": {
+          "n": 4,
+          "refused": [
+            "a05",
+            "a17",
+            "c05"
+          ],
+          "old": [
+            "c11"
+          ],
+          "invalid_rank": [
+            "c11"
+          ],
+          "valid": [
+            "a05",
+            "a17",
+            "c05",
+            "c11"
+          ],
+          "previously_right": [
+            "c11"
+          ],
+          "still_old": [
+            "c11"
+          ],
+          "now_refused": []
+        },
+        "no_second": {
+          "n": 4,
+          "refused": [
+            "a05",
+            "c05",
+            "c11"
+          ],
+          "old": [],
+          "invalid_rank": [],
+          "valid": [
+            "a05",
+            "a17",
+            "c05",
+            "c11"
+          ],
+          "previously_right": [
+            "c11"
+          ],
+          "still_old": [],
+          "now_refused": [
+            "c11"
+          ]
+        }
+      }
+    },
+    "control": {
+      "direct": {
+        "n": 12,
+        "core": {
+          "n": 48,
+          "valid": 48,
+          "invalid": 0,
+          "match": 21,
+          "complete": 7,
+          "exact": 7,
+          "joint": 4,
+          "refusal": 5,
+          "roles_ok": 0,
+          "role_ids": 0,
+          "key_match": 0,
+          "span": 34
+        },
+        "by_arm": {
+          "base": {
+            "n": 12,
+            "valid": 12,
+            "invalid": 0,
+            "match": 7,
+            "complete": 2,
+            "exact": 2,
+            "joint": 2,
+            "refusal": 1,
+            "roles_ok": 0,
+            "role_ids": 0,
+            "key_match": 0,
+            "span": 10
+          },
+          "link": {
+            "n": 12,
+            "valid": 12,
+            "invalid": 0,
+            "match": 3,
+            "complete": 1,
+            "exact": 1,
+            "joint": 0,
+            "refusal": 2,
+            "roles_ok": 0,
+            "role_ids": 0,
+            "key_match": 0,
+            "span": 9
+          },
+          "map": {
+            "n": 12,
+            "valid": 12,
+            "invalid": 0,
+            "match": 4,
+            "complete": 2,
+            "exact": 2,
+            "joint": 1,
+            "refusal": 1,
+            "roles_ok": 0,
+            "role_ids": 0,
+            "key_match": 0,
+            "span": 7
+          },
+          "both": {
+            "n": 12,
+            "valid": 12,
+            "invalid": 0,
+            "match": 7,
+            "complete": 2,
+            "exact": 2,
+            "joint": 1,
+            "refusal": 1,
+            "roles_ok": 0,
+            "role_ids": 0,
+            "key_match": 0,
+            "span": 8
+          },
+          "sham": {
+            "n": 12,
+            "valid": 12,
+            "invalid": 0,
+            "match": 7,
+            "complete": 2,
+            "exact": 2,
+            "joint": 2,
+            "refusal": 1,
+            "roles_ok": 0,
+            "role_ids": 0,
+            "key_match": 0,
+            "span": 10
+          },
+          "no_link": {
+            "n": 12,
+            "valid": 12,
+            "invalid": 0,
+            "match": 5,
+            "complete": 0,
+            "exact": 6,
+            "joint": 5,
+            "refusal": 5,
+            "roles_ok": 0,
+            "role_ids": 0,
+            "key_match": 0,
+            "span": 2
+          },
+          "no_first": {
+            "n": 12,
+            "valid": 12,
+            "invalid": 0,
+            "match": 4,
+            "complete": 0,
+            "exact": 5,
+            "joint": 4,
+            "refusal": 4,
+            "roles_ok": 0,
+            "role_ids": 0,
+            "key_match": 0,
+            "span": 5
+          },
+          "no_second": {
+            "n": 12,
+            "valid": 12,
+            "invalid": 0,
+            "match": 8,
+            "complete": 0,
+            "exact": 8,
+            "joint": 8,
+            "refusal": 8,
+            "roles_ok": 0,
+            "role_ids": 0,
+            "key_match": 0,
+            "span": 1
+          }
+        },
+        "four": [
+          "c23"
+        ],
+        "four_joint": [],
+        "four_roles": [],
+        "robust": [],
+        "pair_counts": {
+          "link": 2,
+          "map": 7
+        },
+        "edits": {
+          "link": {
+            "comparable": [
+              "a05",
+              "a11",
+              "a17",
+              "a23",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "changed": [
+              "a05",
+              "b11",
+              "c23"
+            ],
+            "same": [
+              "a11",
+              "a17",
+              "a23",
+              "b05",
+              "b17",
+              "b23",
+              "c05",
+              "c11",
+              "c17"
+            ],
+            "both_right": [
+              "c23"
+            ],
+            "old": [
+              "a11",
+              "a17",
+              "a23",
+              "b23",
+              "c11"
+            ],
+            "reached": [
+              "b05",
+              "c05",
+              "c23"
+            ]
+          },
+          "map": {
+            "comparable": [
+              "a05",
+              "a11",
+              "a17",
+              "a23",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "changed": [
+              "a05",
+              "a11",
+              "a17",
+              "b05",
+              "b11",
+              "b23",
+              "c05",
+              "c17",
+              "c23"
+            ],
+            "same": [
+              "a23",
+              "b17",
+              "c11"
+            ],
+            "both_right": [
+              "a05",
+              "a11",
+              "b23",
+              "c23"
+            ],
+            "old": [
+              "a23",
+              "b05",
+              "c05",
+              "c11",
+              "c17"
+            ],
+            "reached": [
+              "a05",
+              "a11",
+              "b23",
+              "c23"
+            ]
+          },
+          "sham": {
+            "comparable": [
+              "a05",
+              "a11",
+              "a17",
+              "a23",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "changed": [],
+            "same": [
+              "a05",
+              "a11",
+              "a17",
+              "a23",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "both_right": [
+              "a05",
+              "a11",
+              "a17",
+              "a23",
+              "b23",
+              "c11",
+              "c23"
+            ],
+            "old": [
+              "a05",
+              "a11",
+              "a17",
+              "a23",
+              "b23",
+              "c11",
+              "c23"
+            ],
+            "reached": [
+              "a05",
+              "a11",
+              "a17",
+              "a23",
+              "b23",
+              "c11",
+              "c23"
+            ]
+          }
+        },
+        "drops": {
+          "no_link": {
+            "n": 12,
+            "refused": [
+              "a05",
+              "a23",
+              "b05",
+              "b17",
+              "c23"
+            ],
+            "old": [
+              "b23"
+            ],
+            "invalid_rank": [],
+            "valid": [
+              "a05",
+              "a11",
+              "a17",
+              "a23",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "previously_right": [
+              "a05",
+              "a11",
+              "a17",
+              "a23",
+              "b23",
+              "c11",
+              "c23"
+            ],
+            "still_old": [
+              "b23"
+            ],
+            "now_refused": [
+              "a05",
+              "a23",
+              "c23"
+            ]
+          },
+          "no_first": {
+            "n": 12,
+            "refused": [
+              "a05",
+              "a17",
+              "a23",
+              "b05"
+            ],
+            "old": [
+              "b23",
+              "c23"
+            ],
+            "invalid_rank": [],
+            "valid": [
+              "a05",
+              "a11",
+              "a17",
+              "a23",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "previously_right": [
+              "a05",
+              "a11",
+              "a17",
+              "a23",
+              "b23",
+              "c11",
+              "c23"
+            ],
+            "still_old": [
+              "b23",
+              "c23"
+            ],
+            "now_refused": [
+              "a05",
+              "a17",
+              "a23"
+            ]
+          },
+          "no_second": {
+            "n": 12,
+            "refused": [
+              "a05",
+              "a11",
+              "a23",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c17"
+            ],
+            "old": [],
+            "invalid_rank": [],
+            "valid": [
+              "a05",
+              "a11",
+              "a17",
+              "a23",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c05",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "previously_right": [
+              "a05",
+              "a11",
+              "a17",
+              "a23",
+              "b23",
+              "c11",
+              "c23"
+            ],
+            "still_old": [],
+            "now_refused": [
+              "a05",
+              "a11",
+              "a23",
+              "b23"
+            ]
+          }
+        },
+        "span_wrong": [
+          "a05/both",
+          "a11/link",
+          "a11/both",
+          "a17/link",
+          "a23/link",
+          "a23/map",
+          "b05/base",
+          "b05/map",
+          "b23/link",
+          "c05/base",
+          "c05/map",
+          "c11/link",
+          "c17/base",
+          "c17/link",
+          "c17/map"
+        ],
+        "numeric": {
+          "n": 8,
+          "valid": 8,
+          "invalid": 0,
+          "match": 2,
+          "complete": 0,
+          "exact": 0,
+          "joint": 0,
+          "refusal": 0,
+          "roles_ok": 0,
+          "role_ids": 0,
+          "key_match": 0,
+          "span": 2
+        },
+        "missing_link": [
+          "a11/base",
+          "a11/map",
+          "a17/base",
+          "a23/base",
+          "a23/both",
+          "b05/link",
+          "b05/both",
+          "b23/base",
+          "b23/map",
+          "c05/link",
+          "c05/both",
+          "c17/both",
+          "c23/base",
+          "c23/link",
+          "c23/map",
+          "c23/both"
+        ]
+      },
+      "roles": {
+        "n": 12,
+        "core": {
+          "n": 48,
+          "valid": 32,
+          "invalid": 0,
+          "match": 14,
+          "complete": 8,
+          "exact": 8,
+          "joint": 4,
+          "refusal": 0,
+          "roles_ok": 1,
+          "role_ids": 6,
+          "key_match": 7,
+          "span": 32
+        },
+        "by_arm": {
+          "base": {
+            "n": 12,
+            "valid": 8,
+            "invalid": 0,
+            "match": 4,
+            "complete": 2,
+            "exact": 2,
+            "joint": 1,
+            "refusal": 0,
+            "roles_ok": 0,
+            "role_ids": 1,
+            "key_match": 1,
+            "span": 8
+          },
+          "link": {
+            "n": 12,
+            "valid": 8,
+            "invalid": 0,
+            "match": 3,
+            "complete": 2,
+            "exact": 2,
+            "joint": 0,
+            "refusal": 0,
+            "roles_ok": 0,
+            "role_ids": 2,
+            "key_match": 2,
+            "span": 8
+          },
+          "map": {
+            "n": 12,
+            "valid": 8,
+            "invalid": 0,
+            "match": 3,
+            "complete": 1,
+            "exact": 1,
+            "joint": 1,
+            "refusal": 0,
+            "roles_ok": 0,
+            "role_ids": 1,
+            "key_match": 2,
+            "span": 8
+          },
+          "both": {
+            "n": 12,
+            "valid": 8,
+            "invalid": 0,
+            "match": 4,
+            "complete": 3,
+            "exact": 3,
+            "joint": 2,
+            "refusal": 0,
+            "roles_ok": 1,
+            "role_ids": 2,
+            "key_match": 2,
+            "span": 8
+          },
+          "sham": {
+            "n": 12,
+            "valid": 8,
+            "invalid": 0,
+            "match": 4,
+            "complete": 2,
+            "exact": 2,
+            "joint": 1,
+            "refusal": 0,
+            "roles_ok": 0,
+            "role_ids": 1,
+            "key_match": 1,
+            "span": 8
+          },
+          "no_link": {
+            "n": 12,
+            "valid": 9,
+            "invalid": 0,
+            "match": 0,
+            "complete": 0,
+            "exact": 0,
+            "joint": 0,
+            "refusal": 0,
+            "roles_ok": 0,
+            "role_ids": 0,
+            "key_match": 0,
+            "span": 9
+          },
+          "no_first": {
+            "n": 12,
+            "valid": 8,
+            "invalid": 2,
+            "match": 0,
+            "complete": 0,
+            "exact": 0,
+            "joint": 0,
+            "refusal": 0,
+            "roles_ok": 0,
+            "role_ids": 0,
+            "key_match": 0,
+            "span": 7
+          },
+          "no_second": {
+            "n": 12,
+            "valid": 10,
+            "invalid": 1,
+            "match": 0,
+            "complete": 0,
+            "exact": 0,
+            "joint": 0,
+            "refusal": 0,
+            "roles_ok": 0,
+            "role_ids": 0,
+            "key_match": 0,
+            "span": 8
+          }
+        },
+        "four": [],
+        "four_joint": [],
+        "four_roles": [],
+        "robust": [],
+        "pair_counts": {
+          "link": 2,
+          "map": 3
+        },
+        "edits": {
+          "link": {
+            "comparable": [
+              "a05",
+              "a11",
+              "a17",
+              "b17",
+              "b23",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "changed": [
+              "a05",
+              "a17",
+              "c17",
+              "c23"
+            ],
+            "same": [
+              "a11",
+              "b17",
+              "b23",
+              "c11"
+            ],
+            "both_right": [
+              "c17"
+            ],
+            "old": [
+              "b23"
+            ],
+            "reached": [
+              "b17",
+              "c11",
+              "c17"
+            ]
+          },
+          "map": {
+            "comparable": [
+              "a05",
+              "a11",
+              "a17",
+              "b17",
+              "b23",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "changed": [
+              "a05",
+              "a11",
+              "a17",
+              "b23",
+              "c11"
+            ],
+            "same": [
+              "b17",
+              "c17",
+              "c23"
+            ],
+            "both_right": [
+              "a17",
+              "b23"
+            ],
+            "old": [
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "reached": [
+              "a17",
+              "b17",
+              "b23"
+            ]
+          },
+          "sham": {
+            "comparable": [
+              "a05",
+              "a11",
+              "a17",
+              "b17",
+              "b23",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "changed": [],
+            "same": [
+              "a05",
+              "a11",
+              "a17",
+              "b17",
+              "b23",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "both_right": [
+              "a17",
+              "b23",
+              "c17",
+              "c23"
+            ],
+            "old": [
+              "a17",
+              "b23",
+              "c17",
+              "c23"
+            ],
+            "reached": [
+              "a17",
+              "b23",
+              "c17",
+              "c23"
+            ]
+          }
+        },
+        "drops": {
+          "no_link": {
+            "n": 12,
+            "refused": [],
+            "old": [
+              "a11",
+              "a17"
+            ],
+            "invalid_rank": [],
+            "valid": [
+              "a05",
+              "a11",
+              "a17",
+              "b11",
+              "b17",
+              "b23",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "previously_right": [
+              "a17",
+              "b23",
+              "c17",
+              "c23"
+            ],
+            "still_old": [
+              "a17"
+            ],
+            "now_refused": []
+          },
+          "no_first": {
+            "n": 12,
+            "refused": [],
+            "old": [
+              "b23",
+              "c11"
+            ],
+            "invalid_rank": [
+              "a17",
+              "c17"
+            ],
+            "valid": [
+              "a05",
+              "a11",
+              "a17",
+              "b11",
+              "b23",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "previously_right": [
+              "a17",
+              "b23",
+              "c17",
+              "c23"
+            ],
+            "still_old": [
+              "b23"
+            ],
+            "now_refused": []
+          },
+          "no_second": {
+            "n": 12,
+            "refused": [],
+            "old": [],
+            "invalid_rank": [
+              "a11"
+            ],
+            "valid": [
+              "a05",
+              "a11",
+              "a17",
+              "a23",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c17",
+              "c23"
+            ],
+            "previously_right": [
+              "a17",
+              "b23",
+              "c17",
+              "c23"
+            ],
+            "still_old": [],
+            "now_refused": []
+          }
+        },
+        "span_wrong": [
+          "a05/base",
+          "a05/link",
+          "a05/map",
+          "a11/base",
+          "a11/link",
+          "a11/map",
+          "a11/both",
+          "a17/link",
+          "a17/both",
+          "b17/base",
+          "b17/both",
+          "b23/link",
+          "c11/base",
+          "c11/map",
+          "c11/both",
+          "c17/map",
+          "c23/link",
+          "c23/map"
+        ],
+        "numeric": {
+          "n": 8,
+          "valid": 4,
+          "invalid": 0,
+          "match": 3,
+          "complete": 1,
+          "exact": 1,
+          "joint": 1,
+          "refusal": 0,
+          "roles_ok": 0,
+          "role_ids": 0,
+          "key_match": 1,
+          "span": 4
+        },
+        "missing_link": [
+          "b17/link",
+          "b17/map",
+          "b23/base",
+          "b23/map",
+          "c11/link",
+          "c17/base",
+          "c17/link",
+          "c17/both",
+          "c23/base",
+          "c23/both"
+        ]
+      },
+      "unwrapped": {
+        "n": 12,
+        "core": {
+          "n": 48,
+          "valid": 32,
+          "invalid": 0,
+          "match": 14,
+          "complete": 8,
+          "exact": 8,
+          "joint": 4,
+          "refusal": 0,
+          "roles_ok": 1,
+          "role_ids": 6,
+          "key_match": 7,
+          "span": 32
+        },
+        "by_arm": {
+          "base": {
+            "n": 12,
+            "valid": 8,
+            "invalid": 0,
+            "match": 4,
+            "complete": 2,
+            "exact": 2,
+            "joint": 1,
+            "refusal": 0,
+            "roles_ok": 0,
+            "role_ids": 1,
+            "key_match": 1,
+            "span": 8
+          },
+          "link": {
+            "n": 12,
+            "valid": 8,
+            "invalid": 0,
+            "match": 3,
+            "complete": 2,
+            "exact": 2,
+            "joint": 0,
+            "refusal": 0,
+            "roles_ok": 0,
+            "role_ids": 2,
+            "key_match": 2,
+            "span": 8
+          },
+          "map": {
+            "n": 12,
+            "valid": 8,
+            "invalid": 0,
+            "match": 3,
+            "complete": 1,
+            "exact": 1,
+            "joint": 1,
+            "refusal": 0,
+            "roles_ok": 0,
+            "role_ids": 1,
+            "key_match": 2,
+            "span": 8
+          },
+          "both": {
+            "n": 12,
+            "valid": 8,
+            "invalid": 0,
+            "match": 4,
+            "complete": 3,
+            "exact": 3,
+            "joint": 2,
+            "refusal": 0,
+            "roles_ok": 1,
+            "role_ids": 2,
+            "key_match": 2,
+            "span": 8
+          },
+          "sham": {
+            "n": 12,
+            "valid": 8,
+            "invalid": 0,
+            "match": 4,
+            "complete": 2,
+            "exact": 2,
+            "joint": 1,
+            "refusal": 0,
+            "roles_ok": 0,
+            "role_ids": 1,
+            "key_match": 1,
+            "span": 8
+          },
+          "no_link": {
+            "n": 12,
+            "valid": 9,
+            "invalid": 0,
+            "match": 0,
+            "complete": 0,
+            "exact": 0,
+            "joint": 0,
+            "refusal": 0,
+            "roles_ok": 0,
+            "role_ids": 0,
+            "key_match": 0,
+            "span": 9
+          },
+          "no_first": {
+            "n": 12,
+            "valid": 8,
+            "invalid": 2,
+            "match": 0,
+            "complete": 0,
+            "exact": 0,
+            "joint": 0,
+            "refusal": 0,
+            "roles_ok": 0,
+            "role_ids": 0,
+            "key_match": 0,
+            "span": 7
+          },
+          "no_second": {
+            "n": 12,
+            "valid": 10,
+            "invalid": 1,
+            "match": 0,
+            "complete": 0,
+            "exact": 0,
+            "joint": 0,
+            "refusal": 0,
+            "roles_ok": 0,
+            "role_ids": 0,
+            "key_match": 0,
+            "span": 8
+          }
+        },
+        "four": [],
+        "four_joint": [],
+        "four_roles": [],
+        "robust": [],
+        "pair_counts": {
+          "link": 2,
+          "map": 3
+        },
+        "edits": {
+          "link": {
+            "comparable": [
+              "a05",
+              "a11",
+              "a17",
+              "b17",
+              "b23",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "changed": [
+              "a05",
+              "a17",
+              "c17",
+              "c23"
+            ],
+            "same": [
+              "a11",
+              "b17",
+              "b23",
+              "c11"
+            ],
+            "both_right": [
+              "c17"
+            ],
+            "old": [
+              "b23"
+            ],
+            "reached": [
+              "b17",
+              "c11",
+              "c17"
+            ]
+          },
+          "map": {
+            "comparable": [
+              "a05",
+              "a11",
+              "a17",
+              "b17",
+              "b23",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "changed": [
+              "a05",
+              "a11",
+              "a17",
+              "b23",
+              "c11"
+            ],
+            "same": [
+              "b17",
+              "c17",
+              "c23"
+            ],
+            "both_right": [
+              "a17",
+              "b23"
+            ],
+            "old": [
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "reached": [
+              "a17",
+              "b17",
+              "b23"
+            ]
+          },
+          "sham": {
+            "comparable": [
+              "a05",
+              "a11",
+              "a17",
+              "b17",
+              "b23",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "changed": [],
+            "same": [
+              "a05",
+              "a11",
+              "a17",
+              "b17",
+              "b23",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "both_right": [
+              "a17",
+              "b23",
+              "c17",
+              "c23"
+            ],
+            "old": [
+              "a17",
+              "b23",
+              "c17",
+              "c23"
+            ],
+            "reached": [
+              "a17",
+              "b23",
+              "c17",
+              "c23"
+            ]
+          }
+        },
+        "drops": {
+          "no_link": {
+            "n": 12,
+            "refused": [],
+            "old": [
+              "a11",
+              "a17"
+            ],
+            "invalid_rank": [],
+            "valid": [
+              "a05",
+              "a11",
+              "a17",
+              "b11",
+              "b17",
+              "b23",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "previously_right": [
+              "a17",
+              "b23",
+              "c17",
+              "c23"
+            ],
+            "still_old": [
+              "a17"
+            ],
+            "now_refused": []
+          },
+          "no_first": {
+            "n": 12,
+            "refused": [],
+            "old": [
+              "b23",
+              "c11"
+            ],
+            "invalid_rank": [
+              "a17",
+              "c17"
+            ],
+            "valid": [
+              "a05",
+              "a11",
+              "a17",
+              "b11",
+              "b23",
+              "c11",
+              "c17",
+              "c23"
+            ],
+            "previously_right": [
+              "a17",
+              "b23",
+              "c17",
+              "c23"
+            ],
+            "still_old": [
+              "b23"
+            ],
+            "now_refused": []
+          },
+          "no_second": {
+            "n": 12,
+            "refused": [],
+            "old": [],
+            "invalid_rank": [
+              "a11"
+            ],
+            "valid": [
+              "a05",
+              "a11",
+              "a17",
+              "a23",
+              "b05",
+              "b11",
+              "b17",
+              "b23",
+              "c17",
+              "c23"
+            ],
+            "previously_right": [
+              "a17",
+              "b23",
+              "c17",
+              "c23"
+            ],
+            "still_old": [],
+            "now_refused": []
+          }
+        },
+        "span_wrong": [
+          "a05/base",
+          "a05/link",
+          "a05/map",
+          "a11/base",
+          "a11/link",
+          "a11/map",
+          "a11/both",
+          "a17/link",
+          "a17/both",
+          "b17/base",
+          "b17/both",
+          "b23/link",
+          "c11/base",
+          "c11/map",
+          "c11/both",
+          "c17/map",
+          "c23/link",
+          "c23/map"
+        ],
+        "numeric": {
+          "n": 8,
+          "valid": 4,
+          "invalid": 0,
+          "match": 3,
+          "complete": 1,
+          "exact": 1,
+          "joint": 1,
+          "refusal": 0,
+          "roles_ok": 0,
+          "role_ids": 0,
+          "key_match": 1,
+          "span": 4
+        },
+        "missing_link": [
+          "b17/link",
+          "b17/map",
+          "b23/base",
+          "b23/map",
+          "c11/link",
+          "c17/base",
+          "c17/link",
+          "c17/both",
+          "c23/base",
+          "c23/both"
+        ]
+      }
+    },
+    "choice": {
+      "token_four": [
+        "c23"
+      ],
+      "exact_fixed": {
+        "a11": 2,
+        "b05": 2,
+        "b23": 2,
+        "c05": 2
+      },
+      "token_fixed": {
+        "a11": 2,
+        "b05": 2,
+        "b23": 2,
+        "c05": 2,
+        "c17": 2
+      },
+      "cells": {
+        "a05": {
+          "base": {
+            "token_match": true,
+            "position": 1,
+            "exact_position": 1
+          },
+          "link": {
+            "token_match": false,
+            "position": null,
+            "exact_position": null
+          },
+          "map": {
+            "token_match": true,
+            "position": 1,
+            "exact_position": 1
+          },
+          "both": {
+            "token_match": false,
+            "position": 1,
+            "exact_position": 1
+          }
+        },
+        "a11": {
+          "base": {
+            "token_match": true,
+            "position": 2,
+            "exact_position": 2
+          },
+          "link": {
+            "token_match": false,
+            "position": 2,
+            "exact_position": 2
+          },
+          "map": {
+            "token_match": true,
+            "position": 2,
+            "exact_position": 2
+          },
+          "both": {
+            "token_match": false,
+            "position": 2,
+            "exact_position": 2
+          }
+        },
+        "a17": {
+          "base": {
+            "token_match": true,
+            "position": 1,
+            "exact_position": 1
+          },
+          "link": {
+            "token_match": false,
+            "position": 1,
+            "exact_position": 1
+          },
+          "map": {
+            "token_match": false,
+            "position": null,
+            "exact_position": null
+          },
+          "both": {
+            "token_match": true,
+            "position": 2,
+            "exact_position": 2
+          }
+        },
+        "a23": {
+          "base": {
+            "token_match": true,
+            "position": 2,
+            "exact_position": 2
+          },
+          "link": {
+            "token_match": false,
+            "position": 2,
+            "exact_position": 2
+          },
+          "map": {
+            "token_match": false,
+            "position": 1,
+            "exact_position": 1
+          },
+          "both": {
+            "token_match": true,
+            "position": 1,
+            "exact_position": 1
+          }
+        },
+        "b05": {
+          "base": {
+            "token_match": false,
+            "position": 2,
+            "exact_position": 2
+          },
+          "link": {
+            "token_match": true,
+            "position": 2,
+            "exact_position": 2
+          },
+          "map": {
+            "token_match": false,
+            "position": 2,
+            "exact_position": 2
+          },
+          "both": {
+            "token_match": true,
+            "position": 2,
+            "exact_position": 2
+          }
+        },
+        "b11": {
+          "base": {
+            "token_match": true,
+            "position": 2,
+            "exact_position": null
+          },
+          "link": {
+            "token_match": true,
+            "position": 1,
+            "exact_position": null
+          },
+          "map": {
+            "token_match": true,
+            "position": 2,
+            "exact_position": null
+          },
+          "both": {
+            "token_match": false,
+            "position": 2,
+            "exact_position": null
+          }
+        },
+        "b17": {
+          "base": {
+            "token_match": false,
+            "position": null,
+            "exact_position": null
+          },
+          "link": {
+            "token_match": false,
+            "position": null,
+            "exact_position": null
+          },
+          "map": {
+            "token_match": false,
+            "position": null,
+            "exact_position": null
+          },
+          "both": {
+            "token_match": false,
+            "position": null,
+            "exact_position": null
+          }
+        },
+        "b23": {
+          "base": {
+            "token_match": true,
+            "position": 2,
+            "exact_position": 2
+          },
+          "link": {
+            "token_match": false,
+            "position": 2,
+            "exact_position": 2
+          },
+          "map": {
+            "token_match": true,
+            "position": 2,
+            "exact_position": 2
+          },
+          "both": {
+            "token_match": false,
+            "position": 2,
+            "exact_position": 2
+          }
+        },
+        "c05": {
+          "base": {
+            "token_match": false,
+            "position": 2,
+            "exact_position": 2
+          },
+          "link": {
+            "token_match": true,
+            "position": 2,
+            "exact_position": 2
+          },
+          "map": {
+            "token_match": false,
+            "position": 2,
+            "exact_position": 2
+          },
+          "both": {
+            "token_match": true,
+            "position": 2,
+            "exact_position": 2
+          }
+        },
+        "c11": {
+          "base": {
+            "token_match": true,
+            "position": 2,
+            "exact_position": 2
+          },
+          "link": {
+            "token_match": false,
+            "position": 2,
+            "exact_position": 2
+          },
+          "map": {
+            "token_match": false,
+            "position": 1,
+            "exact_position": 1
+          },
+          "both": {
+            "token_match": true,
+            "position": 1,
+            "exact_position": 1
+          }
+        },
+        "c17": {
+          "base": {
+            "token_match": false,
+            "position": 2,
+            "exact_position": null
+          },
+          "link": {
+            "token_match": true,
+            "position": 2,
+            "exact_position": null
+          },
+          "map": {
+            "token_match": false,
+            "position": 2,
+            "exact_position": 2
+          },
+          "both": {
+            "token_match": true,
+            "position": 2,
+            "exact_position": 2
+          }
+        },
+        "c23": {
+          "base": {
+            "token_match": true,
+            "position": 2,
+            "exact_position": 2
+          },
+          "link": {
+            "token_match": true,
+            "position": 1,
+            "exact_position": 1
+          },
+          "map": {
+            "token_match": true,
+            "position": 2,
+            "exact_position": 2
+          },
+          "both": {
+            "token_match": true,
+            "position": 1,
+            "exact_position": 1
+          }
+        }
+      }
+    }
+  }
+}
