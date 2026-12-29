@@ -789,3 +789,44 @@ dialog textarea {
     display: none;
   }
 }
+
+.other-lines {
+  margin-top: 8px;
+  color: var(--green);
+  font-size: 0.83rem;
+}
+.other-lines summary {
+  width: fit-content;
+}
+.line-options {
+  max-height: 272px;
+  overflow: auto;
+  padding: 4px;
+  margin: 7px 0;
+  overscroll-behavior: contain;
+}
+.line-options button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 10px 12px;
+  margin-top: 7px;
+  background: white;
+  border: 1px solid #d6e2d9;
+  border-radius: 7px;
+}
+.line-options button:hover:not(:disabled) {
+  border-color: var(--green);
+}
+.line-options button:disabled {
+  background: #e0ede1;
+  opacity: 1;
+}
+.line-options button span {
+  display: block;
+  margin-top: 4px;
+  color: var(--ink);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 0.86rem;
+}

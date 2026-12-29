@@ -59,6 +59,37 @@ export function answers({ $, el, button, link, address }) {
     if (row.path) lineBox.append(link('Open on GitHub', address({ ...row, start: line, end: line })))
     const block = el('blockquote', quote, /\.(py|ts|js|yml)$/i.test(name) ? 'code' : '')
     $('proof').replaceChildren(block, lineBox)
+    const { choices } = current
+    if (choices.length < 2) return
+    const menu = el('details', null, 'other-lines')
+    const summary = el('summary', 'Choose another line')
+    const list = el('div', null, 'line-options')
+    list.append(
+      el(
+        'small',
+        'Selecting a line clears the last response. If Qwen is loaded, it will read the new line.',
+      ),
+    )
+    for (const choice of choices) {
+      const select = button('', () => {
+        if (controller || current?.choices !== choices || !exactLine(choice)) return
+        for (const line of $('hits').querySelectorAll('.focus-line')) line.classList.remove('focus-line')
+        current.source = choice
+        respond()
+        $('proof').querySelector('.proof-line button')?.focus({ preventScroll: true })
+        $('answer').scrollIntoView({ block: 'nearest' })
+      })
+      const file = choice.row.path?.split('/').pop() || choice.row.file
+      const page = choice.row.page && /\.pdf$/i.test(file) ? ' · page ' + choice.row.page : ''
+      select.disabled = source === choice
+      select.append(
+        el('strong', (choice === source ? 'Selected · ' : '') + file + page + ' · line ' + choice.line),
+        el('span', choice.quote),
+      )
+      list.append(select)
+    }
+    menu.append(summary, list)
+    $('proof').append(menu)
   }
   function display(outcome, caption) {
     const { source, query } = current
@@ -102,6 +133,8 @@ export function answers({ $, el, button, link, address }) {
     else display(null, 'Exact text · no model used')
   }
   function options(error = '') {
+    const picker = $('proof').querySelector('details')
+    if (picker) picker.hidden = false
     const area = $('writer')
     area.replaceChildren()
     if (error) area.append(el('small', error))
@@ -149,6 +182,11 @@ export function answers({ $, el, button, link, address }) {
     area.append(el('small', 'Check the meaning against the quote.'), generate)
   }
   function progress(label) {
+    const picker = $('proof').querySelector('details')
+    if (picker) {
+      picker.open = false
+      picker.hidden = true
+    }
     const meter = el('progress')
     meter.setAttribute('aria-label', 'Model progress')
     const status = el('small', label)
@@ -215,7 +253,8 @@ export function answers({ $, el, button, link, address }) {
     }
   }
   function render(query, hits, privateMode) {
-    const source = selectLines(query, hits)[0]
+    const choices = selectLines(query, hits)
+    const source = choices[0]
     if (!exactLine(source)) {
       $('answer').hidden = false
       $('answerLabel').textContent = 'Answer withheld'
@@ -234,7 +273,10 @@ export function answers({ $, el, button, link, address }) {
         )
       return
     }
-    current = { source, query, privateMode }
+    current = { source, query, privateMode, choices }
+    respond()
+  }
+  function respond() {
     $('answer').hidden = false
     if (engine) {
       display(null, 'Selected source')

@@ -18,7 +18,7 @@ The public index contains 170 excerpts from 15 files in two open-source projects
 
 ## What does a citation prove?
 
-The reader sees one source line chosen before generation. A click on **[1]** reveals that line in context. The application checks the quote, numbers, negative wording and word overlap. It withholds answers that fail those checks. A sentence can share the right words and still misinterpret them.
+The reader sees one source line chosen before generation. A click on **[1]** reveals that line in context. Try **Choose another line** to see how changing the evidence changes the answer. The application checks the quote, numbers, negative wording and word overlap. It withholds answers that fail those checks. A sentence can share the right words and still misinterpret them.
 
 In the public example about CI, a Python setup step gave the model too little information about the rest of the stack. I kept the rejected result visible as a refusal. The [reader and controls](evidence/README.md#check-the-reader) include a second run that removes the originating note from the result list. The controls print aggregate counts only.
 
