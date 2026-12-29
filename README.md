@@ -5,6 +5,8 @@
 
 **An answer can be right for the wrong reason.** One note says that recovery drills run in the Thistle enclave. Another sets a 90-minute grace period there. The reader returned *90 minutes* and cited only the second note. I built a local service to trace that failure from retrieval to the answer a user sees.
 
+[**Try the live demo**](https://second-brain-rag-lab.vercel.app/) in your browser. No sign-in or setup required. Choose **Two sources** to trace the 90-minute answer back to both notes, then try **No evidence**. The live monitor shows how long retrieval and inference take. Select **Run benchmark** to score answers and citations separately across 72 synthetic questions.
+
 [Run the service](service/README.md) · [Compare five HTTP runs](results/service/README.md) · [Inspect the evidence check](service/engine.py) · [13 RAG experiments](#rag-benchmark) · [Reader regression check](#reader-release-check)
 
 ```sh
