@@ -1,4 +1,5 @@
-import { examples, jobs } from './examples.mjs'
+import { answers } from './cited.mjs'
+import { examples, jobs, walkthrough } from './examples.mjs'
 import { index, dot, localRows } from './search.mjs'
 import { readDocument } from './import.mjs'
 import { checkPublic } from './checks.mjs'
@@ -49,13 +50,17 @@ $('method').onclick = () =>
     'Public code searches a selection from Apple Contacts Audit and Building a Second Brain. Each excerpt links to its exact revision. The job requirements come from three archived US postings. An employer may have closed the role.',
     'The first pass ranks words with BM25, character trigrams and a short list of related terms. “Approvals” can find “confirmation”. A word can also occur in a file path or a symbol. Read the source before deciding if it meets a requirement.',
     'Optional MiniLM reranking compares the query and candidate passages on this device. The English model downloads when enabled. In résumés, action verbs can give a passage a small ranking boost. It can change the order of results, including for the worse. It never supplies missing facts.',
+    'For a question ending in ?, Qwen reads the question and one selected line. For a phrase or job requirement, it summarizes that line. The citation is fixed before generation. Select [1] to see the line in context. Numbers, negative wording, shared terms and quote location are checked. A real citation can still be irrelevant or misinterpreted.',
+    'Recorded marks results generated earlier for the public examples. Generate locally loads the same Qwen2.5 0.5B model into this tab. The optional 429 MB download uses a fixed address on Hugging Face. A local Q4_0 GGUF also works. Model loading needs a recent browser with WebAssembly SIMD and enough free memory.',
     'My files replaces the public index. Select Markdown notes, text, code, DOCX or PDFs with selectable text. Each PDF page is processed separately. Page numbers refer to the file. Line numbers refer to extracted text.',
-    'Search terms and files stay in memory. The host receives requests for static assets. No document data is sent to the server. Clear all or refresh the tab when finished.',
+    'Search terms and files stay in memory. The host receives requests for static assets. A model download reveals your IP address to its host. Document data stays in this tab. Clear all or refresh the tab when finished.',
     link(
       'Read the method and limitations',
       'https://github.com/ilya-yarats/second-brain-rag-benchmark/tree/main/evidence',
     ),
   )
+const cited = answers({ $, el, button, link, address })
+window.addEventListener('pagehide', () => cited.reset(true))
 const data = await fetch('./sources.json')
   .then((r) => {
     if (!r.ok) throw Error()
@@ -82,8 +87,18 @@ function byline() {
   for (const [j, b] of [...$('examples').children].entries()) b.setAttribute('aria-pressed', j === i)
   const job = i < 0 ? null : jobs[examples[i][0]]
   $('byline').replaceChildren(
-    job ? link(job.employer + ' · Job listing', job.url) : 'Only visible in this tab',
+    job
+      ? link(job.employer + ' · Job listing', job.url)
+      : !local && $('q').value === walkthrough
+        ? 'Code walkthrough'
+        : 'Only visible in this tab',
   )
+}
+$('tryQuestion').onclick = () => {
+  $('q').value = walkthrough
+  byline()
+  search()
+  if (innerWidth < 861) $('form').scrollIntoView({ block: 'nearest' })
 }
 for (const [n, q] of examples) {
   const b = button('', () => {
@@ -98,11 +113,15 @@ for (const [n, q] of examples) {
 function scope() {
   $('public').setAttribute('aria-pressed', !local)
   $('local').setAttribute('aria-pressed', local)
+  $('tryQuestion').hidden = local
   $('importBox').hidden = !local
   $('scope').textContent = local
-    ? [files.length, files.length === 1 ? 'file ·' : 'files ·', rows.length, 'passages in this tab'].join(
-        ' ',
-      )
+    ? [
+        files.length,
+        files.length === 1 ? 'file ·' : 'files ·',
+        rows.length,
+        'passages in this tab',
+      ].join(' ')
     : '2 repositories · ' + data.length + ' excerpts'
   if (!local && (files.length || queryLocal)) {
     $('scope').append(
@@ -132,6 +151,7 @@ function scope() {
 function swap(toLocal) {
   if (local === toLocal) return
   task++
+  if (local) cited.reset(true)
   if (local) queryLocal = $('q').value
   else queryPublic = $('q').value
   local = toLocal
@@ -150,6 +170,7 @@ function rebuild() {
 $('public').onclick = () => swap(false)
 $('local').onclick = () => swap(true)
 $('clear').onclick = () => {
+  cited.reset(true)
   task++
   files = []
   queryLocal = ''
@@ -325,6 +346,7 @@ function hint(title, text) {
   $('hits').replaceChildren(box)
 }
 async function search() {
+  cited.reset()
   const v = ++version
   message('')
   const q = $('q').value.trim()
@@ -412,12 +434,14 @@ async function search() {
     el('p', 'Word matches can refer to different things. Check the lines below.', 'fine'),
   )
   $('hits').replaceChildren(...top.map(card))
+  cited.render(q, top, local)
 }
 $('form').onsubmit = (e) => {
   e.preventDefault()
   search()
 }
 $('q').oninput = () => {
+  cited.reset()
   version++
   byline()
   message('')

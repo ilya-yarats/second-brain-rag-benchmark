@@ -1,6 +1,6 @@
 # Second Brain · Local evidence search
 
-[Open the app](https://second-brain-rag-lab.vercel.app/) or run it on a loopback address. Search terms stay in memory. The hosted version requests static files from its own origin. For confidential material, build the assets first, disconnect and use the local version.
+[Open the app](https://second-brain-rag-lab.vercel.app/) or run it on a loopback address. Search terms stay in memory. The hosted version serves the code and search index as static assets. The optional Qwen download uses a fixed Hugging Face URL. For confidential material, build the assets first, disconnect and use the local version.
 
 ## Run locally
 
@@ -43,4 +43,47 @@ The CLI reads visible Markdown files of up to 500,000 bytes in each supplied dir
 
 The test strips YAML headers, fenced code, Markdown links and question lines. It skips short or duplicate bodies, excludes heading lines from the index and uses the first eligible pre-existing question in each note. The question must end in a question mark, contain 20–280 characters and at least three searchable words, appear in only one eligible note, and have no verbatim match in the normalized index. Titles and file paths are excluded from ranking. Each note takes the rank of its best passage. The CLI prints only counts, Hit@1, Hit@5, mean reciprocal rank and query timing. This is a source-recovery task. A note containing a question need not contain its answer.
 
-The app displays the most relevant passages and their locations. It does not generate prose answers, rank applicants, or infer unlisted experience.
+
+## Check the reader
+
+Select **Try a question about the code**. The answer links to the source line at a pinned revision. Six public queries come from job postings. The separate code question is a walkthrough, excluded from the six retrieval checks. **Recorded** answers come from the [local recording script](scripts/record.mjs). A replay requires an exact match on the public query, repository, revision, path, line and excerpt. Private mode never consults those recordings.
+
+**Generate locally** runs [Qwen2.5 0.5B Instruct Q4_0](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/tree/9217f5db79a29953eb74d5343926648285ec7e67) in a single WebAssembly worker with [wllama](https://www.npmjs.com/package/@wllama/wllama/v/4.1.0). Use a recent browser with relaxed SIMD and sufficient memory. A model download makes a request to Hugging Face and its CDN. Those hosts can see your IP. The download worker receives no user input. To avoid this request, choose **Use local GGUF**. Both routes validate the size and SHA-256 before loading. The browser does not send your question or files for remote inference. Clear all releases the reader and drops the imported files. Stopping active generation unloads the model.
+
+The selector scores lines in the first five results using matching terms, passage rank and short structural heuristics for documentation and commands. It can select part of a long line. A question ending in a question mark and this single excerpt go to the model. Other queries ask for a summary of the excerpt. Generation is greedy with a 96-token limit. The application derives the citation from the input, never from a model-generated link. A displayed quote must match the selected line. PDF page numbers are original, line numbers refer to extracted text.
+
+The [checks](web/answer.mjs) reject missing spans, unsupported numeric tokens, changed negation cues, unexpected formatting and outputs sharing fewer than two content terms or less than 70% of their distinct terms with the source. They can reject good paraphrases. They can also miss a reversal of who did what. Treat generated answers as drafts. Review the evidence before relying on them. The exact line check establishes provenance only.
+
+### Reproduce native generation
+
+These optional commands use a temporary directory outside the repository, a prebuilt native binding and the same pinned GGUF. Run from `evidence/` on a supported Mac. The model file stays outside the web root. Install and download before selecting any notes.
+
+```sh
+runner="$(mktemp -d)"
+mkdir -p "$runner"/web "$runner"/scripts
+cp web/{answer,examples,search,notes}.mjs web/sources.json "$runner/web/"
+cp scripts/{private-qa,qwen,record,read-notes}.mjs "$runner/scripts/"
+cd "$runner"
+npm install --no-save --no-fund --no-audit --ignore-scripts node-llama-cpp@3.22.5
+curl -fL 'https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/9217f5db79a29953eb74d5343926648285ec7e67/qwen2.5-0.5b-instruct-q4_0.gguf' -o qwen.gguf
+node scripts/record.mjs qwen.gguf
+```
+
+For a private check, disconnect or deny networking. Set `NOTES_DIRECTORY` to the Markdown folder locally. The example below uses the macOS process sandbox.
+
+```sh
+/usr/bin/sandbox-exec -p '(version 1)(allow default)(deny network*)' "$(command -v node)" scripts/private-qa.mjs qwen.gguf "$NOTES_DIRECTORY"
+```
+
+The native runner uses the same selection and output checks as the browser. Native and WASM kernels can generate different text. It tests questions extracted by the search evaluation above. `full` uses all ranked passages. `removed` filters out the originating note after ranking and before selecting the top five, keeping the retrieval weights fixed. Other notes might contain the same answer. A retained answer in this control warrants inspection.
+
+| Count | Meaning |
+|---|---|
+| found / selected | Originating note in the first five passages / chosen as evidence before generation |
+| noLine / attempted | No eligible line / inference requested |
+| kept / exact | Passed output checks / retained quote located in the cleaned note at the selected line |
+| original | Retained answer cites the note that contained the question |
+| failed | Inference error, counted separately from abstention |
+| p50ms / p95ms | Native inference time excluding loading and search |
+
+The private runner writes no reports, traces or prompts. Do not redirect its output to the public web directory. The evaluation contains no human answer key.

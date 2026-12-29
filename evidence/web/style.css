@@ -613,7 +613,7 @@ dialog textarea {
   }
 }
 
-#summary p {
+#summary p:not(.fine) {
   display: grid;
   grid-template-columns: 123px 1fr;
 }
@@ -640,4 +640,152 @@ dialog textarea {
 .line,
 .base {
   overflow-wrap: anywhere;
+}
+
+#answer {
+  --accent: #11644c;
+  margin-top: 17px;
+  padding: 19px 21px 15px;
+  background: #eef5ee;
+  border: 1px solid #c6ddcf;
+  border-radius: 13px;
+  overflow-wrap: anywhere;
+}
+#answer .answer-head {
+  flex-wrap: wrap;
+  gap: 5px 10px;
+  margin-bottom: 9px;
+}
+#answer h2 {
+  color: var(--accent);
+}
+#answerState {
+  font-size: 0.77rem;
+}
+#response {
+  font:
+    normal 1.38rem/1.33 Georgia,
+    serif;
+  letter-spacing: -0.012em;
+}
+#response.minor {
+  font-weight: 500;
+  font-family: inherit;
+  font-size: 1rem;
+  line-height: 1.45;
+}
+#proof blockquote {
+  margin: 12px 0 5px;
+  border-left: 2px solid #68917f;
+  color: #354b41;
+  padding: 1px 0 1px 13px;
+  white-space: pre-wrap;
+  font:
+    0.91rem/1.45 system-ui,
+    sans-serif;
+}
+#proof blockquote.code {
+  font: 0.8rem/1.55 var(--mono);
+}
+#proof .proof-line {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 5px 15px;
+  margin: 11px 0 4px;
+  color: var(--accent);
+  font-size: 0.83rem;
+}
+.proof-line a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.proof-line button {
+  text-align: left;
+  color: var(--green);
+  font-weight: 600;
+}
+.proof-line button:hover {
+  text-decoration: underline;
+}
+.cite {
+  background: #cce4d6;
+  color: var(--green);
+  font: 600 0.81rem var(--mono);
+  vertical-align: 2px;
+  border-radius: 5px;
+  padding: 3px 6px;
+}
+.cite:hover {
+  background: #bddbc8;
+}
+#writer {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  font-size: 0.83rem;
+  padding-top: 12px;
+  margin-top: 13px;
+  border-top: 1px solid #cbded1;
+}
+#writer .link {
+  font-weight: 560;
+}
+#writer small {
+  margin-right: auto;
+}
+#writer progress {
+  flex: 1;
+  max-width: 150px;
+  min-width: 40px;
+  accent-color: var(--green);
+}
+#writer .actions {
+  margin: 0;
+  flex-wrap: wrap;
+}
+#writer .action {
+  padding: 8px 13px;
+}
+.row.focus-line {
+  box-shadow: inset 4px 0 0 #fbbb46;
+  background: #3f5c53;
+}
+.snippet .row.focus-line {
+  background: #f9ebc9;
+}
+@media (max-width: 600px) {
+  #answer {
+    padding: 15px;
+  }
+  #response {
+    font-size: 1.18rem;
+  }
+  #proof blockquote.code {
+    font-size: 0.76rem;
+  }
+  #writer {
+    gap: 9px;
+  }
+}
+#tryQuestion {
+  font-size: 0.86rem;
+  margin: -6px 0 20px;
+  text-align: left;
+}
+#tryQuestion svg,
+#byline svg {
+  width: 13px;
+  height: 13px;
+}
+@media (max-width: 860px) {
+  #tryQuestion {
+    margin: 0 0 4px;
+  }
+}
+@media (max-width: 420px) {
+  #byline svg {
+    display: none;
+  }
 }

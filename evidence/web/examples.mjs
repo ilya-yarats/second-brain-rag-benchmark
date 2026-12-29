@@ -24,3 +24,6 @@ export const examples = [
   [1, 'Fluency in TypeScript and a modern front-end stack'],
   [0, 'Healthcare data exposure (PHI/HIPAA)'],
 ]
+
+// A question from a manual walkthrough, separate from the six retrieval checks.
+export const walkthrough = 'What does contacts_cloud_apply require before making a change?'

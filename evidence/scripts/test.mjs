@@ -73,3 +73,36 @@ assert.deepEqual(selectLines(q, []), [])
 assert.deepEqual(selectLines(examples.at(-1)[1], run(examples.at(-1)[1]).results), [])
 assert(messages(q, evidence)[1].content.includes(evidence.quote))
 console.log('Citation, altered source, missing evidence, negation and number checks passed.')
+
+// The published replay is a strict subset of the allowed, pinned public material.
+const { walkthrough } = await import('../web/examples.mjs')
+const { recorded } = await import('../web/recorded.mjs')
+const expectedQueries = [...examples.map(([, text]) => text), walkthrough].filter(
+  (query) => selectLines(query, run(query).results).length,
+)
+assert.deepEqual(
+  recorded.map((r) => r.query),
+  expectedQueries,
+)
+for (const entry of recorded) {
+  const s = selectLines(entry.query, run(entry.query).results)[0]
+  assert.deepEqual(
+    [entry.repo, entry.rev, entry.path, entry.line, entry.quote],
+    [s.row.repo, s.row.rev, s.row.path, s.line, s.quote],
+  )
+  assert.deepEqual(
+    Object.keys(entry).sort(),
+    ['query', 'repo', 'rev', 'path', 'line', 'quote', entry.claim ? 'claim' : 'reason'].sort(),
+  )
+  if (entry.claim) assert.equal(verifyDraft(entry.claim, s).claim, entry.claim)
+  else assert(['abstained', 'format', 'overlap', 'numbers', 'negation'].includes(entry.reason))
+}
+const walkthroughOutput = recorded.find((r) => r.query === walkthrough)
+assert.match(walkthroughOutput.claim, /confirmation/)
+assert.equal(walkthroughOutput.line, 73)
+const local = localRows('README.md', ['\n' + evidence.quote])
+const selected = selectLines(walkthrough, index(local)(walkthrough).results)[0]
+assert.equal(selected.line, 2)
+assert.equal(selected.quote, evidence.quote)
+assert(!selected.row.path)
+console.log('Recorded summaries, code walkthrough and local line mapping passed.')

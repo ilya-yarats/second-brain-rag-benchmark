@@ -3,6 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="Content-Security-Policy" content="connect-src 'self'" />
     <meta name="referrer" content="no-referrer" />
     <title>Second Brain · Evidence search</title>
     <meta
@@ -49,7 +50,7 @@
     <main class="wrap">
       <section class="intro">
         <h1>Find the source.</h1>
-        <p>Check a job requirement against real code, or look up a question in your own notes.</p>
+        <p>Ask a question about the code or your own notes. Check the answer against the exact line.</p>
       </section>
       <div class="layout">
         <aside>
@@ -61,6 +62,9 @@
             </button>
           </div>
           <div id="scope"></div>
+          <button type="button" id="tryQuestion" class="link">
+            Try a question about the code <svg><use href="#go" /></svg>
+          </button>
           <h2 id="browseTitle">From job postings</h2>
           <div id="examples"></div>
           <p class="fine" id="archival">
@@ -73,8 +77,8 @@
             <textarea
               id="q"
               rows="2"
-              maxlength="850"
-              placeholder="Enter a question or paste one requirement…"
+              maxlength="440"
+              placeholder="Ask a question ending in ? or paste a requirement…"
               required
               spellcheck="false"
               autocomplete="off"
@@ -108,6 +112,15 @@
             </details>
           </div>
           <div id="notice" role="status"></div>
+          <section id="answer" aria-label="Answer and source" hidden>
+            <div class="line answer-head">
+              <h2 id="answerLabel"></h2>
+              <small id="answerState"></small>
+            </div>
+            <div id="response" aria-live="polite"></div>
+            <div id="proof"></div>
+            <div id="writer"></div>
+          </section>
           <div class="line bar">
             <h2 id="count">Sources</h2>
             <label class="rerank"

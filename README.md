@@ -1,6 +1,6 @@
 # Second Brain · Evidence search
 
-[**Search real code or your own documents**](https://second-brain-rag-lab.vercel.app/) · [Run it locally](evidence/README.md) · [Inspect the source selection](evidence/scripts/index.py)
+[**Ask a question and check the cited line**](https://second-brain-rag-lab.vercel.app/) · [Run it locally](evidence/README.md) · [Inspect the source selection](evidence/scripts/index.py)
 
 A job posting asked about human approval and least privilege. I wanted to know what I could actually show in a code review.
 
@@ -8,14 +8,21 @@ The first search result points to [the schema for an iCloud write](https://githu
 
 ## Try it
 
-1. Pick a requirement from an archived job posting or paste a question.
-2. Open the matching lines on GitHub. Turn on MiniLM to compare the order of the results.
-3. Switch to **My files** to search your own notes, code, PDF or DOCX. The public index is replaced for that search. The tab reads the files locally.
-4. With Markdown files loaded, choose **Test my notes**. It removes question lines and ranks the remaining notes for questions already present in your documents.
+1. Click **Try a question about the code**. Qwen was asked what `contacts_cloud_apply` requires before a change. Click **[1]** to see [line 73](https://github.com/ilya-yarats/apple-contacts-audit/blob/e42050ce4ac581ce38593efcb0cedca829916cba/.agents/skills/apple-contacts-audit/scripts/contacts_mcp.py#L73). **Recorded** labels a previously generated public example.
+2. For a fresh answer, enter a question ending in a question mark, search, then click **Generate locally**. Load Qwen2.5 0.5B from a local GGUF or download the weights (429 MB). **Live** means the model ran in your browser. With a phrase or job requirement, it summarizes the selected line.
+3. Open the matching lines on GitHub. Turn on MiniLM to compare the order of the results.
+4. Switch to **My files** to search your own notes, code, PDF or DOCX. The public index is replaced for that search. The tab reads the files locally.
+5. With Markdown files loaded, choose **Test my notes**. It removes question lines and ranks the remaining notes for questions already present in your documents.
 
 The public index contains 170 excerpts from 15 files in two open-source projects. Each excerpt has a repository, revision, file and line range. No user documents or search histories ship with the app.
 
-## What changed when I added a model?
+## What does a citation prove?
+
+The reader sees one source line chosen before generation. A click on **[1]** reveals that line in context. The application checks the quote, numbers, negative wording and word overlap. It withholds answers that fail those checks. A sentence can share the right words and still misinterpret them.
+
+In the public example about CI, a Python setup step gave the model too little information about the rest of the stack. I kept the rejected result visible as a refusal. The [reader and controls](evidence/README.md#check-the-reader) include a second run that removes the originating note from the result list. The controls print aggregate counts only.
+
+## What changed when I added a reranker?
 
 On the approval question, plain BM25 missed the write schema. Expanding “approvals” to include “confirmation” helped bring it to first place. MiniLM then put a written approval policy above the implementation. I left reranking optional so readers can inspect the difference.
 

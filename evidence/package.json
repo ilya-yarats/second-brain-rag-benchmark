@@ -2,11 +2,14 @@
   "name": "second-brain-evidence",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=22.13" },
+  "engines": {
+    "node": ">=22.13"
+  },
   "scripts": {
-    "build": "node scripts/vendor.mjs"
+    "build": "node scripts/vendor.mjs && node scripts/llm-build.mjs"
   },
   "dependencies": {
+    "@wllama/wllama": "4.1.0",
     "fflate": "0.8.4",
     "pdfjs-dist": "6.5.438"
   }
