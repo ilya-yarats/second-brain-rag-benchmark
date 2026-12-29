@@ -6,6 +6,8 @@ Seven retrievers, 60 linked notes and 72 questions. Two of the retrievers feed t
 
 **Hybrid search retrieved all required notes for 59 of 60 answerable questions.** The reader matched the reference answer on **26/60** and cited every required note on **22/60**. Only **16/60** passed both the text and exact citation checks. [See where the two scores diverge](results/audit.md#answer-match-and-citation-completeness).
 
+**Would the new reader ship?** [See the failed release check](results/selector-gate.md). The hybrid reader matched the exact source set on 22 questions in both runs. Eight cases improved and eight regressed. The [paired check](#reader-release-check) shows which questions changed and how long each version took.
+
 **Try it in a minute.** [Open the citation audit](results/audit.md) or download [the offline interactive viewer](results/review.html) using GitHub’s Download raw file button. Open the HTML in your browser. No account, network connection, or model is needed.
 
 Start with **b23**. The model answers *90 minutes* but cites a policy about acknowledging alerts within seven minutes. In Hybrid search, deselect [3] and select [1] and [2]. The source set now matches the two steps needed to justify the answer. Switch to BM25 to see how the same question produced a different citation error. Trial edits never change the saved scores.
@@ -48,6 +50,31 @@ Only two retrieval variants went through generation. The observed difference in 
 - **Scoring boundary · [a01](results/REPORT.md#a01--direct).** The model returned *18 metres* with the right source. The reference says *eighteen metres*. Strict matching rejected it. Inspect the raw predictions before interpreting the rate as factual accuracy.
 
 The [sentence selection experiment](EXPERIMENT-2.md) reuses these questions for a paired comparison. A fresh project-level holdout would help test whether the results generalize. A separate numeric-equivalence metric would quantify formatting errors while preserving the strict baseline.
+
+## Reader release check
+
+Run from a clean checkout with Python 3.11+ and the standard library. No model or network access is needed.
+
+```bash
+python3 release_gate.py
+python3 release_gate.py --selector
+```
+
+The first command passes. It compares the [original answers](results/answers.json) with the separate direct replay in [Experiment 2](results/extraction/run.json). The second command intentionally returns **1**. It compares that replay with sentence selection followed by generation, using the same five ranked notes per question. See the [full decision](results/selector-gate.md).
+
+| Hybrid reader | Direct | With selector | Lost | Gained |
+|:--|--:|--:|--:|--:|
+| Answer and exact sources | 16/60 | 7/60 | 13 | 4 |
+| Exact sources alone | 22/60 | 22/60 | 8 | 8 |
+| Reader p95 | 564 ms | 923 ms | — | — |
+
+**Decision.** Keep the direct reader for this fixture. Citation IDs are resolved against the original ranks. Of the selector’s 22 exact source sets, only 14 cited notes that all contributed a visible sentence. [Inspect the selection errors](results/extraction/REPORT.md#format-sensitivity-and-unseen-citations).
+
+**Policy.** Each method must preserve every previously passing answer match, complete citation set, exact source set, joint pass and correct abstention. A fixture with known failures can pass when those failures are unchanged. A new loss blocks the candidate even if another question improves. Reader p95 may rise by at most 10% per method. This conservative review threshold is a project choice. It has no statistical or production SLA interpretation. The p95 is nearest rank over 72 logged times per method. For the two-stage reader each sample adds selection and generation time before taking the percentile. Compare runs on equivalent hardware and settings.
+
+**Evaluate a change.** Run `python3 release_gate.py --candidate run/answers.json --markdown run/decision.md` with a new [reader.py](reader.py) log. The dataset ID, both methods, every case and the exact order of all five context IDs must match. A changed retriever needs a separate benchmark. Exit codes are 0 for pass, 1 for a regression and 2 for invalid input.
+
+The [GitHub Actions workflow](.github/workflows/rag-regression.yml) runs tests, checks the citation audit and posts a decision in the job summary. For a change to the reader, include the synthetic output log at `candidate/answers.json` in the pull request. If the directory is absent, CI checks the archived direct replay. CI never runs the model or measures live latency. To reject a candidate, keep the previous reader and logs and rerun the check on that version.
 
 ## Reproduce
 
