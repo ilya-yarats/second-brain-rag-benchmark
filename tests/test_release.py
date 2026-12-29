@@ -9,9 +9,17 @@ import verify_release
 
 
 class Release(unittest.TestCase):
-    def test_study_guide(self):
+    def test_readme_links_to_search_and_archived_study(self):
         readme = (ROOT / 'README.md').read_text()
-        rows = [line for line in readme.splitlines() if re.match(r'^\| \d+ \|', line)]
+        links = re.findall(r'\]\((.*?)\)', readme)
+        self.assertIn('https://second-brain-rag-lab.vercel.app/', links)
+        for path in ('evidence/README.md', 'ARCHIVE.md'):
+            self.assertIn(path, links)
+            self.assertTrue((ROOT / path).is_file(), path)
+
+    def test_study_guide(self):
+        archive = (ROOT / 'ARCHIVE.md').read_text()
+        rows = [line for line in archive.splitlines() if re.match(r'^\| \d+ \|', line)]
         self.assertEqual(len(rows), 13)
         self.assertEqual(len(verify_release.CHECKS), len(rows))
         for i, (row, scripts) in enumerate(zip(rows, verify_release.CHECKS, strict=True), 1):
@@ -22,16 +30,16 @@ class Release(unittest.TestCase):
             for path in [*links, *[script+'.py' for script in scripts]]:
                 self.assertTrue((ROOT / path).is_file(), path)
 
-    def test_architecture_and_readme_scores(self):
+    def test_architecture_and_archived_scores(self):
         systems = json.loads((ROOT / 'results/capstone/metrics.json').read_text())['systems']
         diagram = ElementTree.parse(ROOT / 'docs/architecture.svg')
-        readme = (ROOT / 'README.md').read_text()
+        archive = (ROOT / 'ARCHIVE.md').read_text()
         for name in ('base', 'linked', 'checked', 'prepared', 'combined'):
             with self.subTest(name=name):
                 row = systems[name]
                 label = diagram.find(f'.//*[@id="{name}"]')
                 self.assertEqual(''.join(label.itertext()), f"{row['joint']} / 140")
-                line = next(line for line in readme.splitlines() if line.startswith('| '+name.title()+' ·'))
+                line = next(line for line in archive.splitlines() if line.startswith('| '+name.title()+' ·'))
                 self.assertEqual([int(n) for n in re.findall(r'\d+', line)],
                                  [row[k] for k in ('correct', 'joint', 'two', 'refusals', 'released')])
 
