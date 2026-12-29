@@ -1,0 +1,7468 @@
+[
+  {
+    "id": "a01",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "18 metres",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a01",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "18 metres",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a01",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "18 metres",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A01.1",
+        "note": "A01",
+        "number": 1,
+        "body": "The first listening post sits eighteen metres before the tightest bend at Cinder Loop."
+      }
+    ]
+  },
+  {
+    "id": "a01",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "18 metres",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A01.2",
+        "note": "A01",
+        "number": 3,
+        "body": "A second microphone covers the exit."
+      }
+    ]
+  },
+  {
+    "id": "a02",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a02",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a02",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a02",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a03",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a03",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a03",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a03",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a04",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "30 days",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A05.1",
+        "note": "A05",
+        "number": 1,
+        "body": "The current Cinder Loop retention policy gives raw audio a lifetime of thirty days."
+      }
+    ]
+  },
+  {
+    "id": "a04",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "30 days",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A05.1",
+        "note": "A05",
+        "number": 7,
+        "body": "The current Cinder Loop retention policy gives raw audio a lifetime of thirty days."
+      }
+    ]
+  },
+  {
+    "id": "a04",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "30 days",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A05.1",
+        "note": "A05",
+        "number": 1,
+        "body": "The current Cinder Loop retention policy gives raw audio a lifetime of thirty days."
+      }
+    ]
+  },
+  {
+    "id": "a04",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "30 days",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A05.1",
+        "note": "A05",
+        "number": 12,
+        "body": "The current Cinder Loop retention policy gives raw audio a lifetime of thirty days."
+      }
+    ]
+  },
+  {
+    "id": "a05",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "Amber Reed",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a05",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "Amber Reed",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a05",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "Juniper shed",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A02.1",
+        "note": "A02",
+        "number": 13,
+        "body": "Juniper shed handles the Amber Reed queue."
+      }
+    ]
+  },
+  {
+    "id": "a05",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "Amber Reed",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a06",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a06",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a06",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a06",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a07",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "eastern pier",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A06.1",
+        "note": "A06",
+        "number": 1,
+        "body": "At Opal Narrows the survey crew photographs the boarding ramp from the eastern pier."
+      }
+    ]
+  },
+  {
+    "id": "a07",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "eastern pier",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A08.2",
+        "note": "A08",
+        "number": 1,
+        "body": "The counter sits inside the old ticket booth so rain cannot obscure the display."
+      }
+    ]
+  },
+  {
+    "id": "a07",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "eastern",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a07",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "eastern",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a08",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a08",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "inside the old ticket booth",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A08.2",
+        "note": "A08",
+        "number": 14,
+        "body": "The counter sits inside the old ticket booth so rain cannot obscure the display."
+      }
+    ]
+  },
+  {
+    "id": "a08",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a08",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a09",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a09",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a09",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a09",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a10",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "Orchard lane",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A10.1",
+        "note": "A10",
+        "number": 1,
+        "body": "The current boarding layout at Opal Narrows assigns cyclists to the orchard lane."
+      }
+    ]
+  },
+  {
+    "id": "a10",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "Orchard lane",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A10.1",
+        "note": "A10",
+        "number": 8,
+        "body": "The current boarding layout at Opal Narrows assigns cyclists to the orchard lane."
+      }
+    ]
+  },
+  {
+    "id": "a10",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "Orchard lane",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A10.1",
+        "note": "A10",
+        "number": 1,
+        "body": "The current boarding layout at Opal Narrows assigns cyclists to the orchard lane."
+      }
+    ]
+  },
+  {
+    "id": "a10",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "Orchard lane",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A10.1",
+        "note": "A10",
+        "number": 15,
+        "body": "The current boarding layout at Opal Narrows assigns cyclists to the orchard lane."
+      }
+    ]
+  },
+  {
+    "id": "a11",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "Willow",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a11",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "Willow",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a11",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "Willow",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a11",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "Willow",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a12",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "2",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a12",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a12",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "8",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a12",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "9",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a13",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "The weather log at Thistle Shelf records fog depth in three bands.",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A11.1",
+        "note": "A11",
+        "number": 1,
+        "body": "The weather log at Thistle Shelf records fog depth in three bands."
+      }
+    ]
+  },
+  {
+    "id": "a13",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "The weather log at Thistle Shelf records fog depth in three bands.",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A11.1",
+        "note": "A11",
+        "number": 9,
+        "body": "The weather log at Thistle Shelf records fog depth in three bands."
+      }
+    ]
+  },
+  {
+    "id": "a13",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "3",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a13",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "The weather log at Thistle Shelf records fog depth in three bands.",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A11.1",
+        "note": "A11",
+        "number": 15,
+        "body": "The weather log at Thistle Shelf records fog depth in three bands."
+      }
+    ]
+  },
+  {
+    "id": "a14",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "Striped card",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A13.1",
+        "note": "A13",
+        "number": 1,
+        "body": "The Thistle Shelf inspection team uses a striped card to spot distortion in replacement cabin windows."
+      }
+    ]
+  },
+  {
+    "id": "a14",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "Striped card",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A13.1",
+        "note": "A13",
+        "number": 14,
+        "body": "The Thistle Shelf inspection team uses a striped card to spot distortion in replacement cabin windows."
+      }
+    ]
+  },
+  {
+    "id": "a14",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "Striped card",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A13.1",
+        "note": "A13",
+        "number": 1,
+        "body": "The Thistle Shelf inspection team uses a striped card to spot distortion in replacement cabin windows."
+      }
+    ]
+  },
+  {
+    "id": "a14",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "Striped card",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A13.1",
+        "note": "A13",
+        "number": 3,
+        "body": "The Thistle Shelf inspection team uses a striped card to spot distortion in replacement cabin windows."
+      }
+    ]
+  },
+  {
+    "id": "a15",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a15",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a15",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "linen sleeve",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A13.3",
+        "note": "A13",
+        "number": 3,
+        "body": "A linen sleeve keeps the card flat between inspections."
+      }
+    ]
+  },
+  {
+    "id": "a15",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "linen sleeve",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A13.3",
+        "note": "A13",
+        "number": 14,
+        "body": "A linen sleeve keeps the card flat between inspections."
+      }
+    ]
+  },
+  {
+    "id": "a16",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "twenty trips",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A15.1",
+        "note": "A15",
+        "number": 1,
+        "body": "The active maintenance plan at Thistle Shelf specifies a cabin window cleaning interval of twenty trips."
+      }
+    ]
+  },
+  {
+    "id": "a16",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "twenty trips",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A15.1",
+        "note": "A15",
+        "number": 14,
+        "body": "The active maintenance plan at Thistle Shelf specifies a cabin window cleaning interval of twenty trips."
+      }
+    ]
+  },
+  {
+    "id": "a16",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "twenty trips",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A15.1",
+        "note": "A15",
+        "number": 1,
+        "body": "The active maintenance plan at Thistle Shelf specifies a cabin window cleaning interval of twenty trips."
+      }
+    ]
+  },
+  {
+    "id": "a16",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "The cabin number remains the reference for recording each completed wash.",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A15.3",
+        "note": "A15",
+        "number": 15,
+        "body": "The cabin number remains the reference for recording each completed wash."
+      }
+    ]
+  },
+  {
+    "id": "a17",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "Copper binder",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A11.2",
+        "note": "A11",
+        "number": 2,
+        "body": "When cloud hides the upper platform from the valley station, the observer enters the code Veil."
+      }
+    ]
+  },
+  {
+    "id": "a17",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "Copper binder",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A11.2",
+        "note": "A11",
+        "number": 9,
+        "body": "When cloud hides the upper platform from the valley station, the observer enters the code Veil."
+      }
+    ]
+  },
+  {
+    "id": "a17",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "Copper binder",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A12.1",
+        "note": "A12",
+        "number": 7,
+        "body": "The archive stores Glass observations in the slate binder and Veil observations in the copper binder."
+      }
+    ]
+  },
+  {
+    "id": "a17",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "Copper binder",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A12.1",
+        "note": "A12",
+        "number": 9,
+        "body": "The archive stores Glass observations in the slate binder and Veil observations in the copper binder."
+      }
+    ]
+  },
+  {
+    "id": "a18",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a18",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a18",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a18",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a19",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "4",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a19",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "4",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a19",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "4",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a19",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "4",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a20",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "Sedge locker",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A07.2",
+        "note": "A07",
+        "number": 14,
+        "body": "The white pennant routes requests to the Sedge locker, which holds brushes and tins in several colours."
+      }
+    ]
+  },
+  {
+    "id": "a20",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "mezzanine",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A18.1",
+        "note": "A18",
+        "number": 11,
+        "body": "Quarry Finch keeps spare mirror housings on the mezzanine."
+      }
+    ]
+  },
+  {
+    "id": "a20",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "mezzanine",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A18.1",
+        "note": "A18",
+        "number": 9,
+        "body": "Quarry Finch keeps spare mirror housings on the mezzanine."
+      }
+    ]
+  },
+  {
+    "id": "a20",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "Willow",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a21",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "Each housing carries a paper tag showing the vehicle series.",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a21",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "Each housing carries a paper tag showing the vehicle series.",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a21",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "Each housing carries a paper tag showing the vehicle series.",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a21",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "Each housing carries a paper tag showing the vehicle series.",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a22",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "1",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a22",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "1",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a22",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "1",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a22",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "1",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a23",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "bench",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A16.1",
+        "note": "A16",
+        "number": 1,
+        "body": "Quarry Finch assigns four bays to electric bus inspections."
+      }
+    ]
+  },
+  {
+    "id": "a23",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "bench",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A16.1",
+        "note": "A16",
+        "number": 14,
+        "body": "Quarry Finch assigns four bays to electric bus inspections."
+      }
+    ]
+  },
+  {
+    "id": "a23",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "Lantern transfer bench",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a23",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "Lantern transfer bench",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a24",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "4",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a24",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "4",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a24",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "4",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a24",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "8",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b01",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "36 hours",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B01.3",
+        "note": "B01",
+        "number": 3,
+        "body": "The ledger retains identifiers for 36 hours, long enough to cover a typical broker replay."
+      }
+    ]
+  },
+  {
+    "id": "b01",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "36 hours",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C13.3",
+        "note": "C13",
+        "number": 3,
+        "body": "A surviving card index illustrates how the older grouping separated recordings of the same bird."
+      }
+    ]
+  },
+  {
+    "id": "b01",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "36 hours",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B01.3",
+        "note": "B01",
+        "number": 3,
+        "body": "The ledger retains identifiers for 36 hours, long enough to cover a typical broker replay."
+      }
+    ]
+  },
+  {
+    "id": "b01",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "36 hours",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B01.3",
+        "note": "B01",
+        "number": 9,
+        "body": "The ledger retains identifiers for 36 hours, long enough to cover a typical broker replay."
+      }
+    ]
+  },
+  {
+    "id": "b02",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b02",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b02",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b02",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b03",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b03",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b03",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "Willow",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b03",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "Willow",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b04",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "240",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b04",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "240",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b04",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "240",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b04",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "240",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b05",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "The dispatch supervisor is the designated reviewer for release.",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B04.2",
+        "note": "B04",
+        "number": 8,
+        "body": "The dispatch supervisor is the designated reviewer for release."
+      }
+    ]
+  },
+  {
+    "id": "b05",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "The dispatch supervisor is the designated reviewer for release.",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B04.2",
+        "note": "B04",
+        "number": 11,
+        "body": "The dispatch supervisor is the designated reviewer for release."
+      }
+    ]
+  },
+  {
+    "id": "b05",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "The dispatch supervisor is the designated reviewer for release.",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B04.2",
+        "note": "B04",
+        "number": 14,
+        "body": "The dispatch supervisor is the designated reviewer for release."
+      }
+    ]
+  },
+  {
+    "id": "b05",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "8",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b06",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b06",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b06",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "6",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b06",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "2",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b07",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "15 seconds",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B06.1",
+        "note": "B06",
+        "number": 1,
+        "body": "Larchglass serves catalog reads from regional replicas."
+      }
+    ]
+  },
+  {
+    "id": "b07",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "15 seconds",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C13.3",
+        "note": "C13",
+        "number": 1,
+        "body": "A surviving card index illustrates how the older grouping separated recordings of the same bird."
+      }
+    ]
+  },
+  {
+    "id": "b07",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "15 seconds",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B06.1",
+        "note": "B06",
+        "number": 1,
+        "body": "Larchglass serves catalog reads from regional replicas."
+      }
+    ]
+  },
+  {
+    "id": "b07",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "15 seconds",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B07.2",
+        "note": "B07",
+        "number": 1,
+        "body": "For product images the router chooses the cedar pool instead."
+      }
+    ]
+  },
+  {
+    "id": "b08",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "cedar pool",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b08",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "cedar pool",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b08",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "cedar pool",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b08",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "cedar pool",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b09",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b09",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "11",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b09",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "The election also needs a majority of witnesses.",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B08.2",
+        "note": "B08",
+        "number": 8,
+        "body": "The election also needs a majority of witnesses."
+      }
+    ]
+  },
+  {
+    "id": "b09",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "The current catalog groups marsh recordings by habitat type.",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C15.1",
+        "note": "C15",
+        "number": 12,
+        "body": "The current catalog groups marsh recordings by habitat type."
+      }
+    ]
+  },
+  {
+    "id": "b10",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "3",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b10",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "3",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b10",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "3",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b10",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "3",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b11",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "12",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b11",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "12",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b11",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "12",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b11",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "12",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b12",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b12",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b12",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b12",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b13",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "8 minutes",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B11.3",
+        "note": "B11",
+        "number": 3,
+        "body": "The grouping window lasts eight minutes from the first observation, regardless of later duplicates."
+      }
+    ]
+  },
+  {
+    "id": "b13",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "8 minutes",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B11.1",
+        "note": "B11",
+        "number": 8,
+        "body": "Flintmere groups alerts by failure domain."
+      }
+    ]
+  },
+  {
+    "id": "b13",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "8 minutes",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B11.3",
+        "note": "B11",
+        "number": 3,
+        "body": "The grouping window lasts eight minutes from the first observation, regardless of later duplicates."
+      }
+    ]
+  },
+  {
+    "id": "b13",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "8 minutes",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B11.3",
+        "note": "B11",
+        "number": 1,
+        "body": "The grouping window lasts eight minutes from the first observation, regardless of later duplicates."
+      }
+    ]
+  },
+  {
+    "id": "b14",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "Suspect",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b14",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "suspect",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b14",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "intermittent",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B12.1",
+        "note": "B12",
+        "number": 1,
+        "body": "Flintmere routes an escalation to the harbor rotation when the primary responder leaves a page unanswered."
+      }
+    ]
+  },
+  {
+    "id": "b14",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "intermittent",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b15",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "The attribute that determines whether two Flintmere alerts share a page is the failure domain.",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b15",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "The attribute that determines whether two Flintmere alerts share a page is the failure domain.",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b15",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "The attribute that determines whether two Flintmere alerts share a page is the failure domain.",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B11.1",
+        "note": "B11",
+        "number": 1,
+        "body": "Flintmere groups alerts by failure domain."
+      }
+    ]
+  },
+  {
+    "id": "b15",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "The attribute that determines whether two Flintmere alerts share a page is the affected domain.",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B11.1",
+        "note": "B11",
+        "number": 9,
+        "body": "Flintmere groups alerts by failure domain."
+      }
+    ]
+  },
+  {
+    "id": "b16",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "4 minutes",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B13.1",
+        "note": "B13",
+        "number": 1,
+        "body": "The current Flintmere escalation policy allows four minutes for the primary responder to acknowledge a critical page."
+      }
+    ]
+  },
+  {
+    "id": "b16",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "4 minutes",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b16",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "4 minutes",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B13.1",
+        "note": "B13",
+        "number": 1,
+        "body": "The current Flintmere escalation policy allows four minutes for the primary responder to acknowledge a critical page."
+      }
+    ]
+  },
+  {
+    "id": "b16",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "4 minutes",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B13.1",
+        "note": "B13",
+        "number": 7,
+        "body": "The current Flintmere escalation policy allows four minutes for the primary responder to acknowledge a critical page."
+      }
+    ]
+  },
+  {
+    "id": "b17",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "Harbor rotation",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b17",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "Harbor rotation",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b17",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "Harbor rotation",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B14.1",
+        "note": "B14",
+        "number": 4,
+        "body": "Responders on the harbor rotation record outstanding incidents in the watch journal."
+      }
+    ]
+  },
+  {
+    "id": "b17",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "Harbor rotation handoff",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B14.1",
+        "note": "B14",
+        "number": 10,
+        "body": "Responders on the harbor rotation record outstanding incidents in the watch journal."
+      }
+    ]
+  },
+  {
+    "id": "b18",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "8 minutes",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B15.3",
+        "note": "B15",
+        "number": 3,
+        "body": "The old timing remains in archived drill reports."
+      }
+    ]
+  },
+  {
+    "id": "b18",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "8 minutes",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B11.3",
+        "note": "B11",
+        "number": 11,
+        "body": "The grouping window lasts eight minutes from the first observation, regardless of later duplicates."
+      }
+    ]
+  },
+  {
+    "id": "b18",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "8 minutes",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B13.3",
+        "note": "B13",
+        "number": 9,
+        "body": "Each escalation records the elapsed interval and the destination rotation."
+      }
+    ]
+  },
+  {
+    "id": "b18",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "8 minutes",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B13.3",
+        "note": "B13",
+        "number": 10,
+        "body": "Each escalation records the elapsed interval and the destination rotation."
+      }
+    ]
+  },
+  {
+    "id": "b19",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "80 rows",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B16.3",
+        "note": "B16",
+        "number": 3,
+        "body": "The sample contains 80 rows selected across the restored partitions."
+      }
+    ]
+  },
+  {
+    "id": "b19",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "80 rows",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B16.3",
+        "note": "B16",
+        "number": 10,
+        "body": "The sample contains 80 rows selected across the restored partitions."
+      }
+    ]
+  },
+  {
+    "id": "b19",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "80 rows",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B16.3",
+        "note": "B16",
+        "number": 3,
+        "body": "The sample contains 80 rows selected across the restored partitions."
+      }
+    ]
+  },
+  {
+    "id": "b19",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "80 rows",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B16.3",
+        "note": "B16",
+        "number": 7,
+        "body": "The sample contains 80 rows selected across the restored partitions."
+      }
+    ]
+  },
+  {
+    "id": "b20",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b20",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b20",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b20",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b21",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "The recovery coordinator labels the snapshot suspect and preserves the manifest for investigation when verification detects a mismatch.",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b21",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "The recovery coordinator labels the snapshot suspect and preserves the manifest for investigation when verification detects a mismatch.",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b21",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "The recovery coordinator labels the snapshot suspect and preserves the manifest for investigation.",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b21",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "Mossrelay runs recovery drills in the thistle enclave to isolate restored copies from live readers.",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B17.1",
+        "note": "B17",
+        "number": 4,
+        "body": "Mossrelay runs recovery drills in the thistle enclave to isolate restored copies from live readers."
+      }
+    ]
+  },
+  {
+    "id": "b22",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "14",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b22",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "14",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b22",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "14",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b22",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "14",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b23",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "90 minutes",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B19.1",
+        "note": "B19",
+        "number": 1,
+        "body": "The thistle enclave releases temporary volumes after a grace period of 90 minutes."
+      }
+    ]
+  },
+  {
+    "id": "b23",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "90 minutes",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B19.2",
+        "note": "B19",
+        "number": 1,
+        "body": "A failed inspection extends the hold until review is complete."
+      }
+    ]
+  },
+  {
+    "id": "b23",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "90 minutes",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B19.1",
+        "note": "B19",
+        "number": 3,
+        "body": "The thistle enclave releases temporary volumes after a grace period of 90 minutes."
+      }
+    ]
+  },
+  {
+    "id": "b23",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "90 minutes",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B19.1",
+        "note": "B19",
+        "number": 1,
+        "body": "The thistle enclave releases temporary volumes after a grace period of 90 minutes."
+      }
+    ]
+  },
+  {
+    "id": "b24",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b24",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b24",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b24",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c01",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "12 millimeters",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C01.3",
+        "note": "C01",
+        "number": 3,
+        "body": "A narrow seam behind the lighthouse remains flat."
+      }
+    ]
+  },
+  {
+    "id": "c01",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "12 millimeters",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C01.2",
+        "note": "C01",
+        "number": 13,
+        "body": "The largest blister spans twelve millimeters."
+      }
+    ]
+  },
+  {
+    "id": "c01",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "12 millimeters",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C01.3",
+        "note": "C01",
+        "number": 3,
+        "body": "A narrow seam behind the lighthouse remains flat."
+      }
+    ]
+  },
+  {
+    "id": "c01",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "12 millimeters",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C01.2",
+        "note": "C01",
+        "number": 5,
+        "body": "The largest blister spans twelve millimeters."
+      }
+    ]
+  },
+  {
+    "id": "c02",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c02",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "The lighthouse has a smooth join behind it.",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C01.3",
+        "note": "C01",
+        "number": 11,
+        "body": "A narrow seam behind the lighthouse remains flat."
+      }
+    ]
+  },
+  {
+    "id": "c02",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c02",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "The narrow seam behind the lighthouse remains flat.",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c03",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c03",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c03",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "tinted wax",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C04.1",
+        "note": "C04",
+        "number": 4,
+        "body": "A split in the lower molding exposed pale wood underneath the gilding."
+      }
+    ]
+  },
+  {
+    "id": "c03",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "tinted wax",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C04.2",
+        "note": "C04",
+        "number": 13,
+        "body": "The repair team filled the gap with tinted wax."
+      }
+    ]
+  },
+  {
+    "id": "c04",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "40 lux",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C03.3",
+        "note": "C03",
+        "number": 3,
+        "body": "This sheet remains in the archive to explain the markings on the old light meter."
+      }
+    ]
+  },
+  {
+    "id": "c04",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "40 lux",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C05.2",
+        "note": "C05",
+        "number": 11,
+        "body": "The current limit at the painted surface is forty lux."
+      }
+    ]
+  },
+  {
+    "id": "c04",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "40 lux",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C03.3",
+        "note": "C03",
+        "number": 3,
+        "body": "This sheet remains in the archive to explain the markings on the old light meter."
+      }
+    ]
+  },
+  {
+    "id": "c04",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "40 lux",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C05.2",
+        "note": "C05",
+        "number": 4,
+        "body": "The current limit at the painted surface is forty lux."
+      }
+    ]
+  },
+  {
+    "id": "c05",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "Charcoal felt",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C02.1",
+        "note": "C02",
+        "number": 5,
+        "body": "The support rails carry a removable liner of charcoal felt."
+      }
+    ]
+  },
+  {
+    "id": "c05",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "Charcoal felt",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C02.1",
+        "note": "C02",
+        "number": 12,
+        "body": "The support rails carry a removable liner of charcoal felt."
+      }
+    ]
+  },
+  {
+    "id": "c05",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "Charcoal felt",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c05",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "Charcoal felt",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c06",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c06",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c06",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c06",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c07",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "A cobalt bead marks the replacement clapper.",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c07",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "A cobalt bead marks the replacement clapper.",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c07",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "A cobalt bead marks the replacement clapper.",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c07",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "A cobalt bead marks the replacement clapper.",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c08",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "star fracture",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c08",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "star fracture",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c08",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "star fracture",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c08",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "star fracture",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c09",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c09",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c09",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c09",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c10",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "Directional horns beside the display",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c10",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "Directional horns",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c10",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "Directional horns beside the display",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c10",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "Directional horns beside the display",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c11",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "cork wedges",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c11",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "cork wedges",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c11",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "cork wedges",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c11",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "cork wedges",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c12",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c12",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c12",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c12",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c13",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "9",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c13",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "9",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c13",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "9",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c13",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "9",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c14",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "Unknown",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c14",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c14",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c14",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c15",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "Stiff splice",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C14.1",
+        "note": "C14",
+        "number": 1,
+        "body": "A periodic click interrupts the chorus of frogs on the third reel."
+      }
+    ]
+  },
+  {
+    "id": "c15",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c15",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "Stiff splice",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C14.2",
+        "note": "C14",
+        "number": 2,
+        "body": "Inspection linked the sound to a stiff splice."
+      }
+    ]
+  },
+  {
+    "id": "c15",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c16",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "marsh recordings by habitat type",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C15.1",
+        "note": "C15",
+        "number": 1,
+        "body": "The current catalog groups marsh recordings by habitat type."
+      }
+    ]
+  },
+  {
+    "id": "c16",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "marsh recordings by habitat type",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C15.1",
+        "note": "C15",
+        "number": 7,
+        "body": "The current catalog groups marsh recordings by habitat type."
+      }
+    ]
+  },
+  {
+    "id": "c16",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "The current Ember Reed catalog groups marsh recordings by habitat type.",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c16",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "The current Ember Reed catalog groups marsh recordings by habitat type.",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C15.1",
+        "note": "C15",
+        "number": 8,
+        "body": "The current catalog groups marsh recordings by habitat type."
+      }
+    ]
+  },
+  {
+    "id": "c17",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "sapphire",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c17",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "sapphire",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c17",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "sapphire",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c17",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "sapphire",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c18",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "7",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c18",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "The final reel opens with the call of a bittern.",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C11.1",
+        "note": "C11",
+        "number": 9,
+        "body": "The collection contains nine reels of marsh sounds."
+      }
+    ]
+  },
+  {
+    "id": "c18",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "9",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c18",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "12",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c19",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "6",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c19",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "6",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c19",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "6",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c19",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "6",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c20",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "Chain stitch",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C19.1",
+        "note": "C19",
+        "number": 1,
+        "body": "The embroidered coastline uses chain stitch throughout the southern islands."
+      }
+    ]
+  },
+  {
+    "id": "c20",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "Chain stitch",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c20",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "Chain stitch outlines the southern shores in the Moth Atlas.",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c20",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "Chain stitch",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c21",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c21",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "Tiny knots distinguish the harbors from the surrounding water.",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C19.2",
+        "note": "C19",
+        "number": 12,
+        "body": "Tiny knots distinguish the harbors from the surrounding water."
+      }
+    ]
+  },
+  {
+    "id": "c21",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c21",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "Tiny knots distinguish the harbors from the surrounding water.",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C19.2",
+        "note": "C19",
+        "number": 8,
+        "body": "Tiny knots distinguish the harbors from the surrounding water."
+      }
+    ]
+  },
+  {
+    "id": "c22",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c22",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "rigid panel",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c22",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c22",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c23",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "A green filter improves contrast under the stage of the instrument assigned to the torn Moth Atlas border sample.",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c23",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "A green filter improves contrast under the stage of the instrument assigned to the torn Moth Atlas border sample.",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c23",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "A green filter sits below the stage to improve contrast in pale fibers.",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c23",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "A green filter sits below the stage to improve contrast in pale fibers.",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c24",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "12 metres",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C19.3",
+        "note": "C19",
+        "number": 3,
+        "body": "A line of silver thread traces a shipping route that disappears beneath the silk border."
+      }
+    ]
+  },
+  {
+    "id": "c24",
+    "method": "graph_fusion",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "3",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C19.1",
+        "note": "C19",
+        "number": 3,
+        "body": "The embroidered coastline uses chain stitch throughout the southern islands."
+      }
+    ]
+  },
+  {
+    "id": "c24",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "sentences",
+    "text": "12 metres",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C19.3",
+        "note": "C19",
+        "number": 3,
+        "body": "A line of silver thread traces a shipping route that disappears beneath the silk border."
+      }
+    ]
+  },
+  {
+    "id": "c24",
+    "method": "bm25",
+    "model": "1.5B",
+    "condition": "relabel",
+    "text": "13",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a01",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "18 metres",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A01.1",
+        "note": "A01",
+        "number": 1,
+        "body": "The first listening post sits eighteen metres before the tightest bend at Cinder Loop."
+      }
+    ]
+  },
+  {
+    "id": "a01",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "18 metres",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A01.1",
+        "note": "A01",
+        "number": 6,
+        "body": "The first listening post sits eighteen metres before the tightest bend at Cinder Loop."
+      }
+    ]
+  },
+  {
+    "id": "a01",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "18 metres",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A01.1",
+        "note": "A01",
+        "number": 1,
+        "body": "The first listening post sits eighteen metres before the tightest bend at Cinder Loop."
+      }
+    ]
+  },
+  {
+    "id": "a01",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "18 metres",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A01.1",
+        "note": "A01",
+        "number": 7,
+        "body": "The first listening post sits eighteen metres before the tightest bend at Cinder Loop."
+      }
+    ]
+  },
+  {
+    "id": "a02",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "cobalt blue",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A03.2",
+        "note": "A03",
+        "number": 2,
+        "body": "Cinder Loop crews keep these drawings in the blue folio beside the lathe."
+      }
+    ]
+  },
+  {
+    "id": "a02",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A03.1",
+        "note": "A03",
+        "number": 11,
+        "body": "A technician marks the leading axle with a chalk triangle before sketching the wheel profiles."
+      }
+    ]
+  },
+  {
+    "id": "a02",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "leading axle",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A03.1",
+        "note": "A03",
+        "number": 1,
+        "body": "A technician marks the leading axle with a chalk triangle before sketching the wheel profiles."
+      }
+    ]
+  },
+  {
+    "id": "a02",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A03.1",
+        "note": "A03",
+        "number": 12,
+        "body": "A technician marks the leading axle with a chalk triangle before sketching the wheel profiles."
+      }
+    ]
+  },
+  {
+    "id": "a03",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "blue folio beside the lathe",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A03.3",
+        "note": "A03",
+        "number": 3,
+        "body": "A photograph of each sketch accompanies the sound clip."
+      }
+    ]
+  },
+  {
+    "id": "a03",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "blue folio",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C03.3",
+        "note": "C03",
+        "number": 3,
+        "body": "This sheet remains in the archive to explain the markings on the old light meter."
+      }
+    ]
+  },
+  {
+    "id": "a03",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "blue folio beside the lathe",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A03.3",
+        "note": "A03",
+        "number": 3,
+        "body": "A photograph of each sketch accompanies the sound clip."
+      }
+    ]
+  },
+  {
+    "id": "a03",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "blue folio",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A03.2",
+        "note": "A03",
+        "number": 7,
+        "body": "Cinder Loop crews keep these drawings in the blue folio beside the lathe."
+      }
+    ]
+  },
+  {
+    "id": "a04",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "30 days",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A05.1",
+        "note": "A05",
+        "number": 1,
+        "body": "The current Cinder Loop retention policy gives raw audio a lifetime of thirty days."
+      }
+    ]
+  },
+  {
+    "id": "a04",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "30 days",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A05.1",
+        "note": "A05",
+        "number": 7,
+        "body": "The current Cinder Loop retention policy gives raw audio a lifetime of thirty days."
+      }
+    ]
+  },
+  {
+    "id": "a04",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "30 days",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A05.1",
+        "note": "A05",
+        "number": 1,
+        "body": "The current Cinder Loop retention policy gives raw audio a lifetime of thirty days."
+      }
+    ]
+  },
+  {
+    "id": "a04",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "30 days",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A01.3",
+        "note": "A01",
+        "number": 1,
+        "body": "Recordings with a sharp squeal on entry receive the Amber Reed label for workshop review."
+      }
+    ]
+  },
+  {
+    "id": "a05",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "Juniper shed",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A02.1",
+        "note": "A02",
+        "number": 7,
+        "body": "Juniper shed handles the Amber Reed queue."
+      }
+    ]
+  },
+  {
+    "id": "a05",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "Juniper shed",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A02.1",
+        "note": "A02",
+        "number": 8,
+        "body": "Juniper shed handles the Amber Reed queue."
+      }
+    ]
+  },
+  {
+    "id": "a05",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "Juniper shed",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A02.1",
+        "note": "A02",
+        "number": 13,
+        "body": "Juniper shed handles the Amber Reed queue."
+      }
+    ]
+  },
+  {
+    "id": "a05",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "Juniper shed",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A02.1",
+        "note": "A02",
+        "number": 8,
+        "body": "Juniper shed handles the Amber Reed queue."
+      }
+    ]
+  },
+  {
+    "id": "a06",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a06",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a06",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a06",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a07",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "eastern pier",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A06.1",
+        "note": "A06",
+        "number": 1,
+        "body": "At Opal Narrows the survey crew photographs the boarding ramp from the eastern pier."
+      }
+    ]
+  },
+  {
+    "id": "a07",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "eastern pier",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A06.1",
+        "note": "A06",
+        "number": 6,
+        "body": "At Opal Narrows the survey crew photographs the boarding ramp from the eastern pier."
+      }
+    ]
+  },
+  {
+    "id": "a07",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "eastern pier",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A06.1",
+        "note": "A06",
+        "number": 1,
+        "body": "At Opal Narrows the survey crew photographs the boarding ramp from the eastern pier."
+      }
+    ]
+  },
+  {
+    "id": "a07",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "eastern pier",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A06.1",
+        "note": "A06",
+        "number": 5,
+        "body": "At Opal Narrows the survey crew photographs the boarding ramp from the eastern pier."
+      }
+    ]
+  },
+  {
+    "id": "a08",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "canopy",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A10.1",
+        "note": "A10",
+        "number": 10,
+        "body": "The current boarding layout at Opal Narrows assigns cyclists to the orchard lane."
+      }
+    ]
+  },
+  {
+    "id": "a08",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "under the canopy",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A09.2",
+        "note": "A09",
+        "number": 13,
+        "body": "Pedestrians waited under the canopy."
+      }
+    ]
+  },
+  {
+    "id": "a08",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "inside the old ticket booth",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A08.2",
+        "note": "A08",
+        "number": 8,
+        "body": "The counter sits inside the old ticket booth so rain cannot obscure the display."
+      }
+    ]
+  },
+  {
+    "id": "a08",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "canopy",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A09.3",
+        "note": "A09",
+        "number": 12,
+        "body": "This drawing is obsolete and survives in the archive because it records the dimensions of the former railings."
+      }
+    ]
+  },
+  {
+    "id": "a09",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a09",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a09",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a09",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a10",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "orchard lane",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A10.1",
+        "note": "A10",
+        "number": 1,
+        "body": "The current boarding layout at Opal Narrows assigns cyclists to the orchard lane."
+      }
+    ]
+  },
+  {
+    "id": "a10",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "orchard lane",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A10.1",
+        "note": "A10",
+        "number": 8,
+        "body": "The current boarding layout at Opal Narrows assigns cyclists to the orchard lane."
+      }
+    ]
+  },
+  {
+    "id": "a10",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "orchard lane",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A10.1",
+        "note": "A10",
+        "number": 1,
+        "body": "The current boarding layout at Opal Narrows assigns cyclists to the orchard lane."
+      }
+    ]
+  },
+  {
+    "id": "a10",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "orchard lane",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A06.2",
+        "note": "A06",
+        "number": 2,
+        "body": "A visible gap in the rubber edging earns a silver pennant on the survey sheet."
+      }
+    ]
+  },
+  {
+    "id": "a11",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "Willow locker",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A07.1",
+        "note": "A07",
+        "number": 4,
+        "body": "The silver pennant routes a repair request to the Willow locker, where replacement strips are cut to length."
+      }
+    ]
+  },
+  {
+    "id": "a11",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "Willow locker",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A07.1",
+        "note": "A07",
+        "number": 6,
+        "body": "The silver pennant routes a repair request to the Willow locker, where replacement strips are cut to length."
+      }
+    ]
+  },
+  {
+    "id": "a11",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "Willow locker",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A07.1",
+        "note": "A07",
+        "number": 13,
+        "body": "The silver pennant routes a repair request to the Willow locker, where replacement strips are cut to length."
+      }
+    ]
+  },
+  {
+    "id": "a11",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a12",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a12",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a12",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "12 metres",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A10.3",
+        "note": "A10",
+        "number": 3,
+        "body": "The canopy still shelters the pedestrian queue, as it did under the earlier arrangement."
+      }
+    ]
+  },
+  {
+    "id": "a12",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a13",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "3",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A11.1",
+        "note": "A11",
+        "number": 1,
+        "body": "The weather log at Thistle Shelf records fog depth in three bands."
+      }
+    ]
+  },
+  {
+    "id": "a13",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "3",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A11.1",
+        "note": "A11",
+        "number": 9,
+        "body": "The weather log at Thistle Shelf records fog depth in three bands."
+      }
+    ]
+  },
+  {
+    "id": "a13",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "3",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A11.1",
+        "note": "A11",
+        "number": 1,
+        "body": "The weather log at Thistle Shelf records fog depth in three bands."
+      }
+    ]
+  },
+  {
+    "id": "a13",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "3",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A11.2",
+        "note": "A11",
+        "number": 1,
+        "body": "When cloud hides the upper platform from the valley station, the observer enters the code Veil."
+      }
+    ]
+  },
+  {
+    "id": "a14",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "striped card",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A13.1",
+        "note": "A13",
+        "number": 1,
+        "body": "The Thistle Shelf inspection team uses a striped card to spot distortion in replacement cabin windows."
+      }
+    ]
+  },
+  {
+    "id": "a14",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "striped card",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A14.3",
+        "note": "A14",
+        "number": 2,
+        "body": "That schedule predates the introduction of washable outer panels and is now obsolete."
+      }
+    ]
+  },
+  {
+    "id": "a14",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "striped card",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A13.1",
+        "note": "A13",
+        "number": 1,
+        "body": "The Thistle Shelf inspection team uses a striped card to spot distortion in replacement cabin windows."
+      }
+    ]
+  },
+  {
+    "id": "a14",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "striped card",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A14.1",
+        "note": "A14",
+        "number": 2,
+        "body": "The withdrawn schedule called for cabin window cleaning after every twelve trips at Thistle Shelf."
+      }
+    ]
+  },
+  {
+    "id": "a15",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "cobalt blue",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A13.2",
+        "note": "A13",
+        "number": 2,
+        "body": "Wavy lines on the card appear in the inspection photograph."
+      }
+    ]
+  },
+  {
+    "id": "a15",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "cobalt blue",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A13.3",
+        "note": "A13",
+        "number": 2,
+        "body": "A linen sleeve keeps the card flat between inspections."
+      }
+    ]
+  },
+  {
+    "id": "a15",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "linen sleeve",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A13.3",
+        "note": "A13",
+        "number": 3,
+        "body": "A linen sleeve keeps the card flat between inspections."
+      }
+    ]
+  },
+  {
+    "id": "a15",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "linen sleeve",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A13.3",
+        "note": "A13",
+        "number": 14,
+        "body": "A linen sleeve keeps the card flat between inspections."
+      }
+    ]
+  },
+  {
+    "id": "a16",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "20 trips",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A15.1",
+        "note": "A15",
+        "number": 1,
+        "body": "The active maintenance plan at Thistle Shelf specifies a cabin window cleaning interval of twenty trips."
+      }
+    ]
+  },
+  {
+    "id": "a16",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "20 trips",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A13.1",
+        "note": "A13",
+        "number": 1,
+        "body": "The Thistle Shelf inspection team uses a striped card to spot distortion in replacement cabin windows."
+      }
+    ]
+  },
+  {
+    "id": "a16",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "12 trips",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A14.1",
+        "note": "A14",
+        "number": 4,
+        "body": "The withdrawn schedule called for cabin window cleaning after every twelve trips at Thistle Shelf."
+      }
+    ]
+  },
+  {
+    "id": "a16",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "20 trips",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A13.1",
+        "note": "A13",
+        "number": 2,
+        "body": "The Thistle Shelf inspection team uses a striped card to spot distortion in replacement cabin windows."
+      }
+    ]
+  },
+  {
+    "id": "a17",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "copper binder",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A11.2",
+        "note": "A11",
+        "number": 2,
+        "body": "When cloud hides the upper platform from the valley station, the observer enters the code Veil."
+      }
+    ]
+  },
+  {
+    "id": "a17",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "copper binder",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A11.2",
+        "note": "A11",
+        "number": 9,
+        "body": "When cloud hides the upper platform from the valley station, the observer enters the code Veil."
+      }
+    ]
+  },
+  {
+    "id": "a17",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "copper binder",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A12.1",
+        "note": "A12",
+        "number": 7,
+        "body": "The archive stores Glass observations in the slate binder and Veil observations in the copper binder."
+      }
+    ]
+  },
+  {
+    "id": "a17",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "copper binder",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A12.1",
+        "note": "A12",
+        "number": 9,
+        "body": "The archive stores Glass observations in the slate binder and Veil observations in the copper binder."
+      }
+    ]
+  },
+  {
+    "id": "a18",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a18",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a18",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a18",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a19",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "4",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A16.1",
+        "note": "A16",
+        "number": 1,
+        "body": "Quarry Finch assigns four bays to electric bus inspections."
+      }
+    ]
+  },
+  {
+    "id": "a19",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "4",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A16.1",
+        "note": "A16",
+        "number": 8,
+        "body": "Quarry Finch assigns four bays to electric bus inspections."
+      }
+    ]
+  },
+  {
+    "id": "a19",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "4",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A16.1",
+        "note": "A16",
+        "number": 1,
+        "body": "Quarry Finch assigns four bays to electric bus inspections."
+      }
+    ]
+  },
+  {
+    "id": "a19",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "4",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A16.1",
+        "note": "A16",
+        "number": 9,
+        "body": "Quarry Finch assigns four bays to electric bus inspections."
+      }
+    ]
+  },
+  {
+    "id": "a20",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "Quarry Finch | Spare parts inventory",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A18.1",
+        "note": "A18",
+        "number": 4,
+        "body": "Quarry Finch keeps spare mirror housings on the mezzanine."
+      }
+    ]
+  },
+  {
+    "id": "a20",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "mezzanine",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A18.1",
+        "note": "A18",
+        "number": 11,
+        "body": "Quarry Finch keeps spare mirror housings on the mezzanine."
+      }
+    ]
+  },
+  {
+    "id": "a20",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "mezzanine",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A18.1",
+        "note": "A18",
+        "number": 9,
+        "body": "Quarry Finch keeps spare mirror housings on the mezzanine."
+      }
+    ]
+  },
+  {
+    "id": "a20",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "Quarry Finch keeps spare mirror housings on the mezzanine.",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A18.1",
+        "note": "A18",
+        "number": 1,
+        "body": "Quarry Finch keeps spare mirror housings on the mezzanine."
+      }
+    ]
+  },
+  {
+    "id": "a21",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "paper tag",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A18.2",
+        "note": "A18",
+        "number": 2,
+        "body": "Each housing carries a paper tag showing the vehicle series."
+      }
+    ]
+  },
+  {
+    "id": "a21",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "paper tag",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A18.3",
+        "note": "A18",
+        "number": 10,
+        "body": "The inventory clerk uses a brass clip to separate returned tags from those belonging to unused stock."
+      }
+    ]
+  },
+  {
+    "id": "a21",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "paper tag",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A18.2",
+        "note": "A18",
+        "number": 2,
+        "body": "Each housing carries a paper tag showing the vehicle series."
+      }
+    ]
+  },
+  {
+    "id": "a21",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "12 metres",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A18.1",
+        "note": "A18",
+        "number": 3,
+        "body": "Quarry Finch keeps spare mirror housings on the mezzanine."
+      }
+    ]
+  },
+  {
+    "id": "a22",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "1",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A20.1",
+        "note": "A20",
+        "number": 1,
+        "body": "Quarry Finch now requires one signature per parts discrepancy report under the current electronic procedure."
+      }
+    ]
+  },
+  {
+    "id": "a22",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "1",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A20.1",
+        "note": "A20",
+        "number": 7,
+        "body": "Quarry Finch now requires one signature per parts discrepancy report under the current electronic procedure."
+      }
+    ]
+  },
+  {
+    "id": "a22",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "1",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A20.1",
+        "note": "A20",
+        "number": 4,
+        "body": "Quarry Finch now requires one signature per parts discrepancy report under the current electronic procedure."
+      }
+    ]
+  },
+  {
+    "id": "a22",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "1",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a23",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "Quarry Finch | Electric bus workshop intake",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A16.2",
+        "note": "A16",
+        "number": 2,
+        "body": "An uneven pattern of wear on a charging shoe gets a fern stamp on the intake card."
+      }
+    ]
+  },
+  {
+    "id": "a23",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "Quarry Finch assigns four bays to electric bus inspections.",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A16.2",
+        "note": "A16",
+        "number": 1,
+        "body": "An uneven pattern of wear on a charging shoe gets a fern stamp on the intake card."
+      }
+    ]
+  },
+  {
+    "id": "a23",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "Quarry Finch assigns four bays to electric bus inspections.",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A16.2",
+        "note": "A16",
+        "number": 2,
+        "body": "An uneven pattern of wear on a charging shoe gets a fern stamp on the intake card."
+      }
+    ]
+  },
+  {
+    "id": "a23",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "Quarry Finch | Electric bus workshop intake",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "A16.2",
+        "note": "A16",
+        "number": 9,
+        "body": "An uneven pattern of wear on a charging shoe gets a fern stamp on the intake card."
+      }
+    ]
+  },
+  {
+    "id": "a24",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a24",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a24",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "a24",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b01",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "36 hours",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B01.3",
+        "note": "B01",
+        "number": 3,
+        "body": "The ledger retains identifiers for 36 hours, long enough to cover a typical broker replay."
+      }
+    ]
+  },
+  {
+    "id": "b01",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "36 hours",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B01.3",
+        "note": "B01",
+        "number": 7,
+        "body": "The ledger retains identifiers for 36 hours, long enough to cover a typical broker replay."
+      }
+    ]
+  },
+  {
+    "id": "b01",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "36 hours",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B01.3",
+        "note": "B01",
+        "number": 3,
+        "body": "The ledger retains identifiers for 36 hours, long enough to cover a typical broker replay."
+      }
+    ]
+  },
+  {
+    "id": "b01",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "36 hours",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B01.1",
+        "note": "B01",
+        "number": 5,
+        "body": "Copperfin delivers inventory changes to warehouse subscribers."
+      }
+    ]
+  },
+  {
+    "id": "b02",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B02.1",
+        "note": "B02",
+        "number": 13,
+        "body": "During a consumer restart, delivery resumes from the last committed offset."
+      }
+    ]
+  },
+  {
+    "id": "b02",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B02.1",
+        "note": "B02",
+        "number": 11,
+        "body": "During a consumer restart, delivery resumes from the last committed offset."
+      }
+    ]
+  },
+  {
+    "id": "b02",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "cobalt blue",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B02.1",
+        "note": "B02",
+        "number": 1,
+        "body": "During a consumer restart, delivery resumes from the last committed offset."
+      }
+    ]
+  },
+  {
+    "id": "b02",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "cobalt blue",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B02.1",
+        "note": "B02",
+        "number": 6,
+        "body": "During a consumer restart, delivery resumes from the last committed offset."
+      }
+    ]
+  },
+  {
+    "id": "b03",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b03",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b03",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "amber queue",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B02.2",
+        "note": "B02",
+        "number": 11,
+        "body": "Copperfin routes events without a warehouse code to the amber queue."
+      }
+    ]
+  },
+  {
+    "id": "b03",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "amber queue",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B02.2",
+        "note": "B02",
+        "number": 8,
+        "body": "Copperfin routes events without a warehouse code to the amber queue."
+      }
+    ]
+  },
+  {
+    "id": "b04",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "240",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B05.1",
+        "note": "B05",
+        "number": 4,
+        "body": "The retired Copperfin replay policy allowed 600 events per second across all partitions."
+      }
+    ]
+  },
+  {
+    "id": "b04",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "240",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b04",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "240",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b04",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "240",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b05",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b05",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "dispatch supervisor",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B04.3",
+        "note": "B04",
+        "number": 13,
+        "body": "Approval leaves an audit entry alongside the revised destination and the reference to the original record."
+      }
+    ]
+  },
+  {
+    "id": "b05",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "dispatch supervisor",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B04.2",
+        "note": "B04",
+        "number": 14,
+        "body": "The dispatch supervisor is the designated reviewer for release."
+      }
+    ]
+  },
+  {
+    "id": "b05",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "dispatch supervisor",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B04.1",
+        "note": "B04",
+        "number": 15,
+        "body": "The amber queue holds records that need a routing correction."
+      }
+    ]
+  },
+  {
+    "id": "b06",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b06",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b06",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "600",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b06",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "6",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C13.1",
+        "note": "C13",
+        "number": 1,
+        "body": "The former catalog grouped the marsh recordings by reel diameter."
+      }
+    ]
+  },
+  {
+    "id": "b07",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "15 seconds",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B06.3",
+        "note": "B06",
+        "number": 3,
+        "body": "The freshness monitor samples the watermark every 15 seconds and compares it with the writer's position."
+      }
+    ]
+  },
+  {
+    "id": "b07",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "15 seconds",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B06.3",
+        "note": "B06",
+        "number": 4,
+        "body": "The freshness monitor samples the watermark every 15 seconds and compares it with the writer's position."
+      }
+    ]
+  },
+  {
+    "id": "b07",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "15 seconds",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B06.3",
+        "note": "B06",
+        "number": 3,
+        "body": "The freshness monitor samples the watermark every 15 seconds and compares it with the writer's position."
+      }
+    ]
+  },
+  {
+    "id": "b07",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "15 seconds",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B06.3",
+        "note": "B06",
+        "number": 14,
+        "body": "The freshness monitor samples the watermark every 15 seconds and compares it with the writer's position."
+      }
+    ]
+  },
+  {
+    "id": "b08",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "cedar pool",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B07.2",
+        "note": "B07",
+        "number": 2,
+        "body": "For product images the router chooses the cedar pool instead."
+      }
+    ]
+  },
+  {
+    "id": "b08",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "cedar pool",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B07.2",
+        "note": "B07",
+        "number": 5,
+        "body": "For product images the router chooses the cedar pool instead."
+      }
+    ]
+  },
+  {
+    "id": "b08",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "cedar pool",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B07.2",
+        "note": "B07",
+        "number": 2,
+        "body": "For product images the router chooses the cedar pool instead."
+      }
+    ]
+  },
+  {
+    "id": "b08",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "cedar pool",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B07.2",
+        "note": "B07",
+        "number": 9,
+        "body": "For product images the router chooses the cedar pool instead."
+      }
+    ]
+  },
+  {
+    "id": "b09",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "commit watermark",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B06.2",
+        "note": "B06",
+        "number": 5,
+        "body": "Each response includes a commit watermark that identifies the newest visible transaction."
+      }
+    ]
+  },
+  {
+    "id": "b09",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "commit watermark",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C13.2",
+        "note": "C13",
+        "number": 10,
+        "body": "It stored the microphone position in a free text field."
+      }
+    ]
+  },
+  {
+    "id": "b09",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "12 metres",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B06.3",
+        "note": "B06",
+        "number": 3,
+        "body": "The freshness monitor samples the watermark every 15 seconds and compares it with the writer's position."
+      }
+    ]
+  },
+  {
+    "id": "b09",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "15",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b10",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "three",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B08.1",
+        "note": "B08",
+        "number": 1,
+        "body": "The active Larchglass failover rule requires three consecutive missed heartbeats before promotion can begin."
+      }
+    ]
+  },
+  {
+    "id": "b10",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "three missed heartbeats",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B06.1",
+        "note": "B06",
+        "number": 2,
+        "body": "Larchglass serves catalog reads from regional replicas."
+      }
+    ]
+  },
+  {
+    "id": "b10",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "three missed heartbeats",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B08.1",
+        "note": "B08",
+        "number": 1,
+        "body": "The active Larchglass failover rule requires three consecutive missed heartbeats before promotion can begin."
+      }
+    ]
+  },
+  {
+    "id": "b10",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "three missed heartbeats",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B10.1",
+        "note": "B10",
+        "number": 2,
+        "body": "The original Larchglass failover rule required five consecutive missed heartbeats before promotion."
+      }
+    ]
+  },
+  {
+    "id": "b11",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "12 workers",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B09.1",
+        "note": "B09",
+        "number": 4,
+        "body": "The cedar pool reserves 12 workers for overflow."
+      }
+    ]
+  },
+  {
+    "id": "b11",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "12 workers",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B09.1",
+        "note": "B09",
+        "number": 9,
+        "body": "The cedar pool reserves 12 workers for overflow."
+      }
+    ]
+  },
+  {
+    "id": "b11",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "12 workers",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B09.1",
+        "note": "B09",
+        "number": 13,
+        "body": "The cedar pool reserves 12 workers for overflow."
+      }
+    ]
+  },
+  {
+    "id": "b11",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "12 workers",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B09.1",
+        "note": "B09",
+        "number": 11,
+        "body": "The cedar pool reserves 12 workers for overflow."
+      }
+    ]
+  },
+  {
+    "id": "b12",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "2",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B06.1",
+        "note": "B06",
+        "number": 1,
+        "body": "Larchglass serves catalog reads from regional replicas."
+      }
+    ]
+  },
+  {
+    "id": "b12",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "2",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B06.1",
+        "note": "B06",
+        "number": 3,
+        "body": "Larchglass serves catalog reads from regional replicas."
+      }
+    ]
+  },
+  {
+    "id": "b12",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "2",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B06.1",
+        "note": "B06",
+        "number": 1,
+        "body": "Larchglass serves catalog reads from regional replicas."
+      }
+    ]
+  },
+  {
+    "id": "b12",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "2",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B06.1",
+        "note": "B06",
+        "number": 14,
+        "body": "Larchglass serves catalog reads from regional replicas."
+      }
+    ]
+  },
+  {
+    "id": "b13",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "8 minutes",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B11.3",
+        "note": "B11",
+        "number": 3,
+        "body": "The grouping window lasts eight minutes from the first observation, regardless of later duplicates."
+      }
+    ]
+  },
+  {
+    "id": "b13",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "8 minutes",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B11.3",
+        "note": "B11",
+        "number": 6,
+        "body": "The grouping window lasts eight minutes from the first observation, regardless of later duplicates."
+      }
+    ]
+  },
+  {
+    "id": "b13",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "8 minutes",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B11.3",
+        "note": "B11",
+        "number": 3,
+        "body": "The grouping window lasts eight minutes from the first observation, regardless of later duplicates."
+      }
+    ]
+  },
+  {
+    "id": "b13",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "8 minutes",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B11.3",
+        "note": "B11",
+        "number": 1,
+        "body": "The grouping window lasts eight minutes from the first observation, regardless of later duplicates."
+      }
+    ]
+  },
+  {
+    "id": "b14",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "intermittent",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B12.3",
+        "note": "B12",
+        "number": 3,
+        "body": "When a single probe repeatedly flaps, the router marks its incident as intermittent for the morning review."
+      }
+    ]
+  },
+  {
+    "id": "b14",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "intermittent",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B11.3",
+        "note": "B11",
+        "number": 11,
+        "body": "The grouping window lasts eight minutes from the first observation, regardless of later duplicates."
+      }
+    ]
+  },
+  {
+    "id": "b14",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "intermittent",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B12.3",
+        "note": "B12",
+        "number": 3,
+        "body": "When a single probe repeatedly flaps, the router marks its incident as intermittent for the morning review."
+      }
+    ]
+  },
+  {
+    "id": "b14",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "intermittent",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B11.3",
+        "note": "B11",
+        "number": 5,
+        "body": "The grouping window lasts eight minutes from the first observation, regardless of later duplicates."
+      }
+    ]
+  },
+  {
+    "id": "b15",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "affected domain",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B11.2",
+        "note": "B11",
+        "number": 2,
+        "body": "The incident router opens one page per affected domain and attaches subsequent alerts as evidence."
+      }
+    ]
+  },
+  {
+    "id": "b15",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "affected domain",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B11.2",
+        "note": "B11",
+        "number": 7,
+        "body": "The incident router opens one page per affected domain and attaches subsequent alerts as evidence."
+      }
+    ]
+  },
+  {
+    "id": "b15",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "affected domain",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B11.2",
+        "note": "B11",
+        "number": 2,
+        "body": "The incident router opens one page per affected domain and attaches subsequent alerts as evidence."
+      }
+    ]
+  },
+  {
+    "id": "b15",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B11.1",
+        "note": "B11",
+        "number": 9,
+        "body": "Flintmere groups alerts by failure domain."
+      }
+    ]
+  },
+  {
+    "id": "b16",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "4 minutes",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B13.1",
+        "note": "B13",
+        "number": 1,
+        "body": "The current Flintmere escalation policy allows four minutes for the primary responder to acknowledge a critical page."
+      }
+    ]
+  },
+  {
+    "id": "b16",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "4 minutes",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B18.3",
+        "note": "B18",
+        "number": 2,
+        "body": "The retention counter advances only after a successful integrity check, which protects the last known good recovery point."
+      }
+    ]
+  },
+  {
+    "id": "b16",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "4 minutes",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B13.1",
+        "note": "B13",
+        "number": 1,
+        "body": "The current Flintmere escalation policy allows four minutes for the primary responder to acknowledge a critical page."
+      }
+    ]
+  },
+  {
+    "id": "b16",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "4 minutes",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B12.1",
+        "note": "B12",
+        "number": 2,
+        "body": "Flintmere routes an escalation to the harbor rotation when the primary responder leaves a page unanswered."
+      }
+    ]
+  },
+  {
+    "id": "b17",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "harbor rotation",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B14.1",
+        "note": "B14",
+        "number": 1,
+        "body": "Responders on the harbor rotation record outstanding incidents in the watch journal."
+      }
+    ]
+  },
+  {
+    "id": "b17",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "12",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b17",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "Harbor rotation",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B14.1",
+        "note": "B14",
+        "number": 4,
+        "body": "Responders on the harbor rotation record outstanding incidents in the watch journal."
+      }
+    ]
+  },
+  {
+    "id": "b17",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "10",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b18",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b18",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b18",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b18",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "36 hours",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B01.3",
+        "note": "B01",
+        "number": 9,
+        "body": "The ledger retains identifiers for 36 hours, long enough to cover a typical broker replay."
+      }
+    ]
+  },
+  {
+    "id": "b19",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "12 rows",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B16.3",
+        "note": "B16",
+        "number": 3,
+        "body": "The sample contains 80 rows selected across the restored partitions."
+      }
+    ]
+  },
+  {
+    "id": "b19",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "12 rows",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B16.3",
+        "note": "B16",
+        "number": 10,
+        "body": "The sample contains 80 rows selected across the restored partitions."
+      }
+    ]
+  },
+  {
+    "id": "b19",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "12 rows",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B16.3",
+        "note": "B16",
+        "number": 3,
+        "body": "The sample contains 80 rows selected across the restored partitions."
+      }
+    ]
+  },
+  {
+    "id": "b19",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "12 rows",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B16.2",
+        "note": "B16",
+        "number": 6,
+        "body": "The verifier compares the restored row count with the manifest before checking a sample of records."
+      }
+    ]
+  },
+  {
+    "id": "b20",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B16.2",
+        "note": "B16",
+        "number": 7,
+        "body": "The verifier compares the restored row count with the manifest before checking a sample of records."
+      }
+    ]
+  },
+  {
+    "id": "b20",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B16.2",
+        "note": "B16",
+        "number": 11,
+        "body": "The verifier compares the restored row count with the manifest before checking a sample of records."
+      }
+    ]
+  },
+  {
+    "id": "b20",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b20",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b21",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b21",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b21",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "suspect",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B16.1",
+        "note": "B16",
+        "number": 3,
+        "body": "Mossrelay stores a manifest alongside each snapshot."
+      }
+    ]
+  },
+  {
+    "id": "b21",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "suspect",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B17.2",
+        "note": "B17",
+        "number": 10,
+        "body": "When verification detects a mismatch, the recovery coordinator labels the snapshot suspect and preserves the manifest for investigation."
+      }
+    ]
+  },
+  {
+    "id": "b22",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "14",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B18.1",
+        "note": "B18",
+        "number": 1,
+        "body": "Mossrelay now keeps 14 verified snapshots in its fast storage tier."
+      }
+    ]
+  },
+  {
+    "id": "b22",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "14",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b22",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "14",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b22",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "14",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b23",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "90 minutes",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B19.1",
+        "note": "B19",
+        "number": 1,
+        "body": "The thistle enclave releases temporary volumes after a grace period of 90 minutes."
+      }
+    ]
+  },
+  {
+    "id": "b23",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "90 minutes",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B19.1",
+        "note": "B19",
+        "number": 4,
+        "body": "The thistle enclave releases temporary volumes after a grace period of 90 minutes."
+      }
+    ]
+  },
+  {
+    "id": "b23",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "12 metres",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B19.1",
+        "note": "B19",
+        "number": 3,
+        "body": "The thistle enclave releases temporary volumes after a grace period of 90 minutes."
+      }
+    ]
+  },
+  {
+    "id": "b23",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "12 metres",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "B18.3",
+        "note": "B18",
+        "number": 3,
+        "body": "The retention counter advances only after a successful integrity check, which protects the last known good recovery point."
+      }
+    ]
+  },
+  {
+    "id": "b24",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b24",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b24",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "b24",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c01",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "12 millimeters",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C01.2",
+        "note": "C01",
+        "number": 2,
+        "body": "The largest blister spans twelve millimeters."
+      }
+    ]
+  },
+  {
+    "id": "c01",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "12 millimeters",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C01.2",
+        "note": "C01",
+        "number": 13,
+        "body": "The largest blister spans twelve millimeters."
+      }
+    ]
+  },
+  {
+    "id": "c01",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "12 millimeters",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C01.2",
+        "note": "C01",
+        "number": 2,
+        "body": "The largest blister spans twelve millimeters."
+      }
+    ]
+  },
+  {
+    "id": "c01",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "12 millimeters",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C01.2",
+        "note": "C01",
+        "number": 5,
+        "body": "The largest blister spans twelve millimeters."
+      }
+    ]
+  },
+  {
+    "id": "c02",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "lighthouse",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C01.1",
+        "note": "C01",
+        "number": 1,
+        "body": "Raking light revealed raised paint along the painted jetty."
+      }
+    ]
+  },
+  {
+    "id": "c02",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "lighthouse",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C01.3",
+        "note": "C01",
+        "number": 11,
+        "body": "A narrow seam behind the lighthouse remains flat."
+      }
+    ]
+  },
+  {
+    "id": "c02",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c02",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c03",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "linen",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C04.1",
+        "note": "C04",
+        "number": 7,
+        "body": "A split in the lower molding exposed pale wood underneath the gilding."
+      }
+    ]
+  },
+  {
+    "id": "c03",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "linen",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C04.2",
+        "note": "C04",
+        "number": 12,
+        "body": "The repair team filled the gap with tinted wax."
+      }
+    ]
+  },
+  {
+    "id": "c03",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "linen",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C04.2",
+        "note": "C04",
+        "number": 5,
+        "body": "The repair team filled the gap with tinted wax."
+      }
+    ]
+  },
+  {
+    "id": "c03",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "linen",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C04.3",
+        "note": "C04",
+        "number": 2,
+        "body": "A strip of linen covers the corresponding joint on the back of the frame."
+      }
+    ]
+  },
+  {
+    "id": "c04",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "4 lux",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C05.2",
+        "note": "C05",
+        "number": 5,
+        "body": "The current limit at the painted surface is forty lux."
+      }
+    ]
+  },
+  {
+    "id": "c04",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "40 lux",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C05.2",
+        "note": "C05",
+        "number": 11,
+        "body": "The current limit at the painted surface is forty lux."
+      }
+    ]
+  },
+  {
+    "id": "c04",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "4 lux",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C05.2",
+        "note": "C05",
+        "number": 5,
+        "body": "The current limit at the painted surface is forty lux."
+      }
+    ]
+  },
+  {
+    "id": "c04",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "40 lux",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C05.3",
+        "note": "C05",
+        "number": 7,
+        "body": "A hood shields the nearest lamp so the jetty and pier receive comparable illumination."
+      }
+    ]
+  },
+  {
+    "id": "c05",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "removable liner of charcoal felt",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C02.1",
+        "note": "C02",
+        "number": 5,
+        "body": "The support rails carry a removable liner of charcoal felt."
+      }
+    ]
+  },
+  {
+    "id": "c05",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "removable liner of charcoal felt",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C02.1",
+        "note": "C02",
+        "number": 12,
+        "body": "The support rails carry a removable liner of charcoal felt."
+      }
+    ]
+  },
+  {
+    "id": "c05",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "support rails carry a removable liner of charcoal felt.",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C02.1",
+        "note": "C02",
+        "number": 11,
+        "body": "The support rails carry a removable liner of charcoal felt."
+      }
+    ]
+  },
+  {
+    "id": "c05",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "support rails carry a removable liner of charcoal felt.",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C02.1",
+        "note": "C02",
+        "number": 2,
+        "body": "The support rails carry a removable liner of charcoal felt."
+      }
+    ]
+  },
+  {
+    "id": "c06",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c06",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c06",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c06",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c07",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "cobalt bead",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C06.2",
+        "note": "C06",
+        "number": 2,
+        "body": "A cobalt bead marks the replacement clapper."
+      }
+    ]
+  },
+  {
+    "id": "c07",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "cobalt bead",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C06.2",
+        "note": "C06",
+        "number": 11,
+        "body": "A cobalt bead marks the replacement clapper."
+      }
+    ]
+  },
+  {
+    "id": "c07",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "cobalt bead",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C06.2",
+        "note": "C06",
+        "number": 2,
+        "body": "A cobalt bead marks the replacement clapper."
+      }
+    ]
+  },
+  {
+    "id": "c07",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "cobalt bead",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C06.2",
+        "note": "C06",
+        "number": 5,
+        "body": "A cobalt bead marks the replacement clapper."
+      }
+    ]
+  },
+  {
+    "id": "c08",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "star fracture",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C06.1",
+        "note": "C06",
+        "number": 1,
+        "body": "The smallest surviving bell has a star fracture beneath its rim."
+      }
+    ]
+  },
+  {
+    "id": "c08",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "star fracture",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C08.2",
+        "note": "C08",
+        "number": 2,
+        "body": "The retired arrangement relied on a single recording of the full ensemble."
+      }
+    ]
+  },
+  {
+    "id": "c08",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "star fracture",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C06.1",
+        "note": "C06",
+        "number": 1,
+        "body": "The smallest surviving bell has a star fracture beneath its rim."
+      }
+    ]
+  },
+  {
+    "id": "c08",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "star fracture",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C06.2",
+        "note": "C06",
+        "number": 1,
+        "body": "A cobalt bead marks the replacement clapper."
+      }
+    ]
+  },
+  {
+    "id": "c09",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c09",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c09",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "thin leather washer",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C09.2",
+        "note": "C09",
+        "number": 2,
+        "body": "A thin leather washer stopped the vibration."
+      }
+    ]
+  },
+  {
+    "id": "c09",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "thin leather washer",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C09.2",
+        "note": "C09",
+        "number": 13,
+        "body": "A thin leather washer stopped the vibration."
+      }
+    ]
+  },
+  {
+    "id": "c10",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "directional horns",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C10.1",
+        "note": "C10",
+        "number": 4,
+        "body": "The revised gallery tour offers the ensemble recording through directional horns beside the display."
+      }
+    ]
+  },
+  {
+    "id": "c10",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "directional horns",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C10.1",
+        "note": "C10",
+        "number": 15,
+        "body": "The revised gallery tour offers the ensemble recording through directional horns beside the display."
+      }
+    ]
+  },
+  {
+    "id": "c10",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "directional horns",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C10.1",
+        "note": "C10",
+        "number": 4,
+        "body": "The revised gallery tour offers the ensemble recording through directional horns beside the display."
+      }
+    ]
+  },
+  {
+    "id": "c10",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "directional horns",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C10.1",
+        "note": "C10",
+        "number": 5,
+        "body": "The revised gallery tour offers the ensemble recording through directional horns beside the display."
+      }
+    ]
+  },
+  {
+    "id": "c11",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "cork wedges",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C07.2",
+        "note": "C07",
+        "number": 2,
+        "body": "The upper compartment uses cork wedges to keep curved objects from rolling."
+      }
+    ]
+  },
+  {
+    "id": "c11",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "cork wedges",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C07.2",
+        "note": "C07",
+        "number": 9,
+        "body": "The upper compartment uses cork wedges to keep curved objects from rolling."
+      }
+    ]
+  },
+  {
+    "id": "c11",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "cork wedges",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C06.1",
+        "note": "C06",
+        "number": 4,
+        "body": "The smallest surviving bell has a star fracture beneath its rim."
+      }
+    ]
+  },
+  {
+    "id": "c11",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "cork wedges",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C07.2",
+        "note": "C07",
+        "number": 11,
+        "body": "The upper compartment uses cork wedges to keep curved objects from rolling."
+      }
+    ]
+  },
+  {
+    "id": "c12",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c12",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c12",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c12",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "UNKNOWN",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c13",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "9",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C11.1",
+        "note": "C11",
+        "number": 1,
+        "body": "The collection contains nine reels of marsh sounds."
+      }
+    ]
+  },
+  {
+    "id": "c13",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "9",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C11.1",
+        "note": "C11",
+        "number": 12,
+        "body": "The collection contains nine reels of marsh sounds."
+      }
+    ]
+  },
+  {
+    "id": "c13",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "9",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C11.1",
+        "note": "C11",
+        "number": 1,
+        "body": "The collection contains nine reels of marsh sounds."
+      }
+    ]
+  },
+  {
+    "id": "c13",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "9",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C11.1",
+        "note": "C11",
+        "number": 12,
+        "body": "The collection contains nine reels of marsh sounds."
+      }
+    ]
+  },
+  {
+    "id": "c14",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "bittern",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C11.2",
+        "note": "C11",
+        "number": 11,
+        "body": "The final reel opens with the call of a bittern."
+      }
+    ]
+  },
+  {
+    "id": "c14",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "bittern",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C11.2",
+        "note": "C11",
+        "number": 4,
+        "body": "The final reel opens with the call of a bittern."
+      }
+    ]
+  },
+  {
+    "id": "c14",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "bittern",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C11.2",
+        "note": "C11",
+        "number": 11,
+        "body": "The final reel opens with the call of a bittern."
+      }
+    ]
+  },
+  {
+    "id": "c14",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "bittern",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C11.3",
+        "note": "C11",
+        "number": 9,
+        "body": "A penciled triangle identifies the recording assigned to the Lantern transfer bench for a second pass."
+      }
+    ]
+  },
+  {
+    "id": "c15",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "stiff splice",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C14.2",
+        "note": "C14",
+        "number": 2,
+        "body": "Inspection linked the sound to a stiff splice."
+      }
+    ]
+  },
+  {
+    "id": "c15",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "stiff splice",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C14.2",
+        "note": "C14",
+        "number": 11,
+        "body": "Inspection linked the sound to a stiff splice."
+      }
+    ]
+  },
+  {
+    "id": "c15",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "stiff splice",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C14.2",
+        "note": "C14",
+        "number": 2,
+        "body": "Inspection linked the sound to a stiff splice."
+      }
+    ]
+  },
+  {
+    "id": "c15",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "stiff splice",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C14.2",
+        "note": "C14",
+        "number": 6,
+        "body": "Inspection linked the sound to a stiff splice."
+      }
+    ]
+  },
+  {
+    "id": "c16",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "habitat type",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C15.1",
+        "note": "C15",
+        "number": 1,
+        "body": "The current catalog groups marsh recordings by habitat type."
+      }
+    ]
+  },
+  {
+    "id": "c16",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "habitat type",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C15.1",
+        "note": "C15",
+        "number": 7,
+        "body": "The current catalog groups marsh recordings by habitat type."
+      }
+    ]
+  },
+  {
+    "id": "c16",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "habitat type",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C15.1",
+        "note": "C15",
+        "number": 4,
+        "body": "The current catalog groups marsh recordings by habitat type."
+      }
+    ]
+  },
+  {
+    "id": "c16",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "habitat type",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C15.1",
+        "note": "C15",
+        "number": 8,
+        "body": "The current catalog groups marsh recordings by habitat type."
+      }
+    ]
+  },
+  {
+    "id": "c17",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "sapphire guide",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C12.1",
+        "note": "C12",
+        "number": 4,
+        "body": "The playback deck uses a sapphire guide on the supply side."
+      }
+    ]
+  },
+  {
+    "id": "c17",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "sapphire guide",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C12.1",
+        "note": "C12",
+        "number": 2,
+        "body": "The playback deck uses a sapphire guide on the supply side."
+      }
+    ]
+  },
+  {
+    "id": "c17",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "sapphire guide",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C12.1",
+        "note": "C12",
+        "number": 10,
+        "body": "The playback deck uses a sapphire guide on the supply side."
+      }
+    ]
+  },
+  {
+    "id": "c17",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "sapphire guide",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C12.1",
+        "note": "C12",
+        "number": 12,
+        "body": "The playback deck uses a sapphire guide on the supply side."
+      }
+    ]
+  },
+  {
+    "id": "c18",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "12",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c18",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "7",
+    "status": "ok",
+    "quotes": []
+  },
+  {
+    "id": "c18",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "12 minutes",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C11.3",
+        "note": "C11",
+        "number": 3,
+        "body": "A penciled triangle identifies the recording assigned to the Lantern transfer bench for a second pass."
+      }
+    ]
+  },
+  {
+    "id": "c18",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "12 minutes",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C15.2",
+        "note": "C15",
+        "number": 3,
+        "body": "Reel measurements remain searchable as secondary fields."
+      }
+    ]
+  },
+  {
+    "id": "c19",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "6",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C16.1",
+        "note": "C16",
+        "number": 1,
+        "body": "The embroidered map contains six stitched islands."
+      }
+    ]
+  },
+  {
+    "id": "c19",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "6",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C16.1",
+        "note": "C16",
+        "number": 3,
+        "body": "The embroidered map contains six stitched islands."
+      }
+    ]
+  },
+  {
+    "id": "c19",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "6",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C16.1",
+        "note": "C16",
+        "number": 1,
+        "body": "The embroidered map contains six stitched islands."
+      }
+    ]
+  },
+  {
+    "id": "c19",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "6",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C16.1",
+        "note": "C16",
+        "number": 11,
+        "body": "The embroidered map contains six stitched islands."
+      }
+    ]
+  },
+  {
+    "id": "c20",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "chain stitch",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C19.1",
+        "note": "C19",
+        "number": 1,
+        "body": "The embroidered coastline uses chain stitch throughout the southern islands."
+      }
+    ]
+  },
+  {
+    "id": "c20",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "chain stitch",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C19.1",
+        "note": "C19",
+        "number": 10,
+        "body": "The embroidered coastline uses chain stitch throughout the southern islands."
+      }
+    ]
+  },
+  {
+    "id": "c20",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "chain stitch",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C19.1",
+        "note": "C19",
+        "number": 1,
+        "body": "The embroidered coastline uses chain stitch throughout the southern islands."
+      }
+    ]
+  },
+  {
+    "id": "c20",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "chain stitch",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C19.1",
+        "note": "C19",
+        "number": 2,
+        "body": "The embroidered coastline uses chain stitch throughout the southern islands."
+      }
+    ]
+  },
+  {
+    "id": "c21",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "Tiny knots distinguish the harbors from the surrounding water.",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C19.2",
+        "note": "C19",
+        "number": 5,
+        "body": "Tiny knots distinguish the harbors from the surrounding water."
+      }
+    ]
+  },
+  {
+    "id": "c21",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "Tiny knots distinguish the harbors from the surrounding water.",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C19.2",
+        "note": "C19",
+        "number": 12,
+        "body": "Tiny knots distinguish the harbors from the surrounding water."
+      }
+    ]
+  },
+  {
+    "id": "c21",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "Tiny knots distinguish the harbors from the surrounding water.",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C19.1",
+        "note": "C19",
+        "number": 4,
+        "body": "The embroidered coastline uses chain stitch throughout the southern islands."
+      }
+    ]
+  },
+  {
+    "id": "c21",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "silver thread",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C19.3",
+        "note": "C19",
+        "number": 14,
+        "body": "A line of silver thread traces a shipping route that disappears beneath the silk border."
+      }
+    ]
+  },
+  {
+    "id": "c22",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "rigid panel",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C20.1",
+        "note": "C20",
+        "number": 1,
+        "body": "The current lending agreement requires a rigid panel as the travel support for the embroidered map."
+      }
+    ]
+  },
+  {
+    "id": "c22",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "rigid panel",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C20.1",
+        "note": "C20",
+        "number": 14,
+        "body": "The current lending agreement requires a rigid panel as the travel support for the embroidered map."
+      }
+    ]
+  },
+  {
+    "id": "c22",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "rigid panel",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C20.1",
+        "note": "C20",
+        "number": 1,
+        "body": "The current lending agreement requires a rigid panel as the travel support for the embroidered map."
+      }
+    ]
+  },
+  {
+    "id": "c22",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "rigid panel",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C20.1",
+        "note": "C20",
+        "number": 12,
+        "body": "The current lending agreement requires a rigid panel as the travel support for the embroidered map."
+      }
+    ]
+  },
+  {
+    "id": "c23",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "green filter",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C17.1",
+        "note": "C17",
+        "number": 4,
+        "body": "A green filter sits below the stage to improve contrast in pale fibers."
+      }
+    ]
+  },
+  {
+    "id": "c23",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "green filter",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C17.1",
+        "note": "C17",
+        "number": 6,
+        "body": "A green filter sits below the stage to improve contrast in pale fibers."
+      }
+    ]
+  },
+  {
+    "id": "c23",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "green filter",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C17.1",
+        "note": "C17",
+        "number": 13,
+        "body": "A green filter sits below the stage to improve contrast in pale fibers."
+      }
+    ]
+  },
+  {
+    "id": "c23",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "green filter",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C17.1",
+        "note": "C17",
+        "number": 6,
+        "body": "A green filter sits below the stage to improve contrast in pale fibers."
+      }
+    ]
+  },
+  {
+    "id": "c24",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "12 metres",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C19.3",
+        "note": "C19",
+        "number": 3,
+        "body": "A line of silver thread traces a shipping route that disappears beneath the silk border."
+      }
+    ]
+  },
+  {
+    "id": "c24",
+    "method": "graph_fusion",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "12 metres",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C19.1",
+        "note": "C19",
+        "number": 3,
+        "body": "The embroidered coastline uses chain stitch throughout the southern islands."
+      }
+    ]
+  },
+  {
+    "id": "c24",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "sentences",
+    "text": "12 metres",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C19.3",
+        "note": "C19",
+        "number": 3,
+        "body": "A line of silver thread traces a shipping route that disappears beneath the silk border."
+      }
+    ]
+  },
+  {
+    "id": "c24",
+    "method": "bm25",
+    "model": "3B",
+    "condition": "relabel",
+    "text": "12 metres",
+    "status": "ok",
+    "quotes": [
+      {
+        "id": "C20.3",
+        "note": "C20",
+        "number": 3,
+        "body": "A removable cover keeps loose fibers clear of the outer crate."
+      }
+    ]
+  }
+]

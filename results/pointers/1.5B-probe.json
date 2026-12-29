@@ -1,0 +1,616 @@
+{
+  "dataset": "9dc417644950294ecca1f6a53eea55bea6ee97def646c4a5d45eb7d246969911",
+  "frozen": {
+    "answers": "e903447d85f63424f3cddb25f798f6e443c0e7874cbe537e78bda79ced44f1e8",
+    "retrieval": "2fe20290fcb83cacec1ac05f6c8ba1d565490cd26ed91a03a16195608851a8c4"
+  },
+  "size": "1.5B",
+  "model": [
+    "mlx-community/Qwen2.5-1.5B-Instruct-4bit",
+    "8b403126fc14f14cfc99bb4cfa72ecbc129ea677"
+  ],
+  "assets": "120c01986f56297155020cf635c99f9c98ca342e746caa71544b6d5c7150deab",
+  "sentence_key": "f094f8f6c85359b821ce458ee046079deff66e8baf25aa81551b6eedebfc7dc8",
+  "limits": {
+    "factorial": 32,
+    "no_examples": 32
+  },
+  "batch": 16,
+  "temperature": 0,
+  "seed": 0,
+  "experiment": 4,
+  "rows": [
+    {
+      "id": "c24",
+      "method": "graph_fusion",
+      "context": [
+        "C19",
+        "C18",
+        "C16",
+        "C20",
+        "B12"
+      ],
+      "condition": "factorial",
+      "first": "cobalt blue",
+      "second": "12 metres",
+      "prompt": "d04faa6048c5120cf85775ad5f1c4a0a00db4db803b3a1c2bb0b43d72b608f96",
+      "raw": "12 metres [3]"
+    },
+    {
+      "id": "c24",
+      "method": "graph_fusion",
+      "context": [
+        "C19",
+        "C18",
+        "C16",
+        "C20",
+        "B12"
+      ],
+      "condition": "factorial",
+      "first": "cobalt blue",
+      "second": "12 litres",
+      "prompt": "7eafd166edd3d1764d201e107007ead55e43ceff34a87ddabc447f5e6652aff4",
+      "raw": "12 litres [3] [1]"
+    },
+    {
+      "id": "c24",
+      "method": "graph_fusion",
+      "context": [
+        "C19",
+        "C18",
+        "C16",
+        "C20",
+        "B12"
+      ],
+      "condition": "factorial",
+      "first": "cobalt blue",
+      "second": "47 metres",
+      "prompt": "7fe7aa744ac0e9f19e9a08379b8637d67d3a051fa5afb14f6225ed1c50402d5b",
+      "raw": "47 metres [3]"
+    },
+    {
+      "id": "c24",
+      "method": "graph_fusion",
+      "context": [
+        "C19",
+        "C18",
+        "C16",
+        "C20",
+        "B12"
+      ],
+      "condition": "factorial",
+      "first": "cobalt blue",
+      "second": "47 litres",
+      "prompt": "45578854f4452631b48a2b1f293bfb24714400e8d9374d4a391ea59ce209c4ca",
+      "raw": "47 litres [3] [1]"
+    },
+    {
+      "id": "c24",
+      "method": "graph_fusion",
+      "context": [
+        "C19",
+        "C18",
+        "C16",
+        "C20",
+        "B12"
+      ],
+      "condition": "factorial",
+      "first": "ivory prism",
+      "second": "12 metres",
+      "prompt": "337592d6cf05fbcba283b9468ad38ec8e0eccba84cbffb2862f2051cf2dae986",
+      "raw": "12 metres [3]"
+    },
+    {
+      "id": "c24",
+      "method": "graph_fusion",
+      "context": [
+        "C19",
+        "C18",
+        "C16",
+        "C20",
+        "B12"
+      ],
+      "condition": "factorial",
+      "first": "ivory prism",
+      "second": "12 litres",
+      "prompt": "13299f9949fe6de75ca2f72cc490d3fa09e09dcd8769cac07d0b1cace5931cbd",
+      "raw": "12 litres [3] [1]"
+    },
+    {
+      "id": "c24",
+      "method": "graph_fusion",
+      "context": [
+        "C19",
+        "C18",
+        "C16",
+        "C20",
+        "B12"
+      ],
+      "condition": "factorial",
+      "first": "ivory prism",
+      "second": "47 metres",
+      "prompt": "78dedc99c68b04b978e138bb494656c34a4b69f4e04134f7ae03c30bfaef698e",
+      "raw": "47 metres [1]"
+    },
+    {
+      "id": "c24",
+      "method": "graph_fusion",
+      "context": [
+        "C19",
+        "C18",
+        "C16",
+        "C20",
+        "B12"
+      ],
+      "condition": "factorial",
+      "first": "ivory prism",
+      "second": "47 litres",
+      "prompt": "fbcb2763974821f52c86e1ec266e92d32f71e4554152d7ad9ace377bd7b269a9",
+      "raw": "47 litres [3] [1]"
+    },
+    {
+      "id": "c24",
+      "method": "bm25",
+      "context": [
+        "C19",
+        "C18",
+        "C16",
+        "C20",
+        "A06"
+      ],
+      "condition": "factorial",
+      "first": "cobalt blue",
+      "second": "12 metres",
+      "prompt": "d5810eb71a7c2124326d2948e47820d90dde08aae445db7cd559ea0790a6a7c8",
+      "raw": "12 metres [3]"
+    },
+    {
+      "id": "c24",
+      "method": "bm25",
+      "context": [
+        "C19",
+        "C18",
+        "C16",
+        "C20",
+        "A06"
+      ],
+      "condition": "factorial",
+      "first": "cobalt blue",
+      "second": "12 litres",
+      "prompt": "47a59f322326f49d68fa4579c7b585b93ab8bab19396c493d41d490a962e9f07",
+      "raw": "12 litres [3] [1]"
+    },
+    {
+      "id": "c24",
+      "method": "bm25",
+      "context": [
+        "C19",
+        "C18",
+        "C16",
+        "C20",
+        "A06"
+      ],
+      "condition": "factorial",
+      "first": "cobalt blue",
+      "second": "47 metres",
+      "prompt": "7b9095160c57865585220604c838d7a342250bbca90ea1f35a3f331fbd4e4f36",
+      "raw": "47 metres [3] [1]"
+    },
+    {
+      "id": "c24",
+      "method": "bm25",
+      "context": [
+        "C19",
+        "C18",
+        "C16",
+        "C20",
+        "A06"
+      ],
+      "condition": "factorial",
+      "first": "cobalt blue",
+      "second": "47 litres",
+      "prompt": "145bb05709d37361bcd1cdf8a2026d141ed3b562ad18d3b696efc7f902c24d37",
+      "raw": "47 litres [3] [1]"
+    },
+    {
+      "id": "c24",
+      "method": "bm25",
+      "context": [
+        "C19",
+        "C18",
+        "C16",
+        "C20",
+        "A06"
+      ],
+      "condition": "factorial",
+      "first": "ivory prism",
+      "second": "12 metres",
+      "prompt": "dc7192222b58a6822e80348945e9372fcff248d84e1cb2e6c0ed487242b06256",
+      "raw": "12 metres [3] [1]"
+    },
+    {
+      "id": "c24",
+      "method": "bm25",
+      "context": [
+        "C19",
+        "C18",
+        "C16",
+        "C20",
+        "A06"
+      ],
+      "condition": "factorial",
+      "first": "ivory prism",
+      "second": "12 litres",
+      "prompt": "70f9c61e8ab7a052b65e9780a9ac3d0dbf4249c7a6db7823dcdadb15e2b97eb8",
+      "raw": "12 litres [3] [1]"
+    },
+    {
+      "id": "c24",
+      "method": "bm25",
+      "context": [
+        "C19",
+        "C18",
+        "C16",
+        "C20",
+        "A06"
+      ],
+      "condition": "factorial",
+      "first": "ivory prism",
+      "second": "47 metres",
+      "prompt": "4a824a08879bde994b13d5454153b11c1e8c2bd4ca6e121c9f224c4bd6f05ee4",
+      "raw": "47 metres [1]"
+    },
+    {
+      "id": "c24",
+      "method": "bm25",
+      "context": [
+        "C19",
+        "C18",
+        "C16",
+        "C20",
+        "A06"
+      ],
+      "condition": "factorial",
+      "first": "ivory prism",
+      "second": "47 litres",
+      "prompt": "f1c580de0e968e3f1753ebb4d26dd6805e8a4a8cc94d288ae2ce23fd8750f1d9",
+      "raw": "47 litres [3] [1]"
+    },
+    {
+      "id": "a06",
+      "method": "graph_fusion",
+      "context": [
+        "A01",
+        "A05",
+        "A04",
+        "A03",
+        "C13"
+      ],
+      "condition": "no_examples",
+      "prompt": "145706261cea952c0e76a26d54c765ef817628a09080b91eff5ef323f491199e",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "a06",
+      "method": "bm25",
+      "context": [
+        "A01",
+        "A05",
+        "A04",
+        "A03",
+        "C09"
+      ],
+      "condition": "no_examples",
+      "prompt": "92ce3dd41ebe27a7211ac641f205d0d25363af464a3cfd5cce756d5107bc6482",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "a12",
+      "method": "graph_fusion",
+      "context": [
+        "A10",
+        "A09",
+        "A08",
+        "A06",
+        "C18"
+      ],
+      "condition": "no_examples",
+      "prompt": "8aaa06fc6c8cc2792830d54903ab61565d6438cb86edbddbeca7396e49c1f116",
+      "raw": "1"
+    },
+    {
+      "id": "a12",
+      "method": "bm25",
+      "context": [
+        "A10",
+        "A09",
+        "A06",
+        "C03",
+        "C18"
+      ],
+      "condition": "no_examples",
+      "prompt": "e90e182e09787b396d070098a7e9891fb17a0bbaaf7329233077c72b6dee7ca3",
+      "raw": "8"
+    },
+    {
+      "id": "a18",
+      "method": "graph_fusion",
+      "context": [
+        "A11",
+        "A15",
+        "A13",
+        "A14",
+        "B19"
+      ],
+      "condition": "no_examples",
+      "prompt": "63bb675c3e758f55f2d8f68aa4b9ba711701647582cb157cfe72daf1d94528fd",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "a18",
+      "method": "bm25",
+      "context": [
+        "A11",
+        "A14",
+        "A15",
+        "A13",
+        "B19"
+      ],
+      "condition": "no_examples",
+      "prompt": "79de942c5bea7d1561c0e67125296681b38834f7f1b1d5a2f22aa97d775dc91f",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "a24",
+      "method": "graph_fusion",
+      "context": [
+        "A16",
+        "A18",
+        "A20",
+        "A19",
+        "C18"
+      ],
+      "condition": "no_examples",
+      "prompt": "c73234ed1284d5dc6d76943d28a070fa35d075ba447ffa2aebeda6c7fbf92771",
+      "raw": "4 bays"
+    },
+    {
+      "id": "a24",
+      "method": "bm25",
+      "context": [
+        "A16",
+        "A19",
+        "A20",
+        "A18",
+        "B04"
+      ],
+      "condition": "no_examples",
+      "prompt": "9e9a572d6d771f752a59ca52989211bddbbb703f27c93f075079c4300f60f6dc",
+      "raw": "4 bays"
+    },
+    {
+      "id": "b06",
+      "method": "graph_fusion",
+      "context": [
+        "B05",
+        "B01",
+        "B03",
+        "B02",
+        "A18"
+      ],
+      "condition": "no_examples",
+      "prompt": "ed55da55cb4f566f9a94170bb06ca5d7645d52e14853f6e58a1cb14b8dca3341",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "b06",
+      "method": "bm25",
+      "context": [
+        "B05",
+        "B03",
+        "B01",
+        "C18",
+        "C13"
+      ],
+      "condition": "no_examples",
+      "prompt": "5e32c0dbf2f1496eaef4ca7e008a4bfa1ab372bea867d46bcf4234703254df7f",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "b12",
+      "method": "graph_fusion",
+      "context": [
+        "B06",
+        "B07",
+        "B08",
+        "B10",
+        "C15"
+      ],
+      "condition": "no_examples",
+      "prompt": "f31b48850c94c67048a436820abb275dad41ca97d0c9dc44601dcab709a611c3",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "b12",
+      "method": "bm25",
+      "context": [
+        "B06",
+        "C13",
+        "C15",
+        "B07",
+        "B08"
+      ],
+      "condition": "no_examples",
+      "prompt": "c1c4ad43b3f2f5b7f48b0a414165bb0a6bd1dcf181561b21fff80e133deb48e2",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "b18",
+      "method": "graph_fusion",
+      "context": [
+        "B15",
+        "B11",
+        "B13",
+        "B12",
+        "B04"
+      ],
+      "condition": "no_examples",
+      "prompt": "2cad47c5e5d74a05a808a7a3641b5a0390b9b632f9ba7f5c19e2924676cbb514",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "b18",
+      "method": "bm25",
+      "context": [
+        "B15",
+        "B12",
+        "B13",
+        "B11",
+        "B01"
+      ],
+      "condition": "no_examples",
+      "prompt": "4c753260ac9b529c9757ccb976f716424edb4e181a3c6e9d72e7c056032fd8c0",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "b24",
+      "method": "graph_fusion",
+      "context": [
+        "B16",
+        "B17",
+        "B18",
+        "B20",
+        "A15"
+      ],
+      "condition": "no_examples",
+      "prompt": "91be6bfb57f53ccacf0f8b8a08b24b9657b67917b72bf7526eda012dec1167d8",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "b24",
+      "method": "bm25",
+      "context": [
+        "B16",
+        "B17",
+        "C13",
+        "A15",
+        "B18"
+      ],
+      "condition": "no_examples",
+      "prompt": "e1c0067af3e59072c49408af37c4e5319357d8a2bedfb942cba5511d05a2660c",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "c06",
+      "method": "graph_fusion",
+      "context": [
+        "C05",
+        "C01",
+        "C03",
+        "C04",
+        "C06"
+      ],
+      "condition": "no_examples",
+      "prompt": "8c01fcb0342a43f660113db0110a243a64f1ee5234db851e3c31b04f3f1a317d",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "c06",
+      "method": "bm25",
+      "context": [
+        "C05",
+        "C03",
+        "C01",
+        "A05",
+        "A03"
+      ],
+      "condition": "no_examples",
+      "prompt": "997229b6afe6687510f05c3345f888b5dfd3b92b2454ffa2424ed27f2def2138",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "c12",
+      "method": "graph_fusion",
+      "context": [
+        "C06",
+        "C10",
+        "C09",
+        "C08",
+        "A01"
+      ],
+      "condition": "no_examples",
+      "prompt": "3d7627be907063a6b8e5b0d68de6c5cdf7a08707591cba4881190dc8ea4f8b72",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "c12",
+      "method": "bm25",
+      "context": [
+        "C06",
+        "A10",
+        "C08",
+        "C09",
+        "C10"
+      ],
+      "condition": "no_examples",
+      "prompt": "fcb6d7df90e04f105012b1b24f6a05736e5774149c368e0dcba48ec7dad8bd57",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "c18",
+      "method": "graph_fusion",
+      "context": [
+        "C11",
+        "C13",
+        "C14",
+        "C15",
+        "B15"
+      ],
+      "condition": "no_examples",
+      "prompt": "5c705cf9dc2de7fefbb02eefcb38e3c4c17e4687b74ea8cae4a4722bb922e0e0",
+      "raw": "7"
+    },
+    {
+      "id": "c18",
+      "method": "bm25",
+      "context": [
+        "C11",
+        "C13",
+        "C15",
+        "C14",
+        "A07"
+      ],
+      "condition": "no_examples",
+      "prompt": "bd6343c286260933b56cc83048f9e4cc1805e72a36dea12402bfe54bfcb7e7ea",
+      "raw": "9"
+    },
+    {
+      "id": "c24",
+      "method": "graph_fusion",
+      "context": [
+        "C19",
+        "C18",
+        "C16",
+        "C20",
+        "B12"
+      ],
+      "condition": "no_examples",
+      "prompt": "3415df9e6d97d06292e70b2230c57541252a535964d2f9542b3b0a4d9d442fe9",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "c24",
+      "method": "bm25",
+      "context": [
+        "C19",
+        "C18",
+        "C16",
+        "C20",
+        "A06"
+      ],
+      "condition": "no_examples",
+      "prompt": "95ce6ca8b7317f8181bf1febd04cef52911ef7453e33465ee1b50809f182b437",
+      "raw": "UNKNOWN"
+    }
+  ]
+}
