@@ -1,0 +1,42 @@
+groups:
+  - name: second-brain
+    rules:
+      - record: sb:requests:increase5m
+        expr: sum(increase(sb_requests_total{job="second-brain"}[5m]))
+      - record: sb:error_ratio:rate5m
+        expr: |
+          sum(increase(sb_requests_total{job="second-brain",outcome="error"}[5m]))
+          / clamp_min(sb:requests:increase5m, 1)
+      - record: sb:p95_seconds:rate5m
+        expr: |
+          histogram_quantile(0.95, sum by (stage, le) (
+            rate(sb_duration_seconds_bucket{job="second-brain"}[5m])
+          ))
+      - alert: SecondBrainUnavailable
+        expr: up{job="second-brain"} == 0 or sb_ready{job="second-brain"} == 0 or absent(up{job="second-brain"})
+        for: 30s
+        labels:
+          severity: critical
+        annotations:
+          summary: "Check API health, model initialization and Prometheus targets."
+      - alert: SecondBrainErrors
+        expr: sb:error_ratio:rate5m > 0.05 and sb:requests:increase5m >= 20
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Over 5% errors in five minutes. Inspect failed traces and in-flight work."
+      - alert: SecondBrainSlow
+        expr: sb:p95_seconds:rate5m{stage="total"} > 2 and on() sb:requests:increase5m >= 20
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Estimated p95 exceeds two seconds. Compare retrieval and generation in Jaeger."
+      - alert: SecondBrainEvidenceRejected
+        expr: sum(increase(sb_evidence_total{job="second-brain",result=~"missing_citation|invalid_citation|missing_span"}[5m])) >= 5
+        for: 30s
+        labels:
+          severity: warning
+        annotations:
+          summary: "Repeated citation or span checks failed. Review the evidence panel and rerun labeled evaluation."

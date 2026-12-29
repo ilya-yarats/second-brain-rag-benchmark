@@ -1,0 +1,1449 @@
+{
+  "dataset": "9dc417644950294ecca1f6a53eea55bea6ee97def646c4a5d45eb7d246969911",
+  "mode": "extractive",
+  "model": "TinyRoBERTa SQuAD2 · INT8",
+  "retriever": "BM25",
+  "summary": {
+    "total": 72,
+    "answerable": 60,
+    "unanswerable": 12,
+    "answered": 53,
+    "coverage": 0.736111,
+    "complete5": 57,
+    "em": 28,
+    "citation_complete": 38,
+    "citations": 38,
+    "grounded": 26,
+    "abstain": 11,
+    "p50_ms": 70.12,
+    "p95_ms": 79.226
+  },
+  "cases": [
+    {
+      "id": "a01",
+      "status": "answered",
+      "answer": "eighteen metres",
+      "retrieved": [
+        "A01",
+        "A03",
+        "A05",
+        "A04",
+        "B08"
+      ],
+      "cited": [
+        "A01"
+      ],
+      "ms": 74.816,
+      "complete5": 1,
+      "em": 1,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 1
+    },
+    {
+      "id": "a02",
+      "status": "answered",
+      "answer": "leading axle",
+      "retrieved": [
+        "A03",
+        "A04",
+        "A01",
+        "A05",
+        "A16"
+      ],
+      "cited": [
+        "A03"
+      ],
+      "ms": 70.506,
+      "complete5": 1,
+      "em": 1,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 1
+    },
+    {
+      "id": "a03",
+      "status": "answered",
+      "answer": "blue folio",
+      "retrieved": [
+        "A03",
+        "A01",
+        "C03",
+        "A05",
+        "A04"
+      ],
+      "cited": [
+        "A03"
+      ],
+      "ms": 69.567,
+      "complete5": 1,
+      "em": 1,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 1
+    },
+    {
+      "id": "a04",
+      "status": "answered",
+      "answer": "thirty days",
+      "retrieved": [
+        "A05",
+        "A04",
+        "A01",
+        "A03",
+        "C07"
+      ],
+      "cited": [
+        "A05"
+      ],
+      "ms": 69.573,
+      "complete5": 1,
+      "em": 1,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 1
+    },
+    {
+      "id": "a05",
+      "status": "answered",
+      "answer": "Amber Reed label",
+      "retrieved": [
+        "A01",
+        "A03",
+        "A02",
+        "A05",
+        "A04"
+      ],
+      "cited": [
+        "A01"
+      ],
+      "ms": 72.962,
+      "complete5": 1,
+      "em": 0,
+      "citation_complete": 0,
+      "citations": 0,
+      "grounded": 0
+    },
+    {
+      "id": "a06",
+      "status": "abstained",
+      "answer": null,
+      "retrieved": [
+        "A01",
+        "A05",
+        "A04",
+        "A03",
+        "C09"
+      ],
+      "cited": [],
+      "ms": 68.953,
+      "abstain": 1
+    },
+    {
+      "id": "a07",
+      "status": "answered",
+      "answer": "eastern pier",
+      "retrieved": [
+        "A06",
+        "A10",
+        "A08",
+        "A09",
+        "A11"
+      ],
+      "cited": [
+        "A06"
+      ],
+      "ms": 73.295,
+      "complete5": 1,
+      "em": 1,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 1
+    },
+    {
+      "id": "a08",
+      "status": "answered",
+      "answer": "old ticket booth",
+      "retrieved": [
+        "A09",
+        "A06",
+        "A08",
+        "A10",
+        "A11"
+      ],
+      "cited": [
+        "A08"
+      ],
+      "ms": 72.055,
+      "complete5": 1,
+      "em": 1,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 1
+    },
+    {
+      "id": "a09",
+      "status": "answered",
+      "answer": "the last ferry",
+      "retrieved": [
+        "A08",
+        "A09",
+        "A10",
+        "A06",
+        "A15"
+      ],
+      "cited": [
+        "A08"
+      ],
+      "ms": 70.106,
+      "complete5": 1,
+      "em": 0,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 0
+    },
+    {
+      "id": "a10",
+      "status": "answered",
+      "answer": "orchard",
+      "retrieved": [
+        "A10",
+        "A09",
+        "A06",
+        "A08",
+        "B18"
+      ],
+      "cited": [
+        "A10"
+      ],
+      "ms": 74.494,
+      "complete5": 1,
+      "em": 0,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 0
+    },
+    {
+      "id": "a11",
+      "status": "abstained",
+      "answer": null,
+      "retrieved": [
+        "A06",
+        "A07",
+        "A09",
+        "A10",
+        "A08"
+      ],
+      "cited": [],
+      "ms": 79.226,
+      "complete5": 1,
+      "em": 0,
+      "citation_complete": 0,
+      "citations": 0,
+      "grounded": 0
+    },
+    {
+      "id": "a12",
+      "status": "abstained",
+      "answer": null,
+      "retrieved": [
+        "A10",
+        "A09",
+        "A06",
+        "C03",
+        "C18"
+      ],
+      "cited": [],
+      "ms": 75.729,
+      "abstain": 1
+    },
+    {
+      "id": "a13",
+      "status": "answered",
+      "answer": "three",
+      "retrieved": [
+        "A11",
+        "A13",
+        "A15",
+        "A14",
+        "C13"
+      ],
+      "cited": [
+        "A11"
+      ],
+      "ms": 69.796,
+      "complete5": 1,
+      "em": 0,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 0
+    },
+    {
+      "id": "a14",
+      "status": "abstained",
+      "answer": null,
+      "retrieved": [
+        "A13",
+        "A11",
+        "A15",
+        "A14",
+        "B19"
+      ],
+      "cited": [],
+      "ms": 72.566,
+      "complete5": 1,
+      "em": 0,
+      "citation_complete": 0,
+      "citations": 0,
+      "grounded": 0
+    },
+    {
+      "id": "a15",
+      "status": "abstained",
+      "answer": null,
+      "retrieved": [
+        "A13",
+        "A15",
+        "A14",
+        "A11",
+        "B18"
+      ],
+      "cited": [],
+      "ms": 70.373,
+      "complete5": 1,
+      "em": 0,
+      "citation_complete": 0,
+      "citations": 0,
+      "grounded": 0
+    },
+    {
+      "id": "a16",
+      "status": "answered",
+      "answer": "after every twelve trips",
+      "retrieved": [
+        "A15",
+        "A14",
+        "A13",
+        "A11",
+        "C05"
+      ],
+      "cited": [
+        "A14"
+      ],
+      "ms": 70.12,
+      "complete5": 1,
+      "em": 0,
+      "citation_complete": 0,
+      "citations": 0,
+      "grounded": 0
+    },
+    {
+      "id": "a17",
+      "status": "answered",
+      "answer": "Veil",
+      "retrieved": [
+        "A11",
+        "A12",
+        "A13",
+        "A15",
+        "B17"
+      ],
+      "cited": [
+        "A11"
+      ],
+      "ms": 76.778,
+      "complete5": 1,
+      "em": 0,
+      "citation_complete": 0,
+      "citations": 0,
+      "grounded": 0
+    },
+    {
+      "id": "a18",
+      "status": "abstained",
+      "answer": null,
+      "retrieved": [
+        "A11",
+        "A14",
+        "A15",
+        "A13",
+        "B19"
+      ],
+      "cited": [],
+      "ms": 69.946,
+      "abstain": 1
+    },
+    {
+      "id": "a19",
+      "status": "answered",
+      "answer": "four",
+      "retrieved": [
+        "A16",
+        "A18",
+        "A20",
+        "A19",
+        "A13"
+      ],
+      "cited": [
+        "A16"
+      ],
+      "ms": 68.026,
+      "complete5": 1,
+      "em": 0,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 0
+    },
+    {
+      "id": "a20",
+      "status": "answered",
+      "answer": "mezzanine",
+      "retrieved": [
+        "A16",
+        "A07",
+        "A20",
+        "A18",
+        "A19"
+      ],
+      "cited": [
+        "A18"
+      ],
+      "ms": 67.393,
+      "complete5": 1,
+      "em": 1,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 1
+    },
+    {
+      "id": "a21",
+      "status": "answered",
+      "answer": "paper tag",
+      "retrieved": [
+        "A18",
+        "A16",
+        "A19",
+        "A20",
+        "B06"
+      ],
+      "cited": [
+        "A18"
+      ],
+      "ms": 73.637,
+      "complete5": 1,
+      "em": 0,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 0
+    },
+    {
+      "id": "a22",
+      "status": "answered",
+      "answer": "one",
+      "retrieved": [
+        "A19",
+        "A20",
+        "A18",
+        "A16",
+        "C13"
+      ],
+      "cited": [
+        "A20"
+      ],
+      "ms": 70.73,
+      "complete5": 1,
+      "em": 0,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 0
+    },
+    {
+      "id": "a23",
+      "status": "abstained",
+      "answer": null,
+      "retrieved": [
+        "A16",
+        "A18",
+        "A19",
+        "A20",
+        "A13"
+      ],
+      "cited": [],
+      "ms": 74.527,
+      "complete5": 0,
+      "em": 0,
+      "citation_complete": 0,
+      "citations": 0,
+      "grounded": 0
+    },
+    {
+      "id": "a24",
+      "status": "abstained",
+      "answer": null,
+      "retrieved": [
+        "A16",
+        "A19",
+        "A20",
+        "A18",
+        "B04"
+      ],
+      "cited": [],
+      "ms": 70.819,
+      "abstain": 1
+    },
+    {
+      "id": "b01",
+      "status": "answered",
+      "answer": "36 hours",
+      "retrieved": [
+        "B01",
+        "B07",
+        "C13",
+        "B02",
+        "B03"
+      ],
+      "cited": [
+        "B01"
+      ],
+      "ms": 65.175,
+      "complete5": 1,
+      "em": 1,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 1
+    },
+    {
+      "id": "b02",
+      "status": "abstained",
+      "answer": null,
+      "retrieved": [
+        "B02",
+        "B01",
+        "A07",
+        "B03",
+        "B05"
+      ],
+      "cited": [],
+      "ms": 68.838,
+      "complete5": 1,
+      "em": 0,
+      "citation_complete": 0,
+      "citations": 0,
+      "grounded": 0
+    },
+    {
+      "id": "b03",
+      "status": "answered",
+      "answer": "receipt ledger",
+      "retrieved": [
+        "B05",
+        "C06",
+        "B01",
+        "B04",
+        "C12"
+      ],
+      "cited": [
+        "B01"
+      ],
+      "ms": 66.576,
+      "complete5": 1,
+      "em": 1,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 1
+    },
+    {
+      "id": "b04",
+      "status": "answered",
+      "answer": "240",
+      "retrieved": [
+        "B03",
+        "B05",
+        "C05",
+        "B01",
+        "B02"
+      ],
+      "cited": [
+        "B03"
+      ],
+      "ms": 68.088,
+      "complete5": 1,
+      "em": 1,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 1
+    },
+    {
+      "id": "b05",
+      "status": "abstained",
+      "answer": null,
+      "retrieved": [
+        "B01",
+        "B02",
+        "B04",
+        "A09",
+        "B18"
+      ],
+      "cited": [],
+      "ms": 74.62,
+      "complete5": 1,
+      "em": 0,
+      "citation_complete": 0,
+      "citations": 0,
+      "grounded": 0
+    },
+    {
+      "id": "b06",
+      "status": "abstained",
+      "answer": null,
+      "retrieved": [
+        "B05",
+        "B03",
+        "B01",
+        "C18",
+        "C13"
+      ],
+      "cited": [],
+      "ms": 61.509,
+      "abstain": 1
+    },
+    {
+      "id": "b07",
+      "status": "answered",
+      "answer": "every 15 seconds",
+      "retrieved": [
+        "B06",
+        "B16",
+        "C13",
+        "B07",
+        "B10"
+      ],
+      "cited": [
+        "B06"
+      ],
+      "ms": 69.92,
+      "complete5": 1,
+      "em": 0,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 0
+    },
+    {
+      "id": "b08",
+      "status": "answered",
+      "answer": "cedar pool",
+      "retrieved": [
+        "B07",
+        "B12",
+        "C05",
+        "B18",
+        "B08"
+      ],
+      "cited": [
+        "B07"
+      ],
+      "ms": 74.51,
+      "complete5": 1,
+      "em": 0,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 0
+    },
+    {
+      "id": "b09",
+      "status": "answered",
+      "answer": "watermark",
+      "retrieved": [
+        "C13",
+        "B06",
+        "C15",
+        "C06",
+        "B08"
+      ],
+      "cited": [
+        "B06"
+      ],
+      "ms": 73.657,
+      "complete5": 1,
+      "em": 0,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 0
+    },
+    {
+      "id": "b10",
+      "status": "answered",
+      "answer": "three",
+      "retrieved": [
+        "B08",
+        "B10",
+        "A19",
+        "C13",
+        "B07"
+      ],
+      "cited": [
+        "B08"
+      ],
+      "ms": 80.512,
+      "complete5": 1,
+      "em": 1,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 1
+    },
+    {
+      "id": "b11",
+      "status": "answered",
+      "answer": "12",
+      "retrieved": [
+        "B07",
+        "B09",
+        "B05",
+        "B04",
+        "A09"
+      ],
+      "cited": [
+        "B09"
+      ],
+      "ms": 80.754,
+      "complete5": 1,
+      "em": 0,
+      "citation_complete": 0,
+      "citations": 0,
+      "grounded": 0
+    },
+    {
+      "id": "b12",
+      "status": "abstained",
+      "answer": null,
+      "retrieved": [
+        "B06",
+        "C13",
+        "C15",
+        "B07",
+        "B08"
+      ],
+      "cited": [],
+      "ms": 65.2,
+      "abstain": 1
+    },
+    {
+      "id": "b13",
+      "status": "answered",
+      "answer": "eight minutes",
+      "retrieved": [
+        "B11",
+        "C13",
+        "A14",
+        "B01",
+        "B15"
+      ],
+      "cited": [
+        "B11"
+      ],
+      "ms": 63.173,
+      "complete5": 1,
+      "em": 1,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 1
+    },
+    {
+      "id": "b14",
+      "status": "abstained",
+      "answer": null,
+      "retrieved": [
+        "B12",
+        "B11",
+        "B15",
+        "A13",
+        "B03"
+      ],
+      "cited": [],
+      "ms": 79.05,
+      "complete5": 1,
+      "em": 0,
+      "citation_complete": 0,
+      "citations": 0,
+      "grounded": 0
+    },
+    {
+      "id": "b15",
+      "status": "answered",
+      "answer": "failure domain",
+      "retrieved": [
+        "B11",
+        "B15",
+        "B13",
+        "B12",
+        "C13"
+      ],
+      "cited": [
+        "B11"
+      ],
+      "ms": 78.271,
+      "complete5": 1,
+      "em": 1,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 1
+    },
+    {
+      "id": "b16",
+      "status": "answered",
+      "answer": "four minutes",
+      "retrieved": [
+        "B13",
+        "B15",
+        "B12",
+        "B11",
+        "B03"
+      ],
+      "cited": [
+        "B13"
+      ],
+      "ms": 80.861,
+      "complete5": 1,
+      "em": 1,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 1
+    },
+    {
+      "id": "b17",
+      "status": "answered",
+      "answer": "archived drill reports",
+      "retrieved": [
+        "B14",
+        "B12",
+        "B13",
+        "B15",
+        "B04"
+      ],
+      "cited": [
+        "B15"
+      ],
+      "ms": 74.714,
+      "complete5": 1,
+      "em": 0,
+      "citation_complete": 0,
+      "citations": 0,
+      "grounded": 0
+    },
+    {
+      "id": "b18",
+      "status": "abstained",
+      "answer": null,
+      "retrieved": [
+        "B15",
+        "B12",
+        "B13",
+        "B11",
+        "B01"
+      ],
+      "cited": [],
+      "ms": 69.92,
+      "abstain": 1
+    },
+    {
+      "id": "b19",
+      "status": "answered",
+      "answer": "80 rows",
+      "retrieved": [
+        "B16",
+        "C13",
+        "A09",
+        "B04",
+        "B17"
+      ],
+      "cited": [
+        "B16"
+      ],
+      "ms": 70.736,
+      "complete5": 1,
+      "em": 1,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 1
+    },
+    {
+      "id": "b20",
+      "status": "answered",
+      "answer": "snapshots",
+      "retrieved": [
+        "B18",
+        "C17",
+        "B17",
+        "A07",
+        "B08"
+      ],
+      "cited": [
+        "B18"
+      ],
+      "ms": 76.526,
+      "complete5": 0,
+      "em": 0,
+      "citation_complete": 0,
+      "citations": 0,
+      "grounded": 0
+    },
+    {
+      "id": "b21",
+      "status": "abstained",
+      "answer": null,
+      "retrieved": [
+        "B17",
+        "B16",
+        "C13",
+        "B18",
+        "B20"
+      ],
+      "cited": [],
+      "ms": 68.688,
+      "complete5": 1,
+      "em": 0,
+      "citation_complete": 0,
+      "citations": 0,
+      "grounded": 0
+    },
+    {
+      "id": "b22",
+      "status": "answered",
+      "answer": "14",
+      "retrieved": [
+        "B18",
+        "B20",
+        "A05",
+        "B13",
+        "B03"
+      ],
+      "cited": [
+        "B18"
+      ],
+      "ms": 70.19,
+      "complete5": 1,
+      "em": 1,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 1
+    },
+    {
+      "id": "b23",
+      "status": "answered",
+      "answer": "90 minutes",
+      "retrieved": [
+        "B19",
+        "B17",
+        "B18",
+        "B10",
+        "B01"
+      ],
+      "cited": [
+        "B19"
+      ],
+      "ms": 76.342,
+      "complete5": 1,
+      "em": 1,
+      "citation_complete": 0,
+      "citations": 0,
+      "grounded": 0
+    },
+    {
+      "id": "b24",
+      "status": "abstained",
+      "answer": null,
+      "retrieved": [
+        "B16",
+        "B17",
+        "C13",
+        "A15",
+        "B18"
+      ],
+      "cited": [],
+      "ms": 65.498,
+      "abstain": 1
+    },
+    {
+      "id": "c01",
+      "status": "answered",
+      "answer": "twelve millimeters",
+      "retrieved": [
+        "C01",
+        "C05",
+        "C03",
+        "C04",
+        "C13"
+      ],
+      "cited": [
+        "C01"
+      ],
+      "ms": 70.39,
+      "complete5": 1,
+      "em": 1,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 1
+    },
+    {
+      "id": "c02",
+      "status": "answered",
+      "answer": "light meter",
+      "retrieved": [
+        "C01",
+        "C06",
+        "C04",
+        "C03",
+        "C12"
+      ],
+      "cited": [
+        "C03"
+      ],
+      "ms": 71.821,
+      "complete5": 1,
+      "em": 0,
+      "citation_complete": 0,
+      "citations": 0,
+      "grounded": 0
+    },
+    {
+      "id": "c03",
+      "status": "answered",
+      "answer": "tinted wax",
+      "retrieved": [
+        "C03",
+        "C05",
+        "C04",
+        "C01",
+        "A15"
+      ],
+      "cited": [
+        "C04"
+      ],
+      "ms": 74.459,
+      "complete5": 1,
+      "em": 1,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 1
+    },
+    {
+      "id": "c04",
+      "status": "answered",
+      "answer": "forty lux",
+      "retrieved": [
+        "C03",
+        "C05",
+        "C01",
+        "A14",
+        "C04"
+      ],
+      "cited": [
+        "C05"
+      ],
+      "ms": 72.725,
+      "complete5": 1,
+      "em": 1,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 1
+    },
+    {
+      "id": "c05",
+      "status": "answered",
+      "answer": "A hood",
+      "retrieved": [
+        "C01",
+        "C02",
+        "C05",
+        "C11",
+        "A13"
+      ],
+      "cited": [
+        "C05"
+      ],
+      "ms": 75.225,
+      "complete5": 1,
+      "em": 0,
+      "citation_complete": 0,
+      "citations": 0,
+      "grounded": 0
+    },
+    {
+      "id": "c06",
+      "status": "abstained",
+      "answer": null,
+      "retrieved": [
+        "C05",
+        "C03",
+        "C01",
+        "A05",
+        "A03"
+      ],
+      "cited": [],
+      "ms": 70.025,
+      "abstain": 1
+    },
+    {
+      "id": "c07",
+      "status": "answered",
+      "answer": "A cobalt bead",
+      "retrieved": [
+        "C06",
+        "C08",
+        "C10",
+        "C09",
+        "A13"
+      ],
+      "cited": [
+        "C06"
+      ],
+      "ms": 63.876,
+      "complete5": 1,
+      "em": 0,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 0
+    },
+    {
+      "id": "c08",
+      "status": "answered",
+      "answer": "star fracture",
+      "retrieved": [
+        "C06",
+        "C08",
+        "C09",
+        "C10",
+        "C17"
+      ],
+      "cited": [
+        "C06"
+      ],
+      "ms": 69.193,
+      "complete5": 1,
+      "em": 1,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 1
+    },
+    {
+      "id": "c09",
+      "status": "answered",
+      "answer": "Storage software",
+      "retrieved": [
+        "A07",
+        "B18",
+        "A05",
+        "A04",
+        "C14"
+      ],
+      "cited": [
+        "A05"
+      ],
+      "ms": 68.283,
+      "complete5": 0,
+      "em": 0,
+      "citation_complete": 0,
+      "citations": 0,
+      "grounded": 0
+    },
+    {
+      "id": "c10",
+      "status": "answered",
+      "answer": "directional horns",
+      "retrieved": [
+        "C08",
+        "C10",
+        "A02",
+        "A10",
+        "A04"
+      ],
+      "cited": [
+        "C10"
+      ],
+      "ms": 71.252,
+      "complete5": 1,
+      "em": 1,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 1
+    },
+    {
+      "id": "c11",
+      "status": "answered",
+      "answer": "cork wedges",
+      "retrieved": [
+        "C07",
+        "C06",
+        "A11",
+        "C10",
+        "C09"
+      ],
+      "cited": [
+        "C07"
+      ],
+      "ms": 76.981,
+      "complete5": 1,
+      "em": 1,
+      "citation_complete": 0,
+      "citations": 0,
+      "grounded": 0
+    },
+    {
+      "id": "c12",
+      "status": "answered",
+      "answer": "star",
+      "retrieved": [
+        "C06",
+        "A10",
+        "C08",
+        "C09",
+        "C10"
+      ],
+      "cited": [
+        "C06"
+      ],
+      "ms": 66.986,
+      "abstain": 0
+    },
+    {
+      "id": "c13",
+      "status": "answered",
+      "answer": "nine",
+      "retrieved": [
+        "C11",
+        "C13",
+        "C15",
+        "C14",
+        "A07"
+      ],
+      "cited": [
+        "C11"
+      ],
+      "ms": 65.159,
+      "complete5": 1,
+      "em": 1,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 1
+    },
+    {
+      "id": "c14",
+      "status": "answered",
+      "answer": "frogs",
+      "retrieved": [
+        "C13",
+        "C15",
+        "B18",
+        "C11",
+        "C14"
+      ],
+      "cited": [
+        "C14"
+      ],
+      "ms": 69.344,
+      "complete5": 1,
+      "em": 0,
+      "citation_complete": 0,
+      "citations": 0,
+      "grounded": 0
+    },
+    {
+      "id": "c15",
+      "status": "answered",
+      "answer": "stiff splice",
+      "retrieved": [
+        "C14",
+        "C15",
+        "C13",
+        "C11",
+        "A01"
+      ],
+      "cited": [
+        "C14"
+      ],
+      "ms": 65.399,
+      "complete5": 1,
+      "em": 1,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 1
+    },
+    {
+      "id": "c16",
+      "status": "answered",
+      "answer": "marsh recordings by habitat type",
+      "retrieved": [
+        "C13",
+        "C15",
+        "B13",
+        "C11",
+        "C05"
+      ],
+      "cited": [
+        "C15"
+      ],
+      "ms": 62.323,
+      "complete5": 1,
+      "em": 0,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 0
+    },
+    {
+      "id": "c17",
+      "status": "answered",
+      "answer": "Juniper shed",
+      "retrieved": [
+        "C11",
+        "C12",
+        "C14",
+        "C13",
+        "A02"
+      ],
+      "cited": [
+        "A02"
+      ],
+      "ms": 68.611,
+      "complete5": 1,
+      "em": 0,
+      "citation_complete": 0,
+      "citations": 0,
+      "grounded": 0
+    },
+    {
+      "id": "c18",
+      "status": "abstained",
+      "answer": null,
+      "retrieved": [
+        "C11",
+        "C13",
+        "C15",
+        "C14",
+        "A07"
+      ],
+      "cited": [],
+      "ms": 66.57,
+      "abstain": 1
+    },
+    {
+      "id": "c19",
+      "status": "answered",
+      "answer": "six",
+      "retrieved": [
+        "C16",
+        "C19",
+        "C18",
+        "C20",
+        "C13"
+      ],
+      "cited": [
+        "C16"
+      ],
+      "ms": 63.783,
+      "complete5": 1,
+      "em": 1,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 1
+    },
+    {
+      "id": "c20",
+      "status": "answered",
+      "answer": "chain stitch",
+      "retrieved": [
+        "C19",
+        "C18",
+        "C16",
+        "C20",
+        "A07"
+      ],
+      "cited": [
+        "C19"
+      ],
+      "ms": 67.629,
+      "complete5": 1,
+      "em": 1,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 1
+    },
+    {
+      "id": "c21",
+      "status": "answered",
+      "answer": "Tiny knots",
+      "retrieved": [
+        "C18",
+        "C19",
+        "C16",
+        "C20",
+        "A07"
+      ],
+      "cited": [
+        "C19"
+      ],
+      "ms": 62.434,
+      "complete5": 1,
+      "em": 1,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 1
+    },
+    {
+      "id": "c22",
+      "status": "answered",
+      "answer": "a rigid panel",
+      "retrieved": [
+        "C20",
+        "C18",
+        "C19",
+        "C16",
+        "B14"
+      ],
+      "cited": [
+        "C20"
+      ],
+      "ms": 67.005,
+      "complete5": 1,
+      "em": 0,
+      "citation_complete": 1,
+      "citations": 1,
+      "grounded": 0
+    },
+    {
+      "id": "c23",
+      "status": "answered",
+      "answer": "A green filter",
+      "retrieved": [
+        "C16",
+        "C17",
+        "C19",
+        "C18",
+        "C20"
+      ],
+      "cited": [
+        "C17"
+      ],
+      "ms": 71.215,
+      "complete5": 1,
+      "em": 0,
+      "citation_complete": 0,
+      "citations": 0,
+      "grounded": 0
+    },
+    {
+      "id": "c24",
+      "status": "abstained",
+      "answer": null,
+      "retrieved": [
+        "C19",
+        "C18",
+        "C16",
+        "C20",
+        "A06"
+      ],
+      "cited": [],
+      "ms": 69.089,
+      "abstain": 1
+    }
+  ]
+}

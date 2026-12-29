@@ -34,8 +34,8 @@ class SecureRedirect(HTTPRedirectHandler):
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
-def verify(path, name):
-    size, expected = FILES[name]
+def verify(path, name, *, files=FILES):
+    size, expected = files[name]
     if not path.is_file() or path.stat().st_size != size:
         raise ValueError(f"Missing file or incorrect size for {name}")
     with path.open("rb") as stream:
@@ -43,9 +43,9 @@ def verify(path, name):
             raise ValueError(f"SHA-256 mismatch for {name}")
 
 
-def download(path, name):
+def download(path, name, *, files=FILES, revisions=REVISIONS):
     family, filename = name.split("/", 1)
-    repo, revision = REVISIONS[family]
+    repo, revision = revisions[family]
     url = f"https://huggingface.co/{repo}/resolve/{revision}/{filename}"
     path.parent.mkdir(parents=True, exist_ok=True)
     print(f"Downloading {name}", flush=True)
@@ -54,11 +54,11 @@ def download(path, name):
         try:
             with build_opener(SecureRedirect).open(url, timeout=120) as response:
                 while block := response.read(1024 * 1024):
-                    if out.tell() + len(block) > FILES[name][0]:
+                    if out.tell() + len(block) > files[name][0]:
                         raise ValueError(f"Oversized download for {name}")
                     out.write(block)
             out.flush()
-            verify(tmp, name)
+            verify(tmp, name, files=files)
             path.hardlink_to(tmp)  # Atomic install without overwriting an existing file.
         finally:
             tmp.unlink(missing_ok=True)

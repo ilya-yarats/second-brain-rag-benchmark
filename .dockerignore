@@ -1,0 +1,14 @@
+# Use an allowlist so local notes, labels, model caches and credentials stay out.
+**
+!dataio.py
+!models.py
+!reader.py
+!search.py
+!data/notes.json
+!service/requirements.txt
+!service/*.py
+service/evaluate.py
+!service/static/*.html
+!service/static/*.js
+!service/static/*.css
+!service/static/*.svg

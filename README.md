@@ -1,4 +1,25 @@
-# Second Brain · RAG benchmark
+# Second Brain · Question answering and RAG evaluation
+
+[![Live QA service](https://github.com/ilya-yarats/second-brain-rag-benchmark/actions/workflows/service.yml/badge.svg)](https://github.com/ilya-yarats/second-brain-rag-benchmark/actions/workflows/service.yml)
+[![RAG regression](https://github.com/ilya-yarats/second-brain-rag-benchmark/actions/workflows/rag-regression.yml/badge.svg)](https://github.com/ilya-yarats/second-brain-rag-benchmark/actions/workflows/rag-regression.yml)
+
+**An answer can be right for the wrong reason.** One note says that recovery drills run in the Thistle enclave. Another sets a 90-minute grace period there. The reader returned *90 minutes* and cited only the second note. I built a local service to trace that failure from retrieval to the answer a user sees.
+
+[Run the service](service/README.md) · [Compare five HTTP runs](results/service/README.md) · [Inspect the evidence check](service/engine.py) · [Original RAG benchmark](#rag-benchmark)
+
+```sh
+git clone https://github.com/ilya-yarats/second-brain-rag-benchmark.git
+cd second-brain-rag-benchmark
+docker compose up --build -d
+```
+
+Open the [local console](http://127.0.0.1:8000) and choose **Two sources**. The CPU reader combines the linked notes before extracting the answer. Copy the trace ID into [Jaeger](http://127.0.0.1:16686) or watch request rates, latency and evidence checks in [Grafana](http://127.0.0.1:3000). The first build downloads the model. No API key is needed.
+
+![The console answers 90 minutes, cites the cleanup and recovery notes, and shows measured latency and the three stages of the request.](results/service/console.png)
+
+On this synthetic fixture, pairing raised exact citation matches from **38 to 42 out of 60**. Only **27** responses matched both the answer and the complete source set. [See the failure cases and measured latency](results/service/README.md). The same 72 questions were used during development. An optional Qwen reader runs locally on Apple silicon.
+
+## RAG benchmark
 
 **When a retrieval system finds every source, can a small model use the evidence?**
 

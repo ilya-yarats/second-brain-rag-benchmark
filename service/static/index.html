@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Second Brain · Retrieval console</title>
+  <link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/style.css">
+  <script defer src="/static/app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap row">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+        <rect width="34" height="34" rx="9" fill="#304ed5"/>
+        <g stroke="white" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill="none">
+          <path d="M6 12 17 6.5 28 12 17 17.5Z"/>
+          <path d="m6 17 11 5.5L28 17M6 22l11 5.5L28 22"/>
+        </g>
+      </svg>
+      <strong>Second Brain</strong><span class="context">Retrieval console</span>
+      <nav class="row" aria-label="Resources">
+        <a href="/metrics" target="_blank" rel="noopener">Metrics ↗</a>
+        <a href="https://github.com/ilya-yarats/second-brain-rag-benchmark" target="_blank" rel="noreferrer">GitHub ↗</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section aria-labelledby="ask-title">
+      <div class="row split heading">
+        <h1 id="ask-title">Ask the notebook</h1>
+        <span class="row" id="corpus">Synthetic notes</span>
+      </div>
+      <form id="ask-form">
+        <textarea id="question" rows="2" aria-label="Question about the notes" placeholder="Ask a question about the notes" required maxlength="500">How long does the Copperfin receipt ledger retain event identifiers?</textarea>
+        <button id="ask" type="submit">Ask <span aria-hidden="true">↗</span></button>
+      </form>
+      <div class="row examples" id="examples">
+        <span>Try</span>
+        <button type="button">Retention</button>
+        <button type="button">Escalation</button>
+        <button type="button">Two sources</button>
+        <button type="button">Off topic</button>
+      </div>
+      <p role="alert" id="error" hidden></p>
+      <section class="answer" id="answer" aria-live="polite">
+        <svg id="contours" viewBox="0 0 250 140" aria-hidden="true"></svg>
+        <h2 class="label" id="outcome">Explore the notes</h2>
+        <div id="answer-text">Where did the answer come from?</div>
+        <p id="previous" hidden></p><p id="explanation">Ask a question to see the answer, its sources and a timing breakdown.</p>
+      </section>
+      <section id="evidence" hidden>
+        <div class="row split">
+          <h2>Retrieved notes</h2>
+          <span id="count"></span>
+        </div>
+        <div id="notes"></div>
+      </section>
+      <div id="hint">
+        <h2>What to look for</h2>
+        <p>The notes cover fictional transit, software and museum operations. Try <b>Escalation</b> to see which response policy the reader selects.</p>
+        <p>Check the highlighted passage. A word-for-word match alone can still support the wrong answer.</p>
+      </div>
+    </section>
+    <aside aria-label="Monitoring">
+      <section class="panel">
+        <div class="row split">
+          <h2>Service monitor</h2>
+          <span id="health" role="status">Connecting</span>
+        </div>
+        <div id="stats">
+          <div>Requests<strong id="requests">—</strong></div>
+          <div>p95 latency<strong id="p95">—</strong></div>
+        </div>
+        <div class="history">
+          <svg id="spark" viewBox="0 0 300 50" preserveAspectRatio="none" aria-hidden="true"></svg>
+          <span id="samples">Waiting for requests</span>
+        </div>
+        <dl id="counts">
+          <div><dt>Answered</dt><dd id="answered">—</dd></div>
+          <div><dt>Abstained</dt><dd id="abstained">—</dd></div>
+          <div><dt>Errors</dt><dd id="errors">—</dd></div>
+        </dl>
+        <dl class="config">
+          <div><dt id="reader-label">Reader</dt><dd id="model">—</dd></div>
+          <div><dt>Retrieval</dt><dd id="retriever">—</dd></div>
+        </dl>
+      </section>
+      <section class="panel">
+        <div class="row split">
+          <h2>Request trace</h2>
+          <strong id="total"></strong>
+        </div>
+        <p id="waiting">Stage timings appear when the reader finishes.</p>
+        <div id="trace" hidden>
+          <dl id="stages"></dl>
+          <div class="row split trace-label">
+            <span class="label">Trace ID</span>
+            <button type="button" id="copy">Copy</button>
+          </div>
+          <code id="trace-id"></code>
+        </div>
+      </section>
+    </aside>
+  </main>
+</body>
+</html>

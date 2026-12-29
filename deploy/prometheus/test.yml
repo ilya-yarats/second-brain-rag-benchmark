@@ -1,0 +1,72 @@
+rule_files: [rules.yml]
+evaluation_interval: 15s
+tests:
+  - name: A failed scrape must persist for 30 seconds
+    interval: 15s
+    input_series:
+      - series: 'up{job="second-brain",instance="api:8000"}'
+        values: '1 0 0 0 1'
+    alert_rule_test:
+      - eval_time: 30s
+        alertname: SecondBrainUnavailable
+        exp_alerts: []
+      - eval_time: 45s
+        alertname: SecondBrainUnavailable
+        exp_alerts:
+          - exp_labels: {job: second-brain, instance: "api:8000", severity: critical}
+            exp_annotations:
+              summary: "Check API health, model initialization and Prometheus targets."
+      - eval_time: 1m
+        alertname: SecondBrainUnavailable
+        exp_alerts: []
+
+  - name: Errors and slow responses must clear the traffic floor
+    interval: 15s
+    input_series:
+      - series: 'sb_requests_total{job="second-brain",outcome="error"}'
+        values: '0+1x20'
+      - series: 'sb_requests_total{job="second-brain",outcome="abstained"}'
+        values: '0+1x20'
+      - series: 'sb_duration_seconds_bucket{job="second-brain",stage="total",le="2"}'
+        values: '0+1x20'
+      - series: 'sb_duration_seconds_bucket{job="second-brain",stage="total",le="5"}'
+        values: '0+2x20'
+      - series: 'sb_duration_seconds_bucket{job="second-brain",stage="total",le="+Inf"}'
+        values: '0+2x20'
+      - series: 'sb_evidence_total{job="second-brain",result="no_answer"}'
+        values: '0+1x20'
+    alert_rule_test:
+      - eval_time: 2m
+        alertname: SecondBrainErrors
+        exp_alerts: []
+      - eval_time: 2m
+        alertname: SecondBrainSlow
+        exp_alerts: []
+      - eval_time: 5m
+        alertname: SecondBrainErrors
+        exp_alerts:
+          - exp_labels: {severity: warning}
+            exp_annotations:
+              summary: "Over 5% errors in five minutes. Inspect failed traces and in-flight work."
+      - eval_time: 5m
+        alertname: SecondBrainSlow
+        exp_alerts:
+          - exp_labels: {severity: warning, stage: total}
+            exp_annotations:
+              summary: "Estimated p95 exceeds two seconds. Compare retrieval and generation in Jaeger."
+      - eval_time: 5m
+        alertname: SecondBrainEvidenceRejected
+        exp_alerts: []
+
+  - name: Repeated invalid references should trigger investigation
+    interval: 15s
+    input_series:
+      - series: 'sb_evidence_total{job="second-brain",result="invalid_citation"}'
+        values: '0+1x20'
+    alert_rule_test:
+      - eval_time: 5m
+        alertname: SecondBrainEvidenceRejected
+        exp_alerts:
+          - exp_labels: {severity: warning}
+            exp_annotations:
+              summary: "Repeated citation or span checks failed. Review the evidence panel and rerun labeled evaluation."
