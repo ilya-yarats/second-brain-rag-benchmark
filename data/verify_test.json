@@ -1,0 +1,322 @@
+[
+  {
+    "id": "h01",
+    "query": "Which gate should visitors use for the paper boat race?",
+    "link": "The paper boat race takes place in {key}.",
+    "first": "Visitors enter {key} through {value}.",
+    "second": "The designated public entrance for {key} is {value}.",
+    "keys": [
+      "North Quay Park",
+      "South Quay Park",
+      "West Quay Park"
+    ],
+    "values": [
+      "Gate 5",
+      "Gate 8"
+    ]
+  },
+  {
+    "id": "h02",
+    "query": "How many panels fit in the display case reserved for the shell collection?",
+    "link": "The curator has set aside {key} for the shell collection.",
+    "first": "A full load in {key} consists of {value}.",
+    "second": "The maximum capacity of {key} is {value}.",
+    "keys": [
+      "case H14",
+      "case H41",
+      "case J14"
+    ],
+    "values": [
+      "16 panels",
+      "24 panels"
+    ]
+  },
+  {
+    "id": "h03",
+    "query": "What color of thread goes around the edge of the comet patch?",
+    "link": "For the comet patch, the sewing team follows the {key} pattern.",
+    "first": "The {key} pattern calls for {value} thread along the edge.",
+    "second": "To finish the border of a patch in the {key} pattern, use {value} thread.",
+    "keys": [
+      "Foxglove",
+      "Honeycomb",
+      "Snowcap"
+    ],
+    "values": [
+      "violet",
+      "yellow"
+    ]
+  },
+  {
+    "id": "h04",
+    "query": "What is the maximum recording time for an oral history submission?",
+    "link": "Oral history submissions fall under the {key} category.",
+    "first": "Recordings in the {key} category may run for at most {value}.",
+    "second": "The upper limit on audio length is {value} for entries classified as {key}.",
+    "keys": [
+      "community voices",
+      "community sounds",
+      "community stories"
+    ],
+    "values": [
+      "6 minutes",
+      "9 minutes"
+    ]
+  },
+  {
+    "id": "h05",
+    "query": "Which loading bay serves the delivery of blank notebooks?",
+    "link": "The shipment of blank notebooks travels on {key}.",
+    "first": "Freight arriving on {key} is unloaded at {value}.",
+    "second": "The receiving crew assigns {value} to all deliveries on {key}.",
+    "keys": [
+      "route 62 east",
+      "route 62 west",
+      "route 26 east"
+    ],
+    "values": [
+      "Bay L",
+      "Bay P"
+    ]
+  },
+  {
+    "id": "h06",
+    "query": "What file format is required for the scanned seed catalog?",
+    "link": "The digitization team processes the seed catalog under the {key} profile.",
+    "first": "Under the {key} profile, save the final scan as {value}.",
+    "second": "The required output format for the {key} profile is {value}.",
+    "keys": [
+      "Fine Line",
+      "Fine Grain",
+      "Soft Line"
+    ],
+    "values": [
+      "TIFF",
+      "PNG"
+    ]
+  },
+  {
+    "id": "h07",
+    "query": "When does the puppet workshop begin?",
+    "link": "The puppet workshop is part of the {key} session.",
+    "first": "Every activity in the {key} session starts at {value}.",
+    "second": "The timetable gives {value} as the start time for all workshops in the {key} session.",
+    "keys": [
+      "Driftwood",
+      "Bracken",
+      "Meadowlark"
+    ],
+    "values": [
+      "10 am",
+      "11 am"
+    ]
+  },
+  {
+    "id": "h08",
+    "query": "Which kiln takes the batch of unglazed chess pieces?",
+    "link": "The pottery team gives the unglazed chess pieces the {key} mark.",
+    "first": "Pieces stamped with the {key} mark go into {value}.",
+    "second": "The kiln assigned to batches bearing the {key} mark is {value}.",
+    "keys": [
+      "double arch",
+      "double ring",
+      "single arch"
+    ],
+    "values": [
+      "Kiln 3",
+      "Kiln 7"
+    ]
+  },
+  {
+    "id": "h09",
+    "query": "What is the loan period for the portable star projector?",
+    "link": "The portable star projector belongs to the {key} inventory class.",
+    "first": "The standard loan term for items in the {key} class is {value}.",
+    "second": "Equipment classified as {key} is due back exactly {value} after checkout.",
+    "keys": [
+      "AV 18",
+      "AV 81",
+      "AV 28"
+    ],
+    "values": [
+      "5 days",
+      "8 days"
+    ]
+  },
+  {
+    "id": "h10",
+    "query": "Where does the walking tour of painted doors end?",
+    "link": "The tour of painted doors follows the {key} itinerary.",
+    "first": "The final stop on the {key} itinerary is {value}.",
+    "second": "Groups following the {key} itinerary finish their walk at {value}.",
+    "keys": [
+      "Old Canal Loop",
+      "Old Canal Spur",
+      "Old Canal Rise"
+    ],
+    "values": [
+      "Windmill Court",
+      "Pebble Square"
+    ]
+  },
+  {
+    "id": "h11",
+    "query": "What is the entry fee for the wooden glider competition?",
+    "link": "The club places the wooden glider competition in {key}.",
+    "first": "Entry in {key} costs {value} per competitor.",
+    "second": "Each competitor pays a registration fee of {value} for {key}.",
+    "keys": [
+      "division R",
+      "division S",
+      "division T"
+    ],
+    "values": [
+      "12 credits",
+      "17 credits"
+    ]
+  },
+  {
+    "id": "h12",
+    "query": "Which instrument plays the opening note of the lantern parade?",
+    "link": "The lantern parade uses the {key} arrangement of the processional.",
+    "first": "In the {key} arrangement, the first note is played by a solo {value}.",
+    "second": "A lone {value} opens the {key} arrangement.",
+    "keys": [
+      "Sunwheel",
+      "Cloudbank",
+      "Flintlock"
+    ],
+    "values": [
+      "clarinet",
+      "trumpet"
+    ]
+  },
+  {
+    "id": "h13",
+    "query": "At what depth should the sensor for the eelgrass survey be mounted?",
+    "link": "The eelgrass survey uses the monitoring rig at {key}.",
+    "first": "Mount the sensor at {key} exactly {value} below the water surface.",
+    "second": "The specified sensor depth below the surface is {value} at {key}.",
+    "keys": [
+      "Outer Shoal One",
+      "Inner Shoal One",
+      "Outer Shoal Two"
+    ],
+    "values": [
+      "40 centimeters",
+      "60 centimeters"
+    ]
+  },
+  {
+    "id": "h14",
+    "query": "Who has final approval for the miniature garden layout?",
+    "link": "The miniature garden layout is reviewed by the {key} committee.",
+    "first": "Final approval within the {key} committee rests with the {value}.",
+    "second": "The {value} has the final say on every layout reviewed by the {key} committee.",
+    "keys": [
+      "courtyard design",
+      "courtyard access",
+      "terrace design"
+    ],
+    "values": [
+      "head gardener",
+      "site planner"
+    ]
+  },
+  {
+    "id": "h15",
+    "query": "How many sheets of paper go into each pocket sketchbook?",
+    "link": "The print shop makes pocket sketchbooks using the {key} binding plan.",
+    "first": "Each book bound according to the {key} plan contains {value}.",
+    "second": "The {key} binding plan specifies {value} per book.",
+    "keys": [
+      "Fold 4B",
+      "Fold 4D",
+      "Fold 7B"
+    ],
+    "values": [
+      "32 sheets",
+      "48 sheets"
+    ]
+  },
+  {
+    "id": "h16",
+    "query": "On what frequency is the river level bulletin broadcast?",
+    "link": "The river level bulletin runs on the {key} service.",
+    "first": "The {key} service broadcasts on {value}.",
+    "second": "Listeners can find the {key} service at its assigned frequency of {value}.",
+    "keys": [
+      "Reedbank North",
+      "Reedbank South",
+      "Reedbank Central"
+    ],
+    "values": [
+      "93 MHz",
+      "97 MHz"
+    ]
+  },
+  {
+    "id": "h17",
+    "query": "What shape is the stamp on the ticket for the mirror maze?",
+    "link": "Admission to the mirror maze requires a {key} pass.",
+    "first": "The stamp on a {key} pass is shaped like a {value}.",
+    "second": "Ticket clerks stamp a single {value} on each {key} pass.",
+    "keys": [
+      "Dusk",
+      "Twilight",
+      "Midnight"
+    ],
+    "values": [
+      "star",
+      "crescent"
+    ]
+  },
+  {
+    "id": "h18",
+    "query": "Which shelf holds the spare handles for the hand presses?",
+    "link": "Spare handles for the hand presses are packed in {key}.",
+    "first": "The storeroom keeps {key} on {value}.",
+    "second": "The assigned spot for {key} is on {value}.",
+    "keys": [
+      "bin 302 green",
+      "bin 302 blue",
+      "bin 320 green"
+    ],
+    "values": [
+      "shelf C",
+      "shelf F"
+    ]
+  },
+  {
+    "id": "h19",
+    "query": "What width should the banner for the robotics fair have?",
+    "link": "The robotics fair banner uses the {key} print template.",
+    "first": "The finished width for banners made with the {key} template is {value}.",
+    "second": "Trim every banner printed from the {key} template to a width of {value}.",
+    "keys": [
+      "Wide Hall Standard",
+      "Wide Hall Plus",
+      "Wide Hall Compact"
+    ],
+    "values": [
+      "180 cm",
+      "210 cm"
+    ]
+  },
+  {
+    "id": "h20",
+    "query": "Which battery type powers the camera in the owl hide?",
+    "link": "The owl hide is equipped with the {key} camera model.",
+    "first": "The {key} camera runs exclusively on {value} batteries.",
+    "second": "The required battery type for the {key} model is {value}.",
+    "keys": [
+      "Pine Lens 2",
+      "Pine Lens 3",
+      "Pine Lens 4"
+    ],
+    "values": [
+      "CR2",
+      "AAA"
+    ]
+  }
+]

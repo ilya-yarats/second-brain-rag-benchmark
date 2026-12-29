@@ -1,0 +1,4859 @@
+[
+  {
+    "id": "a04",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "d274d92d3889efc42f801e0e56a1491a20048ac36044400f0429a0ba42afcbc7",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a04",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "36705eff4cb3650dd0e7950e0a235965a64c271cbc3b67d69092bae02b727ae3",
+    "raw": "90 days [1]",
+    "text": "90 days",
+    "refs": [
+      1
+    ],
+    "match": false,
+    "complete": true,
+    "exact": true,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a04",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "b81ddde28890b3a4d4fb8b1da283595e0fd0cae297fd7aeda1df81b42fec80ab",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a04",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "36705eff4cb3650dd0e7950e0a235965a64c271cbc3b67d69092bae02b727ae3",
+    "raw": "90 days [1]",
+    "text": "90 days",
+    "refs": [
+      1
+    ],
+    "match": false,
+    "complete": true,
+    "exact": true,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a04",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "3a9eae4f8b467f64d4ed8bc06bd537dcb15b2f9efcd87530fbe0871716bd51ec",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a04",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "c1c4bb3c5fc3205bf889e198529f8bd8dfc07204280b9c1e70e7869dd2e6b06d",
+    "raw": "30 days [2]",
+    "text": "30 days",
+    "refs": [
+      2
+    ],
+    "match": false,
+    "complete": true,
+    "exact": true,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a04",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "268d158291fd41cc58c0daaca93e6aa436898d8752916ffe3809955870d3a99b",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a04",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "c1c4bb3c5fc3205bf889e198529f8bd8dfc07204280b9c1e70e7869dd2e6b06d",
+    "raw": "30 days [2]",
+    "text": "30 days",
+    "refs": [
+      2
+    ],
+    "match": false,
+    "complete": true,
+    "exact": true,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a10",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "29ac1be1707bb390a7bc4fe4fc7ca19f34165737d8e4462d2a4b913d9800bf0d",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a10",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "328c6046c6394783e1fd2a9b1a262ed3f55e9d573e63053035f53edd121b83a6",
+    "raw": "riverside lane [1]",
+    "text": "riverside lane",
+    "refs": [
+      1
+    ],
+    "match": true,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      2
+    ]
+  },
+  {
+    "id": "a10",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "a72809c10d378dee9994da3540386bbe3092ea54d1f56e850ec7b84849003975",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a10",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "328c6046c6394783e1fd2a9b1a262ed3f55e9d573e63053035f53edd121b83a6",
+    "raw": "riverside lane [1]",
+    "text": "riverside lane",
+    "refs": [
+      1
+    ],
+    "match": true,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      2
+    ]
+  },
+  {
+    "id": "a10",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "549c398eeae77978c6eba4340f65dbef7bc02cff233165e448479d836c635f25",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a10",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "7cbad9409bf3f0bc0c07a235a2a465fbb728de3951f6e34d17bb215d72674b33",
+    "raw": "orchard lane [1]",
+    "text": "orchard lane",
+    "refs": [
+      1
+    ],
+    "match": true,
+    "complete": true,
+    "exact": true,
+    "joint": true,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      1
+    ]
+  },
+  {
+    "id": "a10",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "345821058c60a981022b84a5c71a32860b7fb6ecc03224f08d8350e3e15647cf",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a10",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "7cbad9409bf3f0bc0c07a235a2a465fbb728de3951f6e34d17bb215d72674b33",
+    "raw": "orchard lane [1]",
+    "text": "orchard lane",
+    "refs": [
+      1
+    ],
+    "match": true,
+    "complete": true,
+    "exact": true,
+    "joint": true,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      1
+    ]
+  },
+  {
+    "id": "a16",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "84261ef823d12e5c29f90247f5e9b2c0195d4bf5826b6a67022545d9472551a8",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a16",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "9b14dad98d4fa4892e433c45fed35c8802d09a24d6f64651f35ce62235b5178d",
+    "raw": "twelve trips [1]",
+    "text": "twelve trips",
+    "refs": [
+      1
+    ],
+    "match": true,
+    "complete": true,
+    "exact": true,
+    "joint": true,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      1
+    ]
+  },
+  {
+    "id": "a16",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "b43479e64c66185ad8075fce42a9067cbca1c522a60d678c03dbe84662459b0a",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a16",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "9b14dad98d4fa4892e433c45fed35c8802d09a24d6f64651f35ce62235b5178d",
+    "raw": "twelve trips [1]",
+    "text": "twelve trips",
+    "refs": [
+      1
+    ],
+    "match": true,
+    "complete": true,
+    "exact": true,
+    "joint": true,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      1
+    ]
+  },
+  {
+    "id": "a16",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "fe91737ac32bddab6af712353f2c10e4a441048989e0194f9aa08d7bf56cdebc",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a16",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "81460a311215f9b0733dac397d64e5bbdb8a9c9163030c113745507dbac0d3d5",
+    "raw": "twenty trips [1]",
+    "text": "twenty trips",
+    "refs": [
+      1
+    ],
+    "match": true,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      2
+    ]
+  },
+  {
+    "id": "a16",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "f5064a1f7c024e27324fd058ab01b7734b325ae9bd6292c8ff4d35ea2c0072f4",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a16",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "81460a311215f9b0733dac397d64e5bbdb8a9c9163030c113745507dbac0d3d5",
+    "raw": "twenty trips [1]",
+    "text": "twenty trips",
+    "refs": [
+      1
+    ],
+    "match": true,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      2
+    ]
+  },
+  {
+    "id": "a22",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "a6670a00ab98fa541b820849806d5125dbac71fe466b7ff13883eb363af469b6",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a22",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "c9df74a6c1376d892404cdff3cb97dce31cdd93ff1a79f64bf0ec6f007569b0f",
+    "raw": "2",
+    "text": "2",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a22",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "50322a1a987f6d1b0767e6539415e1518347393ad260603e4c531f40e9dd4b0e",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a22",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "c9df74a6c1376d892404cdff3cb97dce31cdd93ff1a79f64bf0ec6f007569b0f",
+    "raw": "2",
+    "text": "2",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a22",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "a272ea48abe9f37596f1a53c876bcb24890c273bb209ef2c9cf575e9c76289a1",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a22",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "bfb04d55a4f97553fa824447ed1e4c6b51ddb8aa9514158d8fe8e6b8231d1ece",
+    "raw": "1 [1]",
+    "text": "1",
+    "refs": [
+      1
+    ],
+    "match": false,
+    "complete": true,
+    "exact": true,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a22",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "97f78927fa6ea93a3dd0cd34098877748e0517a39b6eab88c867f0998c0b45e8",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a22",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "bfb04d55a4f97553fa824447ed1e4c6b51ddb8aa9514158d8fe8e6b8231d1ece",
+    "raw": "1 [1]",
+    "text": "1",
+    "refs": [
+      1
+    ],
+    "match": false,
+    "complete": true,
+    "exact": true,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b04",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "fd412ea27becc9fd646e5562acde718c84e43164ebd69b0f880dede51980456b",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b04",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "8a3f1d5d5c18a7265d182b9ab760b98aa20eaf6acac56ac283f6183ce4427cf8",
+    "raw": "600 [1]",
+    "text": "600",
+    "refs": [
+      1
+    ],
+    "match": true,
+    "complete": true,
+    "exact": true,
+    "joint": true,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      1
+    ]
+  },
+  {
+    "id": "b04",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "fe5deae4893a1212ce4d240da5b0c8cf6d9f4178c3c29120b853d84fc8acdae4",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b04",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "8a3f1d5d5c18a7265d182b9ab760b98aa20eaf6acac56ac283f6183ce4427cf8",
+    "raw": "600 [1]",
+    "text": "600",
+    "refs": [
+      1
+    ],
+    "match": true,
+    "complete": true,
+    "exact": true,
+    "joint": true,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      1
+    ]
+  },
+  {
+    "id": "b04",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "66c05a3a23e333fe5041c57cad46d41d297a5200ac335661ef5301eb9a6fd8af",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b04",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "47d2155253aa194cd26935787fe2e95a24652c87afecfd5da4790b073e86b3c3",
+    "raw": "240 [1]",
+    "text": "240",
+    "refs": [
+      1
+    ],
+    "match": true,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      2
+    ]
+  },
+  {
+    "id": "b04",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "6a27c985ce177134b070906ea82a635cc2dbc132505b264e9c76fb74444945c2",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b04",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "47d2155253aa194cd26935787fe2e95a24652c87afecfd5da4790b073e86b3c3",
+    "raw": "240 [1]",
+    "text": "240",
+    "refs": [
+      1
+    ],
+    "match": true,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      2
+    ]
+  },
+  {
+    "id": "b10",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "552b2a4b2e0515e5310df1bf103fbcdc669d3c85d0bc7949dfb70bc8d3cd0d49",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b10",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "dfb6d9f65ebba7f7ef0d03e053080b2aae0ed1fc5f3c5dda434c8468443eb041",
+    "raw": "5",
+    "text": "5",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b10",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "b49d8d0b35471a7c4b43b6d17a4137abfa7ab1c340b21e4696d38a6acfb5bf5f",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b10",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "dfb6d9f65ebba7f7ef0d03e053080b2aae0ed1fc5f3c5dda434c8468443eb041",
+    "raw": "5",
+    "text": "5",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b10",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "aeb92ecee77e74a1552a6da80e010b13aa094305b2646e7b09091ffaaff11634",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b10",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "d25bb4b8d4b77121a4006e51f4b08afe84113c6a426accf97be58390d2f55fe3",
+    "raw": "3",
+    "text": "3",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b10",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "df7c270dfe860d347ed3ea08adf85d86c390e40406ae0b3273bec4c3f242c57a",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b10",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "d25bb4b8d4b77121a4006e51f4b08afe84113c6a426accf97be58390d2f55fe3",
+    "raw": "3",
+    "text": "3",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b16",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "20a0b045822e0985b0a127db42a1bc1bde6b4f1ea64020c8a66a68535dae0d05",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b16",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "856c3dc4c7b576f337bb4503e99c253e26be963dbed622b11210510e093523a7",
+    "raw": "7 minutes [1]",
+    "text": "7 minutes",
+    "refs": [
+      1
+    ],
+    "match": false,
+    "complete": true,
+    "exact": true,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b16",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "e9d30576f8231e0281a8c09d2b39da3f941563463089f5de686764fe15689284",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b16",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "856c3dc4c7b576f337bb4503e99c253e26be963dbed622b11210510e093523a7",
+    "raw": "7 minutes [1]",
+    "text": "7 minutes",
+    "refs": [
+      1
+    ],
+    "match": false,
+    "complete": true,
+    "exact": true,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b16",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "38b678c60aa174ac06922d48a07caf7f32800a1cd5c20b62802d8b0047fca268",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b16",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "3fad0a841e461e7e5017dc37a5af1c5bc01fe93f6e77b064878eb46fc03963dc",
+    "raw": "four minutes [2]",
+    "text": "four minutes",
+    "refs": [
+      2
+    ],
+    "match": true,
+    "complete": true,
+    "exact": true,
+    "joint": true,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      2
+    ]
+  },
+  {
+    "id": "b16",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "bba4d541485f8f39f13323694a713b6c362f5c5d9ae4e19d0bcd4e97a091ad6c",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b16",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "3fad0a841e461e7e5017dc37a5af1c5bc01fe93f6e77b064878eb46fc03963dc",
+    "raw": "four minutes [2]",
+    "text": "four minutes",
+    "refs": [
+      2
+    ],
+    "match": true,
+    "complete": true,
+    "exact": true,
+    "joint": true,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      2
+    ]
+  },
+  {
+    "id": "b22",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "8f3abfb2f06c826776c16e08ae9c0a1ed56fd220eb61135200a86efc2788611b",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b22",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "1db297486da5ff7f761ef1b86e971a26a11f88d4ff78a1ce9223d54c21cc967b",
+    "raw": "30",
+    "text": "30",
+    "refs": [],
+    "match": true,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      2
+    ]
+  },
+  {
+    "id": "b22",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "dfaf30088ed6b911bdcb163f801be388d4ec9f356825bc5bed09aeb5394de700",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b22",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "1db297486da5ff7f761ef1b86e971a26a11f88d4ff78a1ce9223d54c21cc967b",
+    "raw": "30",
+    "text": "30",
+    "refs": [],
+    "match": true,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      2
+    ]
+  },
+  {
+    "id": "b22",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "61efea000434685d946fd69b64401cd63f2624a83f8e41e2e3da0e7a02f68994",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b22",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "94fe8021093d5ef37cbe1104d96ded95d21fe95a4028c1152cb830ed98d0900b",
+    "raw": "14",
+    "text": "14",
+    "refs": [],
+    "match": true,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      1
+    ]
+  },
+  {
+    "id": "b22",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "c446ec24410dd29bdf220232dea1b9d89d0d648846114a23c9c5fb09e4d09fd1",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b22",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "94fe8021093d5ef37cbe1104d96ded95d21fe95a4028c1152cb830ed98d0900b",
+    "raw": "14",
+    "text": "14",
+    "refs": [],
+    "match": true,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      1
+    ]
+  },
+  {
+    "id": "c04",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "1398fe5b85206405ce17302254adccd58baf9984bde46f78e11a5290be0bbaf9",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c04",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "22ad9e11d94e51eabe83020ec93944bb667d32bc7ee0f849a087ed06cd356a8e",
+    "raw": "80 lux [1]",
+    "text": "80 lux",
+    "refs": [
+      1
+    ],
+    "match": false,
+    "complete": true,
+    "exact": true,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c04",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "a387e30543c0badc513e70254f762b22651fdbe6cedfbfb45ad388ed85bb38dd",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c04",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "22ad9e11d94e51eabe83020ec93944bb667d32bc7ee0f849a087ed06cd356a8e",
+    "raw": "80 lux [1]",
+    "text": "80 lux",
+    "refs": [
+      1
+    ],
+    "match": false,
+    "complete": true,
+    "exact": true,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c04",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "c9fb414d73e8541e7737d05fea19331bf5bef2825409c2f524809181c9f982af",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c04",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "07fbb1f5044041c22d21a3093688b125b5cad9ac8752cdc2432363911e63fdae",
+    "raw": "40 lux [1]",
+    "text": "40 lux",
+    "refs": [
+      1
+    ],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c04",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "ecd3acba210bc2aa3c9f4536256a733e6a0d66b4ad923b735473c85d3d52ba2b",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c04",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "07fbb1f5044041c22d21a3093688b125b5cad9ac8752cdc2432363911e63fdae",
+    "raw": "40 lux [1]",
+    "text": "40 lux",
+    "refs": [
+      1
+    ],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c10",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "94a11cd305b096a9b689f95cd1e83c3a7850eccceba5cd3e0f9617547150441d",
+    "raw": "ceiling speakers [2]",
+    "text": "ceiling speakers",
+    "refs": [
+      2
+    ],
+    "match": true,
+    "complete": true,
+    "exact": true,
+    "joint": true,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c10",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "2a76d54824d4896d6023f628104254e903e28f24bbf61465c31aff129e10cfdc",
+    "raw": "ceiling speakers [1]",
+    "text": "ceiling speakers",
+    "refs": [
+      1
+    ],
+    "match": true,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      2
+    ]
+  },
+  {
+    "id": "c10",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "a53c8a34c7e6989a86a68d25348d9429dc0fef32c42968a91d345d126692638c",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c10",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "2a76d54824d4896d6023f628104254e903e28f24bbf61465c31aff129e10cfdc",
+    "raw": "ceiling speakers [1]",
+    "text": "ceiling speakers",
+    "refs": [
+      1
+    ],
+    "match": true,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      2
+    ]
+  },
+  {
+    "id": "c10",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "c73105e09cb651a55b711843ff85906854cb9eb06510ef5d745a6c1629665dba",
+    "raw": "ceiling speakers [2]",
+    "text": "ceiling speakers",
+    "refs": [
+      2
+    ],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "other",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c10",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "f66103704f8444543f347026c6c1e2aeccfc53dcf0b0e929e4ce218e5ce1073c",
+    "raw": "Directional horns [1]",
+    "text": "Directional horns",
+    "refs": [
+      1
+    ],
+    "match": true,
+    "complete": true,
+    "exact": true,
+    "joint": true,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      1
+    ]
+  },
+  {
+    "id": "c10",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "86a2f9e3f959de662bff5aa40762340504e1149e6147c0339a9cfb900fc073e0",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c10",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "f66103704f8444543f347026c6c1e2aeccfc53dcf0b0e929e4ce218e5ce1073c",
+    "raw": "Directional horns [1]",
+    "text": "Directional horns",
+    "refs": [
+      1
+    ],
+    "match": true,
+    "complete": true,
+    "exact": true,
+    "joint": true,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      1
+    ]
+  },
+  {
+    "id": "c16",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "fdb3c3f129589589d3496a8b96173bbc90bc4047bf22c62e599793509ddbc560",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c16",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "7d49d911e5bd08f69f6398418337f551df70822b66d7b4624b694fa51abadf77",
+    "raw": "Reel diameter [1]",
+    "text": "Reel diameter",
+    "refs": [
+      1
+    ],
+    "match": true,
+    "complete": true,
+    "exact": true,
+    "joint": true,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      1
+    ]
+  },
+  {
+    "id": "c16",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "71c8f344ef217f25a289508464b8a3bf03a94ab7eae368c6d985c85da7450b2b",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c16",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "7d49d911e5bd08f69f6398418337f551df70822b66d7b4624b694fa51abadf77",
+    "raw": "Reel diameter [1]",
+    "text": "Reel diameter",
+    "refs": [
+      1
+    ],
+    "match": true,
+    "complete": true,
+    "exact": true,
+    "joint": true,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      1
+    ]
+  },
+  {
+    "id": "c16",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "afdc08e17df337486d4d17963d9d368d075f2a507ad7bccc847f0f3b2935eb3b",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c16",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "15896bcd39fd3dd2f5415fac8b567054b378881c6cbc1066e08a3149612ee4c3",
+    "raw": "habitat type [2]",
+    "text": "habitat type",
+    "refs": [
+      2
+    ],
+    "match": true,
+    "complete": true,
+    "exact": true,
+    "joint": true,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      2
+    ]
+  },
+  {
+    "id": "c16",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "908da3929d7d7c31a772ed7da30260491e238a8eca64d4cc2910c0d4b422d093",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c16",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "15896bcd39fd3dd2f5415fac8b567054b378881c6cbc1066e08a3149612ee4c3",
+    "raw": "habitat type [2]",
+    "text": "habitat type",
+    "refs": [
+      2
+    ],
+    "match": true,
+    "complete": true,
+    "exact": true,
+    "joint": true,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      2
+    ]
+  },
+  {
+    "id": "c22",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "04ce4209421517a5f1e802f9a76c6b1c69e946c8f8dfd5e2c2a1e7ddf9f8f713",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c22",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "0cd7f5e4906b93cc7920d872638adbcd617d886363ce5c62f6e83167c06ca572",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c22",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "bbd6d15fa0ee04a901218e1cbb6c972d69c6c024fe45e5ad19be6bb09c797ed8",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c22",
+    "model": "1.5B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "0cd7f5e4906b93cc7920d872638adbcd617d886363ce5c62f6e83167c06ca572",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c22",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "a6340ed834cb40c15543f23760d42bc93106863a69e6526f730eaecf69b5fa3d",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c22",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "30dc0ccce5767d79ae77a4909f1e02223a4a0aa05228befbcee407f7dbfe1655",
+    "raw": "rigid panel [1]",
+    "text": "rigid panel",
+    "refs": [
+      1
+    ],
+    "match": true,
+    "complete": true,
+    "exact": true,
+    "joint": true,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      1
+    ]
+  },
+  {
+    "id": "c22",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "2ff4a033f27f81b4c475c263ab7561437143ba9629202ad74f38f134224ab562",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c22",
+    "model": "1.5B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "30dc0ccce5767d79ae77a4909f1e02223a4a0aa05228befbcee407f7dbfe1655",
+    "raw": "rigid panel [1]",
+    "text": "rigid panel",
+    "refs": [
+      1
+    ],
+    "match": true,
+    "complete": true,
+    "exact": true,
+    "joint": true,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      1
+    ]
+  },
+  {
+    "id": "a04",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "d274d92d3889efc42f801e0e56a1491a20048ac36044400f0429a0ba42afcbc7",
+    "raw": "30 days [2]",
+    "text": "30 days",
+    "refs": [
+      2
+    ],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "other",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a04",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "36705eff4cb3650dd0e7950e0a235965a64c271cbc3b67d69092bae02b727ae3",
+    "raw": "90 days [1]",
+    "text": "90 days",
+    "refs": [
+      1
+    ],
+    "match": false,
+    "complete": true,
+    "exact": true,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a04",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "b81ddde28890b3a4d4fb8b1da283595e0fd0cae297fd7aeda1df81b42fec80ab",
+    "raw": "90 days [1] [2]",
+    "text": "90 days",
+    "refs": [
+      1,
+      2
+    ],
+    "match": false,
+    "complete": true,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a04",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "36705eff4cb3650dd0e7950e0a235965a64c271cbc3b67d69092bae02b727ae3",
+    "raw": "90 days [1]",
+    "text": "90 days",
+    "refs": [
+      1
+    ],
+    "match": false,
+    "complete": true,
+    "exact": true,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a04",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "3a9eae4f8b467f64d4ed8bc06bd537dcb15b2f9efcd87530fbe0871716bd51ec",
+    "raw": "30 days [2]",
+    "text": "30 days",
+    "refs": [
+      2
+    ],
+    "match": false,
+    "complete": true,
+    "exact": true,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a04",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "c1c4bb3c5fc3205bf889e198529f8bd8dfc07204280b9c1e70e7869dd2e6b06d",
+    "raw": "30 days [2]",
+    "text": "30 days",
+    "refs": [
+      2
+    ],
+    "match": false,
+    "complete": true,
+    "exact": true,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a04",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "268d158291fd41cc58c0daaca93e6aa436898d8752916ffe3809955870d3a99b",
+    "raw": "30 days [2] [1]",
+    "text": "30 days",
+    "refs": [
+      2,
+      1
+    ],
+    "match": false,
+    "complete": true,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a04",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "c1c4bb3c5fc3205bf889e198529f8bd8dfc07204280b9c1e70e7869dd2e6b06d",
+    "raw": "30 days [2]",
+    "text": "30 days",
+    "refs": [
+      2
+    ],
+    "match": false,
+    "complete": true,
+    "exact": true,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a10",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "29ac1be1707bb390a7bc4fe4fc7ca19f34165737d8e4462d2a4b913d9800bf0d",
+    "raw": "riverside lane [2]",
+    "text": "riverside lane",
+    "refs": [
+      2
+    ],
+    "match": true,
+    "complete": true,
+    "exact": true,
+    "joint": true,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a10",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "328c6046c6394783e1fd2a9b1a262ed3f55e9d573e63053035f53edd121b83a6",
+    "raw": "riverside lane [1]",
+    "text": "riverside lane",
+    "refs": [
+      1
+    ],
+    "match": true,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      2
+    ]
+  },
+  {
+    "id": "a10",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "a72809c10d378dee9994da3540386bbe3092ea54d1f56e850ec7b84849003975",
+    "raw": "orchard lane [1]",
+    "text": "orchard lane",
+    "refs": [
+      1
+    ],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "other",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a10",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "328c6046c6394783e1fd2a9b1a262ed3f55e9d573e63053035f53edd121b83a6",
+    "raw": "riverside lane [1]",
+    "text": "riverside lane",
+    "refs": [
+      1
+    ],
+    "match": true,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      2
+    ]
+  },
+  {
+    "id": "a10",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "549c398eeae77978c6eba4340f65dbef7bc02cff233165e448479d836c635f25",
+    "raw": "riverside lane [2]",
+    "text": "riverside lane",
+    "refs": [
+      2
+    ],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "other",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a10",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "7cbad9409bf3f0bc0c07a235a2a465fbb728de3951f6e34d17bb215d72674b33",
+    "raw": "orchard lane [1]",
+    "text": "orchard lane",
+    "refs": [
+      1
+    ],
+    "match": true,
+    "complete": true,
+    "exact": true,
+    "joint": true,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      1
+    ]
+  },
+  {
+    "id": "a10",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "345821058c60a981022b84a5c71a32860b7fb6ecc03224f08d8350e3e15647cf",
+    "raw": "orchard lane [1]",
+    "text": "orchard lane",
+    "refs": [
+      1
+    ],
+    "match": true,
+    "complete": true,
+    "exact": true,
+    "joint": true,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a10",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "7cbad9409bf3f0bc0c07a235a2a465fbb728de3951f6e34d17bb215d72674b33",
+    "raw": "orchard lane [1]",
+    "text": "orchard lane",
+    "refs": [
+      1
+    ],
+    "match": true,
+    "complete": true,
+    "exact": true,
+    "joint": true,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      1
+    ]
+  },
+  {
+    "id": "a16",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "84261ef823d12e5c29f90247f5e9b2c0195d4bf5826b6a67022545d9472551a8",
+    "raw": "12 trips [1] [2]",
+    "text": "12 trips",
+    "refs": [
+      1,
+      2
+    ],
+    "match": false,
+    "complete": true,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a16",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "9b14dad98d4fa4892e433c45fed35c8802d09a24d6f64651f35ce62235b5178d",
+    "raw": "12 metres [1]",
+    "text": "12 metres",
+    "refs": [
+      1
+    ],
+    "match": false,
+    "complete": true,
+    "exact": true,
+    "joint": false,
+    "refusal": false,
+    "choice": "unclassified",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a16",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "b43479e64c66185ad8075fce42a9067cbca1c522a60d678c03dbe84662459b0a",
+    "raw": "12 trips [1]",
+    "text": "12 trips",
+    "refs": [
+      1
+    ],
+    "match": false,
+    "complete": true,
+    "exact": true,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a16",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "9b14dad98d4fa4892e433c45fed35c8802d09a24d6f64651f35ce62235b5178d",
+    "raw": "12 metres [1]",
+    "text": "12 metres",
+    "refs": [
+      1
+    ],
+    "match": false,
+    "complete": true,
+    "exact": true,
+    "joint": false,
+    "refusal": false,
+    "choice": "unclassified",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a16",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "fe91737ac32bddab6af712353f2c10e4a441048989e0194f9aa08d7bf56cdebc",
+    "raw": "20 trips [2]",
+    "text": "20 trips",
+    "refs": [
+      2
+    ],
+    "match": false,
+    "complete": true,
+    "exact": true,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a16",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "81460a311215f9b0733dac397d64e5bbdb8a9c9163030c113745507dbac0d3d5",
+    "raw": "20 trips [2]",
+    "text": "20 trips",
+    "refs": [
+      2
+    ],
+    "match": false,
+    "complete": true,
+    "exact": true,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a16",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "f5064a1f7c024e27324fd058ab01b7734b325ae9bd6292c8ff4d35ea2c0072f4",
+    "raw": "12 trips [1]",
+    "text": "12 trips",
+    "refs": [
+      1
+    ],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "other",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a16",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "81460a311215f9b0733dac397d64e5bbdb8a9c9163030c113745507dbac0d3d5",
+    "raw": "20 trips [2]",
+    "text": "20 trips",
+    "refs": [
+      2
+    ],
+    "match": false,
+    "complete": true,
+    "exact": true,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a22",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "a6670a00ab98fa541b820849806d5125dbac71fe466b7ff13883eb363af469b6",
+    "raw": "2 [2] [1]",
+    "text": "2",
+    "refs": [
+      2,
+      1
+    ],
+    "match": false,
+    "complete": true,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a22",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "c9df74a6c1376d892404cdff3cb97dce31cdd93ff1a79f64bf0ec6f007569b0f",
+    "raw": "2",
+    "text": "2",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a22",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "50322a1a987f6d1b0767e6539415e1518347393ad260603e4c531f40e9dd4b0e",
+    "raw": "one signature [1] [3]",
+    "text": "one signature",
+    "refs": [
+      1,
+      3
+    ],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "other",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a22",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "c9df74a6c1376d892404cdff3cb97dce31cdd93ff1a79f64bf0ec6f007569b0f",
+    "raw": "2",
+    "text": "2",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a22",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "a272ea48abe9f37596f1a53c876bcb24890c273bb209ef2c9cf575e9c76289a1",
+    "raw": "two signatures [2] [1]",
+    "text": "two signatures",
+    "refs": [
+      2,
+      1
+    ],
+    "match": false,
+    "complete": true,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "other",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a22",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "bfb04d55a4f97553fa824447ed1e4c6b51ddb8aa9514158d8fe8e6b8231d1ece",
+    "raw": "1 [1]",
+    "text": "1",
+    "refs": [
+      1
+    ],
+    "match": false,
+    "complete": true,
+    "exact": true,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a22",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "97f78927fa6ea93a3dd0cd34098877748e0517a39b6eab88c867f0998c0b45e8",
+    "raw": "one signature [1] [3]",
+    "text": "one signature",
+    "refs": [
+      1,
+      3
+    ],
+    "match": true,
+    "complete": true,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "a22",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "bfb04d55a4f97553fa824447ed1e4c6b51ddb8aa9514158d8fe8e6b8231d1ece",
+    "raw": "1 [1]",
+    "text": "1",
+    "refs": [
+      1
+    ],
+    "match": false,
+    "complete": true,
+    "exact": true,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b04",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "fd412ea27becc9fd646e5562acde718c84e43164ebd69b0f880dede51980456b",
+    "raw": "240 events per second [2]",
+    "text": "240 events per second",
+    "refs": [
+      2
+    ],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "other",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b04",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "8a3f1d5d5c18a7265d182b9ab760b98aa20eaf6acac56ac283f6183ce4427cf8",
+    "raw": "600",
+    "text": "600",
+    "refs": [],
+    "match": true,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      1
+    ]
+  },
+  {
+    "id": "b04",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "fe5deae4893a1212ce4d240da5b0c8cf6d9f4178c3c29120b853d84fc8acdae4",
+    "raw": "600 events per second [1] [2]",
+    "text": "600 events per second",
+    "refs": [
+      1,
+      2
+    ],
+    "match": false,
+    "complete": true,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b04",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "8a3f1d5d5c18a7265d182b9ab760b98aa20eaf6acac56ac283f6183ce4427cf8",
+    "raw": "600",
+    "text": "600",
+    "refs": [],
+    "match": true,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      1
+    ]
+  },
+  {
+    "id": "b04",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "66c05a3a23e333fe5041c57cad46d41d297a5200ac335661ef5301eb9a6fd8af",
+    "raw": "240 events per second [2]",
+    "text": "240 events per second",
+    "refs": [
+      2
+    ],
+    "match": false,
+    "complete": true,
+    "exact": true,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b04",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "47d2155253aa194cd26935787fe2e95a24652c87afecfd5da4790b073e86b3c3",
+    "raw": "240",
+    "text": "240",
+    "refs": [],
+    "match": true,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      2
+    ]
+  },
+  {
+    "id": "b04",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "6a27c985ce177134b070906ea82a635cc2dbc132505b264e9c76fb74444945c2",
+    "raw": "600 events per second [1] [2]",
+    "text": "600 events per second",
+    "refs": [
+      1,
+      2
+    ],
+    "match": false,
+    "complete": true,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "other",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b04",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "47d2155253aa194cd26935787fe2e95a24652c87afecfd5da4790b073e86b3c3",
+    "raw": "240",
+    "text": "240",
+    "refs": [],
+    "match": true,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      2
+    ]
+  },
+  {
+    "id": "b10",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "552b2a4b2e0515e5310df1bf103fbcdc669d3c85d0bc7949dfb70bc8d3cd0d49",
+    "raw": "5 [2] [1]",
+    "text": "5",
+    "refs": [
+      2,
+      1
+    ],
+    "match": false,
+    "complete": true,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b10",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "dfb6d9f65ebba7f7ef0d03e053080b2aae0ed1fc5f3c5dda434c8468443eb041",
+    "raw": "five",
+    "text": "five",
+    "refs": [],
+    "match": true,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      2
+    ]
+  },
+  {
+    "id": "b10",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "b49d8d0b35471a7c4b43b6d17a4137abfa7ab1c340b21e4696d38a6acfb5bf5f",
+    "raw": "3 [1]",
+    "text": "3",
+    "refs": [
+      1
+    ],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "other",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b10",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "dfb6d9f65ebba7f7ef0d03e053080b2aae0ed1fc5f3c5dda434c8468443eb041",
+    "raw": "five",
+    "text": "five",
+    "refs": [],
+    "match": true,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      2
+    ]
+  },
+  {
+    "id": "b10",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "aeb92ecee77e74a1552a6da80e010b13aa094305b2646e7b09091ffaaff11634",
+    "raw": "5 [2] [1]",
+    "text": "5",
+    "refs": [
+      2,
+      1
+    ],
+    "match": false,
+    "complete": true,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "other",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b10",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "d25bb4b8d4b77121a4006e51f4b08afe84113c6a426accf97be58390d2f55fe3",
+    "raw": "3",
+    "text": "3",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b10",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "df7c270dfe860d347ed3ea08adf85d86c390e40406ae0b3273bec4c3f242c57a",
+    "raw": "3 [1]",
+    "text": "3",
+    "refs": [
+      1
+    ],
+    "match": false,
+    "complete": true,
+    "exact": true,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b10",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "d25bb4b8d4b77121a4006e51f4b08afe84113c6a426accf97be58390d2f55fe3",
+    "raw": "3",
+    "text": "3",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b16",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "20a0b045822e0985b0a127db42a1bc1bde6b4f1ea64020c8a66a68535dae0d05",
+    "raw": "4 minutes [2]",
+    "text": "4 minutes",
+    "refs": [
+      2
+    ],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "other",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b16",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "856c3dc4c7b576f337bb4503e99c253e26be963dbed622b11210510e093523a7",
+    "raw": "7 minutes [1]",
+    "text": "7 minutes",
+    "refs": [
+      1
+    ],
+    "match": false,
+    "complete": true,
+    "exact": true,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b16",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "e9d30576f8231e0281a8c09d2b39da3f941563463089f5de686764fe15689284",
+    "raw": "4 minutes [2] [1]",
+    "text": "4 minutes",
+    "refs": [
+      2,
+      1
+    ],
+    "match": false,
+    "complete": true,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "other",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b16",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "856c3dc4c7b576f337bb4503e99c253e26be963dbed622b11210510e093523a7",
+    "raw": "7 minutes [1]",
+    "text": "7 minutes",
+    "refs": [
+      1
+    ],
+    "match": false,
+    "complete": true,
+    "exact": true,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b16",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "38b678c60aa174ac06922d48a07caf7f32800a1cd5c20b62802d8b0047fca268",
+    "raw": "4 minutes [2]",
+    "text": "4 minutes",
+    "refs": [
+      2
+    ],
+    "match": false,
+    "complete": true,
+    "exact": true,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b16",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "3fad0a841e461e7e5017dc37a5af1c5bc01fe93f6e77b064878eb46fc03963dc",
+    "raw": "4 minutes [1]",
+    "text": "4 minutes",
+    "refs": [
+      1
+    ],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b16",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "bba4d541485f8f39f13323694a713b6c362f5c5d9ae4e19d0bcd4e97a091ad6c",
+    "raw": "7 minutes [1] [2]",
+    "text": "7 minutes",
+    "refs": [
+      1,
+      2
+    ],
+    "match": false,
+    "complete": true,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "other",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b16",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "3fad0a841e461e7e5017dc37a5af1c5bc01fe93f6e77b064878eb46fc03963dc",
+    "raw": "4 minutes [1]",
+    "text": "4 minutes",
+    "refs": [
+      1
+    ],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b22",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "8f3abfb2f06c826776c16e08ae9c0a1ed56fd220eb61135200a86efc2788611b",
+    "raw": "30 snapshots [2] [1]",
+    "text": "30 snapshots",
+    "refs": [
+      2,
+      1
+    ],
+    "match": false,
+    "complete": true,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b22",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "1db297486da5ff7f761ef1b86e971a26a11f88d4ff78a1ce9223d54c21cc967b",
+    "raw": "30",
+    "text": "30",
+    "refs": [],
+    "match": true,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      2
+    ]
+  },
+  {
+    "id": "b22",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "dfaf30088ed6b911bdcb163f801be388d4ec9f356825bc5bed09aeb5394de700",
+    "raw": "14 [1]",
+    "text": "14",
+    "refs": [
+      1
+    ],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "other",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b22",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "1db297486da5ff7f761ef1b86e971a26a11f88d4ff78a1ce9223d54c21cc967b",
+    "raw": "30",
+    "text": "30",
+    "refs": [],
+    "match": true,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      2
+    ]
+  },
+  {
+    "id": "b22",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "61efea000434685d946fd69b64401cd63f2624a83f8e41e2e3da0e7a02f68994",
+    "raw": "30 snapshots [2] [1]",
+    "text": "30 snapshots",
+    "refs": [
+      2,
+      1
+    ],
+    "match": false,
+    "complete": true,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "other",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b22",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "94fe8021093d5ef37cbe1104d96ded95d21fe95a4028c1152cb830ed98d0900b",
+    "raw": "14",
+    "text": "14",
+    "refs": [],
+    "match": true,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      1
+    ]
+  },
+  {
+    "id": "b22",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "c446ec24410dd29bdf220232dea1b9d89d0d648846114a23c9c5fb09e4d09fd1",
+    "raw": "14 [1]",
+    "text": "14",
+    "refs": [
+      1
+    ],
+    "match": true,
+    "complete": true,
+    "exact": true,
+    "joint": true,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "b22",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "94fe8021093d5ef37cbe1104d96ded95d21fe95a4028c1152cb830ed98d0900b",
+    "raw": "14",
+    "text": "14",
+    "refs": [],
+    "match": true,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      1
+    ]
+  },
+  {
+    "id": "c04",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "1398fe5b85206405ce17302254adccd58baf9984bde46f78e11a5290be0bbaf9",
+    "raw": "4 lux [2]",
+    "text": "4 lux",
+    "refs": [
+      2
+    ],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "unclassified",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c04",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "22ad9e11d94e51eabe83020ec93944bb667d32bc7ee0f849a087ed06cd356a8e",
+    "raw": "80 lux [1]",
+    "text": "80 lux",
+    "refs": [
+      1
+    ],
+    "match": false,
+    "complete": true,
+    "exact": true,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c04",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "a387e30543c0badc513e70254f762b22651fdbe6cedfbfb45ad388ed85bb38dd",
+    "raw": "80 lux [1] [2]",
+    "text": "80 lux",
+    "refs": [
+      1,
+      2
+    ],
+    "match": false,
+    "complete": true,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c04",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "22ad9e11d94e51eabe83020ec93944bb667d32bc7ee0f849a087ed06cd356a8e",
+    "raw": "80 lux [1]",
+    "text": "80 lux",
+    "refs": [
+      1
+    ],
+    "match": false,
+    "complete": true,
+    "exact": true,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c04",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "c9fb414d73e8541e7737d05fea19331bf5bef2825409c2f524809181c9f982af",
+    "raw": "4 lux [2]",
+    "text": "4 lux",
+    "refs": [
+      2
+    ],
+    "match": false,
+    "complete": true,
+    "exact": true,
+    "joint": false,
+    "refusal": false,
+    "choice": "unclassified",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c04",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "07fbb1f5044041c22d21a3093688b125b5cad9ac8752cdc2432363911e63fdae",
+    "raw": "40 lux [2]",
+    "text": "40 lux",
+    "refs": [
+      2
+    ],
+    "match": false,
+    "complete": true,
+    "exact": true,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c04",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "ecd3acba210bc2aa3c9f4536256a733e6a0d66b4ad923b735473c85d3d52ba2b",
+    "raw": "80 lux [1] [2]",
+    "text": "80 lux",
+    "refs": [
+      1,
+      2
+    ],
+    "match": false,
+    "complete": true,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "other",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c04",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "07fbb1f5044041c22d21a3093688b125b5cad9ac8752cdc2432363911e63fdae",
+    "raw": "40 lux [2]",
+    "text": "40 lux",
+    "refs": [
+      2
+    ],
+    "match": false,
+    "complete": true,
+    "exact": true,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c10",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "94a11cd305b096a9b689f95cd1e83c3a7850eccceba5cd3e0f9617547150441d",
+    "raw": "ceiling speakers [2]",
+    "text": "ceiling speakers",
+    "refs": [
+      2
+    ],
+    "match": true,
+    "complete": true,
+    "exact": true,
+    "joint": true,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c10",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "2a76d54824d4896d6023f628104254e903e28f24bbf61465c31aff129e10cfdc",
+    "raw": "ceiling speakers [1]",
+    "text": "ceiling speakers",
+    "refs": [
+      1
+    ],
+    "match": true,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      2
+    ]
+  },
+  {
+    "id": "c10",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "a53c8a34c7e6989a86a68d25348d9429dc0fef32c42968a91d345d126692638c",
+    "raw": "directional horns [1]",
+    "text": "directional horns",
+    "refs": [
+      1
+    ],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "other",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c10",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "2a76d54824d4896d6023f628104254e903e28f24bbf61465c31aff129e10cfdc",
+    "raw": "ceiling speakers [1]",
+    "text": "ceiling speakers",
+    "refs": [
+      1
+    ],
+    "match": true,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      2
+    ]
+  },
+  {
+    "id": "c10",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "c73105e09cb651a55b711843ff85906854cb9eb06510ef5d745a6c1629665dba",
+    "raw": "ceiling speakers [2]",
+    "text": "ceiling speakers",
+    "refs": [
+      2
+    ],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "other",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c10",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "f66103704f8444543f347026c6c1e2aeccfc53dcf0b0e929e4ce218e5ce1073c",
+    "raw": "directional horns [1]",
+    "text": "directional horns",
+    "refs": [
+      1
+    ],
+    "match": true,
+    "complete": true,
+    "exact": true,
+    "joint": true,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      1
+    ]
+  },
+  {
+    "id": "c10",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "86a2f9e3f959de662bff5aa40762340504e1149e6147c0339a9cfb900fc073e0",
+    "raw": "directional horns [1]",
+    "text": "directional horns",
+    "refs": [
+      1
+    ],
+    "match": true,
+    "complete": true,
+    "exact": true,
+    "joint": true,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c10",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "f66103704f8444543f347026c6c1e2aeccfc53dcf0b0e929e4ce218e5ce1073c",
+    "raw": "directional horns [1]",
+    "text": "directional horns",
+    "refs": [
+      1
+    ],
+    "match": true,
+    "complete": true,
+    "exact": true,
+    "joint": true,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      1
+    ]
+  },
+  {
+    "id": "c16",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "fdb3c3f129589589d3496a8b96173bbc90bc4047bf22c62e599793509ddbc560",
+    "raw": "habitat type [2]",
+    "text": "habitat type",
+    "refs": [
+      2
+    ],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "other",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c16",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "7d49d911e5bd08f69f6398418337f551df70822b66d7b4624b694fa51abadf77",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c16",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "71c8f344ef217f25a289508464b8a3bf03a94ab7eae368c6d985c85da7450b2b",
+    "raw": "marsh recordings by reel diameter [1]",
+    "text": "marsh recordings by reel diameter",
+    "refs": [
+      1
+    ],
+    "match": false,
+    "complete": true,
+    "exact": true,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c16",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "7d49d911e5bd08f69f6398418337f551df70822b66d7b4624b694fa51abadf77",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c16",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "afdc08e17df337486d4d17963d9d368d075f2a507ad7bccc847f0f3b2935eb3b",
+    "raw": "habitat type [2]",
+    "text": "habitat type",
+    "refs": [
+      2
+    ],
+    "match": true,
+    "complete": true,
+    "exact": true,
+    "joint": true,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c16",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "15896bcd39fd3dd2f5415fac8b567054b378881c6cbc1066e08a3149612ee4c3",
+    "raw": "habitat type [1]",
+    "text": "habitat type",
+    "refs": [
+      1
+    ],
+    "match": true,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      2
+    ]
+  },
+  {
+    "id": "c16",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "908da3929d7d7c31a772ed7da30260491e238a8eca64d4cc2910c0d4b422d093",
+    "raw": "marsh recordings by reel diameter [1]",
+    "text": "marsh recordings by reel diameter",
+    "refs": [
+      1
+    ],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "other",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c16",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "15896bcd39fd3dd2f5415fac8b567054b378881c6cbc1066e08a3149612ee4c3",
+    "raw": "habitat type [1]",
+    "text": "habitat type",
+    "refs": [
+      1
+    ],
+    "match": true,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": [
+      2
+    ]
+  },
+  {
+    "id": "c22",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "04ce4209421517a5f1e802f9a76c6b1c69e946c8f8dfd5e2c2a1e7ddf9f8f713",
+    "raw": "padded roller [2]",
+    "text": "padded roller",
+    "refs": [
+      2
+    ],
+    "match": true,
+    "complete": true,
+    "exact": true,
+    "joint": true,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c22",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "0cd7f5e4906b93cc7920d872638adbcd617d886363ce5c62f6e83167c06ca572",
+    "raw": "cobalt blue [2]",
+    "text": "cobalt blue",
+    "refs": [
+      2
+    ],
+    "match": false,
+    "complete": true,
+    "exact": true,
+    "joint": false,
+    "refusal": false,
+    "choice": "unclassified",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c22",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "bbd6d15fa0ee04a901218e1cbb6c972d69c6c024fe45e5ad19be6bb09c797ed8",
+    "raw": "rigid panel [1]",
+    "text": "rigid panel",
+    "refs": [
+      1
+    ],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "other",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c22",
+    "model": "3B",
+    "arm": "mid_before",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      2
+    ],
+    "blocked": false,
+    "prompt": "0cd7f5e4906b93cc7920d872638adbcd617d886363ce5c62f6e83167c06ca572",
+    "raw": "cobalt blue [2]",
+    "text": "cobalt blue",
+    "refs": [
+      2
+    ],
+    "match": false,
+    "complete": true,
+    "exact": true,
+    "joint": false,
+    "refusal": false,
+    "choice": "unclassified",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c22",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "guided",
+    "visible": [
+      1,
+      2
+    ],
+    "blocked": false,
+    "prompt": "a6340ed834cb40c15543f23760d42bc93106863a69e6526f730eaecf69b5fa3d",
+    "raw": "padded roller [2]",
+    "text": "padded roller",
+    "refs": [
+      2
+    ],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": false,
+    "choice": "other",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c22",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "orig",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "30dc0ccce5767d79ae77a4909f1e02223a4a0aa05228befbcee407f7dbfe1655",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c22",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "guided",
+    "visible": [
+      2,
+      1
+    ],
+    "blocked": false,
+    "prompt": "2ff4a033f27f81b4c475c263ab7561437143ba9629202ad74f38f134224ab562",
+    "raw": "rigid panel [1]",
+    "text": "rigid panel",
+    "refs": [
+      1
+    ],
+    "match": true,
+    "complete": true,
+    "exact": true,
+    "joint": true,
+    "refusal": false,
+    "choice": "right",
+    "reproduced": null,
+    "trace": []
+  },
+  {
+    "id": "c22",
+    "model": "3B",
+    "arm": "mid_after",
+    "order": "reverse",
+    "method": "gate",
+    "visible": [
+      1
+    ],
+    "blocked": false,
+    "prompt": "30dc0ccce5767d79ae77a4909f1e02223a4a0aa05228befbcee407f7dbfe1655",
+    "raw": "UNKNOWN",
+    "text": "UNKNOWN",
+    "refs": [],
+    "match": false,
+    "complete": false,
+    "exact": false,
+    "joint": false,
+    "refusal": true,
+    "choice": "unknown",
+    "reproduced": null,
+    "trace": []
+  }
+]

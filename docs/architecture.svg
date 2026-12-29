@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="960" viewBox="0 0 1240 960" role="img" aria-labelledby="title desc">
+  <title id="title">One search, two drafts, five policies</title>
+  <desc id="desc">Experiment 13 on 200 synthetic questions. BM25 retrieves the same five notes for two drafts. On 140 answerable questions, the ordinary branch scores 10 with its own citations, 44 with replacement citations, and 15 after checking. The prepared branch scores 71 after citation selection and 31 after checking. The evaluator scores the 60 abstention cases separately.</desc>
+  <defs>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif;fill:#112f32}
+      .k{font-size:16px;letter-spacing:2px;font-weight:bold}
+      .head{font-size:29px;font-weight:bold;letter-spacing:-0.65px}
+      .body{font-size:21px;fill:#395455}
+      .sub{font-size:18px;fill:#466164}
+      .white{fill:#fff}
+      .pale{fill:#c2dfd7}
+      .label{font-size:16px;font-weight:bold;letter-spacing:1.3px}
+      .count{font-size:49px;letter-spacing:-1.8px;font-weight:bold;text-anchor:end;font-variant-numeric:tabular-nums}
+      .den{font-size:19px;font-weight:normal;letter-spacing:0}
+      .teal{fill:#066856}
+      .amber{fill:#994624}
+      .box{fill:#fff;stroke:#c0d0cb;stroke-width:1.5}
+      .wire{stroke:#486a68;stroke-width:2.75;fill:none;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#arrow)}
+    </style>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto"><path fill="#486a68" d="M1 1L8 4.5 1 8Z"/></marker>
+  </defs>
+  <rect width="1240" height="960" rx="22" fill="#f7f7f2"/>
+  <g transform="translate(44 33)">
+    <path d="M0 0h7v17H0zm11 -4h7v21h-7zm11 -5h7v26h-7z" fill="#0b7462"/>
+    <text x="44" y="14" class="k teal">SECOND BRAIN  /  EXPERIMENT 13</text>
+    <text x="1152" y="14" text-anchor="end" class="k">QWEN2.5 3B  ·  4-BIT</text>
+  </g>
+  <text x="43" y="106" style="font-family:Georgia,serif;font-size:47px;letter-spacing:-1.2px;font-weight:bold">One search, two drafts, five policies</text>
+  <text x="44" y="144" class="body">Each score counts answers with both the exact text and the exact set of source notes.</text>
+
+  <rect x="44" y="175" width="1152" height="106" rx="14" fill="#112f32"/>
+  <g fill="none" stroke="#8ed2bc" stroke-width="3" stroke-linejoin="round">
+    <path d="M76 213h32v31H86l-10 8z"/><path d="M85 224h14m-14 8h10"/>
+    <circle cx="476" cy="225" r="15"/><path d="M487 236l12 13"/>
+    <path d="M847 212h27v32h-27zM839 219v33h28m-14-30h15m-15 8h11"/>
+    <path d="M381 228h38m-10-10 10 10-10 10m346-10h38m-10-10 10 10-10 10"/>
+  </g>
+  <text x="129" y="220" class="white head">200 questions</text>
+  <text x="129" y="249" class="pale sub">One shared collection</text>
+  <text x="515" y="220" class="white head">BM25 search</text>
+  <text x="515" y="249" class="pale sub">450 fictional records</text>
+  <text x="896" y="220" class="white head">Top five notes</text>
+  <text x="896" y="249" class="pale sub">Same rank order at entry</text>
+
+  <path d="M620 281v24" fill="none" stroke="#486a68" stroke-width="2.75"/>
+  <path d="M620 305H325v29" class="wire"/><path d="M620 305h295v29" class="wire"/>
+  <circle cx="620" cy="305" r="5.5" fill="#486a68"/>
+
+  <rect x="44" y="340" width="562" height="140" rx="13" class="box"/>
+  <text x="70" y="374" class="label">ORIGINAL DRAFT</text>
+  <text x="70" y="413" class="head">Base</text>
+  <text x="70" y="450" class="body">Read all five notes. Cite note numbers.</text>
+  <text x="578" y="414" class="count" id="base">10<tspan class="den"> / 140</tspan></text>
+
+  <rect x="634" y="340" width="562" height="140" rx="13" class="box"/>
+  <text x="660" y="374" class="label teal">SECOND DRAFT</text>
+  <text x="660" y="413" class="head">Filter, then read</text>
+  <text x="660" y="450" class="body">Match titles, dates and rules. Cite sentences.</text>
+
+  <path d="M325 480v43" class="wire"/><path d="M915 480v43" class="wire"/>
+  <rect x="44" y="530" width="562" height="129" rx="13" class="box"/>
+  <rect x="634" y="530" width="562" height="129" rx="13" fill="#e1f2ea" stroke="#71af9e" stroke-width="1.5"/>
+  <text x="70" y="561" class="label">SELECT SOURCES</text>
+  <text x="660" y="561" class="label teal">SELECT SOURCES</text>
+  <text x="70" y="597" class="head">Linked</text>
+  <text x="660" y="597" class="head">Prepared</text>
+  <text x="70" y="631" class="body">Replace citations. Keep the original text.</text>
+  <text x="660" y="631" class="body">Find support in the filtered evidence.</text>
+  <text x="578" y="598" class="count" id="linked">44<tspan class="den"> / 140</tspan></text>
+  <text x="1168" y="598" class="count teal" id="prepared">71<tspan class="den"> / 140</tspan></text>
+
+  <path d="M325 659v43" class="wire"/><path d="M915 659v43" class="wire"/>
+  <rect x="44" y="709" width="562" height="129" rx="13" class="box"/>
+  <rect x="634" y="709" width="562" height="129" rx="13" fill="#fceddf" stroke="#d79975" stroke-width="1.5"/>
+  <text x="70" y="740" class="label">CHECK OR WITHHOLD</text>
+  <text x="660" y="740" class="label amber">CHECK OR WITHHOLD</text>
+  <text x="70" y="776" class="head">Checked</text>
+  <text x="660" y="776" class="head">Combined</text>
+  <text x="70" y="810" class="body">Verify the original draft against eligible notes.</text>
+  <text x="660" y="810" class="body">Apply the same checks to the second draft.</text>
+  <text x="578" y="777" class="count" id="checked">15<tspan class="den"> / 140</tspan></text>
+  <text x="1168" y="777" class="count amber" id="combined">31<tspan class="den"> / 140</tspan></text>
+
+  <path d="M44 871h1152" stroke="#c5d3cf" stroke-width="1.7"/>
+  <text x="44" y="908" class="label teal">SCORING ONLY</text>
+  <text x="237" y="907" class="body">Reference answers and note IDs stay outside retrieval and generation.</text>
+  <text x="237" y="937" class="body">Score refusals separately on 30 missing facts and 30 unresolved conflicts.</text>
+</svg>

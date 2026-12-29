@@ -1,0 +1,1011 @@
+{
+  "extraction": {
+    "dev": {
+      "first": {
+        "plain": {
+          "exact": 13,
+          "start": 18,
+          "end": 13,
+          "wrong": 7,
+          "missed": 4,
+          "invalid": 0,
+          "strict": null,
+          "refused": 3,
+          "invented": 3,
+          "malformed": 0,
+          "fallback": 0,
+          "fallback_correct": 0
+        },
+        "noise": {
+          "exact": 0,
+          "start": 0,
+          "end": 0,
+          "wrong": 0,
+          "missed": 24,
+          "invalid": 0,
+          "strict": null,
+          "refused": 6,
+          "invented": 0,
+          "malformed": 0,
+          "fallback": 0,
+          "fallback_correct": 0
+        },
+        "lost": [
+          "d01/1",
+          "d01/2",
+          "d02/1",
+          "d02/2",
+          "d03/1",
+          "d05/2",
+          "d07/1",
+          "d07/2",
+          "d09/1",
+          "d09/2",
+          "d11/2",
+          "d12/1",
+          "d12/2"
+        ],
+        "gained": [],
+        "changed": [
+          "d01/1",
+          "d01/2",
+          "d02/1",
+          "d02/2",
+          "d03/1",
+          "d03/2",
+          "d05/1",
+          "d05/2",
+          "d07/1",
+          "d07/2",
+          "d08/1",
+          "d08/2",
+          "d09/1",
+          "d09/2",
+          "d10/1",
+          "d10/2",
+          "d11/1",
+          "d11/2",
+          "d12/1",
+          "d12/2"
+        ]
+      },
+      "cues": {
+        "plain": {
+          "exact": 24,
+          "start": 24,
+          "end": 24,
+          "wrong": 0,
+          "missed": 0,
+          "invalid": 0,
+          "strict": null,
+          "refused": 6,
+          "invented": 0,
+          "malformed": 0,
+          "fallback": 0,
+          "fallback_correct": 0
+        },
+        "noise": {
+          "exact": 24,
+          "start": 24,
+          "end": 24,
+          "wrong": 0,
+          "missed": 0,
+          "invalid": 0,
+          "strict": null,
+          "refused": 6,
+          "invented": 0,
+          "malformed": 0,
+          "fallback": 0,
+          "fallback_correct": 0
+        },
+        "lost": [],
+        "gained": [],
+        "changed": []
+      },
+      "1.5B": {
+        "plain": {
+          "exact": 16,
+          "start": 22,
+          "end": 16,
+          "wrong": 7,
+          "missed": 0,
+          "invalid": 1,
+          "strict": 0,
+          "refused": 1,
+          "invented": 5,
+          "malformed": 0,
+          "fallback": 0,
+          "fallback_correct": 0
+        },
+        "noise": {
+          "exact": 13,
+          "start": 19,
+          "end": 15,
+          "wrong": 8,
+          "missed": 0,
+          "invalid": 3,
+          "strict": 0,
+          "refused": 0,
+          "invented": 6,
+          "malformed": 0,
+          "fallback": 0,
+          "fallback_correct": 0
+        },
+        "lost": [
+          "d01/2",
+          "d05/1",
+          "d05/2"
+        ],
+        "gained": [],
+        "changed": [
+          "d01/2",
+          "d04/2",
+          "d05/1",
+          "d05/2",
+          "d06/2",
+          "d08/1",
+          "d08/2"
+        ]
+      },
+      "3B": {
+        "plain": {
+          "exact": 16,
+          "start": 22,
+          "end": 17,
+          "wrong": 7,
+          "missed": 0,
+          "invalid": 1,
+          "strict": 14,
+          "refused": 3,
+          "invented": 1,
+          "malformed": 2,
+          "fallback": 0,
+          "fallback_correct": 0
+        },
+        "noise": {
+          "exact": 12,
+          "start": 16,
+          "end": 13,
+          "wrong": 5,
+          "missed": 5,
+          "invalid": 2,
+          "strict": 4,
+          "refused": 5,
+          "invented": 1,
+          "malformed": 0,
+          "fallback": 0,
+          "fallback_correct": 0
+        },
+        "lost": [
+          "d04/1",
+          "d04/2",
+          "d05/1",
+          "d06/2",
+          "d10/2",
+          "d11/1",
+          "d12/1"
+        ],
+        "gained": [
+          "d03/2",
+          "d09/1",
+          "d12/2"
+        ],
+        "changed": [
+          "d03/2",
+          "d04/1",
+          "d04/2",
+          "d05/1",
+          "d06/2",
+          "d08/1",
+          "d08/2",
+          "d09/1",
+          "d10/2",
+          "d11/1",
+          "d12/1",
+          "d12/2"
+        ]
+      },
+      "guard1": {
+        "plain": {
+          "exact": 24,
+          "start": 24,
+          "end": 24,
+          "wrong": 0,
+          "missed": 0,
+          "invalid": 0,
+          "strict": null,
+          "refused": 6,
+          "invented": 0,
+          "malformed": 0,
+          "fallback": 0,
+          "fallback_correct": 0
+        },
+        "noise": {
+          "exact": 24,
+          "start": 24,
+          "end": 24,
+          "wrong": 0,
+          "missed": 0,
+          "invalid": 0,
+          "strict": null,
+          "refused": 6,
+          "invented": 0,
+          "malformed": 0,
+          "fallback": 0,
+          "fallback_correct": 0
+        },
+        "lost": [],
+        "gained": [],
+        "changed": []
+      },
+      "guard3": {
+        "plain": {
+          "exact": 24,
+          "start": 24,
+          "end": 24,
+          "wrong": 0,
+          "missed": 0,
+          "invalid": 0,
+          "strict": null,
+          "refused": 6,
+          "invented": 0,
+          "malformed": 0,
+          "fallback": 0,
+          "fallback_correct": 0
+        },
+        "noise": {
+          "exact": 24,
+          "start": 24,
+          "end": 24,
+          "wrong": 0,
+          "missed": 0,
+          "invalid": 0,
+          "strict": null,
+          "refused": 6,
+          "invented": 0,
+          "malformed": 0,
+          "fallback": 0,
+          "fallback_correct": 0
+        },
+        "lost": [],
+        "gained": [],
+        "changed": []
+      }
+    },
+    "test": {
+      "first": {
+        "plain": {
+          "exact": 9,
+          "start": 15,
+          "end": 9,
+          "wrong": 9,
+          "missed": 6,
+          "invalid": 0,
+          "strict": null,
+          "refused": 3,
+          "invented": 3,
+          "malformed": 0,
+          "fallback": 0,
+          "fallback_correct": 0
+        },
+        "noise": {
+          "exact": 0,
+          "start": 0,
+          "end": 0,
+          "wrong": 0,
+          "missed": 24,
+          "invalid": 0,
+          "strict": null,
+          "refused": 6,
+          "invented": 0,
+          "malformed": 0,
+          "fallback": 0,
+          "fallback_correct": 0
+        },
+        "lost": [
+          "h01/1",
+          "h01/2",
+          "h02/1",
+          "h06/2",
+          "h07/1",
+          "h07/2",
+          "h09/1",
+          "h09/2",
+          "h12/2"
+        ],
+        "gained": [],
+        "changed": [
+          "h01/1",
+          "h01/2",
+          "h02/1",
+          "h02/2",
+          "h03/1",
+          "h03/2",
+          "h06/1",
+          "h06/2",
+          "h07/1",
+          "h07/2",
+          "h08/1",
+          "h08/2",
+          "h09/1",
+          "h09/2",
+          "h11/1",
+          "h11/2",
+          "h12/1",
+          "h12/2"
+        ]
+      },
+      "cues": {
+        "plain": {
+          "exact": 16,
+          "start": 16,
+          "end": 16,
+          "wrong": 0,
+          "missed": 8,
+          "invalid": 0,
+          "strict": null,
+          "refused": 6,
+          "invented": 0,
+          "malformed": 0,
+          "fallback": 0,
+          "fallback_correct": 0
+        },
+        "noise": {
+          "exact": 16,
+          "start": 16,
+          "end": 16,
+          "wrong": 0,
+          "missed": 8,
+          "invalid": 0,
+          "strict": null,
+          "refused": 6,
+          "invented": 0,
+          "malformed": 0,
+          "fallback": 0,
+          "fallback_correct": 0
+        },
+        "lost": [],
+        "gained": [],
+        "changed": []
+      },
+      "1.5B": {
+        "plain": {
+          "exact": 13,
+          "start": 21,
+          "end": 15,
+          "wrong": 11,
+          "missed": 0,
+          "invalid": 0,
+          "strict": 0,
+          "refused": 1,
+          "invented": 4,
+          "malformed": 1,
+          "fallback": 0,
+          "fallback_correct": 0
+        },
+        "noise": {
+          "exact": 8,
+          "start": 13,
+          "end": 11,
+          "wrong": 10,
+          "missed": 0,
+          "invalid": 6,
+          "strict": 0,
+          "refused": 0,
+          "invented": 2,
+          "malformed": 4,
+          "fallback": 0,
+          "fallback_correct": 0
+        },
+        "lost": [
+          "h01/1",
+          "h01/2",
+          "h04/2",
+          "h05/1",
+          "h05/2",
+          "h07/2",
+          "h08/2",
+          "h10/2",
+          "h11/1"
+        ],
+        "gained": [
+          "h06/1",
+          "h07/1",
+          "h10/1",
+          "h12/2"
+        ],
+        "changed": [
+          "h01/1",
+          "h01/2",
+          "h03/2",
+          "h04/2",
+          "h05/1",
+          "h05/2",
+          "h06/1",
+          "h06/2",
+          "h07/1",
+          "h07/2",
+          "h08/1",
+          "h08/2",
+          "h09/2",
+          "h10/1",
+          "h10/2",
+          "h11/1",
+          "h11/2",
+          "h12/2"
+        ]
+      },
+      "3B": {
+        "plain": {
+          "exact": 13,
+          "start": 19,
+          "end": 15,
+          "wrong": 9,
+          "missed": 0,
+          "invalid": 2,
+          "strict": 10,
+          "refused": 4,
+          "invented": 1,
+          "malformed": 1,
+          "fallback": 0,
+          "fallback_correct": 0
+        },
+        "noise": {
+          "exact": 8,
+          "start": 15,
+          "end": 9,
+          "wrong": 8,
+          "missed": 5,
+          "invalid": 3,
+          "strict": 4,
+          "refused": 4,
+          "invented": 0,
+          "malformed": 2,
+          "fallback": 0,
+          "fallback_correct": 0
+        },
+        "lost": [
+          "h03/1",
+          "h03/2",
+          "h04/2",
+          "h05/2",
+          "h07/2",
+          "h09/2"
+        ],
+        "gained": [
+          "h08/1"
+        ],
+        "changed": [
+          "h01/1",
+          "h02/2",
+          "h03/1",
+          "h03/2",
+          "h04/1",
+          "h04/2",
+          "h05/2",
+          "h07/2",
+          "h08/1",
+          "h08/2",
+          "h09/2",
+          "h10/1",
+          "h10/2",
+          "h12/1"
+        ]
+      },
+      "guard1": {
+        "plain": {
+          "exact": 19,
+          "start": 19,
+          "end": 19,
+          "wrong": 0,
+          "missed": 5,
+          "invalid": 0,
+          "strict": null,
+          "refused": 6,
+          "invented": 0,
+          "malformed": 0,
+          "fallback": 3,
+          "fallback_correct": 3
+        },
+        "noise": {
+          "exact": 18,
+          "start": 19,
+          "end": 18,
+          "wrong": 1,
+          "missed": 5,
+          "invalid": 0,
+          "strict": null,
+          "refused": 6,
+          "invented": 0,
+          "malformed": 0,
+          "fallback": 3,
+          "fallback_correct": 2
+        },
+        "lost": [
+          "h05/1",
+          "h05/2",
+          "h07/2"
+        ],
+        "gained": [
+          "h07/1",
+          "h12/2"
+        ],
+        "changed": [
+          "h05/1",
+          "h05/2",
+          "h07/1",
+          "h07/2",
+          "h11/2",
+          "h12/2"
+        ]
+      },
+      "guard3": {
+        "plain": {
+          "exact": 21,
+          "start": 22,
+          "end": 21,
+          "wrong": 1,
+          "missed": 2,
+          "invalid": 0,
+          "strict": null,
+          "refused": 6,
+          "invented": 0,
+          "malformed": 0,
+          "fallback": 6,
+          "fallback_correct": 5
+        },
+        "noise": {
+          "exact": 19,
+          "start": 19,
+          "end": 19,
+          "wrong": 0,
+          "missed": 5,
+          "invalid": 0,
+          "strict": null,
+          "refused": 6,
+          "invented": 0,
+          "malformed": 0,
+          "fallback": 3,
+          "fallback_correct": 3
+        },
+        "lost": [
+          "h05/2",
+          "h07/2"
+        ],
+        "gained": [],
+        "changed": [
+          "h05/2",
+          "h07/2",
+          "h08/2"
+        ]
+      }
+    }
+  },
+  "decisions": {
+    "first": {
+      "picked": 17,
+      "refused": 12,
+      "interior": [
+        "h01",
+        "h03",
+        "h07",
+        "h08",
+        "h09",
+        "h11"
+      ],
+      "edge": 8,
+      "right": 34,
+      "wrong": 0,
+      "skipped": 22,
+      "unresolved": 14,
+      "invalid": 0,
+      "abstained": 18,
+      "unsupported": 4,
+      "malformed": 0,
+      "conflict": 12,
+      "incomplete": 4,
+      "changed": 0
+    },
+    "cues": {
+      "picked": 15,
+      "refused": 14,
+      "interior": [
+        "h01",
+        "h03",
+        "h04",
+        "h06",
+        "h09",
+        "h10"
+      ],
+      "edge": 11,
+      "right": 30,
+      "wrong": 0,
+      "skipped": 26,
+      "unresolved": 26,
+      "invalid": 0,
+      "abstained": 22,
+      "unsupported": 0,
+      "malformed": 0,
+      "conflict": 16,
+      "incomplete": 10,
+      "changed": 0
+    },
+    "1.5B": {
+      "picked": 23,
+      "refused": 12,
+      "interior": [
+        "h01",
+        "h02",
+        "h03",
+        "h04",
+        "h05",
+        "h07",
+        "h08",
+        "h10"
+      ],
+      "edge": 9,
+      "right": 46,
+      "wrong": 2,
+      "skipped": 8,
+      "unresolved": 0,
+      "invalid": 0,
+      "abstained": 18,
+      "unsupported": 4,
+      "malformed": 0,
+      "conflict": 12,
+      "incomplete": 0,
+      "changed": 0
+    },
+    "3B": {
+      "picked": 23,
+      "refused": 14,
+      "interior": [
+        "h01",
+        "h02",
+        "h03",
+        "h04",
+        "h05",
+        "h06",
+        "h07",
+        "h09",
+        "h10"
+      ],
+      "edge": 12,
+      "right": 46,
+      "wrong": 0,
+      "skipped": 10,
+      "unresolved": 8,
+      "invalid": 0,
+      "abstained": 22,
+      "unsupported": 0,
+      "malformed": 0,
+      "conflict": 16,
+      "incomplete": 4,
+      "changed": 0
+    },
+    "guard1": {
+      "picked": 17,
+      "refused": 14,
+      "interior": [
+        "h01",
+        "h03",
+        "h04",
+        "h05",
+        "h06",
+        "h09",
+        "h10"
+      ],
+      "edge": 11,
+      "right": 34,
+      "wrong": 0,
+      "skipped": 22,
+      "unresolved": 22,
+      "invalid": 0,
+      "abstained": 22,
+      "unsupported": 0,
+      "malformed": 0,
+      "conflict": 16,
+      "incomplete": 8,
+      "changed": 0
+    },
+    "guard3": {
+      "picked": 23,
+      "refused": 14,
+      "interior": [
+        "h01",
+        "h03",
+        "h04",
+        "h05",
+        "h06",
+        "h07",
+        "h08",
+        "h09",
+        "h10",
+        "h12"
+      ],
+      "edge": 11,
+      "right": 46,
+      "wrong": 0,
+      "skipped": 10,
+      "unresolved": 10,
+      "invalid": 0,
+      "abstained": 22,
+      "unsupported": 0,
+      "malformed": 0,
+      "conflict": 16,
+      "incomplete": 2,
+      "changed": 0
+    },
+    "direct1": {
+      "picked": 0,
+      "refused": 5,
+      "interior": [],
+      "edge": 1,
+      "right": 3,
+      "wrong": 2,
+      "skipped": 11,
+      "unresolved": 0,
+      "invalid": 40,
+      "abstained": 6,
+      "unsupported": 2,
+      "malformed": 14,
+      "conflict": 2,
+      "incomplete": 0,
+      "changed": 6
+    },
+    "direct3": {
+      "picked": 10,
+      "refused": 0,
+      "interior": [],
+      "edge": 3,
+      "right": 32,
+      "wrong": 24,
+      "skipped": 0,
+      "unresolved": 0,
+      "invalid": 0,
+      "abstained": 0,
+      "unsupported": 22,
+      "malformed": 0,
+      "conflict": 0,
+      "incomplete": 0,
+      "changed": 16
+    },
+    "oracle": {
+      "picked": 28,
+      "refused": 14,
+      "interior": [
+        "h01",
+        "h02",
+        "h03",
+        "h04",
+        "h05",
+        "h06",
+        "h07",
+        "h08",
+        "h09",
+        "h10",
+        "h11",
+        "h12"
+      ],
+      "edge": 12,
+      "right": 56,
+      "wrong": 0,
+      "skipped": 0,
+      "unresolved": 0,
+      "invalid": 0,
+      "abstained": 22,
+      "unsupported": 0,
+      "malformed": 0,
+      "conflict": 16,
+      "incomplete": 0,
+      "changed": 0
+    }
+  },
+  "boundary": {
+    "first": {
+      "extended": [
+        [
+          "h02/2",
+          "2024-11-17"
+        ],
+        [
+          "h03/1",
+          "2024-03-01"
+        ],
+        [
+          "h03/2",
+          "2024-05-09"
+        ],
+        [
+          "h06/1",
+          "2025-10-17"
+        ],
+        [
+          "h08/1",
+          "2027-07-16"
+        ],
+        [
+          "h08/2",
+          "2027-05-13"
+        ],
+        [
+          "h11/1",
+          "2024-09-12"
+        ],
+        [
+          "h11/2",
+          "2024-11-06"
+        ],
+        [
+          "h12/1",
+          "2027-03-14"
+        ]
+      ],
+      "shortened": [
+        [
+          "h02/2",
+          "2025-01-09"
+        ],
+        [
+          "h06/1",
+          "2025-12-20"
+        ],
+        [
+          "h12/1",
+          "2027-04-30"
+        ]
+      ],
+      "missing": [
+        "h04/1",
+        "h04/2",
+        "h05/1",
+        "h05/2",
+        "h10/1",
+        "h10/2"
+      ]
+    },
+    "cues": {
+      "extended": [],
+      "shortened": [],
+      "missing": [
+        "h02/2",
+        "h05/1",
+        "h05/2",
+        "h07/1",
+        "h07/2",
+        "h08/2",
+        "h11/2",
+        "h12/2"
+      ]
+    },
+    "1.5B": {
+      "extended": [
+        [
+          "h02/2",
+          "2024-11-17"
+        ],
+        [
+          "h03/1",
+          "2024-03-01"
+        ],
+        [
+          "h03/2",
+          "2024-05-09"
+        ],
+        [
+          "h06/1",
+          "2025-10-17"
+        ],
+        [
+          "h08/1",
+          "2027-07-16"
+        ]
+      ],
+      "shortened": [
+        [
+          "h03/2",
+          "2024-03-01"
+        ],
+        [
+          "h06/2",
+          "2025-10-07"
+        ],
+        [
+          "h07/1",
+          "2026-02-06"
+        ],
+        [
+          "h09/2",
+          "2023-01-19"
+        ],
+        [
+          "h10/1",
+          "2025-06-08"
+        ],
+        [
+          "h11/2",
+          "2024-11-05"
+        ],
+        [
+          "h12/2",
+          "2027-03-21"
+        ]
+      ],
+      "missing": []
+    },
+    "3B": {
+      "extended": [
+        [
+          "h02/2",
+          "2024-11-17"
+        ],
+        [
+          "h06/2",
+          "2025-08-18"
+        ],
+        [
+          "h08/2",
+          "2027-05-13"
+        ]
+      ],
+      "shortened": [
+        [
+          "h01/1",
+          "2023-04-08"
+        ],
+        [
+          "h01/1",
+          "2023-06-11"
+        ],
+        [
+          "h01/2",
+          "2023-08-27"
+        ],
+        [
+          "h04/1",
+          "2026-09-02"
+        ],
+        [
+          "h10/1",
+          "2025-06-08"
+        ],
+        [
+          "h10/2",
+          "2025-03-31"
+        ],
+        [
+          "h11/2",
+          "2024-11-05"
+        ]
+      ],
+      "missing": [
+        "h08/1",
+        "h12/1"
+      ]
+    },
+    "guard1": {
+      "extended": [],
+      "shortened": [],
+      "missing": [
+        "h02/2",
+        "h07/1",
+        "h08/2",
+        "h11/2",
+        "h12/2"
+      ]
+    },
+    "guard3": {
+      "extended": [
+        [
+          "h08/2",
+          "2027-05-13"
+        ]
+      ],
+      "shortened": [],
+      "missing": [
+        "h02/2",
+        "h11/2"
+      ]
+    }
+  }
+}

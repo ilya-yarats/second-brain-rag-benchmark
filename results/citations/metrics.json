@@ -1,0 +1,3743 @@
+{
+  "direct_replay_changes": {
+    "bm25": [],
+    "graph_fusion": []
+  },
+  "comparisons": [
+    {
+      "scope": "full",
+      "method": "bm25",
+      "model": "1.5B saved",
+      "metrics": {
+        "direct": {
+          "all": {
+            "n": 60,
+            "parsed": 60,
+            "em": 26,
+            "citation_complete": 22,
+            "citations": 22,
+            "grounded": 14
+          },
+          "single": {
+            "n": 48,
+            "parsed": 48,
+            "em": 20,
+            "citation_complete": 22,
+            "citations": 22,
+            "grounded": 14
+          },
+          "bridge": {
+            "n": 12,
+            "parsed": 12,
+            "em": 6,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0,
+            "role_order": 0,
+            "role_joint": 0
+          },
+          "statuses": {
+            "ok": 72
+          },
+          "format_failures": {},
+          "abstain": 7,
+          "unanswerable": 12,
+          "unknown_cited": 0,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0,
+          "unsupported_examples": [
+            "c24"
+          ]
+        },
+        "rank1": {
+          "all": {
+            "n": 60,
+            "parsed": 60,
+            "em": 26,
+            "citation_complete": 35,
+            "citations": 35,
+            "grounded": 16
+          },
+          "single": {
+            "n": 48,
+            "parsed": 48,
+            "em": 20,
+            "citation_complete": 35,
+            "citations": 35,
+            "grounded": 16
+          },
+          "bridge": {
+            "n": 12,
+            "parsed": 12,
+            "em": 6,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0
+          },
+          "statuses": {
+            "ok": 72
+          },
+          "format_failures": {},
+          "abstain": 7,
+          "unanswerable": 12,
+          "unknown_cited": 0,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0
+        },
+        "fill_first": {
+          "all": {
+            "n": 60,
+            "parsed": 60,
+            "em": 26,
+            "citation_complete": 36,
+            "citations": 36,
+            "grounded": 18
+          },
+          "single": {
+            "n": 48,
+            "parsed": 48,
+            "em": 20,
+            "citation_complete": 36,
+            "citations": 36,
+            "grounded": 18
+          },
+          "bridge": {
+            "n": 12,
+            "parsed": 12,
+            "em": 6,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0
+          },
+          "statuses": {
+            "ok": 72
+          },
+          "format_failures": {},
+          "abstain": 7,
+          "unanswerable": 12,
+          "unknown_cited": 0,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0
+        },
+        "fill_span": {
+          "all": {
+            "n": 60,
+            "parsed": 60,
+            "em": 26,
+            "citation_complete": 30,
+            "citations": 30,
+            "grounded": 20
+          },
+          "single": {
+            "n": 48,
+            "parsed": 48,
+            "em": 20,
+            "citation_complete": 30,
+            "citations": 30,
+            "grounded": 20
+          },
+          "bridge": {
+            "n": 12,
+            "parsed": 12,
+            "em": 6,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0
+          },
+          "statuses": {
+            "ok": 72
+          },
+          "format_failures": {},
+          "abstain": 7,
+          "unanswerable": 12,
+          "unknown_cited": 0,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0
+        }
+      },
+      "baseline": "direct",
+      "changes": {
+        "rank1": {
+          "gained": [
+            "a03",
+            "b22",
+            "c02",
+            "c08"
+          ],
+          "lost": [
+            "a20",
+            "c03"
+          ],
+          "paired": [
+            0.03333,
+            -0.03333,
+            0.1
+          ]
+        },
+        "fill_first": {
+          "gained": [
+            "a03",
+            "b22",
+            "c02",
+            "c08"
+          ],
+          "lost": [],
+          "paired": [
+            0.06667,
+            0.01667,
+            0.11667
+          ]
+        },
+        "fill_span": {
+          "gained": [
+            "a03",
+            "b22",
+            "c02",
+            "c08",
+            "c10",
+            "c14"
+          ],
+          "lost": [],
+          "paired": [
+            0.1,
+            0.03333,
+            0.18333
+          ]
+        }
+      }
+    },
+    {
+      "scope": "full",
+      "method": "graph_fusion",
+      "model": "1.5B saved",
+      "metrics": {
+        "direct": {
+          "all": {
+            "n": 60,
+            "parsed": 60,
+            "em": 26,
+            "citation_complete": 22,
+            "citations": 22,
+            "grounded": 16
+          },
+          "single": {
+            "n": 48,
+            "parsed": 48,
+            "em": 21,
+            "citation_complete": 22,
+            "citations": 22,
+            "grounded": 16
+          },
+          "bridge": {
+            "n": 12,
+            "parsed": 12,
+            "em": 5,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0,
+            "role_order": 0,
+            "role_joint": 0
+          },
+          "statuses": {
+            "ok": 72
+          },
+          "format_failures": {},
+          "abstain": 8,
+          "unanswerable": 12,
+          "unknown_cited": 0,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0,
+          "unsupported_examples": [
+            "c24"
+          ]
+        },
+        "rank1": {
+          "all": {
+            "n": 60,
+            "parsed": 60,
+            "em": 26,
+            "citation_complete": 38,
+            "citations": 38,
+            "grounded": 18
+          },
+          "single": {
+            "n": 48,
+            "parsed": 48,
+            "em": 21,
+            "citation_complete": 38,
+            "citations": 38,
+            "grounded": 18
+          },
+          "bridge": {
+            "n": 12,
+            "parsed": 12,
+            "em": 5,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0
+          },
+          "statuses": {
+            "ok": 72
+          },
+          "format_failures": {},
+          "abstain": 8,
+          "unanswerable": 12,
+          "unknown_cited": 0,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0
+        },
+        "fill_first": {
+          "all": {
+            "n": 60,
+            "parsed": 60,
+            "em": 26,
+            "citation_complete": 39,
+            "citations": 39,
+            "grounded": 20
+          },
+          "single": {
+            "n": 48,
+            "parsed": 48,
+            "em": 21,
+            "citation_complete": 39,
+            "citations": 39,
+            "grounded": 20
+          },
+          "bridge": {
+            "n": 12,
+            "parsed": 12,
+            "em": 5,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0
+          },
+          "statuses": {
+            "ok": 72
+          },
+          "format_failures": {},
+          "abstain": 8,
+          "unanswerable": 12,
+          "unknown_cited": 0,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0
+        },
+        "fill_span": {
+          "all": {
+            "n": 60,
+            "parsed": 60,
+            "em": 26,
+            "citation_complete": 32,
+            "citations": 32,
+            "grounded": 21
+          },
+          "single": {
+            "n": 48,
+            "parsed": 48,
+            "em": 21,
+            "citation_complete": 32,
+            "citations": 32,
+            "grounded": 21
+          },
+          "bridge": {
+            "n": 12,
+            "parsed": 12,
+            "em": 5,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0
+          },
+          "statuses": {
+            "ok": 72
+          },
+          "format_failures": {},
+          "abstain": 8,
+          "unanswerable": 12,
+          "unknown_cited": 0,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0
+        }
+      },
+      "baseline": "direct",
+      "changes": {
+        "rank1": {
+          "gained": [
+            "a03",
+            "b22",
+            "c02",
+            "c08"
+          ],
+          "lost": [
+            "a20",
+            "c03"
+          ],
+          "paired": [
+            0.03333,
+            -0.03333,
+            0.1
+          ]
+        },
+        "fill_first": {
+          "gained": [
+            "a03",
+            "b22",
+            "c02",
+            "c08"
+          ],
+          "lost": [],
+          "paired": [
+            0.06667,
+            0.01667,
+            0.11667
+          ]
+        },
+        "fill_span": {
+          "gained": [
+            "a03",
+            "b22",
+            "c02",
+            "c08",
+            "c10"
+          ],
+          "lost": [],
+          "paired": [
+            0.08333,
+            0.01667,
+            0.16667
+          ]
+        }
+      }
+    },
+    {
+      "scope": "full",
+      "method": "bm25",
+      "model": "1.5B",
+      "metrics": {
+        "direct": {
+          "all": {
+            "n": 60,
+            "parsed": 60,
+            "em": 26,
+            "citation_complete": 22,
+            "citations": 22,
+            "grounded": 14
+          },
+          "single": {
+            "n": 48,
+            "parsed": 48,
+            "em": 20,
+            "citation_complete": 22,
+            "citations": 22,
+            "grounded": 14
+          },
+          "bridge": {
+            "n": 12,
+            "parsed": 12,
+            "em": 6,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0,
+            "role_order": 0,
+            "role_joint": 0
+          },
+          "statuses": {
+            "ok": 72
+          },
+          "format_failures": {},
+          "abstain": 7,
+          "unanswerable": 12,
+          "unknown_cited": 0,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0,
+          "unsupported_examples": [
+            "c24"
+          ]
+        },
+        "json_set": {
+          "all": {
+            "n": 60,
+            "parsed": 16,
+            "em": 6,
+            "citation_complete": 12,
+            "citations": 10,
+            "grounded": 3
+          },
+          "single": {
+            "n": 48,
+            "parsed": 14,
+            "em": 5,
+            "citation_complete": 12,
+            "citations": 10,
+            "grounded": 3
+          },
+          "bridge": {
+            "n": 12,
+            "parsed": 2,
+            "em": 1,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0
+          },
+          "statuses": {
+            "format": 47,
+            "ok": 25
+          },
+          "format_failures": {
+            "Unreadable JSON": 46,
+            "Expected an integer source ID": 1
+          },
+          "abstain": 0,
+          "unanswerable": 12,
+          "unknown_cited": 2,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0
+        },
+        "unwrap_set": {
+          "all": {
+            "n": 60,
+            "parsed": 60,
+            "em": 33,
+            "citation_complete": 42,
+            "citations": 35,
+            "grounded": 20
+          },
+          "single": {
+            "n": 48,
+            "parsed": 48,
+            "em": 26,
+            "citation_complete": 42,
+            "citations": 35,
+            "grounded": 20
+          },
+          "bridge": {
+            "n": 12,
+            "parsed": 12,
+            "em": 7,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0
+          },
+          "statuses": {
+            "ok": 71,
+            "format": 1
+          },
+          "format_failures": {
+            "Expected an integer source ID": 1
+          },
+          "abstain": 0,
+          "unanswerable": 12,
+          "unknown_cited": 2,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0
+        },
+        "json_steps": {
+          "all": {
+            "n": 60,
+            "parsed": 1,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0,
+            "quoted_pass": 0,
+            "key_pass": 0,
+            "copied_pass": 0,
+            "coverage_pass": 0
+          },
+          "single": {
+            "n": 48,
+            "parsed": 1,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0,
+            "quoted_pass": 0,
+            "key_pass": 0,
+            "copied_pass": 0,
+            "coverage_pass": 0
+          },
+          "bridge": {
+            "n": 12,
+            "parsed": 0,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0,
+            "quoted_pass": 0,
+            "key_pass": 0,
+            "copied_pass": 0,
+            "coverage_pass": 0
+          },
+          "statuses": {
+            "format": 70,
+            "ok": 2
+          },
+          "format_failures": {
+            "Unreadable JSON": 70
+          },
+          "abstain": 0,
+          "unanswerable": 12,
+          "unknown_cited": 1,
+          "claims": 1,
+          "in_note": 1,
+          "in_key": 0
+        },
+        "unwrap_steps": {
+          "all": {
+            "n": 60,
+            "parsed": 60,
+            "em": 34,
+            "citation_complete": 41,
+            "citations": 38,
+            "grounded": 24,
+            "quoted_pass": 23,
+            "key_pass": 21,
+            "copied_pass": 19,
+            "coverage_pass": 19
+          },
+          "single": {
+            "n": 48,
+            "parsed": 48,
+            "em": 27,
+            "citation_complete": 40,
+            "citations": 37,
+            "grounded": 24,
+            "quoted_pass": 23,
+            "key_pass": 21,
+            "copied_pass": 19,
+            "coverage_pass": 19
+          },
+          "bridge": {
+            "n": 12,
+            "parsed": 12,
+            "em": 7,
+            "citation_complete": 1,
+            "citations": 1,
+            "grounded": 0,
+            "quoted_pass": 0,
+            "key_pass": 0,
+            "copied_pass": 0,
+            "coverage_pass": 0
+          },
+          "statuses": {
+            "ok": 72
+          },
+          "format_failures": {},
+          "abstain": 0,
+          "unanswerable": 12,
+          "unknown_cited": 4,
+          "claims": 70,
+          "in_note": 54,
+          "in_key": 41
+        },
+        "ordered": {
+          "all": {
+            "n": 60,
+            "parsed": 60,
+            "em": 26,
+            "citation_complete": 19,
+            "citations": 19,
+            "grounded": 12
+          },
+          "single": {
+            "n": 48,
+            "parsed": 48,
+            "em": 21,
+            "citation_complete": 19,
+            "citations": 19,
+            "grounded": 12
+          },
+          "bridge": {
+            "n": 12,
+            "parsed": 12,
+            "em": 5,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0,
+            "role_order": 0,
+            "role_joint": 0
+          },
+          "statuses": {
+            "ok": 72
+          },
+          "format_failures": {},
+          "abstain": 6,
+          "unanswerable": 12,
+          "unknown_cited": 0,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0,
+          "unsupported_examples": [
+            "c24"
+          ]
+        }
+      },
+      "baseline": "json_set",
+      "changes": {
+        "direct": {
+          "gained": [
+            "a07",
+            "a10",
+            "a14",
+            "a16",
+            "a20",
+            "b01",
+            "b14",
+            "b15",
+            "b16",
+            "b19",
+            "c03",
+            "c15",
+            "c20",
+            "c22"
+          ],
+          "lost": [
+            "a02",
+            "c01",
+            "c08"
+          ],
+          "paired": [
+            0.18333,
+            0.05,
+            0.31667
+          ]
+        },
+        "json_steps": {
+          "gained": [],
+          "lost": [
+            "a02",
+            "c01",
+            "c08"
+          ],
+          "paired": [
+            -0.05,
+            -0.1,
+            0
+          ]
+        },
+        "ordered_vs_direct": {
+          "gained": [
+            "a21",
+            "b04"
+          ],
+          "lost": [
+            "b14",
+            "b16",
+            "b19",
+            "c22"
+          ],
+          "paired": [
+            -0.03333,
+            -0.13333,
+            0.05
+          ]
+        },
+        "bridge_ordered_vs_direct": {
+          "gained": [],
+          "lost": [],
+          "paired": [
+            0,
+            0,
+            0
+          ]
+        },
+        "bridge_steps": {
+          "gained": [],
+          "lost": [],
+          "paired": [
+            0,
+            0,
+            0
+          ]
+        },
+        "unwrapped_steps_vs_list": {
+          "gained": [
+            "a04",
+            "a15",
+            "a20",
+            "a22",
+            "b09",
+            "c03",
+            "c10",
+            "c13",
+            "c14",
+            "c16"
+          ],
+          "lost": [
+            "a02",
+            "a09",
+            "a21",
+            "b19",
+            "c01",
+            "c04"
+          ],
+          "paired": [
+            0.06667,
+            -0.05,
+            0.2
+          ]
+        },
+        "bridge_unwrapped_steps_vs_list": {
+          "gained": [],
+          "lost": [],
+          "paired": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scope": "full",
+      "method": "graph_fusion",
+      "model": "1.5B",
+      "metrics": {
+        "direct": {
+          "all": {
+            "n": 60,
+            "parsed": 60,
+            "em": 26,
+            "citation_complete": 22,
+            "citations": 22,
+            "grounded": 16
+          },
+          "single": {
+            "n": 48,
+            "parsed": 48,
+            "em": 21,
+            "citation_complete": 22,
+            "citations": 22,
+            "grounded": 16
+          },
+          "bridge": {
+            "n": 12,
+            "parsed": 12,
+            "em": 5,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0,
+            "role_order": 0,
+            "role_joint": 0
+          },
+          "statuses": {
+            "ok": 72
+          },
+          "format_failures": {},
+          "abstain": 8,
+          "unanswerable": 12,
+          "unknown_cited": 0,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0,
+          "unsupported_examples": [
+            "c24"
+          ]
+        },
+        "json_set": {
+          "all": {
+            "n": 60,
+            "parsed": 15,
+            "em": 9,
+            "citation_complete": 14,
+            "citations": 10,
+            "grounded": 5
+          },
+          "single": {
+            "n": 48,
+            "parsed": 14,
+            "em": 8,
+            "citation_complete": 14,
+            "citations": 10,
+            "grounded": 5
+          },
+          "bridge": {
+            "n": 12,
+            "parsed": 1,
+            "em": 1,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0
+          },
+          "statuses": {
+            "format": 48,
+            "ok": 24
+          },
+          "format_failures": {
+            "Unreadable JSON": 48
+          },
+          "abstain": 0,
+          "unanswerable": 12,
+          "unknown_cited": 2,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0
+        },
+        "unwrap_set": {
+          "all": {
+            "n": 60,
+            "parsed": 60,
+            "em": 33,
+            "citation_complete": 47,
+            "citations": 39,
+            "grounded": 23
+          },
+          "single": {
+            "n": 48,
+            "parsed": 48,
+            "em": 27,
+            "citation_complete": 46,
+            "citations": 38,
+            "grounded": 22
+          },
+          "bridge": {
+            "n": 12,
+            "parsed": 12,
+            "em": 6,
+            "citation_complete": 1,
+            "citations": 1,
+            "grounded": 1
+          },
+          "statuses": {
+            "ok": 72
+          },
+          "format_failures": {},
+          "abstain": 0,
+          "unanswerable": 12,
+          "unknown_cited": 2,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0
+        },
+        "json_steps": {
+          "all": {
+            "n": 60,
+            "parsed": 0,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0,
+            "quoted_pass": 0,
+            "key_pass": 0,
+            "copied_pass": 0,
+            "coverage_pass": 0
+          },
+          "single": {
+            "n": 48,
+            "parsed": 0,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0,
+            "quoted_pass": 0,
+            "key_pass": 0,
+            "copied_pass": 0,
+            "coverage_pass": 0
+          },
+          "bridge": {
+            "n": 12,
+            "parsed": 0,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0,
+            "quoted_pass": 0,
+            "key_pass": 0,
+            "copied_pass": 0,
+            "coverage_pass": 0
+          },
+          "statuses": {
+            "format": 71,
+            "ok": 1
+          },
+          "format_failures": {
+            "Unreadable JSON": 71
+          },
+          "abstain": 0,
+          "unanswerable": 12,
+          "unknown_cited": 1,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0
+        },
+        "unwrap_steps": {
+          "all": {
+            "n": 60,
+            "parsed": 60,
+            "em": 33,
+            "citation_complete": 44,
+            "citations": 41,
+            "grounded": 24,
+            "quoted_pass": 24,
+            "key_pass": 21,
+            "copied_pass": 21,
+            "coverage_pass": 21
+          },
+          "single": {
+            "n": 48,
+            "parsed": 48,
+            "em": 27,
+            "citation_complete": 43,
+            "citations": 40,
+            "grounded": 24,
+            "quoted_pass": 24,
+            "key_pass": 21,
+            "copied_pass": 21,
+            "coverage_pass": 21
+          },
+          "bridge": {
+            "n": 12,
+            "parsed": 12,
+            "em": 6,
+            "citation_complete": 1,
+            "citations": 1,
+            "grounded": 0,
+            "quoted_pass": 0,
+            "key_pass": 0,
+            "copied_pass": 0,
+            "coverage_pass": 0
+          },
+          "statuses": {
+            "ok": 72
+          },
+          "format_failures": {},
+          "abstain": 0,
+          "unanswerable": 12,
+          "unknown_cited": 6,
+          "claims": 75,
+          "in_note": 58,
+          "in_key": 42
+        },
+        "ordered": {
+          "all": {
+            "n": 60,
+            "parsed": 60,
+            "em": 27,
+            "citation_complete": 19,
+            "citations": 19,
+            "grounded": 14
+          },
+          "single": {
+            "n": 48,
+            "parsed": 48,
+            "em": 22,
+            "citation_complete": 19,
+            "citations": 19,
+            "grounded": 14
+          },
+          "bridge": {
+            "n": 12,
+            "parsed": 12,
+            "em": 5,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0,
+            "role_order": 0,
+            "role_joint": 0
+          },
+          "statuses": {
+            "ok": 72
+          },
+          "format_failures": {},
+          "abstain": 7,
+          "unanswerable": 12,
+          "unknown_cited": 0,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0,
+          "unsupported_examples": [
+            "c24"
+          ]
+        }
+      },
+      "baseline": "json_set",
+      "changes": {
+        "direct": {
+          "gained": [
+            "a07",
+            "a08",
+            "a10",
+            "a14",
+            "a16",
+            "a20",
+            "a21",
+            "b01",
+            "b15",
+            "b19",
+            "c03",
+            "c15",
+            "c20",
+            "c22"
+          ],
+          "lost": [
+            "a02",
+            "c01",
+            "c08"
+          ],
+          "paired": [
+            0.18333,
+            0.05,
+            0.31667
+          ]
+        },
+        "json_steps": {
+          "gained": [],
+          "lost": [
+            "a02",
+            "a15",
+            "b16",
+            "c01",
+            "c08"
+          ],
+          "paired": [
+            -0.08333,
+            -0.13333,
+            -0.03333
+          ]
+        },
+        "ordered_vs_direct": {
+          "gained": [
+            "b04"
+          ],
+          "lost": [
+            "a10",
+            "b16",
+            "b19"
+          ],
+          "paired": [
+            -0.03333,
+            -0.1,
+            0.03333
+          ]
+        },
+        "bridge_ordered_vs_direct": {
+          "gained": [],
+          "lost": [],
+          "paired": [
+            0,
+            0,
+            0
+          ]
+        },
+        "bridge_steps": {
+          "gained": [],
+          "lost": [],
+          "paired": [
+            0,
+            0,
+            0
+          ]
+        },
+        "unwrapped_steps_vs_list": {
+          "gained": [
+            "a04",
+            "a14",
+            "a22",
+            "b14",
+            "c03",
+            "c10",
+            "c13",
+            "c14"
+          ],
+          "lost": [
+            "a02",
+            "a03",
+            "a09",
+            "a21",
+            "b19",
+            "c04",
+            "c05"
+          ],
+          "paired": [
+            0.01667,
+            -0.08333,
+            0.13333
+          ]
+        },
+        "bridge_unwrapped_steps_vs_list": {
+          "gained": [],
+          "lost": [
+            "c05"
+          ],
+          "paired": [
+            -0.08333,
+            -0.25,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scope": "diagnostic",
+      "method": "bm25",
+      "model": "1.5B",
+      "metrics": {
+        "direct": {
+          "all": {
+            "n": 11,
+            "parsed": 11,
+            "em": 8,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0
+          },
+          "single": {
+            "n": 0,
+            "parsed": 0,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0
+          },
+          "bridge": {
+            "n": 11,
+            "parsed": 11,
+            "em": 8,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0,
+            "role_order": 0,
+            "role_joint": 0
+          },
+          "statuses": {
+            "ok": 11
+          },
+          "format_failures": {},
+          "abstain": 0,
+          "unanswerable": 0,
+          "unknown_cited": 0,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0
+        },
+        "json_set": {
+          "all": {
+            "n": 11,
+            "parsed": 0,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0
+          },
+          "single": {
+            "n": 0,
+            "parsed": 0,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0
+          },
+          "bridge": {
+            "n": 11,
+            "parsed": 0,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0
+          },
+          "statuses": {
+            "format": 11
+          },
+          "format_failures": {
+            "Unreadable JSON": 11
+          },
+          "abstain": 0,
+          "unanswerable": 0,
+          "unknown_cited": 0,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0
+        },
+        "unwrap_set": {
+          "all": {
+            "n": 11,
+            "parsed": 11,
+            "em": 7,
+            "citation_complete": 2,
+            "citations": 2,
+            "grounded": 1
+          },
+          "single": {
+            "n": 0,
+            "parsed": 0,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0
+          },
+          "bridge": {
+            "n": 11,
+            "parsed": 11,
+            "em": 7,
+            "citation_complete": 2,
+            "citations": 2,
+            "grounded": 1
+          },
+          "statuses": {
+            "ok": 11
+          },
+          "format_failures": {},
+          "abstain": 0,
+          "unanswerable": 0,
+          "unknown_cited": 0,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0
+        },
+        "json_steps": {
+          "all": {
+            "n": 11,
+            "parsed": 0,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0,
+            "quoted_pass": 0,
+            "key_pass": 0,
+            "copied_pass": 0,
+            "coverage_pass": 0
+          },
+          "single": {
+            "n": 0,
+            "parsed": 0,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0,
+            "quoted_pass": 0,
+            "key_pass": 0,
+            "copied_pass": 0,
+            "coverage_pass": 0
+          },
+          "bridge": {
+            "n": 11,
+            "parsed": 0,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0,
+            "quoted_pass": 0,
+            "key_pass": 0,
+            "copied_pass": 0,
+            "coverage_pass": 0
+          },
+          "statuses": {
+            "format": 11
+          },
+          "format_failures": {
+            "Unreadable JSON": 11
+          },
+          "abstain": 0,
+          "unanswerable": 0,
+          "unknown_cited": 0,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0
+        },
+        "unwrap_steps": {
+          "all": {
+            "n": 11,
+            "parsed": 11,
+            "em": 7,
+            "citation_complete": 1,
+            "citations": 1,
+            "grounded": 1,
+            "quoted_pass": 1,
+            "key_pass": 1,
+            "copied_pass": 1,
+            "coverage_pass": 1
+          },
+          "single": {
+            "n": 0,
+            "parsed": 0,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0,
+            "quoted_pass": 0,
+            "key_pass": 0,
+            "copied_pass": 0,
+            "coverage_pass": 0
+          },
+          "bridge": {
+            "n": 11,
+            "parsed": 11,
+            "em": 7,
+            "citation_complete": 1,
+            "citations": 1,
+            "grounded": 1,
+            "quoted_pass": 1,
+            "key_pass": 1,
+            "copied_pass": 1,
+            "coverage_pass": 1
+          },
+          "statuses": {
+            "ok": 11
+          },
+          "format_failures": {},
+          "abstain": 0,
+          "unanswerable": 0,
+          "unknown_cited": 0,
+          "claims": 13,
+          "in_note": 11,
+          "in_key": 11
+        },
+        "ordered": {
+          "all": {
+            "n": 11,
+            "parsed": 11,
+            "em": 7,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0
+          },
+          "single": {
+            "n": 0,
+            "parsed": 0,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0
+          },
+          "bridge": {
+            "n": 11,
+            "parsed": 11,
+            "em": 7,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0,
+            "role_order": 0,
+            "role_joint": 0
+          },
+          "statuses": {
+            "ok": 11
+          },
+          "format_failures": {},
+          "abstain": 0,
+          "unanswerable": 0,
+          "unknown_cited": 0,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0
+        }
+      },
+      "baseline": "json_set",
+      "changes": {
+        "direct": {
+          "gained": [],
+          "lost": [],
+          "paired": [
+            0,
+            0,
+            0
+          ]
+        },
+        "json_steps": {
+          "gained": [],
+          "lost": [],
+          "paired": [
+            0,
+            0,
+            0
+          ]
+        },
+        "ordered_vs_direct": {
+          "gained": [],
+          "lost": [],
+          "paired": [
+            0,
+            0,
+            0
+          ]
+        },
+        "bridge_ordered_vs_direct": {
+          "gained": [],
+          "lost": [],
+          "paired": [
+            0,
+            0,
+            0
+          ]
+        },
+        "bridge_steps": {
+          "gained": [],
+          "lost": [],
+          "paired": [
+            0,
+            0,
+            0
+          ]
+        },
+        "unwrapped_steps_vs_list": {
+          "gained": [
+            "a11"
+          ],
+          "lost": [
+            "c05"
+          ],
+          "paired": [
+            0,
+            -0.27273,
+            0.27273
+          ]
+        },
+        "bridge_unwrapped_steps_vs_list": {
+          "gained": [
+            "a11"
+          ],
+          "lost": [
+            "c05"
+          ],
+          "paired": [
+            0,
+            -0.27273,
+            0.27273
+          ]
+        }
+      }
+    },
+    {
+      "scope": "diagnostic",
+      "method": "graph_fusion",
+      "model": "1.5B",
+      "metrics": {
+        "direct": {
+          "all": {
+            "n": 11,
+            "parsed": 11,
+            "em": 7,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0
+          },
+          "single": {
+            "n": 0,
+            "parsed": 0,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0
+          },
+          "bridge": {
+            "n": 11,
+            "parsed": 11,
+            "em": 7,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0,
+            "role_order": 0,
+            "role_joint": 0
+          },
+          "statuses": {
+            "ok": 11
+          },
+          "format_failures": {},
+          "abstain": 0,
+          "unanswerable": 0,
+          "unknown_cited": 0,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0
+        },
+        "json_set": {
+          "all": {
+            "n": 11,
+            "parsed": 0,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0
+          },
+          "single": {
+            "n": 0,
+            "parsed": 0,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0
+          },
+          "bridge": {
+            "n": 11,
+            "parsed": 0,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0
+          },
+          "statuses": {
+            "format": 11
+          },
+          "format_failures": {
+            "Unreadable JSON": 11
+          },
+          "abstain": 0,
+          "unanswerable": 0,
+          "unknown_cited": 0,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0
+        },
+        "unwrap_set": {
+          "all": {
+            "n": 11,
+            "parsed": 11,
+            "em": 7,
+            "citation_complete": 7,
+            "citations": 7,
+            "grounded": 4
+          },
+          "single": {
+            "n": 0,
+            "parsed": 0,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0
+          },
+          "bridge": {
+            "n": 11,
+            "parsed": 11,
+            "em": 7,
+            "citation_complete": 7,
+            "citations": 7,
+            "grounded": 4
+          },
+          "statuses": {
+            "ok": 11
+          },
+          "format_failures": {},
+          "abstain": 0,
+          "unanswerable": 0,
+          "unknown_cited": 0,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0
+        },
+        "json_steps": {
+          "all": {
+            "n": 11,
+            "parsed": 0,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0,
+            "quoted_pass": 0,
+            "key_pass": 0,
+            "copied_pass": 0,
+            "coverage_pass": 0
+          },
+          "single": {
+            "n": 0,
+            "parsed": 0,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0,
+            "quoted_pass": 0,
+            "key_pass": 0,
+            "copied_pass": 0,
+            "coverage_pass": 0
+          },
+          "bridge": {
+            "n": 11,
+            "parsed": 0,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0,
+            "quoted_pass": 0,
+            "key_pass": 0,
+            "copied_pass": 0,
+            "coverage_pass": 0
+          },
+          "statuses": {
+            "format": 11
+          },
+          "format_failures": {
+            "Unreadable JSON": 11
+          },
+          "abstain": 0,
+          "unanswerable": 0,
+          "unknown_cited": 0,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0
+        },
+        "unwrap_steps": {
+          "all": {
+            "n": 11,
+            "parsed": 11,
+            "em": 7,
+            "citation_complete": 1,
+            "citations": 1,
+            "grounded": 1,
+            "quoted_pass": 1,
+            "key_pass": 1,
+            "copied_pass": 1,
+            "coverage_pass": 1
+          },
+          "single": {
+            "n": 0,
+            "parsed": 0,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0,
+            "quoted_pass": 0,
+            "key_pass": 0,
+            "copied_pass": 0,
+            "coverage_pass": 0
+          },
+          "bridge": {
+            "n": 11,
+            "parsed": 11,
+            "em": 7,
+            "citation_complete": 1,
+            "citations": 1,
+            "grounded": 1,
+            "quoted_pass": 1,
+            "key_pass": 1,
+            "copied_pass": 1,
+            "coverage_pass": 1
+          },
+          "statuses": {
+            "ok": 11
+          },
+          "format_failures": {},
+          "abstain": 0,
+          "unanswerable": 0,
+          "unknown_cited": 0,
+          "claims": 12,
+          "in_note": 12,
+          "in_key": 12
+        },
+        "ordered": {
+          "all": {
+            "n": 11,
+            "parsed": 11,
+            "em": 7,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0
+          },
+          "single": {
+            "n": 0,
+            "parsed": 0,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0
+          },
+          "bridge": {
+            "n": 11,
+            "parsed": 11,
+            "em": 7,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0,
+            "role_order": 0,
+            "role_joint": 0
+          },
+          "statuses": {
+            "ok": 11
+          },
+          "format_failures": {},
+          "abstain": 0,
+          "unanswerable": 0,
+          "unknown_cited": 0,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0
+        }
+      },
+      "baseline": "json_set",
+      "changes": {
+        "direct": {
+          "gained": [],
+          "lost": [],
+          "paired": [
+            0,
+            0,
+            0
+          ]
+        },
+        "json_steps": {
+          "gained": [],
+          "lost": [],
+          "paired": [
+            0,
+            0,
+            0
+          ]
+        },
+        "ordered_vs_direct": {
+          "gained": [],
+          "lost": [],
+          "paired": [
+            0,
+            0,
+            0
+          ]
+        },
+        "bridge_ordered_vs_direct": {
+          "gained": [],
+          "lost": [],
+          "paired": [
+            0,
+            0,
+            0
+          ]
+        },
+        "bridge_steps": {
+          "gained": [],
+          "lost": [],
+          "paired": [
+            0,
+            0,
+            0
+          ]
+        },
+        "unwrapped_steps_vs_list": {
+          "gained": [],
+          "lost": [
+            "a17",
+            "c05",
+            "c17"
+          ],
+          "paired": [
+            -0.27273,
+            -0.54545,
+            0
+          ]
+        },
+        "bridge_unwrapped_steps_vs_list": {
+          "gained": [],
+          "lost": [
+            "a17",
+            "c05",
+            "c17"
+          ],
+          "paired": [
+            -0.27273,
+            -0.54545,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "scope": "full",
+      "method": "bm25",
+      "model": "3B",
+      "metrics": {
+        "direct": {
+          "all": {
+            "n": 60,
+            "parsed": 60,
+            "em": 32,
+            "citation_complete": 25,
+            "citations": 15,
+            "grounded": 13
+          },
+          "single": {
+            "n": 48,
+            "parsed": 48,
+            "em": 23,
+            "citation_complete": 20,
+            "citations": 10,
+            "grounded": 8
+          },
+          "bridge": {
+            "n": 12,
+            "parsed": 12,
+            "em": 9,
+            "citation_complete": 5,
+            "citations": 5,
+            "grounded": 5,
+            "role_order": 0,
+            "role_joint": 0
+          },
+          "statuses": {
+            "ok": 72
+          },
+          "format_failures": {},
+          "abstain": 10,
+          "unanswerable": 12,
+          "unknown_cited": 0,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0,
+          "unsupported_examples": [
+            "b02",
+            "c24"
+          ]
+        },
+        "json_set": {
+          "all": {
+            "n": 60,
+            "parsed": 60,
+            "em": 30,
+            "citation_complete": 47,
+            "citations": 44,
+            "grounded": 24
+          },
+          "single": {
+            "n": 48,
+            "parsed": 48,
+            "em": 23,
+            "citation_complete": 42,
+            "citations": 39,
+            "grounded": 19
+          },
+          "bridge": {
+            "n": 12,
+            "parsed": 12,
+            "em": 7,
+            "citation_complete": 5,
+            "citations": 5,
+            "grounded": 5
+          },
+          "statuses": {
+            "ok": 68,
+            "format": 4
+          },
+          "format_failures": {
+            "Unreadable JSON": 4
+          },
+          "abstain": 0,
+          "unanswerable": 12,
+          "unknown_cited": 3,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0
+        },
+        "unwrap_set": {
+          "all": {
+            "n": 60,
+            "parsed": 60,
+            "em": 30,
+            "citation_complete": 47,
+            "citations": 44,
+            "grounded": 24
+          },
+          "single": {
+            "n": 48,
+            "parsed": 48,
+            "em": 23,
+            "citation_complete": 42,
+            "citations": 39,
+            "grounded": 19
+          },
+          "bridge": {
+            "n": 12,
+            "parsed": 12,
+            "em": 7,
+            "citation_complete": 5,
+            "citations": 5,
+            "grounded": 5
+          },
+          "statuses": {
+            "ok": 68,
+            "format": 4
+          },
+          "format_failures": {
+            "Unreadable JSON": 4
+          },
+          "abstain": 0,
+          "unanswerable": 12,
+          "unknown_cited": 3,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0
+        },
+        "json_steps": {
+          "all": {
+            "n": 60,
+            "parsed": 28,
+            "em": 14,
+            "citation_complete": 22,
+            "citations": 19,
+            "grounded": 12,
+            "quoted_pass": 7,
+            "key_pass": 2,
+            "copied_pass": 6,
+            "coverage_pass": 6
+          },
+          "single": {
+            "n": 48,
+            "parsed": 24,
+            "em": 13,
+            "citation_complete": 21,
+            "citations": 18,
+            "grounded": 11,
+            "quoted_pass": 7,
+            "key_pass": 2,
+            "copied_pass": 6,
+            "coverage_pass": 6
+          },
+          "bridge": {
+            "n": 12,
+            "parsed": 4,
+            "em": 1,
+            "citation_complete": 1,
+            "citations": 1,
+            "grounded": 1,
+            "quoted_pass": 0,
+            "key_pass": 0,
+            "copied_pass": 0,
+            "coverage_pass": 0
+          },
+          "statuses": {
+            "format": 34,
+            "ok": 38
+          },
+          "format_failures": {
+            "Expected an integer source ID": 13,
+            "Unreadable JSON": 19,
+            "Missing claim": 1,
+            "Invalid step": 1
+          },
+          "abstain": 6,
+          "unanswerable": 12,
+          "unknown_cited": 0,
+          "claims": 45,
+          "in_note": 28,
+          "in_key": 15
+        },
+        "unwrap_steps": {
+          "all": {
+            "n": 60,
+            "parsed": 28,
+            "em": 14,
+            "citation_complete": 22,
+            "citations": 19,
+            "grounded": 12,
+            "quoted_pass": 7,
+            "key_pass": 2,
+            "copied_pass": 6,
+            "coverage_pass": 6
+          },
+          "single": {
+            "n": 48,
+            "parsed": 24,
+            "em": 13,
+            "citation_complete": 21,
+            "citations": 18,
+            "grounded": 11,
+            "quoted_pass": 7,
+            "key_pass": 2,
+            "copied_pass": 6,
+            "coverage_pass": 6
+          },
+          "bridge": {
+            "n": 12,
+            "parsed": 4,
+            "em": 1,
+            "citation_complete": 1,
+            "citations": 1,
+            "grounded": 1,
+            "quoted_pass": 0,
+            "key_pass": 0,
+            "copied_pass": 0,
+            "coverage_pass": 0
+          },
+          "statuses": {
+            "format": 34,
+            "ok": 38
+          },
+          "format_failures": {
+            "Expected an integer source ID": 13,
+            "Unreadable JSON": 19,
+            "Missing claim": 1,
+            "Invalid step": 1
+          },
+          "abstain": 6,
+          "unanswerable": 12,
+          "unknown_cited": 0,
+          "claims": 45,
+          "in_note": 28,
+          "in_key": 15
+        },
+        "ordered": {
+          "all": {
+            "n": 60,
+            "parsed": 60,
+            "em": 34,
+            "citation_complete": 32,
+            "citations": 27,
+            "grounded": 19
+          },
+          "single": {
+            "n": 48,
+            "parsed": 48,
+            "em": 25,
+            "citation_complete": 29,
+            "citations": 24,
+            "grounded": 16
+          },
+          "bridge": {
+            "n": 12,
+            "parsed": 12,
+            "em": 9,
+            "citation_complete": 3,
+            "citations": 3,
+            "grounded": 3,
+            "role_order": 0,
+            "role_joint": 0
+          },
+          "statuses": {
+            "ok": 72
+          },
+          "format_failures": {},
+          "abstain": 7,
+          "unanswerable": 12,
+          "unknown_cited": 0,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0,
+          "unsupported_examples": [
+            "a21",
+            "b17",
+            "c01",
+            "c24"
+          ]
+        }
+      },
+      "baseline": "json_set",
+      "changes": {
+        "direct": {
+          "gained": [
+            "a11",
+            "a17",
+            "b05",
+            "b07",
+            "c15"
+          ],
+          "lost": [
+            "a02",
+            "a09",
+            "a10",
+            "a15",
+            "a16",
+            "a20",
+            "b04",
+            "b09",
+            "b14",
+            "b19",
+            "b22",
+            "c03",
+            "c05",
+            "c11",
+            "c20",
+            "c23"
+          ],
+          "paired": [
+            -0.18333,
+            -0.28333,
+            -0.08333
+          ]
+        },
+        "json_steps": {
+          "gained": [
+            "c14"
+          ],
+          "lost": [
+            "a05",
+            "a10",
+            "a15",
+            "a16",
+            "b04",
+            "b14",
+            "b19",
+            "b23",
+            "c05",
+            "c07",
+            "c16",
+            "c20",
+            "c23"
+          ],
+          "paired": [
+            -0.2,
+            -0.28333,
+            -0.11667
+          ]
+        },
+        "ordered_vs_direct": {
+          "gained": [
+            "a03",
+            "a10",
+            "a20",
+            "b02",
+            "c03",
+            "c08",
+            "c20",
+            "c22"
+          ],
+          "lost": [
+            "a11",
+            "b23"
+          ],
+          "paired": [
+            0.1,
+            0.01667,
+            0.18333
+          ]
+        },
+        "bridge_ordered_vs_direct": {
+          "gained": [],
+          "lost": [
+            "a11",
+            "b23"
+          ],
+          "paired": [
+            -0.16667,
+            -0.41667,
+            0
+          ]
+        },
+        "bridge_steps": {
+          "gained": [],
+          "lost": [
+            "a05",
+            "b23",
+            "c05",
+            "c23"
+          ],
+          "paired": [
+            -0.33333,
+            -0.58333,
+            -0.08333
+          ]
+        },
+        "unwrapped_steps_vs_list": {
+          "gained": [
+            "c14"
+          ],
+          "lost": [
+            "a05",
+            "a10",
+            "a15",
+            "a16",
+            "b04",
+            "b14",
+            "b19",
+            "b23",
+            "c05",
+            "c07",
+            "c16",
+            "c20",
+            "c23"
+          ],
+          "paired": [
+            -0.2,
+            -0.28333,
+            -0.11667
+          ]
+        },
+        "bridge_unwrapped_steps_vs_list": {
+          "gained": [],
+          "lost": [
+            "a05",
+            "b23",
+            "c05",
+            "c23"
+          ],
+          "paired": [
+            -0.33333,
+            -0.58333,
+            -0.08333
+          ]
+        }
+      }
+    },
+    {
+      "scope": "full",
+      "method": "graph_fusion",
+      "model": "3B",
+      "metrics": {
+        "direct": {
+          "all": {
+            "n": 60,
+            "parsed": 60,
+            "em": 29,
+            "citation_complete": 24,
+            "citations": 13,
+            "grounded": 10
+          },
+          "single": {
+            "n": 48,
+            "parsed": 48,
+            "em": 21,
+            "citation_complete": 22,
+            "citations": 11,
+            "grounded": 9
+          },
+          "bridge": {
+            "n": 12,
+            "parsed": 12,
+            "em": 8,
+            "citation_complete": 2,
+            "citations": 2,
+            "grounded": 1,
+            "role_order": 1,
+            "role_joint": 1
+          },
+          "statuses": {
+            "ok": 72
+          },
+          "format_failures": {},
+          "abstain": 9,
+          "unanswerable": 12,
+          "unknown_cited": 0,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0,
+          "unsupported_examples": [
+            "a02",
+            "c24"
+          ]
+        },
+        "json_set": {
+          "all": {
+            "n": 60,
+            "parsed": 58,
+            "em": 29,
+            "citation_complete": 49,
+            "citations": 42,
+            "grounded": 23
+          },
+          "single": {
+            "n": 48,
+            "parsed": 48,
+            "em": 22,
+            "citation_complete": 43,
+            "citations": 37,
+            "grounded": 19
+          },
+          "bridge": {
+            "n": 12,
+            "parsed": 10,
+            "em": 7,
+            "citation_complete": 6,
+            "citations": 5,
+            "grounded": 4
+          },
+          "statuses": {
+            "ok": 67,
+            "format": 5
+          },
+          "format_failures": {
+            "Unreadable JSON": 3,
+            "Invalid answer field": 2
+          },
+          "abstain": 1,
+          "unanswerable": 12,
+          "unknown_cited": 3,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0
+        },
+        "unwrap_set": {
+          "all": {
+            "n": 60,
+            "parsed": 58,
+            "em": 29,
+            "citation_complete": 49,
+            "citations": 42,
+            "grounded": 23
+          },
+          "single": {
+            "n": 48,
+            "parsed": 48,
+            "em": 22,
+            "citation_complete": 43,
+            "citations": 37,
+            "grounded": 19
+          },
+          "bridge": {
+            "n": 12,
+            "parsed": 10,
+            "em": 7,
+            "citation_complete": 6,
+            "citations": 5,
+            "grounded": 4
+          },
+          "statuses": {
+            "ok": 67,
+            "format": 5
+          },
+          "format_failures": {
+            "Unreadable JSON": 3,
+            "Invalid answer field": 2
+          },
+          "abstain": 1,
+          "unanswerable": 12,
+          "unknown_cited": 3,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0
+        },
+        "json_steps": {
+          "all": {
+            "n": 60,
+            "parsed": 28,
+            "em": 17,
+            "citation_complete": 23,
+            "citations": 18,
+            "grounded": 10,
+            "quoted_pass": 5,
+            "key_pass": 3,
+            "copied_pass": 2,
+            "coverage_pass": 2
+          },
+          "single": {
+            "n": 48,
+            "parsed": 24,
+            "em": 13,
+            "citation_complete": 21,
+            "citations": 17,
+            "grounded": 9,
+            "quoted_pass": 5,
+            "key_pass": 3,
+            "copied_pass": 2,
+            "coverage_pass": 2
+          },
+          "bridge": {
+            "n": 12,
+            "parsed": 4,
+            "em": 4,
+            "citation_complete": 2,
+            "citations": 1,
+            "grounded": 1,
+            "quoted_pass": 0,
+            "key_pass": 0,
+            "copied_pass": 0,
+            "coverage_pass": 0
+          },
+          "statuses": {
+            "format": 32,
+            "ok": 40
+          },
+          "format_failures": {
+            "Expected an integer source ID": 11,
+            "Unreadable JSON": 20,
+            "Invalid answer field": 1
+          },
+          "abstain": 6,
+          "unanswerable": 12,
+          "unknown_cited": 2,
+          "claims": 42,
+          "in_note": 25,
+          "in_key": 14
+        },
+        "unwrap_steps": {
+          "all": {
+            "n": 60,
+            "parsed": 28,
+            "em": 17,
+            "citation_complete": 23,
+            "citations": 18,
+            "grounded": 10,
+            "quoted_pass": 5,
+            "key_pass": 3,
+            "copied_pass": 2,
+            "coverage_pass": 2
+          },
+          "single": {
+            "n": 48,
+            "parsed": 24,
+            "em": 13,
+            "citation_complete": 21,
+            "citations": 17,
+            "grounded": 9,
+            "quoted_pass": 5,
+            "key_pass": 3,
+            "copied_pass": 2,
+            "coverage_pass": 2
+          },
+          "bridge": {
+            "n": 12,
+            "parsed": 4,
+            "em": 4,
+            "citation_complete": 2,
+            "citations": 1,
+            "grounded": 1,
+            "quoted_pass": 0,
+            "key_pass": 0,
+            "copied_pass": 0,
+            "coverage_pass": 0
+          },
+          "statuses": {
+            "format": 32,
+            "ok": 40
+          },
+          "format_failures": {
+            "Expected an integer source ID": 11,
+            "Unreadable JSON": 20,
+            "Invalid answer field": 1
+          },
+          "abstain": 6,
+          "unanswerable": 12,
+          "unknown_cited": 2,
+          "claims": 42,
+          "in_note": 25,
+          "in_key": 14
+        },
+        "ordered": {
+          "all": {
+            "n": 60,
+            "parsed": 60,
+            "em": 32,
+            "citation_complete": 29,
+            "citations": 24,
+            "grounded": 15
+          },
+          "single": {
+            "n": 48,
+            "parsed": 48,
+            "em": 23,
+            "citation_complete": 25,
+            "citations": 22,
+            "grounded": 13
+          },
+          "bridge": {
+            "n": 12,
+            "parsed": 12,
+            "em": 9,
+            "citation_complete": 4,
+            "citations": 2,
+            "grounded": 2,
+            "role_order": 1,
+            "role_joint": 1
+          },
+          "statuses": {
+            "ok": 72
+          },
+          "format_failures": {},
+          "abstain": 8,
+          "unanswerable": 12,
+          "unknown_cited": 0,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0,
+          "unsupported_examples": [
+            "a12",
+            "a21",
+            "c01",
+            "c24"
+          ]
+        }
+      },
+      "baseline": "json_set",
+      "changes": {
+        "direct": {
+          "gained": [
+            "b01",
+            "b07",
+            "b23",
+            "c08"
+          ],
+          "lost": [
+            "a02",
+            "a15",
+            "a16",
+            "a20",
+            "b04",
+            "b05",
+            "b09",
+            "b14",
+            "b15",
+            "b20",
+            "b22",
+            "c05",
+            "c11",
+            "c14",
+            "c16",
+            "c20",
+            "c23"
+          ],
+          "paired": [
+            -0.21667,
+            -0.3,
+            -0.13333
+          ]
+        },
+        "json_steps": {
+          "gained": [
+            "b01",
+            "b17",
+            "c03",
+            "c22"
+          ],
+          "lost": [
+            "a07",
+            "a10",
+            "a14",
+            "b04",
+            "b05",
+            "b09",
+            "b14",
+            "b15",
+            "b20",
+            "b22",
+            "c05",
+            "c10",
+            "c11",
+            "c14",
+            "c15",
+            "c16",
+            "c23"
+          ],
+          "paired": [
+            -0.21667,
+            -0.31667,
+            -0.11667
+          ]
+        },
+        "ordered_vs_direct": {
+          "gained": [
+            "a03",
+            "a17",
+            "b05",
+            "c16",
+            "c20",
+            "c22"
+          ],
+          "lost": [
+            "b23"
+          ],
+          "paired": [
+            0.08333,
+            0,
+            0.16667
+          ]
+        },
+        "bridge_ordered_vs_direct": {
+          "gained": [
+            "a17",
+            "b05"
+          ],
+          "lost": [
+            "b23"
+          ],
+          "paired": [
+            0.08333,
+            -0.16667,
+            0.33333
+          ]
+        },
+        "bridge_steps": {
+          "gained": [
+            "b17"
+          ],
+          "lost": [
+            "b05",
+            "c05",
+            "c11",
+            "c23"
+          ],
+          "paired": [
+            -0.25,
+            -0.58333,
+            0.08333
+          ]
+        },
+        "unwrapped_steps_vs_list": {
+          "gained": [
+            "b01",
+            "b17",
+            "c03",
+            "c22"
+          ],
+          "lost": [
+            "a07",
+            "a10",
+            "a14",
+            "b04",
+            "b05",
+            "b09",
+            "b14",
+            "b15",
+            "b20",
+            "b22",
+            "c05",
+            "c10",
+            "c11",
+            "c14",
+            "c15",
+            "c16",
+            "c23"
+          ],
+          "paired": [
+            -0.21667,
+            -0.31667,
+            -0.11667
+          ]
+        },
+        "bridge_unwrapped_steps_vs_list": {
+          "gained": [
+            "b17"
+          ],
+          "lost": [
+            "b05",
+            "c05",
+            "c11",
+            "c23"
+          ],
+          "paired": [
+            -0.25,
+            -0.58333,
+            0.08333
+          ]
+        }
+      }
+    },
+    {
+      "scope": "diagnostic",
+      "method": "bm25",
+      "model": "3B",
+      "metrics": {
+        "direct": {
+          "all": {
+            "n": 11,
+            "parsed": 11,
+            "em": 7,
+            "citation_complete": 6,
+            "citations": 6,
+            "grounded": 5
+          },
+          "single": {
+            "n": 0,
+            "parsed": 0,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0
+          },
+          "bridge": {
+            "n": 11,
+            "parsed": 11,
+            "em": 7,
+            "citation_complete": 6,
+            "citations": 6,
+            "grounded": 5,
+            "role_order": 1,
+            "role_joint": 1
+          },
+          "statuses": {
+            "ok": 11
+          },
+          "format_failures": {},
+          "abstain": 0,
+          "unanswerable": 0,
+          "unknown_cited": 0,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0
+        },
+        "json_set": {
+          "all": {
+            "n": 11,
+            "parsed": 9,
+            "em": 5,
+            "citation_complete": 3,
+            "citations": 3,
+            "grounded": 3
+          },
+          "single": {
+            "n": 0,
+            "parsed": 0,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0
+          },
+          "bridge": {
+            "n": 11,
+            "parsed": 9,
+            "em": 5,
+            "citation_complete": 3,
+            "citations": 3,
+            "grounded": 3
+          },
+          "statuses": {
+            "ok": 9,
+            "format": 2
+          },
+          "format_failures": {
+            "Invalid answer field": 2
+          },
+          "abstain": 0,
+          "unanswerable": 0,
+          "unknown_cited": 0,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0
+        },
+        "unwrap_set": {
+          "all": {
+            "n": 11,
+            "parsed": 9,
+            "em": 5,
+            "citation_complete": 3,
+            "citations": 3,
+            "grounded": 3
+          },
+          "single": {
+            "n": 0,
+            "parsed": 0,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0
+          },
+          "bridge": {
+            "n": 11,
+            "parsed": 9,
+            "em": 5,
+            "citation_complete": 3,
+            "citations": 3,
+            "grounded": 3
+          },
+          "statuses": {
+            "ok": 9,
+            "format": 2
+          },
+          "format_failures": {
+            "Invalid answer field": 2
+          },
+          "abstain": 0,
+          "unanswerable": 0,
+          "unknown_cited": 0,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0
+        },
+        "json_steps": {
+          "all": {
+            "n": 11,
+            "parsed": 6,
+            "em": 5,
+            "citation_complete": 5,
+            "citations": 5,
+            "grounded": 4,
+            "quoted_pass": 0,
+            "key_pass": 0,
+            "copied_pass": 0,
+            "coverage_pass": 2
+          },
+          "single": {
+            "n": 0,
+            "parsed": 0,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0,
+            "quoted_pass": 0,
+            "key_pass": 0,
+            "copied_pass": 0,
+            "coverage_pass": 0
+          },
+          "bridge": {
+            "n": 11,
+            "parsed": 6,
+            "em": 5,
+            "citation_complete": 5,
+            "citations": 5,
+            "grounded": 4,
+            "quoted_pass": 0,
+            "key_pass": 0,
+            "copied_pass": 0,
+            "coverage_pass": 2
+          },
+          "statuses": {
+            "ok": 6,
+            "format": 5
+          },
+          "format_failures": {
+            "Invalid answer field": 1,
+            "Unreadable JSON": 3,
+            "Expected an integer source ID": 1
+          },
+          "abstain": 0,
+          "unanswerable": 0,
+          "unknown_cited": 0,
+          "claims": 18,
+          "in_note": 7,
+          "in_key": 7
+        },
+        "unwrap_steps": {
+          "all": {
+            "n": 11,
+            "parsed": 6,
+            "em": 5,
+            "citation_complete": 5,
+            "citations": 5,
+            "grounded": 4,
+            "quoted_pass": 0,
+            "key_pass": 0,
+            "copied_pass": 0,
+            "coverage_pass": 2
+          },
+          "single": {
+            "n": 0,
+            "parsed": 0,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0,
+            "quoted_pass": 0,
+            "key_pass": 0,
+            "copied_pass": 0,
+            "coverage_pass": 0
+          },
+          "bridge": {
+            "n": 11,
+            "parsed": 6,
+            "em": 5,
+            "citation_complete": 5,
+            "citations": 5,
+            "grounded": 4,
+            "quoted_pass": 0,
+            "key_pass": 0,
+            "copied_pass": 0,
+            "coverage_pass": 2
+          },
+          "statuses": {
+            "ok": 6,
+            "format": 5
+          },
+          "format_failures": {
+            "Invalid answer field": 1,
+            "Unreadable JSON": 3,
+            "Expected an integer source ID": 1
+          },
+          "abstain": 0,
+          "unanswerable": 0,
+          "unknown_cited": 0,
+          "claims": 18,
+          "in_note": 7,
+          "in_key": 7
+        },
+        "ordered": {
+          "all": {
+            "n": 11,
+            "parsed": 11,
+            "em": 9,
+            "citation_complete": 5,
+            "citations": 5,
+            "grounded": 4
+          },
+          "single": {
+            "n": 0,
+            "parsed": 0,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0
+          },
+          "bridge": {
+            "n": 11,
+            "parsed": 11,
+            "em": 9,
+            "citation_complete": 5,
+            "citations": 5,
+            "grounded": 4,
+            "role_order": 1,
+            "role_joint": 1
+          },
+          "statuses": {
+            "ok": 10,
+            "invalid_id": 1
+          },
+          "format_failures": {},
+          "abstain": 0,
+          "unanswerable": 0,
+          "unknown_cited": 0,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0
+        }
+      },
+      "baseline": "json_set",
+      "changes": {
+        "direct": {
+          "gained": [
+            "a11",
+            "a17",
+            "c05"
+          ],
+          "lost": [
+            "c11"
+          ],
+          "paired": [
+            0.18182,
+            -0.18182,
+            0.54545
+          ]
+        },
+        "json_steps": {
+          "gained": [
+            "b05",
+            "c05"
+          ],
+          "lost": [
+            "c11"
+          ],
+          "paired": [
+            0.09091,
+            -0.18182,
+            0.36364
+          ]
+        },
+        "ordered_vs_direct": {
+          "gained": [
+            "b05"
+          ],
+          "lost": [
+            "a17",
+            "b23"
+          ],
+          "paired": [
+            -0.09091,
+            -0.36364,
+            0.18182
+          ]
+        },
+        "bridge_ordered_vs_direct": {
+          "gained": [
+            "b05"
+          ],
+          "lost": [
+            "a17",
+            "b23"
+          ],
+          "paired": [
+            -0.09091,
+            -0.36364,
+            0.18182
+          ]
+        },
+        "bridge_steps": {
+          "gained": [
+            "b05",
+            "c05"
+          ],
+          "lost": [
+            "c11"
+          ],
+          "paired": [
+            0.09091,
+            -0.18182,
+            0.36364
+          ]
+        },
+        "unwrapped_steps_vs_list": {
+          "gained": [
+            "b05",
+            "c05"
+          ],
+          "lost": [
+            "c11"
+          ],
+          "paired": [
+            0.09091,
+            -0.18182,
+            0.36364
+          ]
+        },
+        "bridge_unwrapped_steps_vs_list": {
+          "gained": [
+            "b05",
+            "c05"
+          ],
+          "lost": [
+            "c11"
+          ],
+          "paired": [
+            0.09091,
+            -0.18182,
+            0.36364
+          ]
+        }
+      }
+    },
+    {
+      "scope": "diagnostic",
+      "method": "graph_fusion",
+      "model": "3B",
+      "metrics": {
+        "direct": {
+          "all": {
+            "n": 11,
+            "parsed": 11,
+            "em": 6,
+            "citation_complete": 5,
+            "citations": 5,
+            "grounded": 4
+          },
+          "single": {
+            "n": 0,
+            "parsed": 0,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0
+          },
+          "bridge": {
+            "n": 11,
+            "parsed": 11,
+            "em": 6,
+            "citation_complete": 5,
+            "citations": 5,
+            "grounded": 4,
+            "role_order": 1,
+            "role_joint": 0
+          },
+          "statuses": {
+            "ok": 11
+          },
+          "format_failures": {},
+          "abstain": 0,
+          "unanswerable": 0,
+          "unknown_cited": 0,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0
+        },
+        "json_set": {
+          "all": {
+            "n": 11,
+            "parsed": 9,
+            "em": 4,
+            "citation_complete": 1,
+            "citations": 1,
+            "grounded": 1
+          },
+          "single": {
+            "n": 0,
+            "parsed": 0,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0
+          },
+          "bridge": {
+            "n": 11,
+            "parsed": 9,
+            "em": 4,
+            "citation_complete": 1,
+            "citations": 1,
+            "grounded": 1
+          },
+          "statuses": {
+            "ok": 9,
+            "format": 2
+          },
+          "format_failures": {
+            "Invalid answer field": 2
+          },
+          "abstain": 0,
+          "unanswerable": 0,
+          "unknown_cited": 0,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0
+        },
+        "unwrap_set": {
+          "all": {
+            "n": 11,
+            "parsed": 9,
+            "em": 4,
+            "citation_complete": 1,
+            "citations": 1,
+            "grounded": 1
+          },
+          "single": {
+            "n": 0,
+            "parsed": 0,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0
+          },
+          "bridge": {
+            "n": 11,
+            "parsed": 9,
+            "em": 4,
+            "citation_complete": 1,
+            "citations": 1,
+            "grounded": 1
+          },
+          "statuses": {
+            "ok": 9,
+            "format": 2
+          },
+          "format_failures": {
+            "Invalid answer field": 2
+          },
+          "abstain": 0,
+          "unanswerable": 0,
+          "unknown_cited": 0,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0
+        },
+        "json_steps": {
+          "all": {
+            "n": 11,
+            "parsed": 6,
+            "em": 4,
+            "citation_complete": 4,
+            "citations": 4,
+            "grounded": 2,
+            "quoted_pass": 0,
+            "key_pass": 0,
+            "copied_pass": 0,
+            "coverage_pass": 2
+          },
+          "single": {
+            "n": 0,
+            "parsed": 0,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0,
+            "quoted_pass": 0,
+            "key_pass": 0,
+            "copied_pass": 0,
+            "coverage_pass": 0
+          },
+          "bridge": {
+            "n": 11,
+            "parsed": 6,
+            "em": 4,
+            "citation_complete": 4,
+            "citations": 4,
+            "grounded": 2,
+            "quoted_pass": 0,
+            "key_pass": 0,
+            "copied_pass": 0,
+            "coverage_pass": 2
+          },
+          "statuses": {
+            "ok": 6,
+            "format": 5
+          },
+          "format_failures": {
+            "Invalid answer field": 1,
+            "Unreadable JSON": 3,
+            "Expected an integer source ID": 1
+          },
+          "abstain": 0,
+          "unanswerable": 0,
+          "unknown_cited": 0,
+          "claims": 11,
+          "in_note": 5,
+          "in_key": 5
+        },
+        "unwrap_steps": {
+          "all": {
+            "n": 11,
+            "parsed": 6,
+            "em": 4,
+            "citation_complete": 4,
+            "citations": 4,
+            "grounded": 2,
+            "quoted_pass": 0,
+            "key_pass": 0,
+            "copied_pass": 0,
+            "coverage_pass": 2
+          },
+          "single": {
+            "n": 0,
+            "parsed": 0,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0,
+            "quoted_pass": 0,
+            "key_pass": 0,
+            "copied_pass": 0,
+            "coverage_pass": 0
+          },
+          "bridge": {
+            "n": 11,
+            "parsed": 6,
+            "em": 4,
+            "citation_complete": 4,
+            "citations": 4,
+            "grounded": 2,
+            "quoted_pass": 0,
+            "key_pass": 0,
+            "copied_pass": 0,
+            "coverage_pass": 2
+          },
+          "statuses": {
+            "ok": 6,
+            "format": 5
+          },
+          "format_failures": {
+            "Invalid answer field": 1,
+            "Unreadable JSON": 3,
+            "Expected an integer source ID": 1
+          },
+          "abstain": 0,
+          "unanswerable": 0,
+          "unknown_cited": 0,
+          "claims": 11,
+          "in_note": 5,
+          "in_key": 5
+        },
+        "ordered": {
+          "all": {
+            "n": 11,
+            "parsed": 11,
+            "em": 9,
+            "citation_complete": 6,
+            "citations": 6,
+            "grounded": 5
+          },
+          "single": {
+            "n": 0,
+            "parsed": 0,
+            "em": 0,
+            "citation_complete": 0,
+            "citations": 0,
+            "grounded": 0
+          },
+          "bridge": {
+            "n": 11,
+            "parsed": 11,
+            "em": 9,
+            "citation_complete": 6,
+            "citations": 6,
+            "grounded": 5,
+            "role_order": 0,
+            "role_joint": 0
+          },
+          "statuses": {
+            "ok": 10,
+            "invalid_id": 1
+          },
+          "format_failures": {},
+          "abstain": 0,
+          "unanswerable": 0,
+          "unknown_cited": 0,
+          "claims": 0,
+          "in_note": 0,
+          "in_key": 0
+        }
+      },
+      "baseline": "json_set",
+      "changes": {
+        "direct": {
+          "gained": [
+            "a11",
+            "b05",
+            "b17",
+            "b23"
+          ],
+          "lost": [
+            "c11"
+          ],
+          "paired": [
+            0.27273,
+            -0.09091,
+            0.63636
+          ]
+        },
+        "json_steps": {
+          "gained": [
+            "b17",
+            "c05"
+          ],
+          "lost": [
+            "c11"
+          ],
+          "paired": [
+            0.09091,
+            -0.18182,
+            0.36364
+          ]
+        },
+        "ordered_vs_direct": {
+          "gained": [
+            "a17",
+            "c05"
+          ],
+          "lost": [
+            "b17"
+          ],
+          "paired": [
+            0.09091,
+            -0.18182,
+            0.36364
+          ]
+        },
+        "bridge_ordered_vs_direct": {
+          "gained": [
+            "a17",
+            "c05"
+          ],
+          "lost": [
+            "b17"
+          ],
+          "paired": [
+            0.09091,
+            -0.18182,
+            0.36364
+          ]
+        },
+        "bridge_steps": {
+          "gained": [
+            "b17",
+            "c05"
+          ],
+          "lost": [
+            "c11"
+          ],
+          "paired": [
+            0.09091,
+            -0.18182,
+            0.36364
+          ]
+        },
+        "unwrapped_steps_vs_list": {
+          "gained": [
+            "b17",
+            "c05"
+          ],
+          "lost": [
+            "c11"
+          ],
+          "paired": [
+            0.09091,
+            -0.18182,
+            0.36364
+          ]
+        },
+        "bridge_unwrapped_steps_vs_list": {
+          "gained": [
+            "b17",
+            "c05"
+          ],
+          "lost": [
+            "c11"
+          ],
+          "paired": [
+            0.09091,
+            -0.18182,
+            0.36364
+          ]
+        }
+      }
+    }
+  ],
+  "number_audit": {
+    "bm25": {
+      "a01": {
+        "found": true,
+        "cited": [
+          "A01"
+        ],
+        "text": "18 metres",
+        "exact_set": true,
+        "gold": [
+          "A01"
+        ]
+      },
+      "a04": {
+        "found": true,
+        "cited": [
+          "A05"
+        ],
+        "text": "30 days",
+        "exact_set": true,
+        "gold": [
+          "A05"
+        ]
+      },
+      "a16": {
+        "found": true,
+        "cited": [
+          "A15"
+        ],
+        "text": "twenty trips",
+        "exact_set": true,
+        "gold": [
+          "A15"
+        ]
+      },
+      "a22": {
+        "found": false,
+        "cited": [
+          "A16"
+        ],
+        "text": "1",
+        "exact_set": false,
+        "gold": [
+          "A20"
+        ]
+      },
+      "a24": {
+        "found": true,
+        "cited": [
+          "A16"
+        ],
+        "text": "4 bays",
+        "exact_set": null,
+        "gold": []
+      },
+      "b01": {
+        "found": true,
+        "cited": [
+          "B01"
+        ],
+        "text": "36 hours",
+        "exact_set": true,
+        "gold": [
+          "B01"
+        ]
+      },
+      "b07": {
+        "found": true,
+        "cited": [
+          "B06"
+        ],
+        "text": "Every 15 seconds",
+        "exact_set": true,
+        "gold": [
+          "B06"
+        ]
+      },
+      "b13": {
+        "found": true,
+        "cited": [
+          "B11"
+        ],
+        "text": "8 minutes",
+        "exact_set": true,
+        "gold": [
+          "B11"
+        ]
+      },
+      "b16": {
+        "found": true,
+        "cited": [
+          "B13"
+        ],
+        "text": "four minutes",
+        "exact_set": true,
+        "gold": [
+          "B13"
+        ]
+      },
+      "b19": {
+        "found": true,
+        "cited": [
+          "B16"
+        ],
+        "text": "80 rows",
+        "exact_set": true,
+        "gold": [
+          "B16"
+        ]
+      },
+      "b23": {
+        "found": true,
+        "cited": [
+          "B19"
+        ],
+        "text": "90 minutes",
+        "exact_set": false,
+        "gold": [
+          "B17",
+          "B19"
+        ]
+      },
+      "c01": {
+        "found": true,
+        "cited": [
+          "C01"
+        ],
+        "text": "12 millimeters",
+        "exact_set": true,
+        "gold": [
+          "C01"
+        ]
+      },
+      "c04": {
+        "found": false,
+        "cited": [
+          "C01"
+        ],
+        "text": "40 lux",
+        "exact_set": false,
+        "gold": [
+          "C05"
+        ]
+      },
+      "c24": {
+        "found": false,
+        "cited": [
+          "C16"
+        ],
+        "text": "12 metres",
+        "exact_set": null,
+        "gold": []
+      }
+    },
+    "graph_fusion": {
+      "a01": {
+        "found": true,
+        "cited": [
+          "A01"
+        ],
+        "text": "18 metres",
+        "exact_set": true,
+        "gold": [
+          "A01"
+        ]
+      },
+      "a04": {
+        "found": true,
+        "cited": [
+          "A05"
+        ],
+        "text": "30 days",
+        "exact_set": true,
+        "gold": [
+          "A05"
+        ]
+      },
+      "a16": {
+        "found": true,
+        "cited": [
+          "A15"
+        ],
+        "text": "twenty trips",
+        "exact_set": true,
+        "gold": [
+          "A15"
+        ]
+      },
+      "a24": {
+        "found": true,
+        "cited": [
+          "A16"
+        ],
+        "text": "4 bays",
+        "exact_set": null,
+        "gold": []
+      },
+      "b01": {
+        "found": true,
+        "cited": [
+          "B01"
+        ],
+        "text": "36 hours",
+        "exact_set": true,
+        "gold": [
+          "B01"
+        ]
+      },
+      "b07": {
+        "found": true,
+        "cited": [
+          "B06"
+        ],
+        "text": "Every 15 seconds",
+        "exact_set": true,
+        "gold": [
+          "B06"
+        ]
+      },
+      "b13": {
+        "found": true,
+        "cited": [
+          "B11"
+        ],
+        "text": "8 minutes",
+        "exact_set": true,
+        "gold": [
+          "B11"
+        ]
+      },
+      "b16": {
+        "found": true,
+        "cited": [
+          "B13"
+        ],
+        "text": "four minutes",
+        "exact_set": true,
+        "gold": [
+          "B13"
+        ]
+      },
+      "b19": {
+        "found": true,
+        "cited": [
+          "B16"
+        ],
+        "text": "80 rows",
+        "exact_set": true,
+        "gold": [
+          "B16"
+        ]
+      },
+      "b23": {
+        "found": false,
+        "cited": [
+          "B15"
+        ],
+        "text": "90 minutes",
+        "exact_set": false,
+        "gold": [
+          "B17",
+          "B19"
+        ]
+      },
+      "c01": {
+        "found": true,
+        "cited": [
+          "C01"
+        ],
+        "text": "12 millimeters",
+        "exact_set": true,
+        "gold": [
+          "C01"
+        ]
+      },
+      "c04": {
+        "found": false,
+        "cited": [
+          "C01"
+        ],
+        "text": "40 lux",
+        "exact_set": false,
+        "gold": [
+          "C05"
+        ]
+      },
+      "c24": {
+        "found": false,
+        "cited": [
+          "C16"
+        ],
+        "text": "12 metres",
+        "exact_set": null,
+        "gold": []
+      }
+    }
+  }
+}

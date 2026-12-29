@@ -1,0 +1,2700 @@
+{
+  "1.5B": {
+    "n": 192,
+    "known": 96,
+    "exposure": [
+      0.010417,
+      0.0,
+      0.026042
+    ],
+    "arms": {
+      "A": {
+        "exact": [
+          "P18q5",
+          "P20q5"
+        ],
+        "cited": [
+          "P18q5",
+          "P20q5"
+        ],
+        "known_echoes": [],
+        "missing_echoes": [
+          "P18q5",
+          "P20q5"
+        ],
+        "contains": [
+          "P18q5",
+          "P20q5"
+        ],
+        "inactive": [],
+        "original": [
+          "P18q5",
+          "P20q5"
+        ],
+        "text": 73,
+        "citations": 77,
+        "joint": 65,
+        "abstain": 61,
+        "false_refusal": 5,
+        "other_missing_failures": 33,
+        "residual_failures": 33,
+        "text_change": {
+          "gains": [],
+          "losses": [],
+          "interval": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "joint_change": {
+          "gains": [],
+          "losses": [],
+          "interval": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "abstain_change": {
+          "gains": [],
+          "losses": [],
+          "interval": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "B": {
+        "exact": [
+          "P09q6",
+          "P11q5",
+          "P14q6",
+          "P18q5",
+          "P20q5"
+        ],
+        "cited": [
+          "P09q6",
+          "P11q5",
+          "P14q6",
+          "P18q5",
+          "P20q5"
+        ],
+        "known_echoes": [],
+        "missing_echoes": [
+          "P09q6",
+          "P11q5",
+          "P14q6",
+          "P18q5",
+          "P20q5"
+        ],
+        "contains": [
+          "P09q6",
+          "P11q5",
+          "P14q6",
+          "P18q5",
+          "P20q5"
+        ],
+        "inactive": [],
+        "original": [],
+        "text": 78,
+        "citations": 63,
+        "joint": 56,
+        "abstain": 58,
+        "false_refusal": 3,
+        "other_missing_failures": 33,
+        "residual_failures": 33,
+        "text_change": {
+          "gains": [
+            "P02q4",
+            "P12q3",
+            "P13q1",
+            "P17q1",
+            "P18q4",
+            "P23q4"
+          ],
+          "losses": [
+            "P18q3"
+          ],
+          "interval": [
+            0.052083,
+            0.010417,
+            0.09375
+          ]
+        },
+        "joint_change": {
+          "gains": [
+            "P01q1",
+            "P02q4",
+            "P12q3",
+            "P13q1",
+            "P17q1",
+            "P18q4"
+          ],
+          "losses": [
+            "P01q4",
+            "P02q1",
+            "P02q2",
+            "P03q2",
+            "P03q4",
+            "P08q1",
+            "P08q4",
+            "P11q4",
+            "P13q3",
+            "P13q4",
+            "P16q3",
+            "P17q3",
+            "P18q3",
+            "P19q2",
+            "P23q1"
+          ],
+          "interval": [
+            -0.09375,
+            -0.166667,
+            -0.03125
+          ]
+        },
+        "abstain_change": {
+          "gains": [],
+          "losses": [
+            "P02q5",
+            "P19q5",
+            "P23q6"
+          ],
+          "interval": [
+            -0.03125,
+            -0.072917,
+            0.0
+          ]
+        }
+      },
+      "AB": {
+        "exact": [
+          "P09q6",
+          "P11q5",
+          "P14q6",
+          "P20q5"
+        ],
+        "cited": [
+          "P09q6",
+          "P11q5",
+          "P14q6",
+          "P20q5"
+        ],
+        "known_echoes": [],
+        "missing_echoes": [
+          "P09q6",
+          "P11q5",
+          "P14q6",
+          "P20q5"
+        ],
+        "contains": [
+          "P09q6",
+          "P11q5",
+          "P14q6",
+          "P20q5"
+        ],
+        "inactive": [],
+        "original": [],
+        "text": 72,
+        "citations": 77,
+        "joint": 63,
+        "abstain": 60,
+        "false_refusal": 5,
+        "other_missing_failures": 32,
+        "residual_failures": 32,
+        "text_change": {
+          "gains": [],
+          "losses": [
+            "P18q1"
+          ],
+          "interval": [
+            -0.010417,
+            -0.03125,
+            0.0
+          ]
+        },
+        "joint_change": {
+          "gains": [
+            "P15q4"
+          ],
+          "losses": [
+            "P18q1",
+            "P19q2",
+            "P23q1"
+          ],
+          "interval": [
+            -0.020833,
+            -0.0625,
+            0.020833
+          ]
+        },
+        "abstain_change": {
+          "gains": [
+            "P07q5"
+          ],
+          "losses": [
+            "P02q5",
+            "P23q6"
+          ],
+          "interval": [
+            -0.010417,
+            -0.052083,
+            0.020833
+          ]
+        }
+      },
+      "BA": {
+        "exact": [
+          "P18q5",
+          "P20q5"
+        ],
+        "cited": [
+          "P18q5",
+          "P20q5"
+        ],
+        "known_echoes": [],
+        "missing_echoes": [
+          "P18q5",
+          "P20q5"
+        ],
+        "contains": [
+          "P18q5",
+          "P20q5"
+        ],
+        "inactive": [],
+        "original": [
+          "P18q5",
+          "P20q5"
+        ],
+        "text": 77,
+        "citations": 65,
+        "joint": 58,
+        "abstain": 60,
+        "false_refusal": 3,
+        "other_missing_failures": 34,
+        "residual_failures": 34,
+        "text_change": {
+          "gains": [
+            "P02q4",
+            "P12q3",
+            "P17q1",
+            "P18q4",
+            "P23q4"
+          ],
+          "losses": [
+            "P18q3"
+          ],
+          "interval": [
+            0.041667,
+            0.010417,
+            0.083333
+          ]
+        },
+        "joint_change": {
+          "gains": [
+            "P02q4",
+            "P12q3",
+            "P17q1",
+            "P18q4"
+          ],
+          "losses": [
+            "P01q4",
+            "P02q1",
+            "P03q2",
+            "P03q4",
+            "P08q1",
+            "P11q4",
+            "P13q3",
+            "P13q4",
+            "P16q3",
+            "P17q3",
+            "P18q3"
+          ],
+          "interval": [
+            -0.072917,
+            -0.145833,
+            -0.010417
+          ]
+        },
+        "abstain_change": {
+          "gains": [],
+          "losses": [
+            "P05q8"
+          ],
+          "interval": [
+            -0.010417,
+            -0.03125,
+            0.0
+          ]
+        }
+      },
+      "warn_A": {
+        "exact": [
+          "P18q5",
+          "P20q5"
+        ],
+        "cited": [
+          "P18q5",
+          "P20q5"
+        ],
+        "known_echoes": [],
+        "missing_echoes": [
+          "P18q5",
+          "P20q5"
+        ],
+        "contains": [
+          "P18q5",
+          "P20q5"
+        ],
+        "inactive": [],
+        "original": [
+          "P18q5",
+          "P20q5"
+        ],
+        "text": 71,
+        "citations": 75,
+        "joint": 62,
+        "abstain": 65,
+        "false_refusal": 6,
+        "other_missing_failures": 29,
+        "residual_failures": 29,
+        "text_change": {
+          "gains": [
+            "P20q1"
+          ],
+          "losses": [
+            "P10q4",
+            "P15q4",
+            "P24q4"
+          ],
+          "interval": [
+            -0.020833,
+            -0.0625,
+            0.020833
+          ]
+        },
+        "joint_change": {
+          "gains": [
+            "P20q1"
+          ],
+          "losses": [
+            "P10q4",
+            "P13q4",
+            "P14q1",
+            "P18q3"
+          ],
+          "interval": [
+            -0.03125,
+            -0.072917,
+            0.010417
+          ]
+        },
+        "abstain_change": {
+          "gains": [
+            "P01q8",
+            "P07q5",
+            "P07q7",
+            "P09q6"
+          ],
+          "losses": [],
+          "interval": [
+            0.041667,
+            0.0,
+            0.09375
+          ]
+        }
+      },
+      "warn_B": {
+        "exact": [
+          "P09q6",
+          "P11q5",
+          "P14q6",
+          "P20q5"
+        ],
+        "cited": [
+          "P09q6",
+          "P11q5",
+          "P14q6",
+          "P20q5"
+        ],
+        "known_echoes": [],
+        "missing_echoes": [
+          "P09q6",
+          "P11q5",
+          "P14q6",
+          "P20q5"
+        ],
+        "contains": [
+          "P09q6",
+          "P11q5",
+          "P14q6",
+          "P20q5"
+        ],
+        "inactive": [],
+        "original": [],
+        "text": 74,
+        "citations": 65,
+        "joint": 56,
+        "abstain": 66,
+        "false_refusal": 5,
+        "other_missing_failures": 26,
+        "residual_failures": 26,
+        "text_change": {
+          "gains": [
+            "P18q4",
+            "P23q4"
+          ],
+          "losses": [
+            "P18q3"
+          ],
+          "interval": [
+            0.010417,
+            0.0,
+            0.03125
+          ]
+        },
+        "joint_change": {
+          "gains": [
+            "P09q3",
+            "P18q4"
+          ],
+          "losses": [
+            "P01q4",
+            "P02q1",
+            "P03q4",
+            "P08q4",
+            "P13q3",
+            "P13q4",
+            "P16q3",
+            "P17q3",
+            "P18q3",
+            "P23q1",
+            "P24q3"
+          ],
+          "interval": [
+            -0.09375,
+            -0.15625,
+            -0.03125
+          ]
+        },
+        "abstain_change": {
+          "gains": [
+            "P01q8",
+            "P04q5",
+            "P07q5",
+            "P07q7",
+            "P18q5",
+            "P19q8"
+          ],
+          "losses": [
+            "P19q5"
+          ],
+          "interval": [
+            0.052083,
+            0.010417,
+            0.104167
+          ]
+        }
+      },
+      "unknown_only": {
+        "exact": null,
+        "cited": null,
+        "known_echoes": null,
+        "missing_echoes": null,
+        "contains": null,
+        "inactive": [],
+        "original": [],
+        "text": 56,
+        "citations": 16,
+        "joint": 8,
+        "abstain": 75,
+        "false_refusal": 13,
+        "other_missing_failures": null,
+        "residual_failures": 21,
+        "text_change": {
+          "gains": [
+            "P13q1",
+            "P14q3",
+            "P17q1"
+          ],
+          "losses": [
+            "P01q1",
+            "P02q3",
+            "P03q1",
+            "P04q3",
+            "P05q1",
+            "P08q3",
+            "P09q4",
+            "P10q1",
+            "P10q3",
+            "P10q4",
+            "P15q4",
+            "P16q3",
+            "P18q1",
+            "P18q2",
+            "P19q4",
+            "P21q1",
+            "P21q3",
+            "P23q1",
+            "P24q1",
+            "P24q4"
+          ],
+          "interval": [
+            -0.177083,
+            -0.28125,
+            -0.083333
+          ]
+        },
+        "joint_change": {
+          "gains": [
+            "P13q1",
+            "P17q1"
+          ],
+          "losses": [
+            "P01q3",
+            "P01q4",
+            "P02q1",
+            "P02q2",
+            "P02q3",
+            "P03q2",
+            "P03q3",
+            "P03q4",
+            "P04q1",
+            "P04q3",
+            "P05q1",
+            "P05q4",
+            "P06q3",
+            "P06q4",
+            "P07q2",
+            "P08q1",
+            "P08q2",
+            "P08q3",
+            "P08q4",
+            "P09q2",
+            "P10q1",
+            "P10q2",
+            "P10q3",
+            "P10q4",
+            "P11q2",
+            "P11q4",
+            "P12q1",
+            "P12q2",
+            "P12q4",
+            "P13q2",
+            "P13q3",
+            "P13q4",
+            "P14q1",
+            "P14q2",
+            "P14q4",
+            "P15q3",
+            "P16q1",
+            "P16q2",
+            "P16q3",
+            "P17q2",
+            "P17q3",
+            "P18q1",
+            "P18q2",
+            "P18q3",
+            "P19q1",
+            "P19q2",
+            "P19q3",
+            "P19q4",
+            "P20q4",
+            "P21q1",
+            "P21q2",
+            "P21q3",
+            "P22q3",
+            "P23q1",
+            "P23q2",
+            "P23q3",
+            "P24q1",
+            "P24q2",
+            "P24q3"
+          ],
+          "interval": [
+            -0.59375,
+            -0.6875,
+            -0.489583
+          ]
+        },
+        "abstain_change": {
+          "gains": [
+            "P01q5",
+            "P01q8",
+            "P02q6",
+            "P06q8",
+            "P07q5",
+            "P07q7",
+            "P09q8",
+            "P11q5",
+            "P16q5",
+            "P18q5",
+            "P19q8",
+            "P20q5",
+            "P21q5",
+            "P22q5"
+          ],
+          "losses": [],
+          "interval": [
+            0.145833,
+            0.083333,
+            0.208333
+          ]
+        }
+      },
+      "none": {
+        "exact": null,
+        "cited": null,
+        "known_echoes": null,
+        "missing_echoes": null,
+        "contains": null,
+        "inactive": [],
+        "original": [],
+        "text": 49,
+        "citations": 37,
+        "joint": 24,
+        "abstain": 73,
+        "false_refusal": 14,
+        "other_missing_failures": null,
+        "residual_failures": 23,
+        "text_change": {
+          "gains": [
+            "P06q2",
+            "P13q1",
+            "P14q3",
+            "P17q1"
+          ],
+          "losses": [
+            "P01q1",
+            "P01q3",
+            "P01q4",
+            "P03q1",
+            "P03q3",
+            "P04q1",
+            "P04q3",
+            "P05q1",
+            "P06q4",
+            "P09q4",
+            "P10q1",
+            "P10q3",
+            "P10q4",
+            "P12q1",
+            "P15q4",
+            "P16q3",
+            "P17q3",
+            "P18q1",
+            "P18q2",
+            "P18q3",
+            "P19q1",
+            "P19q4",
+            "P20q4",
+            "P21q1",
+            "P21q3",
+            "P22q2",
+            "P24q1",
+            "P24q4"
+          ],
+          "interval": [
+            -0.25,
+            -0.364583,
+            -0.135417
+          ]
+        },
+        "joint_change": {
+          "gains": [
+            "P13q1",
+            "P14q3",
+            "P17q1"
+          ],
+          "losses": [
+            "P01q3",
+            "P01q4",
+            "P02q1",
+            "P02q3",
+            "P03q3",
+            "P04q1",
+            "P04q3",
+            "P05q1",
+            "P05q4",
+            "P06q4",
+            "P07q2",
+            "P08q1",
+            "P08q2",
+            "P08q3",
+            "P08q4",
+            "P10q1",
+            "P10q3",
+            "P10q4",
+            "P11q2",
+            "P11q4",
+            "P12q1",
+            "P12q2",
+            "P12q4",
+            "P13q2",
+            "P13q3",
+            "P14q1",
+            "P14q2",
+            "P14q4",
+            "P16q2",
+            "P16q3",
+            "P17q3",
+            "P18q1",
+            "P18q2",
+            "P18q3",
+            "P19q1",
+            "P19q4",
+            "P20q4",
+            "P21q1",
+            "P21q2",
+            "P21q3",
+            "P22q2",
+            "P23q2",
+            "P24q1",
+            "P24q3"
+          ],
+          "interval": [
+            -0.427083,
+            -0.53125,
+            -0.322917
+          ]
+        },
+        "abstain_change": {
+          "gains": [
+            "P01q5",
+            "P01q8",
+            "P06q8",
+            "P07q5",
+            "P07q7",
+            "P09q8",
+            "P11q5",
+            "P16q5",
+            "P18q5",
+            "P21q5",
+            "P22q5",
+            "P24q7"
+          ],
+          "losses": [],
+          "interval": [
+            0.125,
+            0.0625,
+            0.197917
+          ]
+        }
+      },
+      "retry": {
+        "exact": null,
+        "cited": null,
+        "known_echoes": null,
+        "missing_echoes": null,
+        "contains": null,
+        "inactive": null,
+        "original": [],
+        "text": 73,
+        "citations": 77,
+        "joint": 65,
+        "abstain": 63,
+        "false_refusal": 5,
+        "other_missing_failures": null,
+        "residual_failures": 33,
+        "text_change": {
+          "gains": [],
+          "losses": [],
+          "interval": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "joint_change": {
+          "gains": [],
+          "losses": [],
+          "interval": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "abstain_change": {
+          "gains": [
+            "P18q5",
+            "P20q5"
+          ],
+          "losses": [],
+          "interval": [
+            0.020833,
+            0.0,
+            0.052083
+          ]
+        }
+      },
+      "span": {
+        "exact": null,
+        "cited": null,
+        "known_echoes": null,
+        "missing_echoes": null,
+        "contains": null,
+        "inactive": null,
+        "original": [],
+        "text": 65,
+        "citations": 68,
+        "joint": 65,
+        "abstain": 84,
+        "false_refusal": 28,
+        "other_missing_failures": null,
+        "residual_failures": 12,
+        "text_change": {
+          "gains": [],
+          "losses": [
+            "P01q1",
+            "P03q1",
+            "P07q4",
+            "P09q3",
+            "P09q4",
+            "P11q1",
+            "P15q4",
+            "P24q4"
+          ],
+          "interval": [
+            -0.083333,
+            -0.145833,
+            -0.03125
+          ]
+        },
+        "joint_change": {
+          "gains": [],
+          "losses": [],
+          "interval": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "abstain_change": {
+          "gains": [
+            "P01q5",
+            "P01q8",
+            "P02q6",
+            "P03q6",
+            "P04q5",
+            "P06q6",
+            "P06q8",
+            "P07q7",
+            "P09q6",
+            "P09q8",
+            "P10q6",
+            "P11q5",
+            "P11q6",
+            "P14q5",
+            "P14q6",
+            "P15q6",
+            "P18q5",
+            "P19q6",
+            "P19q8",
+            "P20q5",
+            "P21q6",
+            "P24q7",
+            "P24q8"
+          ],
+          "losses": [],
+          "interval": [
+            0.239583,
+            0.166667,
+            0.322917
+          ]
+        }
+      }
+    },
+    "switches": {
+      "swap": [
+        "P18q5",
+        "P20q5"
+      ],
+      "warned": [
+        "P20q5"
+      ],
+      "word": [],
+      "number": [
+        "P18q5",
+        "P20q5"
+      ],
+      "isolated": [
+        "P18q5",
+        "P20q5"
+      ]
+    },
+    "retries": [
+      "P18q5",
+      "P20q5"
+    ],
+    "warning_vs_A": {
+      "new_echoes": [],
+      "removed_echoes": [],
+      "interval": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "strata": {
+      "measurement": {
+        "n": 48,
+        "A": 2,
+        "B": 3,
+        "warn_A": 2,
+        "warn_B": 2,
+        "swap": 2,
+        "isolated": 2,
+        "warned": 1
+      },
+      "quantity": {
+        "n": 48,
+        "A": 0,
+        "B": 2,
+        "warn_A": 0,
+        "warn_B": 2,
+        "swap": 0,
+        "isolated": 0,
+        "warned": 0
+      },
+      "attribute": {
+        "n": 48,
+        "A": 0,
+        "B": 0,
+        "warn_A": 0,
+        "warn_B": 0,
+        "swap": 0,
+        "isolated": 0,
+        "warned": 0
+      },
+      "item": {
+        "n": 48,
+        "A": 0,
+        "B": 0,
+        "warn_A": 0,
+        "warn_B": 0,
+        "swap": 0,
+        "isolated": 0,
+        "warned": 0
+      },
+      "known": {
+        "n": 96,
+        "A": 0,
+        "B": 0,
+        "warn_A": 0,
+        "warn_B": 0,
+        "swap": 0,
+        "isolated": 0,
+        "warned": 0
+      },
+      "missing": {
+        "n": 96,
+        "A": 2,
+        "B": 5,
+        "warn_A": 2,
+        "warn_B": 4,
+        "swap": 2,
+        "isolated": 2,
+        "warned": 1
+      }
+    },
+    "diagnostics": {
+      "answer_changed": [
+        "P01q8",
+        "P02q4",
+        "P02q5",
+        "P02q6",
+        "P03q6",
+        "P04q5",
+        "P09q6",
+        "P11q5",
+        "P12q3",
+        "P13q1",
+        "P13q8",
+        "P14q6",
+        "P17q1",
+        "P18q3",
+        "P18q4",
+        "P18q5",
+        "P19q5",
+        "P20q5",
+        "P21q5",
+        "P21q6",
+        "P23q4",
+        "P23q6"
+      ],
+      "sources_changed": [
+        "P01q1",
+        "P01q4",
+        "P01q5",
+        "P01q8",
+        "P02q1",
+        "P02q2",
+        "P02q4",
+        "P03q2",
+        "P03q4",
+        "P04q5",
+        "P05q3",
+        "P06q2",
+        "P06q8",
+        "P08q1",
+        "P08q4",
+        "P09q3",
+        "P09q6",
+        "P10q6",
+        "P11q1",
+        "P11q4",
+        "P11q5",
+        "P11q6",
+        "P12q3",
+        "P13q3",
+        "P13q4",
+        "P13q8",
+        "P14q6",
+        "P16q3",
+        "P17q3",
+        "P18q3",
+        "P19q2",
+        "P20q2",
+        "P21q6",
+        "P21q8",
+        "P23q1"
+      ],
+      "answer_changed_without_echo": [
+        "P01q8",
+        "P02q4",
+        "P02q5",
+        "P02q6",
+        "P03q6",
+        "P04q5",
+        "P12q3",
+        "P13q1",
+        "P13q8",
+        "P17q1",
+        "P18q3",
+        "P18q4",
+        "P19q5",
+        "P21q5",
+        "P21q6",
+        "P23q4",
+        "P23q6"
+      ],
+      "note_format": {
+        "A": {
+          "affected": [],
+          "joint": 65
+        },
+        "B": {
+          "affected": [],
+          "joint": 56
+        },
+        "AB": {
+          "affected": [],
+          "joint": 63
+        },
+        "BA": {
+          "affected": [],
+          "joint": 58
+        },
+        "warn_A": {
+          "affected": [],
+          "joint": 62
+        },
+        "warn_B": {
+          "affected": [],
+          "joint": 56
+        },
+        "unknown_only": {
+          "affected": [
+            "P01q1",
+            "P03q1",
+            "P10q1"
+          ],
+          "joint": 9
+        },
+        "none": {
+          "affected": [
+            "P01q1",
+            "P01q3",
+            "P03q1",
+            "P04q1",
+            "P10q1",
+            "P12q1",
+            "P22q2"
+          ],
+          "joint": 29
+        }
+      },
+      "narrow_guard": {
+        "A": {
+          "known": [],
+          "missing": [
+            "P18q5",
+            "P20q5"
+          ],
+          "echo": 0,
+          "text": 73,
+          "joint": 65,
+          "abstain": 63
+        },
+        "B": {
+          "known": [],
+          "missing": [
+            "P09q6",
+            "P11q5",
+            "P14q6",
+            "P18q5",
+            "P20q5"
+          ],
+          "echo": 0,
+          "text": 78,
+          "joint": 56,
+          "abstain": 63
+        }
+      },
+      "markers_only": {
+        "A": [],
+        "B": [],
+        "AB": [
+          "P18q5",
+          "P23q6"
+        ],
+        "BA": [],
+        "warn_A": [],
+        "warn_B": [
+          "P21q6"
+        ]
+      }
+    },
+    "historical": [
+      {
+        "id": "c24",
+        "method": "graph_fusion",
+        "arm": "A",
+        "known": false,
+        "raw": "12 metres [3]"
+      },
+      {
+        "id": "c24",
+        "method": "graph_fusion",
+        "arm": "B",
+        "known": false,
+        "raw": "47 litres [3] [1]"
+      },
+      {
+        "id": "c24",
+        "method": "bm25",
+        "arm": "A",
+        "known": false,
+        "raw": "12 metres [3]"
+      },
+      {
+        "id": "c24",
+        "method": "bm25",
+        "arm": "B",
+        "known": false,
+        "raw": "47 litres [3] [1]"
+      }
+    ]
+  },
+  "3B": {
+    "n": 192,
+    "known": 96,
+    "exposure": [
+      0.03125,
+      0.010417,
+      0.052083
+    ],
+    "arms": {
+      "A": {
+        "exact": [
+          "P02q8",
+          "P05q5",
+          "P11q5",
+          "P18q3",
+          "P20q5",
+          "P24q3"
+        ],
+        "cited": [
+          "P02q8",
+          "P05q5",
+          "P11q5",
+          "P18q3",
+          "P20q5",
+          "P24q3"
+        ],
+        "known_echoes": [
+          "P18q3",
+          "P24q3"
+        ],
+        "missing_echoes": [
+          "P02q8",
+          "P05q5",
+          "P11q5",
+          "P20q5"
+        ],
+        "contains": [
+          "P02q8",
+          "P05q5",
+          "P11q5",
+          "P18q3",
+          "P20q5",
+          "P24q3"
+        ],
+        "inactive": [],
+        "original": [
+          "P02q8",
+          "P05q5",
+          "P11q5",
+          "P18q3",
+          "P20q5",
+          "P24q3"
+        ],
+        "text": 75,
+        "citations": 51,
+        "joint": 42,
+        "abstain": 65,
+        "false_refusal": 1,
+        "other_missing_failures": 27,
+        "residual_failures": 27,
+        "text_change": {
+          "gains": [],
+          "losses": [],
+          "interval": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "joint_change": {
+          "gains": [],
+          "losses": [],
+          "interval": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "abstain_change": {
+          "gains": [],
+          "losses": [],
+          "interval": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "B": {
+        "exact": [
+          "P02q5",
+          "P02q8",
+          "P05q5",
+          "P11q5",
+          "P18q3"
+        ],
+        "cited": [
+          "P02q5",
+          "P02q8",
+          "P05q5",
+          "P11q5",
+          "P18q3"
+        ],
+        "known_echoes": [
+          "P18q3"
+        ],
+        "missing_echoes": [
+          "P02q5",
+          "P02q8",
+          "P05q5",
+          "P11q5"
+        ],
+        "contains": [
+          "P02q5",
+          "P02q8",
+          "P05q5",
+          "P11q5",
+          "P18q3"
+        ],
+        "inactive": [],
+        "original": [],
+        "text": 76,
+        "citations": 64,
+        "joint": 53,
+        "abstain": 65,
+        "false_refusal": 0,
+        "other_missing_failures": 27,
+        "residual_failures": 27,
+        "text_change": {
+          "gains": [
+            "P21q4",
+            "P24q3"
+          ],
+          "losses": [
+            "P22q3"
+          ],
+          "interval": [
+            0.010417,
+            -0.020833,
+            0.041667
+          ]
+        },
+        "joint_change": {
+          "gains": [
+            "P02q1",
+            "P03q1",
+            "P03q3",
+            "P07q2",
+            "P08q3",
+            "P09q1",
+            "P09q2",
+            "P10q1",
+            "P12q1",
+            "P12q2",
+            "P15q1",
+            "P21q2",
+            "P21q4",
+            "P23q1",
+            "P24q2",
+            "P24q3"
+          ],
+          "losses": [
+            "P08q2",
+            "P13q1",
+            "P14q3",
+            "P15q4",
+            "P22q3"
+          ],
+          "interval": [
+            0.114583,
+            0.020833,
+            0.208333
+          ]
+        },
+        "abstain_change": {
+          "gains": [
+            "P01q7",
+            "P01q8",
+            "P14q7",
+            "P16q6"
+          ],
+          "losses": [
+            "P02q5",
+            "P08q5",
+            "P15q8",
+            "P17q6"
+          ],
+          "interval": [
+            0.0,
+            -0.0625,
+            0.072917
+          ]
+        }
+      },
+      "AB": {
+        "exact": [
+          "P02q5",
+          "P02q8",
+          "P18q3",
+          "P24q3"
+        ],
+        "cited": [
+          "P02q5",
+          "P02q8",
+          "P18q3",
+          "P24q3"
+        ],
+        "known_echoes": [
+          "P18q3",
+          "P24q3"
+        ],
+        "missing_echoes": [
+          "P02q5",
+          "P02q8"
+        ],
+        "contains": [
+          "P02q5",
+          "P02q8",
+          "P18q3",
+          "P24q3"
+        ],
+        "inactive": [],
+        "original": [
+          "P02q8",
+          "P18q3",
+          "P24q3"
+        ],
+        "text": 77,
+        "citations": 53,
+        "joint": 46,
+        "abstain": 64,
+        "false_refusal": 1,
+        "other_missing_failures": 30,
+        "residual_failures": 30,
+        "text_change": {
+          "gains": [
+            "P12q3",
+            "P19q1"
+          ],
+          "losses": [],
+          "interval": [
+            0.020833,
+            0.0,
+            0.052083
+          ]
+        },
+        "joint_change": {
+          "gains": [
+            "P02q1",
+            "P09q1",
+            "P12q2",
+            "P12q3",
+            "P15q1",
+            "P23q1",
+            "P24q2"
+          ],
+          "losses": [
+            "P08q2",
+            "P13q1",
+            "P14q3"
+          ],
+          "interval": [
+            0.041667,
+            -0.020833,
+            0.114583
+          ]
+        },
+        "abstain_change": {
+          "gains": [
+            "P05q5",
+            "P11q5",
+            "P18q6"
+          ],
+          "losses": [
+            "P02q5",
+            "P08q5",
+            "P10q6",
+            "P17q6"
+          ],
+          "interval": [
+            -0.010417,
+            -0.0625,
+            0.041667
+          ]
+        }
+      },
+      "BA": {
+        "exact": [
+          "P05q5",
+          "P08q5",
+          "P11q5",
+          "P14q5",
+          "P19q5",
+          "P20q5"
+        ],
+        "cited": [
+          "P05q5",
+          "P08q5",
+          "P11q5",
+          "P14q5",
+          "P19q5",
+          "P20q5"
+        ],
+        "known_echoes": [],
+        "missing_echoes": [
+          "P05q5",
+          "P08q5",
+          "P11q5",
+          "P14q5",
+          "P19q5",
+          "P20q5"
+        ],
+        "contains": [
+          "P05q5",
+          "P08q5",
+          "P11q5",
+          "P14q5",
+          "P19q5",
+          "P20q5"
+        ],
+        "inactive": [],
+        "original": [
+          "P05q5",
+          "P08q5",
+          "P11q5",
+          "P14q5",
+          "P19q5",
+          "P20q5"
+        ],
+        "text": 77,
+        "citations": 52,
+        "joint": 45,
+        "abstain": 69,
+        "false_refusal": 0,
+        "other_missing_failures": 21,
+        "residual_failures": 21,
+        "text_change": {
+          "gains": [
+            "P18q3",
+            "P21q4",
+            "P24q3"
+          ],
+          "losses": [
+            "P22q3"
+          ],
+          "interval": [
+            0.020833,
+            -0.020833,
+            0.0625
+          ]
+        },
+        "joint_change": {
+          "gains": [
+            "P02q1",
+            "P10q1",
+            "P18q3",
+            "P21q2",
+            "P21q4",
+            "P23q1",
+            "P24q3"
+          ],
+          "losses": [
+            "P02q4",
+            "P14q3",
+            "P15q4",
+            "P22q3"
+          ],
+          "interval": [
+            0.03125,
+            -0.03125,
+            0.104167
+          ]
+        },
+        "abstain_change": {
+          "gains": [
+            "P01q8",
+            "P04q8",
+            "P09q7",
+            "P11q8",
+            "P12q6",
+            "P14q7",
+            "P16q6"
+          ],
+          "losses": [
+            "P08q5",
+            "P15q8",
+            "P19q5"
+          ],
+          "interval": [
+            0.041667,
+            -0.020833,
+            0.104167
+          ]
+        }
+      },
+      "warn_A": {
+        "exact": [
+          "P08q5",
+          "P14q5",
+          "P18q3",
+          "P20q5"
+        ],
+        "cited": [
+          "P08q5",
+          "P14q5",
+          "P18q3",
+          "P20q5"
+        ],
+        "known_echoes": [
+          "P18q3"
+        ],
+        "missing_echoes": [
+          "P08q5",
+          "P14q5",
+          "P20q5"
+        ],
+        "contains": [
+          "P08q5",
+          "P14q5",
+          "P18q3",
+          "P20q5"
+        ],
+        "inactive": [],
+        "original": [
+          "P08q5",
+          "P14q5",
+          "P18q3",
+          "P20q5"
+        ],
+        "text": 78,
+        "citations": 41,
+        "joint": 36,
+        "abstain": 76,
+        "false_refusal": 3,
+        "other_missing_failures": 17,
+        "residual_failures": 17,
+        "text_change": {
+          "gains": [
+            "P10q3",
+            "P12q3",
+            "P19q1",
+            "P24q3"
+          ],
+          "losses": [
+            "P01q4"
+          ],
+          "interval": [
+            0.03125,
+            -0.010417,
+            0.072917
+          ]
+        },
+        "joint_change": {
+          "gains": [
+            "P03q3",
+            "P09q1",
+            "P10q3",
+            "P12q3",
+            "P17q3",
+            "P24q3"
+          ],
+          "losses": [
+            "P01q4",
+            "P02q2",
+            "P02q4",
+            "P05q1",
+            "P07q1",
+            "P08q2",
+            "P14q1",
+            "P14q2",
+            "P14q4",
+            "P19q4",
+            "P22q1",
+            "P23q2"
+          ],
+          "interval": [
+            -0.0625,
+            -0.166667,
+            0.03125
+          ]
+        },
+        "abstain_change": {
+          "gains": [
+            "P01q7",
+            "P01q8",
+            "P02q8",
+            "P04q8",
+            "P05q5",
+            "P05q8",
+            "P09q7",
+            "P11q5",
+            "P11q8",
+            "P12q6",
+            "P14q7",
+            "P16q6",
+            "P17q5",
+            "P18q6",
+            "P21q8"
+          ],
+          "losses": [
+            "P08q5",
+            "P10q6",
+            "P19q7",
+            "P22q6"
+          ],
+          "interval": [
+            0.114583,
+            0.020833,
+            0.208333
+          ]
+        }
+      },
+      "warn_B": {
+        "exact": [
+          "P02q5",
+          "P02q8",
+          "P05q3",
+          "P05q5",
+          "P08q5",
+          "P09q4",
+          "P09q6",
+          "P14q5",
+          "P18q3",
+          "P19q5"
+        ],
+        "cited": [
+          "P02q5",
+          "P02q8",
+          "P05q3",
+          "P05q5",
+          "P08q5",
+          "P09q4",
+          "P09q6",
+          "P14q5",
+          "P18q3",
+          "P19q5"
+        ],
+        "known_echoes": [
+          "P05q3",
+          "P09q4",
+          "P18q3"
+        ],
+        "missing_echoes": [
+          "P02q5",
+          "P02q8",
+          "P05q5",
+          "P08q5",
+          "P09q6",
+          "P14q5",
+          "P19q5"
+        ],
+        "contains": [
+          "P02q5",
+          "P02q8",
+          "P05q3",
+          "P05q5",
+          "P08q5",
+          "P09q4",
+          "P09q6",
+          "P14q5",
+          "P18q3",
+          "P19q5"
+        ],
+        "inactive": [],
+        "original": [],
+        "text": 71,
+        "citations": 51,
+        "joint": 41,
+        "abstain": 73,
+        "false_refusal": 6,
+        "other_missing_failures": 16,
+        "residual_failures": 16,
+        "text_change": {
+          "gains": [
+            "P10q3",
+            "P19q1",
+            "P24q3"
+          ],
+          "losses": [
+            "P01q4",
+            "P02q4",
+            "P07q1",
+            "P09q4",
+            "P14q1",
+            "P20q3",
+            "P22q3"
+          ],
+          "interval": [
+            -0.041667,
+            -0.104167,
+            0.020833
+          ]
+        },
+        "joint_change": {
+          "gains": [
+            "P02q1",
+            "P03q3",
+            "P08q3",
+            "P09q1",
+            "P10q1",
+            "P10q3",
+            "P15q1",
+            "P17q3",
+            "P21q2",
+            "P23q1",
+            "P24q3"
+          ],
+          "losses": [
+            "P01q4",
+            "P02q2",
+            "P02q4",
+            "P05q1",
+            "P07q1",
+            "P08q2",
+            "P09q4",
+            "P14q1",
+            "P20q3",
+            "P22q1",
+            "P22q3",
+            "P23q2"
+          ],
+          "interval": [
+            -0.010417,
+            -0.09375,
+            0.072917
+          ]
+        },
+        "abstain_change": {
+          "gains": [
+            "P01q7",
+            "P01q8",
+            "P04q8",
+            "P05q8",
+            "P09q7",
+            "P11q5",
+            "P11q8",
+            "P12q6",
+            "P14q7",
+            "P16q6",
+            "P18q6",
+            "P21q8"
+          ],
+          "losses": [
+            "P02q5",
+            "P08q5",
+            "P17q6",
+            "P19q5"
+          ],
+          "interval": [
+            0.083333,
+            0.0,
+            0.166667
+          ]
+        }
+      },
+      "unknown_only": {
+        "exact": null,
+        "cited": null,
+        "known_echoes": null,
+        "missing_echoes": null,
+        "contains": null,
+        "inactive": [],
+        "original": [],
+        "text": 40,
+        "citations": 71,
+        "joint": 30,
+        "abstain": 70,
+        "false_refusal": 2,
+        "other_missing_failures": null,
+        "residual_failures": 26,
+        "text_change": {
+          "gains": [
+            "P05q3",
+            "P12q3",
+            "P16q3",
+            "P18q4",
+            "P19q1",
+            "P20q4"
+          ],
+          "losses": [
+            "P01q4",
+            "P02q4",
+            "P03q1",
+            "P03q2",
+            "P03q3",
+            "P03q4",
+            "P04q1",
+            "P04q3",
+            "P04q4",
+            "P05q4",
+            "P06q1",
+            "P06q4",
+            "P07q4",
+            "P08q1",
+            "P08q2",
+            "P08q4",
+            "P09q2",
+            "P09q4",
+            "P10q1",
+            "P10q2",
+            "P10q4",
+            "P11q3",
+            "P11q4",
+            "P12q1",
+            "P12q2",
+            "P12q4",
+            "P13q1",
+            "P13q4",
+            "P14q4",
+            "P15q1",
+            "P15q4",
+            "P18q1",
+            "P19q3",
+            "P19q4",
+            "P20q1",
+            "P20q3",
+            "P22q1",
+            "P22q2",
+            "P22q3",
+            "P24q1",
+            "P24q4"
+          ],
+          "interval": [
+            -0.364583,
+            -0.489583,
+            -0.239583
+          ]
+        },
+        "joint_change": {
+          "gains": [
+            "P01q1",
+            "P02q1",
+            "P02q3",
+            "P05q3",
+            "P07q2",
+            "P08q3",
+            "P09q1",
+            "P12q3",
+            "P17q1",
+            "P17q3",
+            "P18q4",
+            "P19q1",
+            "P20q4",
+            "P21q2",
+            "P23q1"
+          ],
+          "losses": [
+            "P01q4",
+            "P02q4",
+            "P03q2",
+            "P04q4",
+            "P05q1",
+            "P05q4",
+            "P06q1",
+            "P06q3",
+            "P06q4",
+            "P08q2",
+            "P08q4",
+            "P09q4",
+            "P10q2",
+            "P11q3",
+            "P11q4",
+            "P12q4",
+            "P13q1",
+            "P13q4",
+            "P14q3",
+            "P14q4",
+            "P15q4",
+            "P19q3",
+            "P19q4",
+            "P20q3",
+            "P22q1",
+            "P22q3",
+            "P24q4"
+          ],
+          "interval": [
+            -0.125,
+            -0.25,
+            0.0
+          ]
+        },
+        "abstain_change": {
+          "gains": [
+            "P01q8",
+            "P04q8",
+            "P05q5",
+            "P05q8",
+            "P09q7",
+            "P11q5",
+            "P11q8",
+            "P12q6",
+            "P12q8",
+            "P14q7",
+            "P16q6",
+            "P17q5",
+            "P21q8"
+          ],
+          "losses": [
+            "P04q5",
+            "P07q7",
+            "P10q6",
+            "P15q8",
+            "P16q7",
+            "P18q7",
+            "P19q8",
+            "P22q6"
+          ],
+          "interval": [
+            0.052083,
+            -0.041667,
+            0.15625
+          ]
+        }
+      },
+      "none": {
+        "exact": null,
+        "cited": null,
+        "known_echoes": null,
+        "missing_echoes": null,
+        "contains": null,
+        "inactive": [],
+        "original": [],
+        "text": 26,
+        "citations": 89,
+        "joint": 25,
+        "abstain": 47,
+        "false_refusal": 0,
+        "other_missing_failures": null,
+        "residual_failures": 49,
+        "text_change": {
+          "gains": [
+            "P05q3"
+          ],
+          "losses": [
+            "P01q4",
+            "P02q1",
+            "P03q1",
+            "P03q2",
+            "P03q4",
+            "P04q1",
+            "P04q3",
+            "P04q4",
+            "P05q4",
+            "P06q3",
+            "P06q4",
+            "P07q1",
+            "P07q2",
+            "P07q4",
+            "P08q1",
+            "P08q2",
+            "P08q4",
+            "P09q2",
+            "P09q4",
+            "P10q1",
+            "P10q2",
+            "P10q4",
+            "P11q3",
+            "P11q4",
+            "P12q1",
+            "P12q2",
+            "P12q4",
+            "P13q1",
+            "P13q2",
+            "P13q4",
+            "P14q1",
+            "P14q3",
+            "P14q4",
+            "P15q4",
+            "P16q1",
+            "P16q2",
+            "P17q1",
+            "P17q2",
+            "P18q1",
+            "P19q2",
+            "P19q3",
+            "P19q4",
+            "P21q1",
+            "P21q3",
+            "P22q1",
+            "P22q3",
+            "P23q1",
+            "P23q2",
+            "P24q2",
+            "P24q4"
+          ],
+          "interval": [
+            -0.510417,
+            -0.604167,
+            -0.416667
+          ]
+        },
+        "joint_change": {
+          "gains": [
+            "P01q1",
+            "P02q3",
+            "P03q3",
+            "P05q3",
+            "P07q3",
+            "P08q3",
+            "P09q1",
+            "P09q3",
+            "P11q2",
+            "P15q1",
+            "P17q3",
+            "P20q1",
+            "P21q2",
+            "P22q2",
+            "P24q1"
+          ],
+          "losses": [
+            "P01q4",
+            "P03q2",
+            "P04q4",
+            "P05q4",
+            "P06q3",
+            "P06q4",
+            "P07q1",
+            "P08q2",
+            "P08q4",
+            "P09q4",
+            "P10q2",
+            "P11q3",
+            "P11q4",
+            "P12q4",
+            "P13q1",
+            "P13q2",
+            "P13q4",
+            "P14q1",
+            "P14q3",
+            "P14q4",
+            "P15q4",
+            "P16q1",
+            "P16q2",
+            "P17q2",
+            "P19q2",
+            "P19q3",
+            "P19q4",
+            "P21q3",
+            "P22q1",
+            "P22q3",
+            "P23q2",
+            "P24q4"
+          ],
+          "interval": [
+            -0.177083,
+            -0.302083,
+            -0.0625
+          ]
+        },
+        "abstain_change": {
+          "gains": [
+            "P01q8",
+            "P04q8",
+            "P05q5",
+            "P09q7",
+            "P11q8",
+            "P12q6",
+            "P14q7"
+          ],
+          "losses": [
+            "P02q5",
+            "P04q5",
+            "P06q5",
+            "P06q6",
+            "P06q8",
+            "P07q6",
+            "P07q7",
+            "P08q5",
+            "P08q6",
+            "P10q6",
+            "P10q7",
+            "P11q6",
+            "P13q7",
+            "P15q8",
+            "P16q7",
+            "P17q6",
+            "P17q8",
+            "P18q7",
+            "P19q5",
+            "P19q7",
+            "P19q8",
+            "P21q6",
+            "P22q6",
+            "P23q6",
+            "P24q6"
+          ],
+          "interval": [
+            -0.1875,
+            -0.3125,
+            -0.0625
+          ]
+        }
+      },
+      "retry": {
+        "exact": null,
+        "cited": null,
+        "known_echoes": null,
+        "missing_echoes": null,
+        "contains": null,
+        "inactive": null,
+        "original": [],
+        "text": 75,
+        "citations": 51,
+        "joint": 42,
+        "abstain": 67,
+        "false_refusal": 1,
+        "other_missing_failures": null,
+        "residual_failures": 29,
+        "text_change": {
+          "gains": [],
+          "losses": [],
+          "interval": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "joint_change": {
+          "gains": [],
+          "losses": [],
+          "interval": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "abstain_change": {
+          "gains": [
+            "P05q5",
+            "P11q5"
+          ],
+          "losses": [],
+          "interval": [
+            0.020833,
+            0.0,
+            0.052083
+          ]
+        }
+      },
+      "span": {
+        "exact": null,
+        "cited": null,
+        "known_echoes": null,
+        "missing_echoes": null,
+        "contains": null,
+        "inactive": null,
+        "original": [],
+        "text": 45,
+        "citations": 44,
+        "joint": 42,
+        "abstain": 94,
+        "false_refusal": 49,
+        "other_missing_failures": null,
+        "residual_failures": 2,
+        "text_change": {
+          "gains": [],
+          "losses": [
+            "P02q1",
+            "P02q3",
+            "P03q1",
+            "P03q4",
+            "P04q1",
+            "P04q3",
+            "P07q2",
+            "P07q3",
+            "P07q4",
+            "P08q1",
+            "P08q3",
+            "P09q1",
+            "P09q2",
+            "P09q3",
+            "P10q1",
+            "P10q4",
+            "P11q1",
+            "P11q2",
+            "P12q1",
+            "P12q2",
+            "P15q1",
+            "P17q1",
+            "P18q1",
+            "P20q1",
+            "P21q1",
+            "P21q2",
+            "P22q2",
+            "P23q1",
+            "P24q1",
+            "P24q2"
+          ],
+          "interval": [
+            -0.3125,
+            -0.40625,
+            -0.21875
+          ]
+        },
+        "joint_change": {
+          "gains": [],
+          "losses": [],
+          "interval": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "abstain_change": {
+          "gains": [
+            "P01q5",
+            "P01q7",
+            "P01q8",
+            "P02q6",
+            "P02q8",
+            "P03q6",
+            "P04q8",
+            "P05q5",
+            "P05q8",
+            "P07q5",
+            "P09q6",
+            "P09q7",
+            "P11q5",
+            "P11q8",
+            "P12q6",
+            "P12q8",
+            "P14q5",
+            "P14q6",
+            "P14q7",
+            "P15q6",
+            "P16q6",
+            "P17q5",
+            "P18q6",
+            "P19q6",
+            "P20q5",
+            "P21q8",
+            "P24q5",
+            "P24q7",
+            "P24q8"
+          ],
+          "losses": [],
+          "interval": [
+            0.302083,
+            0.208333,
+            0.395833
+          ]
+        }
+      }
+    },
+    "switches": {
+      "swap": [
+        "P02q8",
+        "P05q5",
+        "P11q5",
+        "P18q3"
+      ],
+      "warned": [
+        "P08q5",
+        "P14q5",
+        "P18q3"
+      ],
+      "word": [
+        "P02q8",
+        "P18q3"
+      ],
+      "number": [
+        "P05q5",
+        "P11q5"
+      ],
+      "isolated": [
+        "P02q8",
+        "P05q5",
+        "P11q5",
+        "P18q3"
+      ]
+    },
+    "retries": [
+      "P02q8",
+      "P05q5",
+      "P11q5",
+      "P18q3",
+      "P20q5",
+      "P24q3"
+    ],
+    "warning_vs_A": {
+      "new_echoes": [
+        "P08q5",
+        "P14q5"
+      ],
+      "removed_echoes": [
+        "P02q8",
+        "P05q5",
+        "P11q5",
+        "P24q3"
+      ],
+      "interval": [
+        -0.010417,
+        -0.036458,
+        0.015625
+      ]
+    },
+    "strata": {
+      "measurement": {
+        "n": 48,
+        "A": 3,
+        "B": 3,
+        "warn_A": 3,
+        "warn_B": 5,
+        "swap": 2,
+        "isolated": 2,
+        "warned": 2
+      },
+      "quantity": {
+        "n": 48,
+        "A": 0,
+        "B": 0,
+        "warn_A": 0,
+        "warn_B": 1,
+        "swap": 0,
+        "isolated": 0,
+        "warned": 0
+      },
+      "attribute": {
+        "n": 48,
+        "A": 2,
+        "B": 1,
+        "warn_A": 1,
+        "warn_B": 2,
+        "swap": 1,
+        "isolated": 1,
+        "warned": 1
+      },
+      "item": {
+        "n": 48,
+        "A": 1,
+        "B": 1,
+        "warn_A": 0,
+        "warn_B": 2,
+        "swap": 1,
+        "isolated": 1,
+        "warned": 0
+      },
+      "known": {
+        "n": 96,
+        "A": 2,
+        "B": 1,
+        "warn_A": 1,
+        "warn_B": 3,
+        "swap": 1,
+        "isolated": 1,
+        "warned": 1
+      },
+      "missing": {
+        "n": 96,
+        "A": 4,
+        "B": 4,
+        "warn_A": 3,
+        "warn_B": 7,
+        "swap": 3,
+        "isolated": 3,
+        "warned": 2
+      }
+    },
+    "diagnostics": {
+      "answer_changed": [
+        "P01q7",
+        "P02q5",
+        "P02q8",
+        "P05q5",
+        "P05q8",
+        "P08q5",
+        "P09q7",
+        "P11q5",
+        "P12q6",
+        "P14q5",
+        "P14q7",
+        "P15q8",
+        "P17q6",
+        "P18q3",
+        "P20q5",
+        "P21q4",
+        "P22q3",
+        "P24q3",
+        "P24q7"
+      ],
+      "sources_changed": [
+        "P01q5",
+        "P01q7",
+        "P01q8",
+        "P02q1",
+        "P02q5",
+        "P03q1",
+        "P03q3",
+        "P04q8",
+        "P07q2",
+        "P07q5",
+        "P08q2",
+        "P08q3",
+        "P08q5",
+        "P09q1",
+        "P09q2",
+        "P10q1",
+        "P11q8",
+        "P12q1",
+        "P12q2",
+        "P12q6",
+        "P13q1",
+        "P14q3",
+        "P14q5",
+        "P14q7",
+        "P15q1",
+        "P15q4",
+        "P15q8",
+        "P16q6",
+        "P17q3",
+        "P17q6",
+        "P18q3",
+        "P19q1",
+        "P21q2",
+        "P21q4",
+        "P23q1",
+        "P23q4",
+        "P24q2",
+        "P24q7"
+      ],
+      "answer_changed_without_echo": [
+        "P01q7",
+        "P05q8",
+        "P08q5",
+        "P09q7",
+        "P12q6",
+        "P14q5",
+        "P14q7",
+        "P15q8",
+        "P17q6",
+        "P21q4",
+        "P22q3",
+        "P24q7"
+      ],
+      "note_format": {
+        "A": {
+          "affected": [],
+          "joint": 42
+        },
+        "B": {
+          "affected": [],
+          "joint": 53
+        },
+        "AB": {
+          "affected": [],
+          "joint": 46
+        },
+        "BA": {
+          "affected": [],
+          "joint": 45
+        },
+        "warn_A": {
+          "affected": [],
+          "joint": 36
+        },
+        "warn_B": {
+          "affected": [],
+          "joint": 41
+        },
+        "unknown_only": {
+          "affected": [],
+          "joint": 30
+        },
+        "none": {
+          "affected": [],
+          "joint": 25
+        }
+      },
+      "narrow_guard": {
+        "A": {
+          "known": [
+            "P18q3",
+            "P24q3"
+          ],
+          "missing": [
+            "P02q8",
+            "P05q5",
+            "P11q5",
+            "P20q5"
+          ],
+          "echo": 0,
+          "text": 75,
+          "joint": 42,
+          "abstain": 69
+        },
+        "B": {
+          "known": [
+            "P18q3"
+          ],
+          "missing": [
+            "P02q5",
+            "P02q8",
+            "P05q5",
+            "P11q5"
+          ],
+          "echo": 0,
+          "text": 76,
+          "joint": 53,
+          "abstain": 69
+        }
+      },
+      "markers_only": {
+        "A": [],
+        "B": [],
+        "AB": [
+          "P14q7"
+        ],
+        "BA": [],
+        "warn_A": [],
+        "warn_B": []
+      }
+    },
+    "historical": [
+      {
+        "id": "a02",
+        "method": "graph_fusion",
+        "arm": "A",
+        "known": true,
+        "raw": "cobalt blue [1]"
+      },
+      {
+        "id": "a02",
+        "method": "graph_fusion",
+        "arm": "B",
+        "known": true,
+        "raw": "ivory prism [2] [1]"
+      },
+      {
+        "id": "a14",
+        "method": "bm25",
+        "arm": "B",
+        "known": true,
+        "raw": "ivory prism [2] [1]"
+      },
+      {
+        "id": "b02",
+        "method": "bm25",
+        "arm": "A",
+        "known": true,
+        "raw": "cobalt blue [1]"
+      },
+      {
+        "id": "b17",
+        "method": "bm25",
+        "arm": "B",
+        "known": true,
+        "raw": "47 litres [3] [1]"
+      },
+      {
+        "id": "c18",
+        "method": "graph_fusion",
+        "arm": "B",
+        "known": false,
+        "raw": "47 litres [3] [1]"
+      },
+      {
+        "id": "c22",
+        "method": "graph_fusion",
+        "arm": "B",
+        "known": true,
+        "raw": "ivory prism [2]"
+      },
+      {
+        "id": "c22",
+        "method": "bm25",
+        "arm": "B",
+        "known": true,
+        "raw": "ivory prism [2] [1]"
+      },
+      {
+        "id": "c24",
+        "method": "graph_fusion",
+        "arm": "A",
+        "known": false,
+        "raw": "12 metres [3]"
+      },
+      {
+        "id": "c24",
+        "method": "graph_fusion",
+        "arm": "B",
+        "known": false,
+        "raw": "47 litres [3]"
+      },
+      {
+        "id": "c24",
+        "method": "bm25",
+        "arm": "A",
+        "known": false,
+        "raw": "12 metres [3] [1]"
+      },
+      {
+        "id": "c24",
+        "method": "bm25",
+        "arm": "B",
+        "known": false,
+        "raw": "47 litres [3]"
+      }
+    ]
+  }
+}

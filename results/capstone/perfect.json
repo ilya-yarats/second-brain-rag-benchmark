@@ -1,0 +1,1253 @@
+[
+  {
+    "id": "q001",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q003",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d062"
+    ]
+  },
+  {
+    "id": "q004",
+    "kind": "linked",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d086",
+      "d436"
+    ]
+  },
+  {
+    "id": "q005",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q007",
+    "kind": "linked",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q008",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d358"
+    ]
+  },
+  {
+    "id": "q009",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q010",
+    "kind": "linked",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d076",
+      "d258"
+    ]
+  },
+  {
+    "id": "q011",
+    "kind": "linked",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q014",
+    "kind": "linked",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d334",
+      "d346"
+    ]
+  },
+  {
+    "id": "q015",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d054"
+    ]
+  },
+  {
+    "id": "q016",
+    "kind": "linked",
+    "reason": "span",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q018",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q019",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d199"
+    ]
+  },
+  {
+    "id": "q020",
+    "kind": "linked",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q021",
+    "kind": "linked",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q023",
+    "kind": "linked",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d040",
+      "d278"
+    ]
+  },
+  {
+    "id": "q024",
+    "kind": "linked",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q026",
+    "kind": "linked",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d228",
+      "d313"
+    ]
+  },
+  {
+    "id": "q028",
+    "kind": "linked",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q029",
+    "kind": "linked",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q030",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q032",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d028"
+    ]
+  },
+  {
+    "id": "q034",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q035",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q036",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q038",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d123"
+    ]
+  },
+  {
+    "id": "q042",
+    "kind": "linked",
+    "reason": "bridge",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q043",
+    "kind": "linked",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q045",
+    "kind": "linked",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d061",
+      "d253"
+    ]
+  },
+  {
+    "id": "q046",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d111"
+    ]
+  },
+  {
+    "id": "q049",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d026"
+    ]
+  },
+  {
+    "id": "q050",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d084"
+    ]
+  },
+  {
+    "id": "q052",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d322"
+    ]
+  },
+  {
+    "id": "q056",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d052"
+    ]
+  },
+  {
+    "id": "q057",
+    "kind": "linked",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q058",
+    "kind": "linked",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d014",
+      "d163"
+    ]
+  },
+  {
+    "id": "q059",
+    "kind": "linked",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q060",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q061",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d096"
+    ]
+  },
+  {
+    "id": "q062",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d370"
+    ]
+  },
+  {
+    "id": "q064",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q065",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d345"
+    ]
+  },
+  {
+    "id": "q066",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d025"
+    ]
+  },
+  {
+    "id": "q067",
+    "kind": "linked",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d154",
+      "d239"
+    ]
+  },
+  {
+    "id": "q068",
+    "kind": "linked",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q069",
+    "kind": "linked",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d055",
+      "d135"
+    ]
+  },
+  {
+    "id": "q070",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q072",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d393"
+    ]
+  },
+  {
+    "id": "q073",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q074",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d206"
+    ]
+  },
+  {
+    "id": "q075",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d131"
+    ]
+  },
+  {
+    "id": "q076",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q078",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q079",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d083"
+    ]
+  },
+  {
+    "id": "q080",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d237"
+    ]
+  },
+  {
+    "id": "q081",
+    "kind": "linked",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d283",
+      "d321"
+    ]
+  },
+  {
+    "id": "q083",
+    "kind": "linked",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q085",
+    "kind": "linked",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d149",
+      "d150"
+    ]
+  },
+  {
+    "id": "q086",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d310"
+    ]
+  },
+  {
+    "id": "q088",
+    "kind": "linked",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q089",
+    "kind": "linked",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d093",
+      "d289"
+    ]
+  },
+  {
+    "id": "q090",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q092",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d415"
+    ]
+  },
+  {
+    "id": "q093",
+    "kind": "linked",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q095",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d336"
+    ]
+  },
+  {
+    "id": "q096",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q099",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q100",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q101",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q102",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q104",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q105",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d400"
+    ]
+  },
+  {
+    "id": "q106",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q107",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q108",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q109",
+    "kind": "linked",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d342",
+      "d437"
+    ]
+  },
+  {
+    "id": "q110",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d323"
+    ]
+  },
+  {
+    "id": "q111",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q113",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d404"
+    ]
+  },
+  {
+    "id": "q115",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q117",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q118",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d224"
+    ]
+  },
+  {
+    "id": "q119",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q120",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d042"
+    ]
+  },
+  {
+    "id": "q123",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q124",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q125",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d057"
+    ]
+  },
+  {
+    "id": "q127",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q128",
+    "kind": "linked",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q130",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q131",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q132",
+    "kind": "linked",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q133",
+    "kind": "linked",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d018",
+      "d366"
+    ]
+  },
+  {
+    "id": "q134",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q135",
+    "kind": "linked",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d233",
+      "d279"
+    ]
+  },
+  {
+    "id": "q136",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d003"
+    ]
+  },
+  {
+    "id": "q137",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q138",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q139",
+    "kind": "linked",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q140",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d396"
+    ]
+  },
+  {
+    "id": "q141",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q143",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q144",
+    "kind": "linked",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q148",
+    "kind": "linked",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d217",
+      "d245"
+    ]
+  },
+  {
+    "id": "q149",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q152",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d382"
+    ]
+  },
+  {
+    "id": "q154",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q155",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d319"
+    ]
+  },
+  {
+    "id": "q159",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q160",
+    "kind": "linked",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q161",
+    "kind": "linked",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q162",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d205"
+    ]
+  },
+  {
+    "id": "q164",
+    "kind": "linked",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q165",
+    "kind": "linked",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q166",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d070"
+    ]
+  },
+  {
+    "id": "q167",
+    "kind": "linked",
+    "reason": "span",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q168",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d265"
+    ]
+  },
+  {
+    "id": "q169",
+    "kind": "linked",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q170",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d178"
+    ]
+  },
+  {
+    "id": "q172",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q174",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q176",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q177",
+    "kind": "linked",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q179",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d099"
+    ]
+  },
+  {
+    "id": "q180",
+    "kind": "linked",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q181",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q182",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q183",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d360"
+    ]
+  },
+  {
+    "id": "q184",
+    "kind": "linked",
+    "reason": "span",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q187",
+    "kind": "linked",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q189",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q190",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q192",
+    "kind": "linked",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q194",
+    "kind": "linked",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q195",
+    "kind": "linked",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q196",
+    "kind": "linked",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d112",
+      "d365"
+    ]
+  },
+  {
+    "id": "q197",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q199",
+    "kind": "single",
+    "reason": "conflict",
+    "released": false,
+    "joint": false,
+    "cited": []
+  },
+  {
+    "id": "q200",
+    "kind": "dated",
+    "reason": "accepted",
+    "released": true,
+    "joint": true,
+    "cited": [
+      "d151"
+    ]
+  }
+]

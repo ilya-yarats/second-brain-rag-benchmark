@@ -2,6 +2,83 @@
   "bm25": {
     "frozen_contexts": 72,
     "available": 57,
+    "visible": {
+      "direct": {
+        "text": 26,
+        "complete": 22,
+        "exact": 22,
+        "joint": 14,
+        "abstain": 7,
+        "hits": 29,
+        "cited": 36,
+        "unseen": 0,
+        "legacy_complete": 22,
+        "legacy_exact": 22,
+        "legacy_joint": 14
+      },
+      "strict": {
+        "text": 9,
+        "complete": 13,
+        "exact": 12,
+        "joint": 8,
+        "abstain": 8,
+        "hits": 15,
+        "cited": 25,
+        "unseen": 9,
+        "legacy_complete": 18,
+        "legacy_exact": 17,
+        "legacy_joint": 8
+      },
+      "relaxed": {
+        "text": 11,
+        "complete": 20,
+        "exact": 19,
+        "joint": 10,
+        "abstain": 8,
+        "hits": 22,
+        "cited": 26,
+        "unseen": 3,
+        "legacy_complete": 20,
+        "legacy_exact": 19,
+        "legacy_joint": 10
+      }
+    },
+    "visible_joint_change": {
+      "before": 14,
+      "after": 8,
+      "gained": [
+        "a02",
+        "a03"
+      ],
+      "lost": [
+        "a07",
+        "a14",
+        "a16",
+        "b14",
+        "b15",
+        "b16",
+        "b19",
+        "c22"
+      ],
+      "paired": [
+        -0.1,
+        -0.23333,
+        0.03333
+      ]
+    },
+    "offline_fallback": {
+      "text": 13,
+      "complete": 18,
+      "exact": 17,
+      "joint": 11,
+      "abstain": 10,
+      "hits": 20,
+      "cited": 26,
+      "unseen": 2,
+      "legacy_complete": 18,
+      "legacy_exact": 17,
+      "legacy_joint": 11
+    },
     "replay_changes": [],
     "replay": {
       "text": 26,
@@ -232,6 +309,90 @@
   "graph_fusion": {
     "frozen_contexts": 72,
     "available": 59,
+    "visible": {
+      "direct": {
+        "text": 26,
+        "complete": 22,
+        "exact": 22,
+        "joint": 16,
+        "abstain": 8,
+        "hits": 27,
+        "cited": 32,
+        "unseen": 0,
+        "legacy_complete": 22,
+        "legacy_exact": 22,
+        "legacy_joint": 16
+      },
+      "strict": {
+        "text": 10,
+        "complete": 14,
+        "exact": 14,
+        "joint": 7,
+        "abstain": 7,
+        "hits": 17,
+        "cited": 31,
+        "unseen": 13,
+        "legacy_complete": 23,
+        "legacy_exact": 22,
+        "legacy_joint": 7
+      },
+      "relaxed": {
+        "text": 16,
+        "complete": 23,
+        "exact": 23,
+        "joint": 12,
+        "abstain": 8,
+        "hits": 27,
+        "cited": 31,
+        "unseen": 3,
+        "legacy_complete": 23,
+        "legacy_exact": 23,
+        "legacy_joint": 12
+      }
+    },
+    "visible_joint_change": {
+      "before": 16,
+      "after": 7,
+      "gained": [
+        "a02",
+        "a03",
+        "a09",
+        "c08"
+      ],
+      "lost": [
+        "a08",
+        "a10",
+        "a14",
+        "a15",
+        "a16",
+        "a20",
+        "a21",
+        "b15",
+        "b16",
+        "b19",
+        "c03",
+        "c20",
+        "c22"
+      ],
+      "paired": [
+        -0.15,
+        -0.3,
+        0
+      ]
+    },
+    "offline_fallback": {
+      "text": 21,
+      "complete": 23,
+      "exact": 23,
+      "joint": 15,
+      "abstain": 10,
+      "hits": 26,
+      "cited": 31,
+      "unseen": 3,
+      "legacy_complete": 23,
+      "legacy_exact": 23,
+      "legacy_joint": 15
+    },
     "replay_changes": [],
     "replay": {
       "text": 26,

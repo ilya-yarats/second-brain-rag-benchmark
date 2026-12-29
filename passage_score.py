@@ -50,6 +50,25 @@ def read_rows(folder, mode, baseline, cases):
     return out
 
 
+def score_answer(output, context, case, selected=None):
+    """Resolve original ranks, then require evidence to have reached the final reader."""
+    legacy = benchmark.generation(output, context, case)
+    cited = reader.parse(output, context)[1]
+    # None denotes the full direct context. An empty selection shows no notes.
+    shown = set(context) if selected is None else {sid.split('.')[0] for sid in selected}
+    gold = set(case['gold'])
+    hits = len(gold & cited & shown)
+    complete = hits == len(gold) if gold else None
+    exact = (complete and cited == gold) if gold else None
+    return dict(
+        cited=sorted(cited), unseen=sorted(cited - shown), hits=hits,
+        text=bool(legacy['em']) if gold else None, complete=complete, exact=exact,
+        passed=bool(legacy['em'] and exact) if gold else bool(legacy['abstain']),
+        legacy_complete=bool(legacy['citation_complete']) if gold else None,
+        legacy_exact=bool(legacy['citations']) if gold else None,
+        legacy_pass=bool(legacy.get('grounded', legacy.get('abstain'))))
+
+
 def build_rows(folder):
     docs, questions, original = job.frozen()
     key = json.loads((folder / 'sentences.json').read_text())
@@ -71,7 +90,6 @@ def build_rows(folder):
         oracle = diag.get((i, m), {}).get('response', {}).get('raw')
         expected = set(key[i])
         present = set(selected)
-        selection_docs = {x.split('.')[0] for x in present}
         record = dict(c, method=m, context=ctx, expected=key[i], selected=selected, status=status,
                       candidates=[dict(id=s, rank=rank, text=t, title=docs[ctx[rank-1]]['title'], letter=a)
                                   for a, rank, s, t in entries],
@@ -82,35 +100,63 @@ def build_rows(folder):
                       cohort=audit.mismatch(c | {m: audit.prediction(c, old)}, m) or '',
                       direct_ms=r['direct']['ms'], extract_ms=r['extraction']['ms'],
                       generation_ms=r['response']['ms'])
-        for suffix, output in [('0',old['output']), ('1',record['raw1']),
-                               ('Replay',record['replay']), ('Oracle',oracle)]:
-            if output is None:
-                continue
-            b = benchmark.generation(output, ctx, c)
-            cites = reader.parse(output, ctx)[1]
-            record['cited' + suffix] = sorted(cites)
-            record['pass' + suffix] = bool(b.get('grounded', b.get('abstain')))
-            record['text' + suffix] = bool(b['em']) if 'em' in b else None
-            record['cite' + suffix] = bool(b['citations']) if 'citations' in b else None
-        record['unseen'] = sorted(set(record['cited1']) - selection_docs)
-        record['supported'] = bool(record['complete'] and record['pass1'] and not record['unseen'])
         fallback_ids = (sensitivity.recover(r['extraction']['raw'], entries)
                         if status == 'format' else selected)
         relaxed = record['raw1']
         if fallback_ids != selected:
-            fixed = corrected.pop((i,m))
+            fixed = corrected.pop((i,m), None)
+            require(fixed is not None, 'Missing sensitivity case')
             require(fixed['context']==ctx and fallback_ids==fixed['selected'], 'Parser drift')
+            require(isinstance(fixed['response']['raw'], str) and
+                    0 < fixed['response']['ms'] < 1e6, 'Bad sensitivity output')
             relaxed = fixed['response']['raw']
-        relaxed_score = benchmark.generation(relaxed, ctx, c)
+        direct = score_answer(old['output'], ctx, c)
+        strict = score_answer(record['raw1'], ctx, c, selected)
+        relaxed_score = score_answer(relaxed, ctx, c, fallback_ids)
+        # Preserve the original per-row fields for consumers of --rows.
+        for suffix, score in [('0', direct), ('1', strict),
+                              ('Replay', score_answer(record['replay'], ctx, c)),
+                              ('Oracle', score_answer(oracle, ctx, c, key[i]) if oracle is not None else None)]:
+            if score is not None:
+                record['cited' + suffix] = score['cited']
+                record['pass' + suffix] = score['legacy_pass']
+                record['text' + suffix] = score['text']
+                record['cite' + suffix] = score['legacy_exact']
         record.update(
+            scores=dict(direct=direct, strict=strict, relaxed=relaxed_score),
+            unseen=strict['unseen'], supported=bool(record['complete'] and strict['passed']),
             relaxed=relaxed, relaxed_ids=fallback_ids,
-            relaxed_pass=bool(relaxed_score.get('grounded',relaxed_score.get('abstain'))),
+            relaxed_pass=relaxed_score['legacy_pass'],
             relaxed_complete=expected <= set(fallback_ids) if expected else None,
-            valid_cite1=bool(record['cite1'] and not record['unseen']),
-            valid_pass1=record['pass1'] and not record['unseen'])
+            valid_cite1=bool(strict['exact']), valid_pass1=strict['passed'])
         scored.append(record)
     require(not corrected, 'Unexpected sensitivity rows')
     return scored
+
+
+def offline_fallback(row):
+    """Simulate a policy from recorded outputs, without consulting question labels to route."""
+    if row['status'] in ('format', 'unknown_letter'):
+        return row['scores']['direct']
+    if row['status'] == 'unknown':
+        return score_answer('UNKNOWN', row['context'], row, [])
+    return row['scores']['strict']
+
+
+def scorecard(answerable, unknown, get_score):
+    predictions = [get_score(row) for row in answerable]
+    return dict(
+        text=sum(p['text'] for p in predictions),
+        complete=sum(p['complete'] for p in predictions),
+        exact=sum(p['exact'] for p in predictions),
+        joint=sum(p['passed'] for p in predictions),
+        abstain=sum(get_score(row)['passed'] for row in unknown),
+        hits=sum(p['hits'] for p in predictions),
+        cited=sum(len(p['cited']) for p in predictions),
+        unseen=sum(bool(p['unseen']) for p in predictions),
+        legacy_complete=sum(p['legacy_complete'] for p in predictions),
+        legacy_exact=sum(p['legacy_exact'] for p in predictions),
+        legacy_joint=sum(p['legacy_pass'] for p in predictions))
 
 
 def stats(group):
@@ -131,12 +177,13 @@ def stats(group):
     def metrics(rows, suffix):
         return {prefix: count(rows, prefix + suffix) for prefix in ('text','cite','pass')}
 
-    def change(rows, key):
+    def change(rows, key, after_key=None):
+        after_key = after_key or key+'1'
         from_old = [r for r in rows if r[key+'0']]
-        return dict(before=len(from_old), after=count(rows, key+'1'),
-                    gained=[r['id'] for r in rows if r[key+'1'] and not r[key+'0']],
-                    lost=[r['id'] for r in from_old if not r[key+'1']],
-                    paired=report.paired_interval({r['id']: int(r[key+'1']) - int(r[key+'0'])
+        return dict(before=len(from_old), after=count(rows, after_key),
+                    gained=[r['id'] for r in rows if r[after_key] and not r[key+'0']],
+                    lost=[r['id'] for r in from_old if not r[after_key]],
+                    paired=report.paired_interval({r['id']: int(r[after_key]) - int(r[key+'0'])
                                                   for r in rows}))
 
     timing = {}
@@ -150,10 +197,14 @@ def stats(group):
         bucket = ('retrieval_gap' if not r['available'] else
                   'selection_gap' if not r['complete'] else
                   'text_mismatch' if not r['text1'] else
-                  'citation_mismatch' if not r['cite1'] else 'joint_pass')
+                  'citation_mismatch' if not r['valid_cite1'] else 'joint_pass')
         flow[bucket] += 1
     return dict(
         frozen_contexts=len(group), available=len(marginal),
+        visible={mode: scorecard(answerable, unknown, lambda r: r['scores'][mode])
+                 for mode in ('direct', 'strict', 'relaxed')},
+        visible_joint_change=change(answerable, 'pass', 'valid_pass1'),
+        offline_fallback=scorecard(answerable, unknown, offline_fallback),
         replay_changes=[r['id'] for r in group if r['raw0'] != r['replay']],
         replay=metrics(answerable, 'Replay'), replay_unknown=count(unknown,'passReplay'),
         comparison={k:change(answerable,k) for k in ('text','cite','pass')},
@@ -187,6 +238,19 @@ def stats(group):
         timing=timing)
 
 
+def visible_table(metrics, modes):
+    lines = [
+        '| Search | Reader input | Text /60 | All required notes cited /60 | Exact set /60 | Joint /60 | Citation precision | Abstain /12 |',
+        '|---|---|---:|---:|---:|---:|---:|---:|']
+    for method, s in metrics.items():
+        for mode in modes:
+            score = s['offline_fallback'] if mode == 'fallback' else s['visible'][mode]
+            precision = f"{score['hits']}/{score['cited']}" if score['cited'] else '—'
+            lines.append(f"| {method} | {mode} | {score['text']} | {score['complete']} | "
+                         f"{score['exact']} | {score['joint']} | {precision} | {score['abstain']} |")
+    return lines
+
+
 def describe(rows, metrics):
     lines = [
         '# What changes when the reader selects its evidence first?', '',
@@ -194,24 +258,37 @@ def describe(rows, metrics):
         'preserves all five original note IDs, their order and their contents. '
         'Both arms use the pinned 4-bit Qwen2.5 1.5B Instruct. The intervention adds a separate '
         'sentence selector. The final reader gets only selected sentences, note titles and original ranks.', '',
-        '## Paired results', '',
-        'Results use the original normalized text and exact note-set scorer. Twelve unanswerable '
-        'questions are scored separately. Each cell shows direct → two-stage under one retriever.', '',
-        '| Search | Text /60 | Sources /60 | Both /60 | Correct abstentions /12 | Median reader time, ms |',
-        '|---|---:|---:|---:|---:|---:|']
+        '## Paired results on visible notes', '',
+        'Direct uses all five notes. Strict uses only the passages accepted by the original parser. '
+        'A note is visible if the final reader saw at least one of its sentences. A citation to a '
+        'hidden note earns no credit, even if its rank happens to match the reference.', '',
+        *visible_table(metrics, ('direct', 'strict')), '',
+        'Completeness requires every reference note to be visible and cited. Exact set also rejects '
+        'all extra or invalid citations. Joint requires an exact set and normalized text match. '
+        'Citation precision divides visible reference citations by all parsed citations on the 60 answerable '
+        'questions, counting each note once per response. Abstention uses the other 12 questions. '
+        'Full sentence coverage is a separate, stricter check on the selected passages.']
     for method, s in metrics.items():
-        cells = [f"{c['before']} → {c['after']}" for c in [*s['comparison'].values(), s['unknown']]]
+        joint = s['visible_joint_change']
         t = s['timing']
-        lines.append('| ' + ' | '.join([method, *cells, f"{t['direct']['median_ms']} → {t['staged']['median_ms']}"])+' |')
-    for method, s in metrics.items():
-        joint = s['comparison']['pass']
         d, lo, hi = joint['paired']
         lines += ['', f"**{method}.** {len(joint['gained'])} new passes and {len(joint['lost'])} "
                   f"regressions. Paired change {d*100:+.1f} percentage points "
                   f"(95% project bootstrap interval {lo*100:+.1f} to {hi*100:+.1f}). "
                   f"The direct replay reproduced {72-len(s['replay_changes'])}/72 raw responses. "
-                  f"Citations to unshown notes occurred in {len(s['unseen_citations'])} staged responses. "
-                  f"{s['supported']}/60 passed both the legacy test and full sentence coverage."]
+                  f"Median reader time was {t['direct']['median_ms']} ms direct and {t['staged']['median_ms']} ms staged. "
+                  f"{s['supported']}/60 passed the joint check with full sentence coverage."]
+    lines += ['', '## Legacy rank scoring', '',
+              'The original scorer resolves ranks against the full top five. It can credit a reference '
+              'that the reader never saw. If the selection is empty, even a citation to the correct '
+              'rank earns no credit under the visible-note check.', '',
+              '| Search | Parser | Legacy complete /60 | Legacy exact /60 | Visible exact /60 | Legacy joint /60 | Hidden or invalid citations, responses /60 |',
+              '|---|---|---:|---:|---:|---:|---:|']
+    for method, s in metrics.items():
+        for mode in ('strict', 'relaxed'):
+            v = s['visible'][mode]
+            lines.append(f"| {method} | {mode} | {v['legacy_complete']} | {v['legacy_exact']} | "
+                         f"{v['exact']} | {v['legacy_joint']} | {v['unseen']} |")
     lines += ['', '## Sentence extraction', '',
               'One independently prepared, AI-assisted reference set per question. A sentence is a verbatim '
               'span from a note body. The note title is retained as context. Eight single-note items require '
@@ -241,25 +318,26 @@ def describe(rows, metrics):
     for m, s in metrics.items():
         f = s['same_subset']
         d = f['diagnostic']
-        lines.append(f"| {m} | {f['n']} | {f['direct']['pass']} | {f['staged']['pass']} | "
+        staged = sum(r['valid_pass1'] for r in rows if r['method'] == m and r['oracle'] is not None)
+        lines.append(f"| {m} | {f['n']} | {f['direct']['pass']} | {staged} | "
                      f"{d['text']} | {d['cite']} | {d['pass']} |")
-    lines += ['', '## Format sensitivity and unseen citations', '',
-              'The preselected strict parser accepts bracketed letters or UNKNOWN. No valid strict output '
-              'selected more than one sentence. After inspecting raw outputs, a second parser kept recognized '
+    lines += ['', '## Parser sensitivity on visible notes', '',
+              'The preselected strict parser accepts bracketed letters or UNKNOWN. '
+              'After inspecting raw outputs, a second parser kept recognized '
               'bracketed letters even when accompanied by prose and accepted one bare capital letter. '
               'Only changed selections required another reader call. This is an exploratory check. '
               'The primary scores above retain all original failures.', '',
-              '| Search | Reparsed /72 | Full extraction /60 | Joint /60 | Clean abstention /12 |',
-              '|---|---:|---:|---:|---:|']
+              *visible_table(metrics, ('relaxed',)), '']
     for m,s in metrics.items():
         u=s['sensitivity']
-        lines.append(f"| {m} | {u['modified']} | {u['complete']} | {u['joint']} | {u['unknown']} |")
-    lines += ['', 'The original scorer maps any cited index to the corresponding note in the original '
-              'top five. A rank can accidentally be correct even if the staged reader never saw that note. '
-              'Requiring all cited notes to be shown gives these strict two-stage scores.', '']
-    for m,s in metrics.items():
-        lines.append(f"- {m} has {s['shown_sources']}/60 exact sets of visible notes "
-                     f"and {s['shown_joint']}/60 exact answers with matching visible notes.")
+        lines.append(f"- {m} selected multiple sentences in {s['selected_multiple']}/72 strict runs. "
+                     f"Relaxing the parser changed {u['modified']}/72 inputs and yielded full sentence "
+                     f"coverage on {u['complete']}/60 answerable questions.")
+    lines += ['', '## Offline fallback simulation', '',
+              'This post-hoc simulation reuses the direct answer on format errors or unknown letters, '
+              'returns uncited UNKNOWN when the selector abstains and keeps the strict response otherwise. '
+              'Routing uses only the selector status. It requires no new generation and provides no latency measurement.', '',
+              *visible_table(metrics, ('fallback',))]
     lines += ['', '## Original ten hybrid cases with a text match and a citation error', '',
               'Four originally cited one of two notes. The raw responses use the original one-based ranks. '
               'A dot in a sentence ID separates the note ID and one-based sentence index.', '',

@@ -6,6 +6,16 @@ The baseline snapshot is commit `d7213844bd15aeff4fa3a9535baf2f1b76ce9b02`. This
 
 The intervention spends one extra call selecting sentences. Original note titles and ranks stay with the selected text. Both calls see the question. Reference labels are only used for scoring and the explicitly separate diagnostic. Selected IDs refer to real sentences, so a model-generated paraphrase can never become an input fact.
 
+## Which notes reached the reader?
+
+In hybrid search, the strict two-stage reader cited the exact set of visible sources on **14/60** answerable questions. The original rank-based score was **22/60**. In all eight extra matches, the reader received no notes. For example, in a13 the parser rejected the selection and the reader returned `[1]`. The first note happened to be the reference. The new check gives that citation no credit. The joint score stays at **7/60**.
+
+A note is visible when at least one of its sentences reaches the final reader. Completeness requires all reference notes to be visible and cited. Exact set also excludes extra or invalid references. Citation precision counts individual visible reference citations among all parsed citations, once per note per response. The strict hybrid reader made 17 such citations out of 31. Sentence coverage checks the specific reference passages separately.
+
+The [scorecard](results/extraction/metrics.json) stores these results under `visible.direct`, `visible.strict` and `visible.relaxed` for each method. The relaxed parser uses its own selected sentences. The original `comparison` and `sensitivity` fields retain the legacy scores.
+
+The [offline fallback simulation](results/extraction/REPORT.md#offline-fallback-simulation) uses the recorded direct answer on a malformed selection and returns UNKNOWN when the selector abstains. This post-hoc calculation has no measured latency.
+
 ## Three checks
 
 1. Score the two stages separately. In hybrid search, 59 of 60 questions had every needed note available. Of those, 15 kept all reference sentences and five of those 15 passed both final checks. Two further answers passed the original joint check despite missing a sentence within a note. Across all 60, four outcomes improved and 13 regressed.
@@ -16,12 +26,12 @@ The strict format is a limitation of this setup. After the run, a second parser 
 
 ## Recompute from saved traces
 
-Python 3.11 with the standard library suffices to verify the artifact. Open the HTML from disk for the interactive review. Running the viewer builder again writes only that HTML.
+Python 3.11 with the standard library suffices to verify the artifact. Open the HTML from disk for the interactive review. Omit `--check` to regenerate the scorecard and viewer.
 
 ```bash
 python3 -m unittest -q
 python3 passage_score.py --check
-python3 passage_view.py
+python3 passage_view.py --check
 ```
 
 ## Regenerate model outputs on Apple silicon

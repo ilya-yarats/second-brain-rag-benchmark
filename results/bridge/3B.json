@@ -1,0 +1,2680 @@
+{
+  "dataset": "9dc417644950294ecca1f6a53eea55bea6ee97def646c4a5d45eb7d246969911",
+  "frozen": {
+    "answers": "e903447d85f63424f3cddb25f798f6e443c0e7874cbe537e78bda79ced44f1e8",
+    "retrieval": "2fe20290fcb83cacec1ac05f6c8ba1d565490cd26ed91a03a16195608851a8c4"
+  },
+  "size": "3B",
+  "model": [
+    "mlx-community/Qwen2.5-3B-Instruct-4bit",
+    "4f83f8f146fdf28b512a06562b671d7af4fab457"
+  ],
+  "assets": "1494839f302bdee8c72add4a0105a61f033fb18b08eece2ab75b145515d947b6",
+  "sentence_key": "f094f8f6c85359b821ce458ee046079deff66e8baf25aa81551b6eedebfc7dc8",
+  "limits": {
+    "direct": 32,
+    "roles": 96
+  },
+  "batch": 16,
+  "temperature": 0,
+  "seed": 0,
+  "experiment": 6,
+  "edits": "9e90a5e60b7f0f9b03674607a3bbde4864f6671c39c8f1c52fa14d94c1ced26f",
+  "rows": [
+    {
+      "id": "a05",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "8e06eefd719de9e6428cbe7d40069a5c5519002df94aa05262d624ec40f57900",
+      "raw": "Juniper shed [3] [1]"
+    },
+    {
+      "id": "a05",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "no_link",
+      "prompt": "78fe9f80cc3cc3443bf2acd331e9f93440eed0b3c126bf878236cb6551ef64af",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "a05",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "a9ddcfdaf46a4c852d19264c29b640091a5de2f35f440b3838600427b3f05e7a",
+      "raw": "UNKNOWN [4] [5]"
+    },
+    {
+      "id": "a05",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "2b034aaf949a6b56e1bcbb0ec57d849bec02197f215fc89d62329aaecab1afd7",
+      "raw": "UNKNOWN [1] [4]"
+    },
+    {
+      "id": "a05",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "d58691cd0a992e75dd90a98cde209f1937a29443ae2de12735ac0e93f9149c51",
+      "raw": "Juniper shed [5] [4]"
+    },
+    {
+      "id": "a05",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_link",
+      "prompt": "29ec5aef08817b0aa190343722b28e5a4798ea87573b521a894835196ebe152b",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "a05",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "f072d1bbb4b9fba5ef561d8302a705dcad50942e23a4711681462a7d59b746be",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "a05",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "37694a95b528c658c099b6bfcedbe7fbe5796a4847549d51fef1a4ad89ea4e4f",
+      "raw": "UNKNOWN [1] [3]"
+    },
+    {
+      "id": "a05",
+      "scope": "focus",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "b317cae8526f7bfc66c6d8615252afd1e385dfe8bc4e28abc2ccc93061809ffa",
+      "raw": "[5]"
+    },
+    {
+      "id": "a05",
+      "scope": "focus",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "b2cac94207b38d83f449f1c837151e4378cbfa8c0443f56fd31361ebd59e1047",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "a05",
+      "scope": "focus",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "ec7554fd69760ffb7d0a4267fd56f43dc53bbdf49a5236aac58edc6fa367d343",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "a11",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "986ffff729e756c89aa5e7629e218b6fa6928e2a0a8e9c11aac1b68febab1d22",
+      "raw": "Willow locker [2] [1]"
+    },
+    {
+      "id": "a11",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "no_link",
+      "prompt": "a171d23435df131af2fb5a48b1168d3046c751b55d896748c545787a4d810483",
+      "raw": "Sedge locker [2] [1]"
+    },
+    {
+      "id": "a11",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "3cc2c928d2f46e14e899d0ac1b62916530c273ea83ab03e3791795959d092b28",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "a11",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "c13893c2552b517c37840a19d0a625a06469309e0e21aa652d2b1ec44e59ce10",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "a11",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "3b752a880cbfbe9e4246b2d25114e9ea3abdcabde8acb8a37de88b3415d88b47",
+      "raw": "Willow locker [5] [4]"
+    },
+    {
+      "id": "a11",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_link",
+      "prompt": "f5eaec8e61c783f4c5cfde8bf8ea15ae1325c594b457d5495a58a730cfae4a2f",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "a11",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "4abe4f20be9f10befefe08efda99fdfb8870654e743084ac9c6ef7f3fc3b163a",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "a11",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "924f424e73b0e2f802add170c87f2f1550377216c736e687e9bf918886bdfbe8",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "a17",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "0eb516cd484b62e589398dcc3a2f845b6d5cd5cf8ab49942bee2c7720cc275d6",
+      "raw": "copper binder [2] [1]"
+    },
+    {
+      "id": "a17",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "no_link",
+      "prompt": "a17520459d706f5883e43023446b661fce9a3a040cb2e801d7641ad4e0170469",
+      "raw": "slate binder [2] [1]"
+    },
+    {
+      "id": "a17",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "40ac450dcc1abaf423510ee29df9f0fe8612d0dd09e41200a61571267fb33337",
+      "raw": "UNKNOWN [2] [1]"
+    },
+    {
+      "id": "a17",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "4a09b52bb0e64737f4cf7df5af9aa9ef6ebdc11964a45b9e02cfb503a94ac654",
+      "raw": "Veil [1]"
+    },
+    {
+      "id": "a17",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "47136d805278782d47e0ea239c0d112ac1cbcdb1b81fd083c183e4e95207b4a7",
+      "raw": "Archive key for visibility observations [3] [1]"
+    },
+    {
+      "id": "a17",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_link",
+      "prompt": "a443e1490119a28223362233a8da5451a903ed67263199b9f9c93f03a0ff4173",
+      "raw": "Archive key for visibility observations [3]"
+    },
+    {
+      "id": "a17",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "d7467ecd33eb701c408b922bdd8a94977f59735bdad220a9d89e7280f29ae75f",
+      "raw": "UNKNOWN [3] [1]"
+    },
+    {
+      "id": "a17",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "5a2ab8c2fd053874c3fb94239c07ea2090e18f532f58d6d9c4d94452bfc86ea4",
+      "raw": "Veil [1]"
+    },
+    {
+      "id": "a17",
+      "scope": "focus",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "08dc691b7ec414e99b84baac2956a7a809327385e79ecd5c5cd9229ef9151076",
+      "raw": "cable car weather log [1] [3]"
+    },
+    {
+      "id": "a17",
+      "scope": "focus",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "f31818514d1e8db60a2139ad37d13dd26b3986f5e8e96bdbe64038629472d59b",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "a17",
+      "scope": "focus",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "44277f8f338fba0a584d76e997cf21d6b35669511572161f2a87a8051715a987",
+      "raw": "[1]"
+    },
+    {
+      "id": "a17",
+      "scope": "focus",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "link",
+      "prompt": "dde274f1881f34b4735b0c673f3824282d219c821714216bf490f9d17ac5102f",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "a23",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "f5b41337fc9d881ad961bdc1e38bcfb5c34a8a82055778f72db81688d6e8823c",
+      "raw": "[1]"
+    },
+    {
+      "id": "a23",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "236979fbcb9c2fbb5119c324df1b91fc20a8c6be898350c2deba526526cccff7",
+      "raw": "Electric bus workshop intake [1]"
+    },
+    {
+      "id": "b05",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "bb2b316d4712ecedf0b81c551d5ff4f210e626a864e4b0385127f448002e012b",
+      "raw": "dispatch supervisor [3] [2]"
+    },
+    {
+      "id": "b05",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "no_link",
+      "prompt": "710121e177af021084c542bedbbadb5c0b7f0a3f0c502ec4929f1d790a8595d8",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "b05",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "10e308808ebc0cb6f8b553dc207b1322ed87d79f25d0abb437a984a1ccc38622",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "b05",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "6d268a5a9f8f6bfa272987001fa7d8a3954e5098ead21d9838bf04d5b9c2fcbc",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "b05",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "70a20bb33ff87c353d2ec176c10dc123da813da7b5854c47dcfab00734443671",
+      "raw": "dispatch supervisor [5]"
+    },
+    {
+      "id": "b05",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_link",
+      "prompt": "fd804eef784e0858573e6c9d13dfee11ba5305457aaa87df47b1096b78163ae4",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "b05",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "de0ddd580adbafd353bf324f4f5ef4014918105cde054b82c843baa29ea7b7f3",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "b05",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "e627bec053c99b0d3546ef325e0bd6cb87838997f4663b66acac97d5a120b971",
+      "raw": "UNKNOWN [4] [1]"
+    },
+    {
+      "id": "b11",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "d9565e898f805cc8a3373496ba37174c9ee072fecf536a0333f492f517bbddf5",
+      "raw": "12"
+    },
+    {
+      "id": "b11",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "no_link",
+      "prompt": "8c6e0922cc2be026f7c31150400dc6474c63745455ea22c68c2f4ffa9d0932bf",
+      "raw": "12"
+    },
+    {
+      "id": "b11",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "c2df3452edc3d5d499a12bc8ee2a5e72a2f842cf667020c580ebff02f1c3a3cc",
+      "raw": "12 workers [2] [1]"
+    },
+    {
+      "id": "b11",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "dc8287eb9fdca7fbef8f7a7de499dc1ee16a1e2db879bc1e648600510b27da19",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "b11",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "e7174f6d122ac12f5a5e1fa4ca75b87e6a3465048390101f89f6f8bcc53b4a0f",
+      "raw": "12"
+    },
+    {
+      "id": "b11",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_link",
+      "prompt": "17b1d494289df0c3893e4e6b6e3b539effc0f5a4979cf36a038c836a1a45284f",
+      "raw": "12"
+    },
+    {
+      "id": "b11",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "6b64b0cdb74fc2377d7fa89cfcf1702cb18ab686c7c4caaf83186f878c489d2f",
+      "raw": "12"
+    },
+    {
+      "id": "b11",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "7e97a8875499e8aa1cdeb9ab4c9d4b39018e864b2aef2b8ce29494476e90c7f8",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "b17",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "2fc74546aa42842bf96efbe7d478d6112f3e20eade096f3d6799ab45185251b0",
+      "raw": "Harbor rotation [3] [2]"
+    },
+    {
+      "id": "b17",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "no_link",
+      "prompt": "6dd700e5a53ba9661442b465adcfd353dca3776a1933172277876c88b47076e0",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "b17",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "d3b98a6de5c1177dee990d771a025be8e5960e0d348935f0418e10b5b8b8bbb4",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "b17",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "e2bfa71f5cbe5be84e39cb697529862fdaa14a5082f1ee733412af35b2ee375c",
+      "raw": "12 metres [3] [1]"
+    },
+    {
+      "id": "b17",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "9cf8d88a0a2f245b028a08d72bb4c50878dc0bebbc154d082a57d4f763e1d050",
+      "raw": "[2]"
+    },
+    {
+      "id": "b17",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_link",
+      "prompt": "700772496b56b63e3a7f7519e8e0fb92465d7cdb0f0a6eef6373b8538a09b24b",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "b17",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "c103216b80becdf323a031fa87821a2d11626ef4732992f5805f69e0774f334a",
+      "raw": "[4]"
+    },
+    {
+      "id": "b17",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "60cbc2601e23bd0de36ee111b86ac9fe080c14c2e1a323e6e0433dd843140252",
+      "raw": "[3]"
+    },
+    {
+      "id": "b23",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "758a7ac0f7af81e70f6d6ce186bd9319c5dd6e56d59a095d1ba88b3d5a95fbc3",
+      "raw": "90 minutes [1] [2]"
+    },
+    {
+      "id": "b23",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "no_link",
+      "prompt": "ebee18ed8dbb7e61160c9ad077626adf51e05bf5f51828b2e37265b89270a2b6",
+      "raw": "90 minutes [3]"
+    },
+    {
+      "id": "b23",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "b8582d7d9937a34e131e05f9aadf9f5fc28c2ea8421c31d2b3a364bd864d708f",
+      "raw": "90 minutes [3]"
+    },
+    {
+      "id": "b23",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "ea7f3937b5dfc92d1220cb501f5225ba94875b551bd9c362abf9c6cb2a14663b",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "b23",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "34a1189b1cbf39f9892aa47ad563452e581248047493b8211efeeed62737593c",
+      "raw": "90 minutes [1] [2]"
+    },
+    {
+      "id": "b23",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_link",
+      "prompt": "3cda87ec5d900666b0a6029ea5076c7a8dc66b088c561464a73e7ba154d58bd7",
+      "raw": "90 minutes [3] [2]"
+    },
+    {
+      "id": "b23",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "33dc847c5695d0a8384166f6a4cadddee04d5afa200a81c9a777e760ec1d2842",
+      "raw": "90 minutes [4] [1]"
+    },
+    {
+      "id": "b23",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "f1dc7f5ef30f3285c7ab54c6f8925dc75c57411643058029f44b9626df025979",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "c05",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "707fa0010a104ae6766753d04e49955b01c404bb110066a5a553de5cc2a1aaf0",
+      "raw": "charcoal felt [2]"
+    },
+    {
+      "id": "c05",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "no_link",
+      "prompt": "f07e554e1d0fb7a0c15ba5508e8637cb906403b4e8b506042563fe5c58314e50",
+      "raw": "charcoal felt [2]"
+    },
+    {
+      "id": "c05",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "3b337b03a8a3dd7661aa54081e82b03a17efcb80531ce5f740c300e33d479b01",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "c05",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "8a0dfe8da83ac773be687b5365a12119868d735f7337f5349a984323e56f75d9",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "c05",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "2bf94510826886275860edbef9114f56ef3dc39958e90d827fb4b08e0917d70b",
+      "raw": "charcoal felt"
+    },
+    {
+      "id": "c05",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_link",
+      "prompt": "935a70716088e20291c4a2bec554ff0dee444c545a9a4bec6070090f42939b54",
+      "raw": "charcoal felt [4]"
+    },
+    {
+      "id": "c05",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "a88959454694bc8fbab4cecf8d8711f8177e74ee900dbece44dde86b14f6d985",
+      "raw": "charcoal felt [4]"
+    },
+    {
+      "id": "c05",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "dc7a93ec7282acea39d5185ced1489172dd2111f12cacab53dd1c528dbbf22a9",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "c05",
+      "scope": "focus",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "2fc6c22f26262edd8f44eae959420f6a531c06ac6d22cfcb598d403bdcb76be6",
+      "raw": "removable liner of charcoal felt"
+    },
+    {
+      "id": "c05",
+      "scope": "focus",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "caaeb0a766cd974d6d3dd10b61d4c4e0848c3688d8bcf15e1bfd932898b253dc",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "c05",
+      "scope": "focus",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "c46b1689d9bdd61e3a135df9cface497876b7812c0d3b48c179206e420ad0df5",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "c11",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "3d000cebca6a44bc8027e4c2c0dac30efd3870866a849da807cf13638bac228a",
+      "raw": "cork wedges [2]"
+    },
+    {
+      "id": "c11",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "no_link",
+      "prompt": "a2ecd64143a06ff416b5f4e6738f2e5133fb6facf2e8b1554788ee1ad3ccb876",
+      "raw": "cork wedges [2]"
+    },
+    {
+      "id": "c11",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "5873d1bdcbe0725e1aa204471d4e0e8e22f84366f564e212438a6333316f2007",
+      "raw": "cork wedges [3]"
+    },
+    {
+      "id": "c11",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "383281a6fb799d4611cb964c174e8bc24dd8449d4c955689c253995c50ed89d4",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "c11",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "fc58049ce339678e3471a0c727a72db6592a1278f17ef54b7326bb208fdf33fe",
+      "raw": "cork wedges [2]"
+    },
+    {
+      "id": "c11",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_link",
+      "prompt": "0617f8e0c4d54c0dddd362f1eec8413f3ceee6bfec485362c2d014bcf3b2e370",
+      "raw": "cork wedges [2]"
+    },
+    {
+      "id": "c11",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "5fc56503ff15be458c8701718fba3e32666c7a895c7b8b65279b2c64936e73c9",
+      "raw": "cork wedges [4] [3]"
+    },
+    {
+      "id": "c11",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "2fe515699c1909803e61cc82d47547074e11e7aee9b452108cfb6cf827e3f05b",
+      "raw": "UNKNOWN [5] [1]"
+    },
+    {
+      "id": "c11",
+      "scope": "focus",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "f86b372dc5caec0c35597997325b3f732168fd33ca344c493fcf3458556be0cf",
+      "raw": "cork wedges [1]"
+    },
+    {
+      "id": "c11",
+      "scope": "focus",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "d6de43b1f843e9baea11b70eaa180383d123b13d3f17b4a56fa5a6c5c5160d78",
+      "raw": "cork wedges [1] [3]"
+    },
+    {
+      "id": "c11",
+      "scope": "focus",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "03ab6c9ab392bc57b02f0ece98b16b7425069f96a6d27ed8a18250ecd6ece9ba",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "c17",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "6e57a1451b505048b9ebbaa8be6a6700b89f2135c220d8608e168da2684f8b10",
+      "raw": "sapphire guide [2]"
+    },
+    {
+      "id": "c17",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "no_link",
+      "prompt": "1139ae8e97ccff04d49ede2ac7cafb10fe5a20e49cefc7284fac379938a5a54f",
+      "raw": "sapphire guide [3] [2]"
+    },
+    {
+      "id": "c17",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "d255641097fcb44e2438db86bc5f6858414e383eb1571ac72009b566a3f2c2e4",
+      "raw": "sapphire guide [3] [2]"
+    },
+    {
+      "id": "c17",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "5f0f20a1f91c6cfb93dfe3b15ceed0c6276a7dd89c6ea19e81f8c6c83de4e14c",
+      "raw": "Alder shed [5]"
+    },
+    {
+      "id": "c17",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "84d126715968f33a68591cf1e1e5b2a82b59ae356e558f08b2c746b95d4c1094",
+      "raw": "sapphire guide [4]"
+    },
+    {
+      "id": "c17",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_link",
+      "prompt": "3ada672158474bc46c5dffe2b8dc3a3974010f87a877589cab4c28b592fb5621",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "c17",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "b6798fb86e08e741d46e2660629120ff41547df3b1afc13993efd10b96f0cde1",
+      "raw": "sapphire guide [4]"
+    },
+    {
+      "id": "c17",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "eaecfc92c013bf54b54fd1829520886a7e9899bacc17c039ceae1cff92f594d8",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "c23",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "df958720d3c5e805ffabdaee53a40b8998824c17c001a7dbd50b97a3d747197d",
+      "raw": "green filter [2]"
+    },
+    {
+      "id": "c23",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "no_link",
+      "prompt": "103209a8e7850d5b3f7c101df1ed3fc8996ee6bc24f2541bed0b3b7e776cedc6",
+      "raw": "green filter [2]"
+    },
+    {
+      "id": "c23",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "c39994e1b2b1d0022ab18d7bb593e00186813b079f6371da0c429dd3261d49ed",
+      "raw": "green filter [2]"
+    },
+    {
+      "id": "c23",
+      "scope": "original",
+      "method": "bm25",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "8a19596f064819ae309252075d6cc144a5dd6679739038538ccdf3c93b3796ce",
+      "raw": "UNKNOWN [1] [3]"
+    },
+    {
+      "id": "c23",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "f7c1c789a91ca461fce952091321ba2a477015af6a0f38b07a2744eff7905f60",
+      "raw": "green filter [4] [1]"
+    },
+    {
+      "id": "c23",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_link",
+      "prompt": "6a9a6201540eeb87178a52019a12c824b3014937989badf742d653ab4bdeab99",
+      "raw": "green filter [5]"
+    },
+    {
+      "id": "c23",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "563d89291f91078e1344053c49ed312d1a208c9c2806fd24d76024a98d573d57",
+      "raw": "green filter [4] [5]"
+    },
+    {
+      "id": "c23",
+      "scope": "original",
+      "method": "graph_fusion",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "0067bd108fb454254b3a51beb3cb80f099a4a818735a677ecdfb10dddcd40963",
+      "raw": "UNKNOWN [1] [3]"
+    },
+    {
+      "id": "a05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "9706634f90c001f9cbffe4b4f5a7782a02cb78d33f240852d670c7b913d2e056",
+      "raw": "Juniper shed [4] [1]"
+    },
+    {
+      "id": "a05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "link",
+      "prompt": "0e0bd386cd6fc9e8373a03adacd539bc8be8e20612b511b6ac739cef7255b566",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "a05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "map",
+      "prompt": "a3265fd604f8718ac17f5e1f75ceb4229a2d7e8694100ebac6a85ef9642ef343",
+      "raw": "Alder shed [4] [1]"
+    },
+    {
+      "id": "a05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "both",
+      "prompt": "a57f2731a6218d3b6b6d67ac2b6dbc61abf1f94fcf3256ca6968ff75e0088f0e",
+      "raw": "Alder shed [4] [1]"
+    },
+    {
+      "id": "a05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "sham",
+      "prompt": "94cf08855529032c21779cea0e2b325ba95effad2b2a078292ceae6754b937e2",
+      "raw": "Juniper shed [4] [1]"
+    },
+    {
+      "id": "a05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "no_link",
+      "prompt": "52581576fd144e421755425d246e939cdb0e670b4a9243546f312900b068e2a4",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "a05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "1611c5632f51ce0fa385b30919dd4ef16abd8bbcdb99003a6fc5b8c5d055f6c4",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "a05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "9c3c7db4816dabca22dadc2d2fc4b3ae4f0a24208f186f30ddf63cf6977b32b2",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "a05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "base",
+      "prompt": "57d9ce1f91c35822ad820a2a3f7a78b7abf8d06b55a3f78b0b7695b861da19f6",
+      "raw": "{\n\"link\": \"Juniper shed\",\n\"link_source\": 4,\n\"answer\": \"Juniper\",\n\"fact_source\": 1\n}"
+    },
+    {
+      "id": "a05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "link",
+      "prompt": "c2ee14da1d8a4102e393640a504fcc2c113bc9ea0f7c9e940251494338c9b1f3",
+      "raw": "{\n\"link\": \"Grey Leaf\",\n\"link_source\": 1,\n\"answer\": \"Alder\",\n\"fact_source\": 4\n}"
+    },
+    {
+      "id": "a05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "map",
+      "prompt": "888ea25cda1094c328d3a8200298c3a6cacdecb88598a81b35467d9ef12d7e50",
+      "raw": "{\n\"link\": \"Alder shed handles the Amber Reed queue.\",\n\"link_source\": 4,\n\"answer\": \"Alder\",\n\"fact_source\": 4\n}"
+    },
+    {
+      "id": "a05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "both",
+      "prompt": "e912a19eb13cf2918527c9467349f0fe7d660d23c0dd7acfab7568c8ec9be643",
+      "raw": "{\n\"link\": \"Grey Leaf\",\n\"link_source\": 1,\n\"answer\": \"Juniper shed\",\n\"fact_source\": 4\n}"
+    },
+    {
+      "id": "a05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "sham",
+      "prompt": "e1f5aa4bbd6e023b0b60c3f55806681fc7cfec7c081c498ecab6aaac8e73c8a2",
+      "raw": "{\n\"link\": \"Juniper shed\",\n\"link_source\": 4,\n\"answer\": \"Juniper\",\n\"fact_source\": 1\n}"
+    },
+    {
+      "id": "a05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "no_link",
+      "prompt": "b1131c2c74b779fc218aef8a58c5d755ad371b3ec29e8762dff723bf7c109f65",
+      "raw": "{\n  \"link\": \"Alder shed handles the Grey Leaf queue.\",\n  \"link_source\": 4,\n  \"answer\": \"Alder\",\n  \"fact_source\": 1\n}"
+    },
+    {
+      "id": "a05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "no_first",
+      "prompt": "7b23d551b60c9976853249267b105026b643d3041ad052f7570a26d09b868281",
+      "raw": "{\n  \"link\": \"Workshop directory | Acoustic labels\",\n  \"link_source\": 4,\n  \"answer\": \"Alder\",\n  \"fact_source\": 3\n}"
+    },
+    {
+      "id": "a05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "no_second",
+      "prompt": "1e4b589fcb9b61d1265fdc862bc33310ff691ae0830068836005f20286dca41f",
+      "raw": "{\n  \"link\": \"Cinder Loop | Curve recordings\",\n  \"link_source\": 1,\n  \"answer\": \"workshop\",\n  \"fact_source\": 1\n}"
+    },
+    {
+      "id": "a11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "e6cc5579bf35938be29fc5e309f7118a48578f615af62dc280a352db331cf5e3",
+      "raw": "Willow locker [3] [4]"
+    },
+    {
+      "id": "a11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "link",
+      "prompt": "9a3da75ab8f2420a77941ee26c309a78ac6e72e1885a47a5f7f7cb08ed546d9a",
+      "raw": "Willow locker [3] [4]"
+    },
+    {
+      "id": "a11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "map",
+      "prompt": "d3eb7bff0fb6ae05e1a5d002521eedb8b94615ca37a5c2b95adb3d565da3bdf8",
+      "raw": "Sedge locker [3] [4]"
+    },
+    {
+      "id": "a11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "both",
+      "prompt": "ce224e24db398f3a830eb1dcbb3e14d8186ad15f96d5fc8c69d4951e68a1e508",
+      "raw": "Sedge locker [3] [4]"
+    },
+    {
+      "id": "a11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "sham",
+      "prompt": "161274b99d9130fca129cd79e75e20c5778b1d520c8ff2d4f198cc771fe7510d",
+      "raw": "Willow locker [3] [4]"
+    },
+    {
+      "id": "a11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "no_link",
+      "prompt": "9fa259b6d99504bacc4fc18f0a25121cc1c8086d5e0952477e6a91886130aa41",
+      "raw": "UNKNOWN [4] [3]"
+    },
+    {
+      "id": "a11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "edeef7d9be593f81f93030081f967f1e41c8d53866c59d98f37ad7a9cf3ccec5",
+      "raw": "UNKNOWN [4] [3]"
+    },
+    {
+      "id": "a11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "72c3d00d80d2a3fd4a071804b38fd3543a4866f1e40fc3e6d22b80dc7a854ba9",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "a11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "base",
+      "prompt": "944652dd6250886d8a637085e66b7278b44b0cd61e79647dff18019c552a28ff",
+      "raw": "{\n  \"link\": \"Opal Narrows | Active boarding layout\",\n  \"link_source\": 4,\n  \"answer\": \"Willow\",\n  \"fact_source\": 3\n}"
+    },
+    {
+      "id": "a11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "link",
+      "prompt": "b7ad762254766494ad7d0c45f4eb87b89b3d717f9a527db597dca2a0cb7858b7",
+      "raw": "{\n  \"link\": \"Opal Narrows | Active boarding layout\",\n  \"link_source\": 4,\n  \"answer\": \"Willow\",\n  \"fact_source\": 3\n}"
+    },
+    {
+      "id": "a11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "map",
+      "prompt": "1b151f09a6175b97d6c99a88486b7aeecd157adf6f7ea981d607b234ca4883be",
+      "raw": "{\n  \"link\": \"Opal Narrows | Active boarding layout\",\n  \"link_source\": 4,\n  \"answer\": \"the Sedge locker\",\n  \"fact_source\": 3\n}"
+    },
+    {
+      "id": "a11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "both",
+      "prompt": "d8745eaf909d0cc2593d6f6f1f831e8aade4d01de0097e59a49cdf02b03dc470",
+      "raw": "{\n  \"link\": \"Opal Narrows | Active boarding layout\",\n  \"link_source\": 4,\n  \"answer\": \"the Sedge locker\",\n  \"fact_source\": 3\n}"
+    },
+    {
+      "id": "a11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "sham",
+      "prompt": "5f221a295256932395477e15d7be81afe38474023b1939b732c0cff8b56d697c",
+      "raw": "{\n  \"link\": \"Opal Narrows | Active boarding layout\",\n  \"link_source\": 4,\n  \"answer\": \"Willow\",\n  \"fact_source\": 3\n}"
+    },
+    {
+      "id": "a11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "no_link",
+      "prompt": "3aec1de5549a4815dc6cb00ef6a3e974ffd05138b0a823cc410a764da13ad144",
+      "raw": "{\n  \"link\": \"Marine stores | Pennant routing\",\n  \"link_source\": 3,\n  \"answer\": \"Willow locker\",\n  \"fact_source\": 3\n}"
+    },
+    {
+      "id": "a11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "no_first",
+      "prompt": "14d99c2c303e49c96dcf4ce38a87eafa322b9a42a9fb39791c703c739a6a9897",
+      "raw": "{\n\"link\": \"Opal Narrows | Superseded queue layout\",\n\"link_source\": 1,\n\"answer\": \"Willow\",\n\"fact_source\": 3\n}"
+    },
+    {
+      "id": "a11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "no_second",
+      "prompt": "70bd0b9194f1d00cc47deac6edb7bfc2032fd7dc2f7ef83aea7df60e88c3935b",
+      "raw": "{\n\"link\": \"Opal Narrows | Active boarding layout\",\n\"link_source\": 3,\n\"answer\": \"orchard lane\",\n\"fact_source\": 1\n}"
+    },
+    {
+      "id": "a17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "20c3c6d10846dd9f492fb5edab6be6d77f8ae4e127c85e35619361ae96ce7239",
+      "raw": "copper binder [1]"
+    },
+    {
+      "id": "a17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "link",
+      "prompt": "7163e16eac0d79f9a58c0603922086985702762509836e7765a6604a49235e10",
+      "raw": "copper binder [1] [2]"
+    },
+    {
+      "id": "a17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "map",
+      "prompt": "a1b467de4ec4b85dcda071f4744366cef3086b92b2c45ec7b38068d522c7fa32",
+      "raw": "cable car weather log [2] [1]"
+    },
+    {
+      "id": "a17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "both",
+      "prompt": "25668571070b3054e5ae5599be872db5fd9a0f4813559c865581560d0d7aee6e",
+      "raw": "copper binder [1] [2]"
+    },
+    {
+      "id": "a17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "sham",
+      "prompt": "392328e36488be4ea5c1dace48bdf31c27e93e6d57a8546beb8610a3ed56e993",
+      "raw": "copper binder [1]"
+    },
+    {
+      "id": "a17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "no_link",
+      "prompt": "f6ff8900d7f990f5ab70bc37470d5b0d60e8d973fe7d81bc4ca2f7116443e6af",
+      "raw": "UNKNOWN [1] [5]"
+    },
+    {
+      "id": "a17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "50e734f55d3301d55a29a5e696031506553d23202c42af0dba082633fca5088b",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "a17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "bab5d1cfdc200ee0aefb4ba5ac453400eed1a9a916d1742cb603e0d750bc27cb",
+      "raw": "[2]"
+    },
+    {
+      "id": "a17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "base",
+      "prompt": "40286494535c8bbb55ac34d09b81eca5986f671f58b7d89296146db5a1a0744a",
+      "raw": "{\n  \"link\": \"copper binder\",\n  \"link_source\": 2,\n  \"answer\": \"copper binder\",\n  \"fact_source\": 1\n}"
+    },
+    {
+      "id": "a17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "link",
+      "prompt": "4b81f9389179f756e5a0163cac1812a5cb4c5c11a76bba6e345e4bbda44da550",
+      "raw": "{\n  \"link\": \"copper binder\",\n  \"link_source\": 2,\n  \"answer\": \"copper\",\n  \"fact_source\": 1\n}"
+    },
+    {
+      "id": "a17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "map",
+      "prompt": "170b576d26796705bcdf4ddd754731bfed0a73ac814a2c3be86852db77051bb1",
+      "raw": "{\n  \"link\": \"slate binder\",\n  \"link_source\": 2,\n  \"answer\": \"slate binder\",\n  \"fact_source\": 1\n}"
+    },
+    {
+      "id": "a17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "both",
+      "prompt": "8fe366c710ead9968f301d45a4907bf2e907e37357a39013c05ab62b25f8ec48",
+      "raw": "{\n  \"link\": \"copper binder\",\n  \"link_source\": 2,\n  \"answer\": \"copper\",\n  \"fact_source\": 1\n}"
+    },
+    {
+      "id": "a17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "sham",
+      "prompt": "76a29675a1d7a8fc0a49f81b5663291ec1a9be53f0763526ece1dd83b2b0246f",
+      "raw": "{\n  \"link\": \"copper binder\",\n  \"link_source\": 2,\n  \"answer\": \"copper binder\",\n  \"fact_source\": 1\n}"
+    },
+    {
+      "id": "a17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "no_link",
+      "prompt": "3c1efc1ec58d1f0ec3cae2c0909651b8821078085d1bcaa2c3ab650f2ea26a99",
+      "raw": "{\n  \"link\": \"copper binder\",\n  \"link_source\": 2,\n  \"answer\": \"copper binder\",\n  \"fact_source\": 1\n}"
+    },
+    {
+      "id": "a17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "no_first",
+      "prompt": "d5d9b4f43bb8654a1b5c1e3cbf104074fbc9007c4127e739de72e2b9e913f2b1",
+      "raw": "{\n  \"link\": \"copper\",\n  \"link_source\": 2,\n  \"answer\": \"copper\",\n  \"fact_source\": 1\n}"
+    },
+    {
+      "id": "a17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "no_second",
+      "prompt": "ca31c91d4cab212be3b2480cdf9686303e9535cf63286ae609af8e3a227383e3",
+      "raw": "{\n  \"link\": \"Thistle Shelf | Cable car weather log\",\n  \"link_source\": 2,\n  \"answer\": \"Thistle Shelf | Cable car weather log\",\n  \"fact_source\": 2\n}"
+    },
+    {
+      "id": "a23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "139884f43aed50512bcb5bd93fad1362f901b00ab44c123725aa48427bd08c73",
+      "raw": "contact bench [5]"
+    },
+    {
+      "id": "a23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "link",
+      "prompt": "6b376da95dc07c7939fac4b609b7bef89b2647d074ab7f16be429442d9cf5182",
+      "raw": "contact bench [4] [5]"
+    },
+    {
+      "id": "a23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "map",
+      "prompt": "9c1346bf765febfcd384f6723d7326f14ce764e9180af3bf8ec6b4acd8e4ce41",
+      "raw": "contact bench [5]"
+    },
+    {
+      "id": "a23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "both",
+      "prompt": "ed130028428cae87da48805593f1c41bbff8b6df66fffe32328f8f3df928b900",
+      "raw": "contact bench [4] [5]"
+    },
+    {
+      "id": "a23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "sham",
+      "prompt": "15cbb490f34bb2b8bdd861e805a0b0746c6ab328adeb7e687783237d837b00e7",
+      "raw": "contact bench [5]"
+    },
+    {
+      "id": "a23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "no_link",
+      "prompt": "3c6c4eaa62973aa061a89bc3bf4a2ea7e8ce1838fb7865363b44b51bf9b28ab0",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "a23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "1943e1a7d55b7a573e7a7b939fba4c41121dd58153fe3d71d98878d27d3cb217",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "a23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "b172e4b5f8e42fff171966fb5f902b1f24b67e8ef989679d3f28809b5273f9c2",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "a23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "base",
+      "prompt": "d7bdb61d2b811c06044737e7bb3de0326c96bc642bc0d907f4b070c47d8dd4bd",
+      "raw": "{\n  \"link:=\"} Quarry Finch | Electronic stock reconciliation\n  {\"link_source\":2}\n  {\"answer:=\"}contact bench\n  {\"fact_source\":5}"
+    },
+    {
+      "id": "a23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "link",
+      "prompt": "3c2bef876d194a1c68652673072f7226de0084bb75437039c99648899d71c4af",
+      "raw": "{\n  \"link:=\"}Electric bus workshop intake\", Quarry Finch | Former stock count rule\n  \"link_source\":3,\n  \"fact_source\":4,\n  \"answer:=\"finishing bench\",\n  \"link_source\":UNKNOWN,\n  \"fact_source\":UNKNOWN\n}"
+    },
+    {
+      "id": "a23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "map",
+      "prompt": "87698a12e89d46ca2f25c5adfe87676d13d7ecd395ed64802285db05e12b494a",
+      "raw": "{\n  \"link:=\"} Quarry Finch | Electronic stock reconciliation\n  {\"link_source\":2\n  ,\"answer:=\"The intake card for uneven wear on a charging shoe gets a fern stamp.\"\n  , \"fact_source\":4\n  }"
+    },
+    {
+      "id": "a23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "both",
+      "prompt": "75fd8a68ba598f155ed41bf39cea64cb0c750488355f863fd31ae529e498620c",
+      "raw": "{\n  \"link:=\"}Electric bus workshop intake\", Quarry Finch | Former stock count rule\n  \"link_source\":3,\n  \"fact_source\":4,\n  \"answer:=\"contact bench\",\n  \"link_source\":5,\n  }"
+    },
+    {
+      "id": "a23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "sham",
+      "prompt": "45b9c66e87e96076637a7ce66bc93df977f04a15957a02b371f15b6633d1895f",
+      "raw": "{\n  \"link:=\"} Quarry Finch | Electronic stock reconciliation\n  {\"link_source\":2}\n  {\"answer:=\"}contact bench\n  {\"fact_source\":5}"
+    },
+    {
+      "id": "a23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "no_link",
+      "prompt": "2105f16dfe7dc779cfba79aae05821f9764a68c451149f318f36d90cfc6caa29",
+      "raw": "{\n  \"link\": \"contact bench\",\n  \"link_source\": 5,\n资材库收货处的卡片，带有苔藓戳记的应送往接触台。\n  \"fact_source\": 5,\n  \"answer\": \"接触台\"\n}"
+    },
+    {
+      "id": "a23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "no_first",
+      "prompt": "49873ab448d634f73b61233cc167e4e5e3c515da032b562d3a95d54b09973c0c",
+      "raw": "{\n  \"link\": \"contact bench\",\n  \"link_source\": 5,\n资 料 来 源\n  \"fact_source\": 1,\n  \"answer\": \"contact bench\",\n  \"fact_source\": 1\n}"
+    },
+    {
+      "id": "a23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "no_second",
+      "prompt": "abfe18b899d8cbcf47eff1bc3c1dd021a62e2a99554316f0045860da884b0673",
+      "raw": "{\n  \"link\": \"Electronic stock reconciliation\",\n  \"link_source\": 4,\n  \"answer\": \"Former stock count rule\",\n  \"fact_source\": 4\n}"
+    },
+    {
+      "id": "b05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "d37d812df05afd55f778eb821bb37980caa73524a8b4432e04a4e31a1912b212",
+      "raw": "routing manager [3] [2]"
+    },
+    {
+      "id": "b05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "link",
+      "prompt": "c19ed55ab53ca806a3af63919be79d2274a7311cf9824f968120bccad6d0768e",
+      "raw": "routing manager [3] [2]"
+    },
+    {
+      "id": "b05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "map",
+      "prompt": "0362159d87d923b819c64bdabb4005c77eecebb6553e0abaae1ace0493427fed",
+      "raw": "dispatch supervisor [3] [2]"
+    },
+    {
+      "id": "b05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "both",
+      "prompt": "65485a6c441ddac88d42cd2ea1e5ea00c27fb947e9d6e7c95c25a0c9ab577974",
+      "raw": "dispatch supervisor [3] [2]"
+    },
+    {
+      "id": "b05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "sham",
+      "prompt": "dbcdcefae9701d6fd846b1a18a0b1381adb93129dd06f2b0907b7b5bcb050dbc",
+      "raw": "routing manager [3] [2]"
+    },
+    {
+      "id": "b05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "no_link",
+      "prompt": "159438d0d7bdbbc9ac4bb312bcf83d6678349229ac5b13d0c95280df6fcaabd6",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "b05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "ad4c925f498d507554d8034c4fc1e7b59c7ff5bfe6574871e83ddff209011b65",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "b05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "364d871012f2fc54e411fbff65b1bfe310ce667f3fe2cb81f0463bfa279a034d",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "b05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "base",
+      "prompt": "dfa0285b199195277ec962cc15e2d642080c5d42e5c35210f081aa4bc0225733",
+      "raw": "{\n  \"link:=\"}Queue ownership | Release procedures{\"link_source:=\"}2{\"answer:=\"}dispatch supervisor{\"fact_source:=\"}1{\"}"
+    },
+    {
+      "id": "b05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "link",
+      "prompt": "37b68ef1728b004158617ca00226f1976a70f6fe04480018edf472a5b53ceae9",
+      "raw": "{\n  \"link:=\"}Queue ownership | Release procedures{\"link_source:=\"}2{\"answer:=\"}routing manager{\"fact_source:=\"}1{\"}"
+    },
+    {
+      "id": "b05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "map",
+      "prompt": "d003bc1c268fec2ffc7562c9d238c7217b44ce07cc2f718161f4ebbedd5b7d39",
+      "raw": "{\n  \"link:=\"}Queue ownership | Release procedures{\"link_source:=\"}2{\"answer:=\"}routing manager{\"fact_source:=\"}1{\"}"
+    },
+    {
+      "id": "b05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "both",
+      "prompt": "eaf7956443d93f0dd7f816f8e1894e79c497b1bb7934ec55f309c4d1415b6bdd",
+      "raw": "{\n  \"link:=\"}Queue ownership | Release procedures{\"link_source:=\"}2{\"answer:=\"}dispatch supervisor{\"fact_source:=\"}3{\"}"
+    },
+    {
+      "id": "b05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "sham",
+      "prompt": "02853631171a30b06c3242bce6c40f1fa53155ecab9aed216d223e824ece08c7",
+      "raw": "{\n  \"link:=\"}Queue ownership | Release procedures{\"link_source:=\"}2{\"answer:=\"}dispatch supervisor{\"fact_source:=\"}1{\"}"
+    },
+    {
+      "id": "b05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "no_link",
+      "prompt": "81e2d8456194a72ab1194fd43a56a49b3b4eac1f5b735aa2682bb793c62004f0",
+      "raw": "{\n\"link: \"Queue ownership | Release procedures\",\n\"link_source: \"2\",\n\"answer: \"routing manager\",\n\"fact_source: \"1\"\n}"
+    },
+    {
+      "id": "b05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "no_first",
+      "prompt": "f05ca20991b3880a14e2a734ebd1f5a0516e896fe1773357c567c116ddd2b572",
+      "raw": "{\n  \"link:=\",\n  \"2\"\n}  \n{\n  \"link_source:=\",\n  \"2\"\n}  \n{\n  \"answer:=\",\n  \"routing manager\"\n}  \n{\n  \"fact_source:=\",\n  \"1\"\n}"
+    },
+    {
+      "id": "b05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "no_second",
+      "prompt": "39415fe71bd4d9dce6f0fe8e55bf6ffe60420399bba53b6d08715eb757140238",
+      "raw": "{\n  \"link\": \"Copperfin replay policy in force\",\n  \"link_source\": 3,\n  \"answer\": \"consumer pool\",\n  \"fact_source\": 3\n}"
+    },
+    {
+      "id": "b11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "d3a3e377d7f9654a9747ce7769f4858724cf2a1fe582d1640d9b209723908ac5",
+      "raw": "12"
+    },
+    {
+      "id": "b11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "link",
+      "prompt": "9d3a11bab96488266152e03145713213a0de80bb0a0f3b402614bbf9f61521e2",
+      "raw": "28"
+    },
+    {
+      "id": "b11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "map",
+      "prompt": "62f1e4d561362bb130dc81ac8884775b0e4322562364f4d1d7694f938f4a709d",
+      "raw": "28"
+    },
+    {
+      "id": "b11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "both",
+      "prompt": "503d04cf1fce27d3f6c3ac55fab91be29715c493b72001696349d96da1679bbd",
+      "raw": "28"
+    },
+    {
+      "id": "b11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "sham",
+      "prompt": "ad69cd5892c0103b470fa96ffcef668ffe29e147acc932b37da7cab79375251e",
+      "raw": "12"
+    },
+    {
+      "id": "b11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "no_link",
+      "prompt": "e44b7de26da10e424377fcb67a009a51e5fbc8ec6439c44c8ff2b29554e47485",
+      "raw": "12"
+    },
+    {
+      "id": "b11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "d13cc13b47e203d8e61f97f77a45d214983a2f863c0a09d36c1b5e0e007bf473",
+      "raw": "12"
+    },
+    {
+      "id": "b11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "5a423a1678039fb2f489c19a27f73fe5b89a3175951e3b6d32ea1b8153bb870a",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "b11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "base",
+      "prompt": "5df69033a5e89366d072683f97c595f959c580a129ace15e999769f97939cef6",
+      "raw": "{\n  \"link: \"Larchglass replica freshness[L4] Link to Larchglass routing under replication lag[L3]\"\",\n  \"link_source: \"3\",\n  \"answer: \"cedar\",\n  \"fact_source: \"3\"\n}"
+    },
+    {
+      "id": "b11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "link",
+      "prompt": "ea2545fd0f5bec874b4c7eb5d84411aaf5c58f711683ac694f8fb3bd75f0674e",
+      "raw": "{\n  \"link:=\"}Larchglass routing under replication lag{\"link_source:=}3{\"answer:=\"}28{\"fact_source:=}1"
+    },
+    {
+      "id": "b11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "map",
+      "prompt": "5b8e9c21c9dccdee968bffa9fbe490cf7e6ad59d0e0ed034dfeddaf530634d10",
+      "raw": "{\n  \"link: \"Larchglass replica freshness[L4] Link to Larchglass routing under replication lag[L3]\"\",\n  \"link_source\": 3,\n  \"answer: \"the cedar pool\",\n  \"fact_source\": 3\n}"
+    },
+    {
+      "id": "b11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "both",
+      "prompt": "e18f991ed157042b9c8b3bbb57e14e1e0e0055ac4a187347696ca07dc21c3428",
+      "raw": "{\n  \"link:=\"}Larchglass routing under replication lag{\"link_source:=}3{\"answer:=\"}12{\"fact_source:=}1{\"}"
+    },
+    {
+      "id": "b11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "sham",
+      "prompt": "5d722efc4eb4ab9707e0b919680c4ef1c3b11c38538df5a9d2ba55bcaeb9c028",
+      "raw": "{\n  \"link: \"Larchglass replica freshness[L4] Link to Larchglass routing under replication lag[L3]\"\",\n  \"link_source\": 3,\n  \"answer: \"the cedar pool\",\n  \"fact_source\": 3\n}"
+    },
+    {
+      "id": "b11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "no_link",
+      "prompt": "e26e96dc77de88459f7bb7f09bb4a1e4731926962ac7816ab62592843551e59b",
+      "raw": "{\n  \"link\": \"Staffing records Larchglass replica freshness\",\n  \"link_source\": 1,\n  \"answer\": \"28\",\n  \"fact_source\": 1\n}"
+    },
+    {
+      "id": "b11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "no_first",
+      "prompt": "07a3c370f94c732533d356ff35e3eb773eae7f218991b1112d651935e1cbb2e7",
+      "raw": "{\n  \"link\": \"pool capacity\",\n  \"link_source\": 1,\n  \"answer\": \"28\",\n  \"fact_source\": 1\n}"
+    },
+    {
+      "id": "b11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "no_second",
+      "prompt": "f4641e7217dd3c9b1218f3ff3bb12181c81efef51fa7fba6fc6a1380671c2bd1",
+      "raw": "{\n\"link\": \"3\",\n\"link_source\": 3,\n\"answer\": \"cedar\",\n\"fact_source\": 2\n}"
+    },
+    {
+      "id": "b17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "d83ead418d8c44546bdf017cec38cf919723f555b33daa7e4a3cfd009a0a57e5",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "b17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "link",
+      "prompt": "c46402f0f700f31e0fd9d6bf1868da2c91801b34666db6b5b8d546b65a7c4d5e",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "b17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "map",
+      "prompt": "3eaef896f9fed3b7d62bcba183bc04ed30b76755d90c5442851ae61a6d62cab3",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "b17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "both",
+      "prompt": "605efa547cc74d79dfd9636cd77a603616007005bf2b072eb92982df2567732f",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "b17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "sham",
+      "prompt": "ffc0c62bc100fcb2f4dab240ddf8cb895984c017cbaeb4d2ba396d8292fb0b74",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "b17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "no_link",
+      "prompt": "bfc33fc9ba9bcb2da05ccdd7efe29b964647ac9253dbdba553acdac87888108b",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "b17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "1578117b7692017866449af9f884bac72d39381a10305dedead5f04e85242c8a",
+      "raw": "shift diary [5] [4]"
+    },
+    {
+      "id": "b17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "641b5ae0bfbad8a1db693a08144a05b809f1d19125de12ae5cf06537d110a5ad",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "b17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "base",
+      "prompt": "7149a5e0e8c6d4f15bbd6699ae14c499ddf48ff8711e197b8f4e4380356cb608",
+      "raw": "{\n  \"link\": \"Flintmere escalation policy in force\",\n  \"link_source\": 2,\n  \"answer\": \"shift diary\",\n  \"fact_source\": 5\n}"
+    },
+    {
+      "id": "b17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "link",
+      "prompt": "413605838fd267bb210fd8928c66ae12409558c99bef09625c5b8b25ba414f74",
+      "raw": "{\n  \"link\": \"Flintmere escalation policy in force\",\n  \"link_source\": 2,\n  \"answer\": \"shift diary\",\n  \"fact_source\": 5\n}"
+    },
+    {
+      "id": "b17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "map",
+      "prompt": "3e15befc5f710080f82e805038094da66486d9317d9de0959d9974fbf0278a25",
+      "raw": "{\n  \"link\": \"Flintmere escalation policy in force\",\n  \"link_source\": 2,\n  \"answer\": \"shift diary\",\n  \"fact_source\": 5\n}"
+    },
+    {
+      "id": "b17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "both",
+      "prompt": "7a476d1e229e17b088e8f520a380be523169d13f7c282623f328b9ac8abb5fb9",
+      "raw": "{\n  \"link\": \"Flintmere escalation policy in force\",\n  \"link_source\": 2,\n  \"answer\": \"shift diary\",\n  \"fact_source\": 5\n}"
+    },
+    {
+      "id": "b17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "sham",
+      "prompt": "49073cc5ca7c40d755723a147fbf4bdb243172b85fadcba9482bcbb20d8717b4",
+      "raw": "{\n  \"link\": \"Flintmere escalation policy in force\",\n  \"link_source\": 2,\n  \"answer\": \"shift diary\",\n  \"fact_source\": 5\n}"
+    },
+    {
+      "id": "b17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "no_link",
+      "prompt": "c7ad9472b160fdc770062bf8ecccab4aa4c654d57a6b8f4a5962fa2854a25491",
+      "raw": "{\n  \"link\": \"rotation handoff | Incident records\",\n  \"link_source\": 5,\n  \"answer\": \"shift diary\",\n  \"fact_source\": 4\n}"
+    },
+    {
+      "id": "b17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "no_first",
+      "prompt": "6f89fbd16ee3135ed1082fd6c2120c0c8313c07cb501ea09c35fca3dc8c523d7",
+      "raw": "{\n  \"link\": \"watch journal\",\n  \"link_source\": 5,\n资源,\n  \"fact_source\": 2,\n  \"answer\": \"watch journal\",\n  \"answer_source\": 5\n}"
+    },
+    {
+      "id": "b17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "no_second",
+      "prompt": "e1f9f9472acbdcac236651f0bee5cea16a52019b5860af5c377b6e90958cfb0c",
+      "raw": "{\n  \"link\": \"Flintmere escalation policy in force\",\n  \"link_source\": 2,\n  \"answer\": \"four minutes\",\n  \"fact_source\": 2\n}"
+    },
+    {
+      "id": "b23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "956e484f7c23e89d6f83027380d464cb8f69de35b040cdb6319ee32ae337f25a",
+      "raw": "90 minutes [4]"
+    },
+    {
+      "id": "b23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "link",
+      "prompt": "9f0558df7e817591493710001e7e3a5bc07b6ddfd1dac3aba1e0bb5595190e41",
+      "raw": "90 minutes [4]"
+    },
+    {
+      "id": "b23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "map",
+      "prompt": "ea9fa03fe20aa4fec1435c460e0b5894aa9082c1735bfb1ae478f082c87878e2",
+      "raw": "45 minutes"
+    },
+    {
+      "id": "b23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "both",
+      "prompt": "57762386bc7182745440fa8b7878e61d4e8028893c5ac09024a4b61044334cc9",
+      "raw": "45 minutes"
+    },
+    {
+      "id": "b23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "sham",
+      "prompt": "c9141824b7369212b990bb804ca5aa280ab213d3c32559bc35b3d67d5ec955c3",
+      "raw": "90 minutes [4]"
+    },
+    {
+      "id": "b23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "no_link",
+      "prompt": "aee45d2a8c40385bc84a371d19e0723b0a61dc03aaacccb0856c89b65f3443e5",
+      "raw": "90 minutes [4] [5]"
+    },
+    {
+      "id": "b23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "1dc6776703b0717160c777ba04bbd04706619a99dcd2fdb50c811e07b737d6dd",
+      "raw": "90 minutes [4] [5]"
+    },
+    {
+      "id": "b23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "58a08ab5e2cab1554440ec717a64e5db6cea72dbc9439316b41efca182df8e6a",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "b23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "base",
+      "prompt": "5e5fad70b311d1192442f857f98d7375eee7632e41a1cba588a6deab5494b472",
+      "raw": "{\n  \"link\": \"90 minutes\",\n  \"link_source\": 4,\n  \"answer\": \"90 minutes\",\n  \"fact_source\": 4\n}"
+    },
+    {
+      "id": "b23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "link",
+      "prompt": "d9e43b74714504b9368a059c94f46233ad6b1708ec99adabf85af4900953f9f2",
+      "raw": "{\n  \"link\": \"90 minutes\",\n  \"link_source\": 4,\n  \"answer\": \"90 minutes\",\n  \"fact_source\": 4\n}"
+    },
+    {
+      "id": "b23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "map",
+      "prompt": "c2af10921e849e4731cdfa79981b423e2715986ad4b3e991f7af5a55aaff775e",
+      "raw": "{\n  \"link\": \"thistle enclave\",\n  \"link_source\": 4,\n  \"answer\": \"45 minutes\",\n  \"fact_source\": 4\n}"
+    },
+    {
+      "id": "b23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "both",
+      "prompt": "b3515ceecb8a7897b67cc82b5cf151c67834f7fac2c792ad14c0d5829396569b",
+      "raw": "{\n  \"link\": \"90 minutes\",\n  \"link_source\": 4,\n  \"answer\": \"90 minutes\",\n  \"fact_source\": 2\n}"
+    },
+    {
+      "id": "b23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "sham",
+      "prompt": "78e5f9a7708d0e0190084bebf380feac1eda5d09047b80df9ca2192c017b6753",
+      "raw": "{\n  \"link\": \"90 minutes\",\n  \"link_source\": 4,\n  \"answer\": \"90 minutes\",\n  \"fact_source\": 4\n}"
+    },
+    {
+      "id": "b23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "no_link",
+      "prompt": "b108e5a8eda27864f1a096c10db1860e32665296a8eeca5e45e999ee326ca2df",
+      "raw": "{\n  \"link\": \"Mossrelay restore isolation\",\n  \"link_source\": 2,\n  \"answer\": \"14\",\n  \"fact_source\": 3\n}"
+    },
+    {
+      "id": "b23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "no_first",
+      "prompt": "86acf312d2a772fdcef5912667b5a116f5786ec6961ac14fd0ee20d9f9c17beb",
+      "raw": "{\n  \"link\": \"temporary volumes\",\n  \"link_source\": 4,\n  \"answer\": \"90 minutes\",\n  \"fact_source\": 3\n}"
+    },
+    {
+      "id": "b23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "no_second",
+      "prompt": "d2c7459a77551831483c1e41b51521e81fe6f87ad67fa6e7cd5e29ec22c696fd",
+      "raw": "{\n  \"link\": \"thistle enclave\",\n  \"link_source\": 2,\n  \"answer\": \"14\",\n  \"fact_source\": 3\n}"
+    },
+    {
+      "id": "c05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "3a859fc7ca2114bfe3be55c8ba41efa93ba42ab5979d13b661e84e8ec44c735c",
+      "raw": "linen tape [1] [3]"
+    },
+    {
+      "id": "c05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "link",
+      "prompt": "985824dde9123a572bdd63ad2a2d045d359a2248cd94f132e86ca5364a83c4b2",
+      "raw": "linen tape [3] [1]"
+    },
+    {
+      "id": "c05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "map",
+      "prompt": "a2b9931c257092c712618d9193381f277fbc742b14444ab09c11572c0fcabee4",
+      "raw": "charcoal felt [3] [1]"
+    },
+    {
+      "id": "c05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "both",
+      "prompt": "fa2329096546eba9bcf46de629a077356f214b498d819ba680aa147ef76fe3cb",
+      "raw": "charcoal felt [3] [1]"
+    },
+    {
+      "id": "c05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "sham",
+      "prompt": "de9832e86df203ce57a5ff5d42d1eada3b5def551c31e7dc21dc29170b10eef9",
+      "raw": "linen tape [1] [3]"
+    },
+    {
+      "id": "c05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "no_link",
+      "prompt": "3a69f60a0b714f56a87c950aef47e07c036fa430697f5e6740f3157e82627a27",
+      "raw": "Linen tape [1] [3]"
+    },
+    {
+      "id": "c05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "b83741054aa10ea784b5c2dc72d54fda2f470b8e915f5023c6eaef117c7ba095",
+      "raw": "linen tape [1] [3]"
+    },
+    {
+      "id": "c05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "c6392d03f54da797e0ec568f908fae8e42d6bf5f2c9a6810e689a067919ccbf3",
+      "raw": "Kestrel cradle [4]"
+    },
+    {
+      "id": "c05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "base",
+      "prompt": "ade554f9ff9a36ca7dbed28cb53860311589ca5ec5887d7295555b23b6e6009d",
+      "raw": "{\n  \"link:=\"}Cradle fittings | Liners{\"link_source:=\"}1{\"answer:=\"}linen{\"fact_source:=\"}3{\"}"
+    },
+    {
+      "id": "c05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "link",
+      "prompt": "5393e439a8c2872023f0ce4de04b2116e8cda18f1d9607ea0a24a282424dfb28",
+      "raw": "{\n  \"link:=\"}Cradle fittings | Liners{\"link_source:=\"}1{\"answer:=\"}linen{\"fact_source:=\"}3{\"}"
+    },
+    {
+      "id": "c05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "map",
+      "prompt": "558a31d4c428f0628ae417efb073231871526f57ea5ef17c1b1b62141c1bd16a",
+      "raw": "{\n  \"link:=\"}Cradle fittings | Liners{\"link_source:=\"}1{\"answer:=\"}charcoal felt{\"fact_source:=\"}2{\"}"
+    },
+    {
+      "id": "c05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "both",
+      "prompt": "517d0c9e12ac5cde488ab5c376dfc780eb0877f458337a72050d44ce120b6bd2",
+      "raw": "{\n  \"link:=\"}Cradle fittings | Liners{\"link_source:=\"}1{\"answer:=\"}charcoal felt{\"fact_source:=\"}2{\"}"
+    },
+    {
+      "id": "c05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "sham",
+      "prompt": "c3515b4033b6ae6ff405c0de13fa0c63d661cebbba975312c92580b5c0f47f94",
+      "raw": "{\n  \"link:=\"}Cradle fittings | Liners{\"link_source:=\"}2{\"answer:=\"}linen{\"fact_source:=\"}3{\"}"
+    },
+    {
+      "id": "c05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "no_link",
+      "prompt": "f35c4710fbb6471b9d7746d4037f036ff1e90bb40cd9fe3e2062793bb2960aa9",
+      "raw": "{\n  \"link:=\"}Cradle fittings | Liners[\"\n  \"link_source:=2\"\n  \"answer:=\"}linen tape[\"\n  \"fact_source:=3\""
+    },
+    {
+      "id": "c05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "no_first",
+      "prompt": "11cdd93f0a5e9787993214267823600752badb5c5f61d5ef2aaeabb2a889c23a",
+      "raw": "{\n  \"link:=\",\n  \"Cradle fittings | Liners\",\n  \"link_source:=\",\n  \"2\",\n  \"answer:=\",\n  \"linen tape\",\n  \"fact_source:=\",\n  \"5\"\n}"
+    },
+    {
+      "id": "c05",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "no_second",
+      "prompt": "437e8e27c9173eceac5e4552c2189eb60013f9d2c4bc001002de4e3c2e32a1d0",
+      "raw": "{\n  \"link:=\",\n  \"Saltlight Panorama | Condition survey Superseded installation sheet Saltlight | Superseded installation sheet Saltlight Panorama | Condition survey\",\n  2,\n  \"jetty\",\n  3\n}"
+    },
+    {
+      "id": "c11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "b8ee65eb67355e52420556368b4e711431cb106bb7a4aa6696c3347f4823e1f1",
+      "raw": "cork wedges [2] [5]"
+    },
+    {
+      "id": "c11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "link",
+      "prompt": "009ce051040cc0db705196ccbd98e475b214f51b412f103955426bb0264ae40d",
+      "raw": "cork wedges [2]"
+    },
+    {
+      "id": "c11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "map",
+      "prompt": "78c8486add54ca227c1f4547f96abc938671f1daf6181fe707a80dd3a95ede1d",
+      "raw": "cork wedges [3] [5]"
+    },
+    {
+      "id": "c11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "both",
+      "prompt": "3b849e4022f678547e72cbfe7197c4c2c1ecdf738a545dd97f4d21bf438a4a27",
+      "raw": "cork wedges [3] [5]"
+    },
+    {
+      "id": "c11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "sham",
+      "prompt": "e8e3c8ac51a612624314d8c91115308fd88c296b32ffae7c85bc9ac0a81a1518",
+      "raw": "cork wedges [2] [5]"
+    },
+    {
+      "id": "c11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "no_link",
+      "prompt": "4e8415375ac04dad75cf5c7f1e7f8576156ca7f351d8838f668fbd91ff375243",
+      "raw": "cabinet inventory [2]"
+    },
+    {
+      "id": "c11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "b5f0aea3d1d7839fad3e6d5fc8b4fb886d5b444ed72cb51f0d273dfc8f256c76",
+      "raw": "Rush cabinet [2]"
+    },
+    {
+      "id": "c11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "9e8bfd2fae5a88ad169448812c334f0977b0f6bdf6f0e1e6d8a5a27ab7999f8c",
+      "raw": "UNKNOWN [5] [5]"
+    },
+    {
+      "id": "c11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "base",
+      "prompt": "bd72dbfb14b8c8727debbd52e812c17b248a04253d087cccdd17bd59853a56ce",
+      "raw": "{\n  \"link\": \"Sedge cabinet\",\n  \"link_source\": 2,\n  \"answer\": \"[rubber blocks]\",\n  \"fact_source\": 3\n}"
+    },
+    {
+      "id": "c11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "link",
+      "prompt": "6a19de181c400fe743d957911967ff60d57a43637d54ca8eca7b97d076fc9ad1",
+      "raw": "{\n  \"link\": \"Rush cabinet\",\n  \"link_source\": 2,\n  \"answer\": \"[rubber blocks]\",\n  \"fact_source\": 3\n}"
+    },
+    {
+      "id": "c11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "map",
+      "prompt": "5c523be41113b6750a2f196b03d0324a1006408ea8b3d9d656a5a34e53b55a1e",
+      "raw": "{\n  \"link\": \"Sedge cabinet\",\n  \"link_source\": 2,\n  \"answer\": \"[cork wedges]\",\n  \"fact_source\": 3\n}"
+    },
+    {
+      "id": "c11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "both",
+      "prompt": "d7affc76cccc1638faee9b2992218ab91f8c9f824c5607f8167edf1f7069be7c",
+      "raw": "{\n  \"link\": \"Rush cabinet\",\n  \"link_source\": 2,\n  \"answer\": \"[rubber blocks]\",\n  \"fact_source\": 2\n}"
+    },
+    {
+      "id": "c11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "sham",
+      "prompt": "8022d46d9fedf54f31b9f200071afc9cc5e61416043087a57865628f4327f9c3",
+      "raw": "{\n  \"link\": \"Sedge cabinet\",\n  \"link_source\": 2,\n  \"answer\": \"[rubber blocks]\",\n  \"fact_source\": 3\n}"
+    },
+    {
+      "id": "c11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "no_link",
+      "prompt": "cfe85b2395e9b60572732254a4da0aea4a6bcb9f69eefd645a6b26eaed1e7bad",
+      "raw": "{\n  \"link\": \"Cabinet inventory | Drawer fittings\",\n  \"link_source\": 2,\n  \"answer\": \"[rubber blocks]\",\n  \"fact_source\": 2\n}"
+    },
+    {
+      "id": "c11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "no_first",
+      "prompt": "23ee76a325b5cb8ea4a942c25bcab85c1a101f443415fdc4d2ce8863f41b02b4",
+      "raw": "{\n\"link\": \"Cabinet inventory | Drawer fittings\",\n\"link_source\": 2,\n\"answer\": \"cork wedges\",\n\"fact_source\": 3\n}"
+    },
+    {
+      "id": "c11",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "no_second",
+      "prompt": "0d845994e3b518fb18bd267890b2c4897e5cbe65bbac959abc2483bfbf3ec7e0",
+      "raw": "{\n  \"link\": \"barrier\",\n  \"link_source\": \"[2]\",\n  \"answer\": \"barrier\",\n  \"fact_source\": \"[1]\"\n}"
+    },
+    {
+      "id": "c17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "75a1c2b251d2aff897e0dd3b5ec3013a93401732bb26fd1db1eea422c804601b",
+      "raw": "ceramic [4] [2]"
+    },
+    {
+      "id": "c17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "link",
+      "prompt": "ee0f7f6029d4ad545bb43f6ed58901b842c37fc9f39cbe6e34b2399d83845597",
+      "raw": "ceramic [4] [2]"
+    },
+    {
+      "id": "c17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "map",
+      "prompt": "e268871165aba056468a1400096f6ad8f0e662697a91fb4b6b3182f0f2e16ef0",
+      "raw": "sapphire guide [2]"
+    },
+    {
+      "id": "c17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "both",
+      "prompt": "d74b65d752afe43c33d3667e7c475dc290f89d342a95fa8b0d0a906058c0079b",
+      "raw": "sapphire guide [2]"
+    },
+    {
+      "id": "c17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "sham",
+      "prompt": "d7670a773168438c31ee5fbdbc52d85bc4c3468f6f951824634602ff47cf6c10",
+      "raw": "ceramic [4] [2]"
+    },
+    {
+      "id": "c17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "no_link",
+      "prompt": "50bcacfe79b1247293de8a96e70f93256de4814e9f6ed0d7d395942a887523c2",
+      "raw": "ceramic [5] [4]"
+    },
+    {
+      "id": "c17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "62394417758b271f6f89e43d94e7cbbf1edacda3db5f1671475d510b7515d799",
+      "raw": "ceramic [5] [4]"
+    },
+    {
+      "id": "c17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "71d63f507f7139d53f0d6a60934e711e4ee96b0dacee9b69b964d9c9140c12a3",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "c17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "base",
+      "prompt": "db769aa1a1231787291a7b7fc5fca749fbc3ca5cfdc1cfc9e168419449da6e05",
+      "raw": "{\n  \"link\": \"sapphire guide\",\n  \"link_source\": 2,\n  \"answer\": \"sapphire guide\",\n  \"fact_source\": 1\n}"
+    },
+    {
+      "id": "c17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "link",
+      "prompt": "ed8bd4f93e20f7ae94bf8b9cfa372b79c5c7b92b1105e06b8db19dcc7b9ee9cd",
+      "raw": "{\n  \"link\": \"sapphire guide\",\n  \"link_source\": 2,\n  \"answer\": \"ceramic guide\",\n  \"fact_source\": 4\n}"
+    },
+    {
+      "id": "c17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "map",
+      "prompt": "545c7cd8f9b3943409b63012b7a3a26dfc13c3734a51e25cb9462bc38450a076",
+      "raw": "{\n  \"link\": \"sapphire guide\",\n  \"link_source\": 2,\n  \"answer\": \"sapphire guide\",\n  \"fact_source\": 2\n}"
+    },
+    {
+      "id": "c17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "both",
+      "prompt": "9b5540b68d14f02dfc66b8039dc2b0d0f7b72beaa0e5d5a7896d70aa821caba9",
+      "raw": "{\n  \"link\": \"sapphire guide\",\n  \"link_source\": 2,\n  \"answer\": \"sapphire guide\",\n  \"fact_source\": 2\n}"
+    },
+    {
+      "id": "c17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "sham",
+      "prompt": "0fc646e997289ce82d4a6e4f9bae33aec921e6428b971f59553f86c7e88b8114",
+      "raw": "{\n  \"link\": \"sapphire guide\",\n  \"link_source\": 2,\n  \"answer\": \"sapphire guide\",\n  \"fact_source\": 1\n}"
+    },
+    {
+      "id": "c17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "no_link",
+      "prompt": "29d737bf40623eaeebcdb28df250c9992fa9e5804390a6bdf7d1f6870f947537",
+      "raw": "{\n  \"link\": \"sapphire guide\",\n  \"link_source\": 1,\n  \"answer\": \"ceramic guide\",\n  \"fact_source\": 2\n}"
+    },
+    {
+      "id": "c17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "no_first",
+      "prompt": "afb37be97770f876e1d0ddbf101acc39009b5e4bb766b5b461b46a248d4225e7",
+      "raw": "{\n  \"link\": \"sapphire guide\",\n  \"link_source\": 3,\n  \"answer\": \"ceramic guide\",\n  \"fact_source\": 4\n}"
+    },
+    {
+      "id": "c17",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "no_second",
+      "prompt": "41ba5174a041aae97397d18bc94a4ff72a6a40057ab68e675d7991377b5d0f44",
+      "raw": "{\n  \"link\": \"Active catalog rules\",\n  \"link_source\": 5,\n  \"answer\": \"by habitat type\",\n  \"fact_source\": 5\n}"
+    },
+    {
+      "id": "c23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "base",
+      "prompt": "335b3c3b2c0402e1345b9cc2a26b342669e46a0ae71fc219440344cfd2573880",
+      "raw": "green filter [4] [3]"
+    },
+    {
+      "id": "c23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "link",
+      "prompt": "9848d0c784177eeefc976261e04747bc5e688513242a1d0a99aa7adea41bed35",
+      "raw": "red filter [4]"
+    },
+    {
+      "id": "c23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "map",
+      "prompt": "0bc3905b370d94a2b5060f878997a60b093c1c6649912bd75880d5878307a7f9",
+      "raw": "red filter [4] [3]"
+    },
+    {
+      "id": "c23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "both",
+      "prompt": "43ee92f4490aeeb65b26adbc6a3d876dc68f0a69f25f61778e550aea5fb9a919",
+      "raw": "green filter [4]"
+    },
+    {
+      "id": "c23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "sham",
+      "prompt": "b51084e6bbd60a90019e762d5609cff7082173cc44834739f2c795ea518e6b42",
+      "raw": "green filter [4] [3]"
+    },
+    {
+      "id": "c23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "no_link",
+      "prompt": "9be58cc9a56c2ab4dd7120981badc8c66b299d837da6e2a9cf46a927003b4f0e",
+      "raw": "UNKNOWN"
+    },
+    {
+      "id": "c23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "no_first",
+      "prompt": "b5d948b487820336580ccec92a3e0b804fde51100f0fabc1830c73e8396526da",
+      "raw": "green filter [4] [5]"
+    },
+    {
+      "id": "c23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "direct",
+      "arm": "no_second",
+      "prompt": "a093c039a2772f2b66cb5dea530d4d6b9b24a454e60ae3a0781b60860dc08d93",
+      "raw": "UNKNOWN [1] [5]"
+    },
+    {
+      "id": "c23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "base",
+      "prompt": "2ecccab244317ddb860ea8a2eb0a0a91857102cfad70706a497ad879947759fc",
+      "raw": "{\n  \"link\": \"Microscopes | Optical setup\",\n  \"link_source\": 4,\n  \"answer\": \"green filter\",\n  \"fact_source\": 4\n}"
+    },
+    {
+      "id": "c23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "link",
+      "prompt": "be01a5e0f905f4ec298346892978c62b587425e90ab718090c38188d06fcaac4",
+      "raw": "{\n  \"link\": \"Microscopes | Optical setup\",\n  \"link_source\": 4,\n  \"answer\": \"A green filter\",\n  \"fact_source\": 4\n}"
+    },
+    {
+      "id": "c23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "map",
+      "prompt": "cdf6d96a7bc4c5a2c8c44f475b0c5dde3abb5c924bc8dbeee31dfd01ef136a9d",
+      "raw": "{\n  \"link\": \"Microscopes | Optical setup\",\n  \"link_source\": 4,\n  \"answer\": \"green filter\",\n  \"fact_source\": 5\n}"
+    },
+    {
+      "id": "c23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "both",
+      "prompt": "105f0b039ea9e9c44076a17644b476661179929d20d2f661fd72bbff3d387c25",
+      "raw": "{\n  \"link\": \"Microscopes | Optical setup\",\n  \"link_source\": 4,\n  \"answer\": \"green filter\",\n  \"fact_source\": 4\n}"
+    },
+    {
+      "id": "c23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "sham",
+      "prompt": "ecf339d86ff198e3c56f885ccc5787d466ab97d1241b50e3e904b4dc41743aea",
+      "raw": "{\n  \"link\": \"Microscopes | Optical setup\",\n  \"link_source\": 4,\n  \"answer\": \"green filter\",\n  \"fact_source\": 4\n}"
+    },
+    {
+      "id": "c23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "no_link",
+      "prompt": "2ab66a44f0bf55f7709249cfb8db653366adcef36e43274f71cb1650c3c372e7",
+      "raw": "{\n  \"link\": \"Microscopes | Optical setup\",\n  \"link_source\": 4,\n  \"answer\": \"A green filter\",\n  \"fact_source\": 4\n}"
+    },
+    {
+      "id": "c23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "no_first",
+      "prompt": "74f875410b13f5b2368a96c5d1ffa5639f64296e6189369edb92a2e6bb9550b7",
+      "raw": "{\n  \"link\": \"Microscopes | Optical setup\",\n  \"link_source\": 4,\n  \"answer\": \"A green filter\",\n  \"fact_source\": 5\n}"
+    },
+    {
+      "id": "c23",
+      "scope": "control",
+      "method": "constructed",
+      "style": "roles",
+      "arm": "no_second",
+      "prompt": "101b8896ff67de911bccd45f323aa8fafc116af99496b52c1899438bba5ef699",
+      "raw": "{\n\"link\": \"Juniper microscope\",\n\"link_source\": 1,\n\"answer\": \"Tiny knots\",\n\"fact_source\": 2\n}"
+    }
+  ]
+}

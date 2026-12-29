@@ -1,0 +1,36 @@
+{
+  "replay": {
+    "margin": {
+      "retained": 4,
+      "false": 0,
+      "conflict": 0
+    },
+    "1.5B": {
+      "retained": 38,
+      "false": 0,
+      "conflict": 0
+    },
+    "3B": {
+      "retained": 5,
+      "false": 0,
+      "conflict": 0
+    }
+  },
+  "test": {
+    "margin": {
+      "retained": 25,
+      "false": 0,
+      "conflict": 0
+    },
+    "1.5B": {
+      "retained": 38,
+      "false": 9,
+      "conflict": 3
+    },
+    "3B": {
+      "retained": 19,
+      "false": 0,
+      "conflict": 0
+    }
+  }
+}
