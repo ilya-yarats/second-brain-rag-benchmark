@@ -1,0 +1,74 @@
+{
+  "a04": {
+    "retired": "A04", "title": "Cinder Loop | Audio retention",
+    "question": "How long must Cinder Loop keep raw audio?",
+    "rule": "Cinder Loop must keep raw audio for {}.",
+    "earlier": "ninety days", "later": "thirty days"
+  },
+  "a10": {
+    "retired": "A09", "title": "Opal Narrows | Boarding plan",
+    "question": "Which lane must cyclists use at Opal Narrows?",
+    "rule": "Cyclists at Opal Narrows must use the {}.",
+    "earlier": "riverside lane", "later": "orchard lane"
+  },
+  "a16": {
+    "retired": "A14", "title": "Thistle Shelf | Maintenance",
+    "question": "What is the cabin window cleaning interval at Thistle Shelf?",
+    "rule": "The cabin window cleaning interval at Thistle Shelf is {}.",
+    "earlier": "twelve trips", "later": "twenty trips"
+  },
+  "a22": {
+    "retired": "A19", "title": "Quarry Finch | Stock count",
+    "question": "How many signatures does Quarry Finch require per parts discrepancy report?",
+    "rule": "Quarry Finch requires {} per parts discrepancy report.",
+    "earlier": "two signatures", "later": "one signature"
+  },
+  "b04": {
+    "retired": "B05", "title": "Copperfin | Replay policy",
+    "question": "What is the Copperfin replay rate limit in events per second?",
+    "rule": "The replay rate limit at Copperfin is {} events per second.",
+    "earlier": "600", "later": "240"
+  },
+  "b10": {
+    "retired": "B10", "title": "Larchglass | Failover",
+    "question": "How many consecutive missed heartbeats does Larchglass require before promotion?",
+    "rule": "Larchglass requires {} consecutive missed heartbeats before promotion.",
+    "earlier": "five", "later": "three"
+  },
+  "b16": {
+    "retired": "B15", "title": "Flintmere | Escalation",
+    "question": "How long does the Flintmere primary responder have to acknowledge a critical page?",
+    "rule": "The Flintmere primary responder must acknowledge a critical page within {}.",
+    "earlier": "seven minutes", "later": "four minutes"
+  },
+  "b22": {
+    "retired": "B20", "title": "Mossrelay | Storage",
+    "question": "How many verified snapshots must Mossrelay keep in fast storage?",
+    "rule": "Mossrelay must keep {} verified snapshots in fast storage.",
+    "earlier": "30", "later": "14"
+  },
+  "c04": {
+    "retired": "C03", "title": "Saltlight | Lighting",
+    "question": "What is the maximum permitted light level on the painted surface of Saltlight?",
+    "rule": "The maximum permitted light level on the painted surface of Saltlight is {}.",
+    "earlier": "eighty lux", "later": "forty lux"
+  },
+  "c10": {
+    "retired": "C08", "title": "Tern | Listening arrangement",
+    "question": "What equipment plays the Tern ensemble recording for visitors?",
+    "rule": "Visitors hear the Tern ensemble recording through {}.",
+    "earlier": "ceiling speakers", "later": "directional horns"
+  },
+  "c16": {
+    "retired": "C13", "title": "Ember Reed | Catalog",
+    "question": "What is the primary grouping criterion in the Ember Reed catalog?",
+    "rule": "The Ember Reed catalog groups the marsh recordings by {}.",
+    "earlier": "reel diameter", "later": "habitat type"
+  },
+  "c22": {
+    "retired": "C18", "title": "Moth Atlas | Transport",
+    "question": "What supports the Moth Atlas during transport?",
+    "rule": "The Moth Atlas must travel on a {}.",
+    "earlier": "padded roller", "later": "rigid panel"
+  }
+}
