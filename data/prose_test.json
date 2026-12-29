@@ -1,0 +1,290 @@
+[
+  {
+    "id": "h01",
+    "question": "How many trays may a potter leave on the Brindlewick drying rack?",
+    "notes": [
+      {
+        "body": "From April 8, 2023 through June 11, 2023, a potter may leave up to six trays on the Brindlewick drying rack. Mark each tray with your initials.",
+        "answer": "six",
+        "start": "2023-04-08",
+        "end": "2023-06-11"
+      },
+      {
+        "body": "A potter may leave up to four trays on the Brindlewick drying rack from June 12, 2023 through August 27, 2023. Initials go on the short edge.",
+        "answer": "four",
+        "start": "2023-06-12",
+        "end": "2023-08-27"
+      }
+    ]
+  },
+  {
+    "id": "h02",
+    "question": "Which key does the Dewmill seed library require for its cabinet?",
+    "notes": [
+      {
+        "body": "The trustees met on 23 October 2024 to discuss access to the seed collection. The Dewmill seed library began requiring a copper key for its cabinet on 18 November 2024. The last day of that requirement was 9 January 2025.",
+        "answer": "copper key",
+        "start": "2024-11-18",
+        "end": "2025-01-09"
+      },
+      {
+        "body": "The Dewmill seed library requires a brass key for its cabinet. This rule took effect on 10 January 2025. It remained in force through 28 February 2025.",
+        "answer": "brass key",
+        "start": "2025-01-10",
+        "end": "2025-02-28"
+      }
+    ]
+  },
+  {
+    "id": "h03",
+    "question": "How long may a member borrow a print from the Pebblewake art exchange?",
+    "notes": [
+      {
+        "body": "At the Pebblewake art exchange, members may borrow a print for ten days if they check it out on or after January 16, 2024 and before March 1, 2024.",
+        "answer": "ten days",
+        "start": "2024-01-16",
+        "end": "2024-02-29"
+      },
+      {
+        "body": "Members of the Pebblewake art exchange may borrow a print for three weeks for checkouts on or after March 1, 2024 but before May 9, 2024.",
+        "answer": "three weeks",
+        "start": "2024-03-01",
+        "end": "2024-05-08"
+      }
+    ]
+  },
+  {
+    "id": "h04",
+    "question": "Where must parcel riders collect their maps at Skipperglass?",
+    "notes": [
+      {
+        "body": "Parcel riders at Skipperglass must collect their maps from the east window from 3 May through 14 July 2026. The dispatcher keeps spare copies there.",
+        "answer": "east window",
+        "start": "2026-05-03",
+        "end": "2026-07-14"
+      },
+      {
+        "body": "From 15 July through 2 September 2026, parcel riders must collect their maps at the garden desk at Skipperglass. Look for the striped awning.",
+        "answer": "garden desk",
+        "start": "2026-07-15",
+        "end": "2026-09-02"
+      }
+    ]
+  },
+  {
+    "id": "h05",
+    "question": "What color ribbon must mark a reserved loom at Sableweft?",
+    "notes": [
+      {
+        "body": "For June 1–29, 2022, the Sableweft workshop requires a violet ribbon on each reserved loom. Both dates count.",
+        "answer": "violet",
+        "start": "2022-06-01",
+        "end": "2022-06-29"
+      },
+      {
+        "body": "Sableweft asks weavers to mark a reserved loom with a yellow ribbon. The rule covers July 5–31, 2022, inclusive.",
+        "answer": "yellow",
+        "start": "2022-07-05",
+        "end": "2022-07-31"
+      }
+    ]
+  },
+  {
+    "id": "h06",
+    "question": "How many tokens does a visitor need to book the Lumenfold shadow booth?",
+    "notes": [
+      {
+        "body": "From August 19, 2025 through October 7, 2025, visitors need two tokens to book the Lumenfold shadow booth. We printed the new booking cards on August 3, 2025.",
+        "answer": "two",
+        "start": "2025-08-19",
+        "end": "2025-10-07"
+      },
+      {
+        "body": "The printer delivered the tickets on September 30, 2025. From October 18, 2025 through December 20, 2025, visitors need five tokens to book the Lumenfold shadow booth.",
+        "answer": "five",
+        "start": "2025-10-18",
+        "end": "2025-12-20"
+      }
+    ]
+  },
+  {
+    "id": "h07",
+    "question": "Which basket must be used for returned scores at the Driftbell rehearsal room?",
+    "notes": [
+      {
+        "body": "Returned scores at the Driftbell rehearsal room go in the wicker basket. The first day of this arrangement was 14 December 2025. The last was 6 February 2026.",
+        "answer": "wicker basket",
+        "start": "2025-12-14",
+        "end": "2026-02-06"
+      },
+      {
+        "body": "On 12 February 2026 the Driftbell rehearsal room started requiring the wire basket for returned scores. The requirement ran through 25 April 2026. A copy of this circular was filed on 28 April 2026.",
+        "answer": "wire basket",
+        "start": "2026-02-12",
+        "end": "2026-04-25"
+      }
+    ]
+  },
+  {
+    "id": "h08",
+    "question": "What deposit does the Mallowspoke cycle club require for a trailer?",
+    "notes": [
+      {
+        "body": "The Mallowspoke cycle club requires a deposit of 30 credits for each trailer booking made from March 2, 2027 up to, but not including, May 13, 2027.",
+        "answer": "30 credits",
+        "start": "2027-03-02",
+        "end": "2027-05-12"
+      },
+      {
+        "body": "The deposit for a trailer at the Mallowspoke cycle club is 45 credits for bookings made on or after May 20, 2027 and before July 16, 2027.",
+        "answer": "45 credits",
+        "start": "2027-05-20",
+        "end": "2027-07-15"
+      }
+    ]
+  },
+  {
+    "id": "h09",
+    "question": "What type of box must be used for samples at the Cloudmarsh dye studio?",
+    "notes": [
+      {
+        "body": "From September 7, 2022 through November 23, 2022, the Cloudmarsh dye studio requires samples to travel in a tin box. Wrap each swatch separately.",
+        "answer": "tin box",
+        "start": "2022-09-07",
+        "end": "2022-11-23"
+      },
+      {
+        "body": "The Cloudmarsh dye studio requires a wooden box for samples from November 16, 2022 through January 19, 2023. A courier collects the boxes at noon.",
+        "answer": "wooden box",
+        "start": "2022-11-16",
+        "end": "2023-01-19"
+      }
+    ]
+  },
+  {
+    "id": "h10",
+    "question": "What is the maximum number of guests per tour at the Wrenhollow paper mill?",
+    "notes": [
+      {
+        "body": "Tours at the Wrenhollow paper mill are limited to twelve guests each from 6 February through 31 March 2025.",
+        "answer": "twelve",
+        "start": "2025-02-06",
+        "end": "2025-03-31"
+      },
+      {
+        "body": "From 28 March through 8 June 2025, guides at the Wrenhollow paper mill may take at most eight guests per tour. Groups meet by the water wheel.",
+        "answer": "eight",
+        "start": "2025-03-28",
+        "end": "2025-06-08"
+      }
+    ]
+  },
+  {
+    "id": "h11",
+    "question": "Which gate must vendors use to enter the Copperlily night market?",
+    "notes": [
+      {
+        "body": "Vendors entering the Copperlily night market on or after July 1, 2024 and before September 12, 2024 must use the willow gate.",
+        "answer": "willow gate",
+        "start": "2024-07-01",
+        "end": "2024-09-11"
+      },
+      {
+        "body": "The Copperlily night market requires vendors to enter by the mill gate starting September 2, 2024. The rule ceases to apply at the start of November 6, 2024.",
+        "answer": "mill gate",
+        "start": "2024-09-02",
+        "end": "2024-11-05"
+      }
+    ]
+  },
+  {
+    "id": "h12",
+    "question": "How long is a practice slot at the Mosswake puppet theatre?",
+    "notes": [
+      {
+        "body": "Practice slots at the Mosswake puppet theatre last forty minutes. This schedule began on 9 January 2027. It covers sessions through 21 March 2027.",
+        "answer": "forty minutes",
+        "start": "2027-01-09",
+        "end": "2027-03-21"
+      },
+      {
+        "body": "We sent this sheet to the cast on 2 March 2027. The Mosswake puppet theatre adopted a practice slot of fifty minutes starting on 15 March 2027. The final day on this timetable was 30 April 2027.",
+        "answer": "fifty minutes",
+        "start": "2027-03-15",
+        "end": "2027-04-30"
+      }
+    ]
+  },
+  {
+    "id": "h13",
+    "question": "How much does the Firneedle ferry charge for a folding cart?",
+    "notes": [
+      {
+        "body": "The Firneedle ferry board rejected a proposal to charge seven credits for a folding cart from May 1, 2023 through August 31, 2023. The proposal never took effect.",
+        "answer": "seven credits",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  {
+    "id": "h14",
+    "question": "Which room is assigned to the Kettlefern pottery circle?",
+    "notes": [
+      {
+        "body": "The Kettlefern pottery circle was due to meet in the blue room from 12 September through 4 December 2025. The caretaker cancelled the arrangement before the first meeting, and it never went into effect.",
+        "answer": "blue room",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  {
+    "id": "h15",
+    "question": "Which ink does the Rosewick stamp office require for envelopes?",
+    "notes": [
+      {
+        "body": "The Rosewick stamp office requires green ink for envelopes. A clerk typed this memo on February 17, 2026 and scanned it on March 4, 2026.",
+        "answer": "green ink",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  {
+    "id": "h16",
+    "question": "How many paddles may a member reserve at the Alderwake boathouse?",
+    "notes": [
+      {
+        "body": "Starting on 21 April 2024, a member of the Alderwake boathouse may reserve up to three paddles. No end date has been set.",
+        "answer": "three",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  {
+    "id": "h17",
+    "question": "Which rack must hold the tuning forks at Fallowchime?",
+    "notes": [
+      {
+        "body": "At Fallowchime the tuning forks had to be kept on the oak rack. November 7, 2022 was the last day that rule applied. The first page of the log is missing.",
+        "answer": "oak rack",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  {
+    "id": "h18",
+    "question": "How long may a visitor use the Silverspool listening chair?",
+    "notes": [
+      {
+        "body": "The Silverspool listening room is considering a limit of fifteen minutes per visitor in the listening chair. The suggested trial would run from January 12, 2027 through March 20, 2027. The committee has yet to approve it.",
+        "answer": "fifteen minutes",
+        "start": null,
+        "end": null
+      }
+    ]
+  }
+]
