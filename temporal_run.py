@@ -156,28 +156,51 @@ def deletion_design():
                               alternative_rank=base['alternative_rank'] if remove_live else None), msg
 
 
-def jobs(deletions=False):
+INTERIOR = {'before': '2025-03-17', 'after': '2025-10-17'}
+
+
+def interior_design():
+    for base, _ in design():
+        if base['arm'] not in INTERIOR or base['method'] != 'direct':
+            continue
+        stamp = INTERIOR[base['arm']]
+        query = re.sub(ISO, stamp, base['query'], count=1)
+        require(all(stamp not in n['body'] for n in base['context']), 'Date explicitly present')
+        visible, msg = prepare(base['context'], query, 'direct')
+        yield base | dict(arm='mid_'+base['arm'], query=query, visible=visible,
+                          prompt=prior.fingerprint(msg)), msg
+
+
+DESIGNS = {'main':design, 'deletions':deletion_design, 'interior':interior_design}
+
+
+def jobs(probe='main'):
     unique = {}
-    for item, msg in (deletion_design() if deletions else design()):
+    for item, msg in DESIGNS[probe]():
         if msg is not None:
             require(unique.setdefault(item['prompt'], msg) == msg, 'Fingerprint collision')
     return list(unique.items())
 
 
-def metadata(size, deletions=False):
+def metadata(size, probe='main'):
     base = prior.metadata(size) | dict(experiment=8, limits=dict(direct=LIMIT),
                                        policies=bridge.frozen.digest(RULES))
-    return base | dict(probe='deletions') if deletions else base
+    return base | dict(probe=probe) if probe != 'main' else base
 
 
-def generate(root, size, out, deletions=False):
+def log_path(folder, size, probe='main'):
+    require(probe in DESIGNS, 'Unknown probe')
+    return folder / (f'{size}.json' if probe == 'main' else f'{size}-{probe}.json')
+
+
+def generate(root, size, out, probe='main'):
     import mlx.core as mx
     from mlx_lm import load
     from mlx_lm.generate import batch_generate
     from mlx_lm.sample_utils import make_sampler
 
     out.mkdir(parents=True, exist_ok=True)
-    dest = out / (f'{size}-deletions.json' if deletions else f'{size}.json')
+    dest = log_path(out, size, probe)
     part = dest.with_suffix('.partial')
     if dest.exists() or part.exists():
         raise FileExistsError('Choose a fresh output directory')
@@ -186,8 +209,8 @@ def generate(root, size, out, deletions=False):
     mx.random.seed(0)
     model, tokenizer = load(str(root / family))
     sampler = make_sampler(temp=0)
-    plan = jobs(deletions)
-    log = metadata(size, deletions) | dict(rows=[])
+    plan = jobs(probe)
+    log = metadata(size, probe) | dict(rows=[])
     for start in range(0, len(plan), prior.BATCH):
         batch = plan[start:start + prior.BATCH]
         tokens = [tokenizer.apply_chat_template(msg, tokenize=True, add_generation_prompt=True,
@@ -205,6 +228,8 @@ if __name__ == '__main__':
     parser.add_argument('--models', type=Path, required=True)
     parser.add_argument('--size', choices=prior.FAMILIES, required=True)
     parser.add_argument('--out', type=Path, default=dataio.ROOT / 'run' / 'temporal')
-    parser.add_argument('--deletions', action='store_true', help='Run the separate source deletion probe')
+    probes = parser.add_mutually_exclusive_group()
+    for name in ('deletions', 'interior'):
+        probes.add_argument('--'+name, dest='probe', action='store_const', const=name, default='main')
     args = parser.parse_args()
-    generate(args.models.expanduser().resolve(), args.size, args.out, args.deletions)
+    generate(args.models.expanduser().resolve(), args.size, args.out, args.probe)
