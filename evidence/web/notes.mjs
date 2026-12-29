@@ -11,7 +11,7 @@ const clean = (s) =>
     .replace(/^[#>*\s+-]+/, '')
     .trim()
 
-export function checkNotes(records) {
+export function noteCases(records) {
   const docs = [],
     seen = new Set(),
     counts = new Map(),
@@ -46,6 +46,11 @@ export function checkNotes(records) {
     // Limit repeated topics. Earliest eligible original question per note.
     if (eligible.length) queries.push([eligible[0], id])
   })
+  return { scanned, docs, rows, queries }
+}
+
+export function checkNotes(records) {
+  const { scanned, docs, rows, queries } = noteCases(records)
   const run = index(rows)
   const report = { scanned, indexed: docs.length, passages: rows.length, questions: queries.length }
   for (const baseline of [true, false]) {

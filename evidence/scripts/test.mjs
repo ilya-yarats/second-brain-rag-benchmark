@@ -45,3 +45,31 @@ assert(passages.every((r) => rows[r.page - 1].text.includes(r.text)))
 console.log(
   rows.length + ' real excerpts and vectors verified. ' + checks.length + ' public checks passed.',
 )
+
+const { selectLines, exactLine, verifyDraft, messages } = await import('../web/answer.mjs')
+const q = examples[0][1]
+const evidence = selectLines(q, run(q).results)[0]
+assert.equal(evidence.line, 73)
+assert(exactLine(evidence))
+assert.match(evidence.quote, /contacts_cloud_apply/)
+const sentence = evidence.quote.split('("')[1].split('"')[0]
+assert.equal(verifyDraft(sentence, evidence).claim, sentence)
+assert.equal(verifyDraft(sentence + ' [1]', evidence).reason, 'format')
+assert.equal(verifyDraft('UNKNOWN', evidence).reason, 'abstained')
+assert.equal(verifyDraft(sentence.replace('explicit', 'no'), evidence).reason, 'negation')
+assert.equal(verifyDraft(sentence.replace('plan', 'plan 110'), evidence).reason, 'numbers')
+assert.equal(verifyDraft(examples.at(-1)[1], evidence).reason, 'overlap')
+for (const change of [
+  { line: 74 },
+  { offset: 1 },
+  { quote: sentence + '…' },
+  { row: { ...evidence.row, text: '' } },
+]) {
+  const missing = { ...evidence, ...change }
+  assert.throws(() => messages(q, missing))
+  assert.equal(verifyDraft(sentence, missing).reason, 'citation')
+}
+assert.deepEqual(selectLines(q, []), [])
+assert.deepEqual(selectLines(examples.at(-1)[1], run(examples.at(-1)[1]).results), [])
+assert(messages(q, evidence)[1].content.includes(evidence.quote))
+console.log('Citation, altered source, missing evidence, negation and number checks passed.')
