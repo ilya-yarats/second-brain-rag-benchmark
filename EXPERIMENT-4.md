@@ -28,3 +28,11 @@ Run all four prompts per question, method and model. Keep each group of four in 
 **Secondary checks.** Report the 60 answerable, 48 single-note and 12 unanswerable cases separately. Keep missing and invalid citations in the denominator. Measure text, complete and exact note sets, joint passes, coverage of every reference sentence, exact sentence sets, correct uncited UNKNOWN, and paired gains and losses. Use project resampling for the primary contrast. For relabeling, distinguish empty agreement from nonempty evidence stability. For demonstration changes report unsupported example matches on all 72 cases, including changes from one example to its replacement. An overlap alone cannot identify the cause.
 
 This is a development set used repeatedly. Never add denominators across retrievers, models or experiments. Interpret the sentence comparison as the effect of the whole prompt change, including numbering, segmentation and instructions. Preserve negative outcomes. To roll back the local study, revert the new commits on the feature branch. No change to the historical benchmarks is needed.
+
+## Additional probe chosen after inspecting 1.5B
+
+On c24 the direct response matched 12 metres and the swapped response matched 47 litres for both methods on 1.5B. The five notes describe a silver thread on an embroidered map but never specify the length of the route. Changing two examples together leaves several possible explanations.
+
+Before this probe, fix eight combinations for c24. Cross the first example (cobalt blue or ivory prism), number (12 or 47) and unit (metres or litres). Keep the same brackets and numbers, verify equal token lengths, run both models and methods, and retain every result. The original and fully swapped corners also check repeatability. No other question is in this factorial comparison.
+
+Separately remove the entire examples block for all 12 questions without an answer, preserving the instruction to abstain. Compare clean refusals with the fresh direct arm. Selecting this subset uses labels only to define eligibility. No label goes into a prompt. This control cannot measure the effect of removal on answerable questions. Neither probe enters the primary comparison.
