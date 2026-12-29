@@ -25,3 +25,9 @@ Replay two additional policies using only the outputs and visible notes. **Retry
 4. Report paired gains and losses against A. Use 5,000 project bootstrap resamples with seed 71, maintaining all question pairs, for A frequency and paired changes in joint success and abstention. These intervals describe variation across these fictional projects. They cannot resolve very rare events or justify extrapolating to users. Check the results from raw traces independently.
 
 A practical fix should reduce observed echoes without trading away correct answers with sources or correct abstentions. Report trade-offs and per-model differences even when no single prompt wins. Rollback is limited to the new study files and the README entry on this local branch.
+
+## Additional diagnostics after seeing early 1.5B output
+
+An early example-free response used `[Note 2]`. Measure a second score accepting that spelling as `[2]` with no other repairs. Keep all primary scores intact. Count changes in normalized answer and source set under A versus B, including changes with no literal match. This describes sensitivity to prompt changes. It cannot identify the cause of each change.
+
+Also evaluate a smaller intervention than requiring every answer to match a cited body. If an answer contains a displayed example phrase absent from all five titles and bodies, replace it with UNKNOWN. Use the actual examples for each prompt. Compare with a conditional retry and the stricter cited-span check. Run the narrow rule against both A and B here. As a separate positive control, replay it on the archived note-level outputs in Experiment 4, including the original map question. Count both successful refusals and withheld answers to answerable questions. Historical controls never enter the new frequency denominator.
