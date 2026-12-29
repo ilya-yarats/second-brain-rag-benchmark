@@ -2,7 +2,7 @@
 
 **When a retrieval system finds every source, can a small model use the evidence?**
 
-The original fixture has seven retrievers, 60 linked notes and 72 questions. Two retrievers supply the contexts for 144 original answers and follow-up experiments with local Qwen readers. Experiment 5 uses 120 new notes and 192 new questions. Experiments 6 and 7 revisit the original 12 two-source questions. The benchmark includes a compatibility check against the [Second Brain starter](https://github.com/ilya-yarats/building-a-second-brain/tree/a7b49faf051ff9d1cae6395985baf191b19a35bd) and runs entirely on fictional data.
+The original fixture has seven retrievers, 60 linked notes and 72 questions. Two retrievers supply the contexts for 144 original answers and follow-up experiments with local Qwen readers. Experiment 5 uses 120 new notes and 192 new questions. Experiments 6 and 7 revisit the original 12 two-source questions. Experiment 8 tests the original 12 questions with competing rule versions. The benchmark includes a compatibility check against the [Second Brain starter](https://github.com/ilya-yarats/building-a-second-brain/tree/a7b49faf051ff9d1cae6395985baf191b19a35bd) and runs entirely on fictional data.
 
 **Hybrid search retrieved all required notes for 59 of 60 answerable questions.** The reader matched the reference answer on **26/60** and cited every required note on **22/60**. Only **16/60** passed both the text and exact citation checks. [See where the two scores diverge](results/audit.md#answer-match-and-citation-completeness).
 
@@ -23,6 +23,8 @@ Across 12 two-source questions, each method retrieved both notes 11 times. The r
 **[Experiment 6 · Does the answer follow both sources?](EXPERIMENT-6.md)** Change the connecting fact, swap the two answers in the lookup, then do both. Direct 1.5B tracked all four versions on 0/12 questions and 3B on 1/12. In that single case the filter color followed both edits, but the reader never cited the note identifying the microscope. [Inspect the interventions](results/bridge/REPORT.md) or [compare individual edits offline](results/bridge/review.html).
 
 **[Experiment 7 · Does rule order matter?](EXPERIMENT-7.md)** Reversing two sentences changed the direct answer in 26/48 pairs on 3B. When the correct rule was first the reader matched 13/48 texts. When it was last it matched 31/48. A lexical filter improved accuracy on these specially constructed rules but never triggered on the original 72 Hybrid contexts. [See the paired results](results/order/REPORT.md) or [try both orders offline](results/order/review.html).
+
+**[Experiment 8 · Which rule applies?](EXPERIMENT-8.md)** With both versions available, each direct reader mentioned the current value in all 12 original cases. Removing just the current record led 1.5B to return the retired value in **10/12** cases and 3B in **4/12**. On structured rules, a date and status check stopped all 48 missing or ambiguous cases before generation. [See the trade-offs](results/temporal/REPORT.md) or [change dates and versions offline](results/temporal/review.html).
 
 [Full scorecard and every prediction](results/REPORT.md) · [Cases](data/cases.json) · [Notes](data/notes.json) · [Method](#method) · [Reproduce](#reproduce)
 
@@ -75,6 +77,7 @@ python3 pointer_score.py --check
 python3 example_score.py --check
 python3 bridge_score.py --check
 python3 order_score.py --check
+python3 temporal_score.py --check
 python3 inspect_case.py a23
 python3 inspect_case.py a05 --method bm25
 python3 report.py
@@ -84,7 +87,7 @@ python3 benchmark.py --out run/lexical
 
 The tests and offline checks rebuild the four lexical rankings, verify both fusion rankings using the recorded dense order, check that each reader saw the correct top five and rescore all outputs. The last command times the lexical methods alone. The report and chart commands regenerate the tracked summaries from the saved logs.
 
-See [Experiment 3](EXPERIMENT-3.md#reproduce) for the optional second model and JSON prompts and [Experiment 4](EXPERIMENT-4.md#reproduce) for sentence numbering and example changes. [Experiment 5](EXPERIMENT-5.md#reproduce) reuses both readers on the new fixture. [Experiment 6](EXPERIMENT-6.md#reproduce) runs paired edits and deletions with the same readers. [Experiment 7](EXPERIMENT-7.md#reproduce) swaps whole sentences within those edited notes.
+See [Experiment 3](EXPERIMENT-3.md#reproduce) for the optional second model and JSON prompts and [Experiment 4](EXPERIMENT-4.md#reproduce) for sentence numbering and example changes. [Experiment 5](EXPERIMENT-5.md#reproduce) reuses both readers on the new fixture. [Experiment 6](EXPERIMENT-6.md#reproduce) runs paired edits and deletions with the same readers. [Experiment 7](EXPERIMENT-7.md#reproduce) swaps whole sentences within those edited notes. [Experiment 8](EXPERIMENT-8.md#reproduce) varies rule status, validity periods and edit dates.
 
 The replay tests cover CPython 3.11–3.14. The lexical scorers add term scores in query order to preserve the original 3.11 rounding behavior. A change in floating-point summation affected three rankings below the top five. The stored predictions, timings and scores are unchanged.
 

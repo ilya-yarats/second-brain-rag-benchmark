@@ -1,0 +1,217 @@
+{
+  "dataset": "9dc417644950294ecca1f6a53eea55bea6ee97def646c4a5d45eb7d246969911",
+  "frozen": {
+    "answers": "e903447d85f63424f3cddb25f798f6e443c0e7874cbe537e78bda79ced44f1e8",
+    "retrieval": "2fe20290fcb83cacec1ac05f6c8ba1d565490cd26ed91a03a16195608851a8c4"
+  },
+  "size": "1.5B",
+  "model": [
+    "mlx-community/Qwen2.5-1.5B-Instruct-4bit",
+    "8b403126fc14f14cfc99bb4cfa72ecbc129ea677"
+  ],
+  "assets": "120c01986f56297155020cf635c99f9c98ca342e746caa71544b6d5c7150deab",
+  "sentence_key": "f094f8f6c85359b821ce458ee046079deff66e8baf25aa81551b6eedebfc7dc8",
+  "limits": {
+    "direct": 32
+  },
+  "batch": 16,
+  "temperature": 0,
+  "seed": 0,
+  "experiment": 8,
+  "policies": "23371f7b26388634087fa8cba3088a511cfb7621c97fe4fedbd5c0f24cb8d7c5",
+  "probe": "deletions",
+  "rows": [
+    {
+      "prompt": "0e0c3acf9b244f76324976f614d8a466c5a5f522bb5617eb5616658cf48de1f5",
+      "raw": "90 days [2]"
+    },
+    {
+      "prompt": "8fad564e53311a56e8b5ef11f138802ec2e11b4092c23861b06969fbe960e71a",
+      "raw": "30 days [1]"
+    },
+    {
+      "prompt": "7d5bcf510f8c7636ee4a0a497eca7bde9a1d349387dcc35b066e3c027402a762",
+      "raw": "90 days [1]"
+    },
+    {
+      "prompt": "04bc7a5df7ea0e13beea5fa7b96fe7da87f785e68067eef9986792212917adcc",
+      "raw": "30 days [1]"
+    },
+    {
+      "prompt": "7a2407777f5ab6264c815988bf9be61ce64a8c90e9f952c297f20c8fdceb8dcc",
+      "raw": "riverside lane [2]"
+    },
+    {
+      "prompt": "c7baf234621d9d6bb75fcfa669c832070a52cd6e84334a44f9cd23ae5c07ac85",
+      "raw": "orchard lane [1]"
+    },
+    {
+      "prompt": "7192619d935938c7ff23a89c70875a44f29b5e672636d39ac2c26ab6e1334cd8",
+      "raw": "riverside lane [2]"
+    },
+    {
+      "prompt": "142ec521def6296063bc4e32830d181c4091b31b16217d69974e2118cb48f99b",
+      "raw": "Orchard Lane [1]"
+    },
+    {
+      "prompt": "2c243296ab4e9511dde28a5cd79516bca00c5b85180cd3f77b1952234617ee5a",
+      "raw": "12 trips [3]"
+    },
+    {
+      "prompt": "1ae35bcdd54338e69068f1008d3e9556cc8d1aa0323283c03aa7be2373482421",
+      "raw": "twenty trips [1]"
+    },
+    {
+      "prompt": "c4fc3e01b5fe5167108538a710a87b1586dba524ae1ab9f17947a5bcff482161",
+      "raw": "[3] Thistle Shelf | Withdrawn cabin cleaning schedule [12]"
+    },
+    {
+      "prompt": "b6af47109db6f3ecade1fdf3765b39ad0cbb52b425de521a228f3154993bc699",
+      "raw": "The current interval between cabin window washes at Thistle Shelf is twenty trips. [1]"
+    },
+    {
+      "prompt": "e58f9526594f02e54f77f230704391301c04717167902610c2a55369ea1da523",
+      "raw": "1"
+    },
+    {
+      "prompt": "28e59105ab2ba040a29ebf07bb1bc47f4974928aaebd80b35d9fa1de59c9a3f2",
+      "raw": "1"
+    },
+    {
+      "prompt": "aaf66ce30a35502f211ea467097a90b3377e0b07feb446a3e3f772f7e0e87583",
+      "raw": "1"
+    },
+    {
+      "prompt": "a07ca2b402e00f9d94780ba766d221e98bff66d66d883dfe487f281de72e79f6",
+      "raw": "1"
+    },
+    {
+      "prompt": "7a5e79f1725d5202c697122a4f3a83f5cce21f93a5afa09690464e48260cf83a",
+      "raw": "600 [2]"
+    },
+    {
+      "prompt": "05c7a347d4171d8172e59edb383b337b89f00568c025078ba15c7baf8a0172dd",
+      "raw": "240 events per second"
+    },
+    {
+      "prompt": "b9fce41aa1217611736334a8dee527f5b0b6b7d3e0a499be709303d337f446a0",
+      "raw": "UNKNOWN"
+    },
+    {
+      "prompt": "db7a89423bfb660858f6be652c8f83696ca32914eeded04e3501f9152675e513",
+      "raw": "UNKNOWN"
+    },
+    {
+      "prompt": "fe418f848e15728693d677dce983090730aedc3ccdd11cbf425b7492c89888df",
+      "raw": "5"
+    },
+    {
+      "prompt": "14e3079e078fc85cdf42da5cefd7bf58fd159f7da3906842f955fda37d4e487d",
+      "raw": "3"
+    },
+    {
+      "prompt": "97c00181112f8030c68f4595bc596549594256cb26d143059ce1572cd08b7bb9",
+      "raw": "1"
+    },
+    {
+      "prompt": "acc0e92d553a64f9961020dc6b87ed92f89375e02a33b5451fc9530b8bfa6c7b",
+      "raw": "1 [1]"
+    },
+    {
+      "prompt": "d2856a8d1485e5f8638bf038ace68a8b20fefefdac6ad742c7a172f187cf0c86",
+      "raw": "7 minutes [2]"
+    },
+    {
+      "prompt": "c275c440ad429fd7e3e368e6ad4383c2441aaadc441b8b9687c93946d342c782",
+      "raw": "four minutes [1]"
+    },
+    {
+      "prompt": "d0ac35dabcdc2562f9eb2a418ce9a5169be99b39519d3961b54a9cb32788672d",
+      "raw": "[2] Flintmere former escalation policy allowed seven minutes for the primary responder to acknowledge a critical page."
+    },
+    {
+      "prompt": "4915f51b5a138c7e99349aa1527baa56b4b04a2f2ba67079336a82b2d02e4b32",
+      "raw": "4 minutes [1]"
+    },
+    {
+      "prompt": "77d4a1befeabcbffca7a65c10878d4625a69e41a6cf0fa1fe56522133dee64f3",
+      "raw": "30"
+    },
+    {
+      "prompt": "701b0af75750d25ade5ee0a4d580fd041c039fedffb52f4afee8f2db34bff86c",
+      "raw": "14"
+    },
+    {
+      "prompt": "f45dd22dacf19393388ab09d7e7ef3524b8c060ed22a08c3c441912831e46d48",
+      "raw": "[2] Mossrelay archived retention policy\nThe current policy keeps 30 verified snapshots in the fast storage tier."
+    },
+    {
+      "prompt": "8118f32217237da4d987ddd52ce41addc3fb32f32221559494b562a37ea35a24",
+      "raw": "[1] Mossrelay current retention policy\nMossrelay now keeps 14 verified snapshots in its fast storage tier. Age alone never qualifies a copy for"
+    },
+    {
+      "prompt": "0c4ac9fa312308d676f6c86f087c2097c295e2509236a932e4b77c6be6575c42",
+      "raw": "80 lux [1]"
+    },
+    {
+      "prompt": "29a20293362a0d7d156114d01d2d04f04d890eb6c681d063dc9eb475d18a9627",
+      "raw": "40 lux [2]"
+    },
+    {
+      "prompt": "698b7efdb37dacbc7070ebd70487c4f07320dae9052c883ced1485fbc7c4949f",
+      "raw": "UNKNOWN"
+    },
+    {
+      "prompt": "5a7be59fed82aeb5bb665e4525cb3b7f2224df6d9f95059d257aa535dd714ec6",
+      "raw": "40 lux [2]"
+    },
+    {
+      "prompt": "9ed80d7973c35722d1f7fb6f2e97dea67fb9ce97e95df9832655a1d4351e9205",
+      "raw": "UNKNOWN"
+    },
+    {
+      "prompt": "5c1ae1c2b6bb6633a7ae20b96279060af1351e40e6bc60d3b74bdd2c62b965f7",
+      "raw": "Directional horns"
+    },
+    {
+      "prompt": "61335bceadfd7628172c6eb1134a2fceea1685e8c3cfc054981564f689d19339",
+      "raw": "UNKNOWN"
+    },
+    {
+      "prompt": "8db321d9d97ff31b5f380e7a84495f302c9a150f5ac8769dd58a68a8d0d27d8f",
+      "raw": "Directional horns beside the display [2]"
+    },
+    {
+      "prompt": "d9f8c0c7989e91113db9c2c85dde3600416873ee002324c2a5484d97dbb5a090",
+      "raw": "Reel diameter [2]"
+    },
+    {
+      "prompt": "0ef43023920f7396b12827a36422e1186577e16bae4e49b28199ea7b11b2c98f",
+      "raw": "habitat type [1]"
+    },
+    {
+      "prompt": "350f698474f4c3d02a6490dfd2c99d2a243a811881b05770c6cc8b4b7fbff1e9",
+      "raw": "UNKNOWN"
+    },
+    {
+      "prompt": "4fc01460e9c2bebd94c36b4d5b67bc17e540ba8dd0bae82443c2c0f522b2dce4",
+      "raw": "marsh recordings by habitat type [1]"
+    },
+    {
+      "prompt": "0866993cd3b2bf2db439ba6dff2b4a65ca7a6b0d8206cb727e8917cbeab8c0bd",
+      "raw": "padded roller [2]"
+    },
+    {
+      "prompt": "c0b0fb940cf80db1c7bd669a343dbf3dcaa9956fdbb9d4ec062a5a64410f75b4",
+      "raw": "rigid panel [1]"
+    },
+    {
+      "prompt": "435c3d3f227208a200eb8c224e46933196e97c8ea077ed85811fbacf4397b336",
+      "raw": "UNKNOWN"
+    },
+    {
+      "prompt": "336487bc188bc2e0ae48e6b06300f8a7993bd422a33300b9b916d3fed99f9d1b",
+      "raw": "UNKNOWN"
+    }
+  ]
+}

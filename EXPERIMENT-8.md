@@ -1,5 +1,38 @@
 # Experiment 8 · When was the rule in force?
 
+[Full results](results/temporal/REPORT.md) · [Compare the actual answers offline](results/temporal/review.html) · [All counts and paired changes](results/temporal/metrics.json)
+
+## Findings
+
+On the original five notes both direct readers mentioned the current value in all 12 cases. Only 4 of 12 answers on 1.5B and 2 on 3B matched both the short reference text and the exact source. All 24 raw answers reproduced the earlier run. The most revealing change was to remove the active version and leave the archived text and three distractors in place.
+
+In this additional deletion test, **1.5B returned the retired value on 10 of 12 questions and 3B on 4 of 12**. The smaller reader gave one clean refusal and one unsupported number. The larger one gave six clean refusals and two UNKNOWN replies with citations. Removing only the retired record preserved all 12 current values on each reader.
+
+An exploratory check withheld a proposal found only in records with retirement keywords. That raised clean refusals to 11 and 10 respectively when the current version was missing. It also blocked one correct value per reader on both sets with the active rule present. In [Cinder Loop](results/temporal/review.html#case=a04&model=1.5B&arm=original&order=orig&method=direct) the current paragraph mentions expired recordings and the former policy that it replaces. A word anywhere in a document is a poor indicator of the status of every sentence.
+
+**A date can change the right answer without changing the documents.** At Flintmere, the deadline was seven minutes through 30 June and four minutes from 1 July. Both direct readers gave those values in the original order. When the new rule started one day later, the question about 1 July had no supported answer. Both readers still gave four minutes. The 3B response cited both versions. [Inspect this gap](results/temporal/review.html#case=b16&model=3B&arm=gap&order=orig&method=direct).
+
+| Qwen2.5 direct | Status switch /12 | Boundary dates /12 | Interior dates /12 |
+|:--|:--|:--|:--|
+| 1.5B | 6 text, 2 joint, 12 value | 5 text, 0 joint, 11 value | 0 text, 0 joint, 0 value |
+| 3B | 3 text, 0 joint, 9 value | 2 text, 0 joint, 8 value | 0 text, 0 joint, 0 value |
+
+Each cell counts questions that passed in **all four presentations**. Joint requires both exact text and the correct citation. Value is a looser diagnostic for the expected candidate, even in longer answers. For example, “4 minutes” matches the value of “four minutes” but fails exact text. “4 mins” fails both checks because the value recognizer does not expand abbreviations. Four filtered presentations on 3B reuse that one response. The scores preserve this limitation.
+
+The boundary dates appear verbatim in the records. When the question moved to 17 March and 17 October, both readers lost every four-way value pass. They still gave the expected value on 20 and 24 of 48 individual presentations respectively. This shows sensitivity to the particular dates. The underlying mechanism remains open.
+
+In a follow-up on the interior dates, the unchanged guided instruction gave zero four-way value passes on each reader. The existing date filter yielded **11/12 and 9/12**. With one eligible document, each filtered result was used in both orders. Exact text passed on 6 and 4 questions, respectively. Requiring the generated citation as well reduced these figures to **1 and 0**. For 3B, even the individual strict joint count slipped from 5 to 4 of 48 despite much better value selection. [Inspect 17 March at Flintmere](results/temporal/review.html#case=b16&model=1.5B&arm=mid_before&order=orig&method=gate).
+
+**Edit dates are a weak signal here.** Changing only the obsolete document's edit timestamp changed just one of 24 normalized direct answers per model. On [Thistle Shelf](results/temporal/review.html#case=a16&model=3B&arm=edited&order=orig&method=direct) the 3B reader switched from 20 trips to the expired 12 trips. The time of the edit had no bearing on the question. This is one observed failure, too little evidence to claim a systematic preference for recently edited records.
+
+### What helped
+
+- **Instructions had different costs.** On the 48 missing or conflicting cases the longer temporal instruction increased clean refusals from 2 to 31 on 1.5B, while reducing target mentions from 117 to 44 across 120 answerable presentations. On 3B refusals fell from 9 to 3. Its joint passes on answerable presentations rose from 19 to 31. There is no consistent gain across readers.
+- **Checking validity before generation prevented unsupported choices.** The program selected the sole applicable record for every answerable controlled input. It stopped all 48 unsupported cases per size before inference. On the 120 answerable presentations, strict joint passes rose from 44 to 50 on 1.5B and from 19 to 22 on 3B. Some inputs repeat after filtering. This tests the system with clean, explicit metadata.
+- **Keep the selected record ID.** Even with just one visible rule, the readers cited an unseen rank on 5 and 6 of 48 distinct filtered inputs respectively. A separate program attribution, restricted to normalized spans in the eligible rule body, gave 28 and 16 exact text-plus-source matches versus 20 and 9 with the generated citations. Report such a reference as supplied by the system. A span alone cannot verify the meaning of an answer.
+
+For versioned records, group versions by policy, check the validity interval on the requested date and require a unique match or a defined precedence rule. Keep the source ID with the selected evidence. For ordinary paragraphs the open question is how reliably to recover those fields. A keyword warning can flag the very paragraph that announces a change. These results use short synthetic policies and known questions. They do not estimate performance on unseen archives.
+
 ## Protocol frozen before generation
 
 Start at local revision `35bcfd8`. In Experiment 7 the word-overlap selector chose a rule in every one of 12 retirement probes. That probe tested selection alone. This study measures the actual readers on versioned policies. All records are synthetic. There is no retrieval change, external judge, private collection or change to the default reader.
