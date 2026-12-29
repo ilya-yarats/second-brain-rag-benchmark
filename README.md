@@ -2,6 +2,8 @@
 
 **When a retrieval system finds every source, can a small model use the evidence?**
 
+**[Series conclusion · 200 new questions, 450 new documents](EXPERIMENT-13.md)** Ordinary local RAG returned **10/140** correct answers with exactly the right notes. Replacing only the references raised that to **44/140**. Preparing the evidence and reassigning references reached **71/140** before the final check. The combined system kept **31/140** and abstained on all **60/60** questions with missing or conflicting evidence. It failed the predeclared answer-retention test. Keep the ordinary reader as the reference and treat the prepared answers as drafts for inspection. [Compare every case offline](results/capstone/review.html) · [Scores, costs and paired differences](results/capstone/REPORT.md).
+
 The original fixture has seven retrievers, 60 linked notes and 72 questions. Two retrievers supply the contexts for 144 original answers and follow-up experiments with local Qwen readers. Experiment 5 uses 120 new notes and 192 new questions. Experiments 6 and 7 revisit the original 12 two-source questions. Experiment 8 tests the original 12 questions with competing rule versions. Experiment 9 adds 60 paragraphs split between development and held-out testing. Experiment 10 reuses the original 72 questions and the saved sentence-mode answers from Experiment 4. Experiment 11 checks citation pairs from Experiment 10 and adds 20 new questions with competing reports. Experiment 12 compares wording changes on 16 new questions. The benchmark includes a compatibility check against the [Second Brain starter](https://github.com/ilya-yarats/building-a-second-brain/tree/a7b49faf051ff9d1cae6395985baf191b19a35bd) and runs entirely on fictional data.
 
 **Hybrid search retrieved all required notes for 59 of 60 answerable questions.** The reader matched the reference answer on **26/60** and cited every required note on **22/60**. Only **16/60** passed both the text and exact citation checks. [See where the two scores diverge](results/audit.md#answer-match-and-citation-completeness).
@@ -90,6 +92,7 @@ python3 prose_score.py --check
 python3 posthoc_score.py --check
 python3 verify_score.py --check
 python3 meaning_score.py --check
+python3 capstone_score.py --check
 python3 inspect_case.py a23
 python3 inspect_case.py a05 --method bm25
 python3 report.py
@@ -99,7 +102,7 @@ python3 benchmark.py --out run/lexical
 
 The tests and offline checks rebuild the four lexical rankings, verify both fusion rankings using the recorded dense order, check that each reader saw the correct top five and rescore all outputs. The last command times the lexical methods alone. The report and chart commands regenerate the tracked summaries from the saved logs.
 
-See [Experiment 3](EXPERIMENT-3.md#reproduce) for the optional second model and JSON prompts and [Experiment 4](EXPERIMENT-4.md#reproduce) for sentence numbering and example changes. [Experiment 5](EXPERIMENT-5.md#reproduce) reuses both readers on the new fixture. [Experiment 6](EXPERIMENT-6.md#reproduce) runs paired edits and deletions with the same readers. [Experiment 7](EXPERIMENT-7.md#reproduce) swaps whole sentences within those edited notes. [Experiment 8](EXPERIMENT-8.md#reproduce) varies rule status, validity periods and edit dates. [Experiment 9](EXPERIMENT-9.md#reproduce) recovers periods from ordinary paragraphs. [Experiment 10](EXPERIMENT-10.md#reproduce) selects evidence for frozen answers. [Experiment 11](EXPERIMENT-11.md#reproduce) verifies candidate answers against competing reports. [Experiment 12](EXPERIMENT-12.md#reproduce) changes wording while retaining the same two quantities.
+See [Experiment 3](EXPERIMENT-3.md#reproduce) for the optional second model and JSON prompts and [Experiment 4](EXPERIMENT-4.md#reproduce) for sentence numbering and example changes. [Experiment 5](EXPERIMENT-5.md#reproduce) reuses both readers on the new fixture. [Experiment 6](EXPERIMENT-6.md#reproduce) runs paired edits and deletions with the same readers. [Experiment 7](EXPERIMENT-7.md#reproduce) swaps whole sentences within those edited notes. [Experiment 8](EXPERIMENT-8.md#reproduce) varies rule status, validity periods and edit dates. [Experiment 9](EXPERIMENT-9.md#reproduce) recovers periods from ordinary paragraphs. [Experiment 10](EXPERIMENT-10.md#reproduce) selects evidence for frozen answers. [Experiment 11](EXPERIMENT-11.md#reproduce) verifies candidate answers against competing reports. [Experiment 12](EXPERIMENT-12.md#reproduce) changes wording while retaining the same two quantities. [Experiment 13](EXPERIMENT-13.md#reproduce) evaluates the integrated system on a fresh shared corpus.
 
 The replay tests cover CPython 3.11–3.14. The lexical scorers add term scores in query order to preserve the original 3.11 rounding behavior. A change in floating-point summation affected three rankings below the top five. The stored predictions, timings and scores are unchanged.
 
