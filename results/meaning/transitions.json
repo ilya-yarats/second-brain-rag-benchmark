@@ -1,0 +1,157 @@
+{
+  "lexical": {
+    "alias": {
+      "verdict_changes": 18,
+      "exact_gains": 2,
+      "exact_losses": 16,
+      "gains": [],
+      "losses": [
+        "s01",
+        "s02",
+        "s05",
+        "s06",
+        "s07",
+        "s08",
+        "s09",
+        "s11",
+        "s12",
+        "s13",
+        "s16"
+      ]
+    },
+    "rewrite": {
+      "verdict_changes": 1,
+      "exact_gains": 1,
+      "exact_losses": 0,
+      "gains": [],
+      "losses": []
+    }
+  },
+  "direct1": {
+    "alias": {
+      "verdict_changes": 4,
+      "exact_gains": 0,
+      "exact_losses": 0,
+      "gains": [],
+      "losses": []
+    },
+    "rewrite": {
+      "verdict_changes": 4,
+      "exact_gains": 1,
+      "exact_losses": 0,
+      "gains": [],
+      "losses": []
+    }
+  },
+  "parts1": {
+    "alias": {
+      "verdict_changes": 4,
+      "exact_gains": 1,
+      "exact_losses": 2,
+      "gains": [],
+      "losses": [
+        "s08",
+        "s09"
+      ]
+    },
+    "rewrite": {
+      "verdict_changes": 7,
+      "exact_gains": 3,
+      "exact_losses": 1,
+      "gains": [
+        "s16"
+      ],
+      "losses": []
+    }
+  },
+  "direct3": {
+    "alias": {
+      "verdict_changes": 8,
+      "exact_gains": 2,
+      "exact_losses": 2,
+      "gains": [],
+      "losses": []
+    },
+    "rewrite": {
+      "verdict_changes": 10,
+      "exact_gains": 1,
+      "exact_losses": 0,
+      "gains": [],
+      "losses": []
+    }
+  },
+  "parts3": {
+    "alias": {
+      "verdict_changes": 0,
+      "exact_gains": 0,
+      "exact_losses": 0,
+      "gains": [],
+      "losses": []
+    },
+    "rewrite": {
+      "verdict_changes": 0,
+      "exact_gains": 0,
+      "exact_losses": 0,
+      "gains": [],
+      "losses": []
+    }
+  },
+  "direct_to_split_1": {
+    "plain": {
+      "verdict_changes": 62,
+      "exact_gains": 26,
+      "exact_losses": 17,
+      "gains": [
+        "s03",
+        "s05",
+        "s08",
+        "s09"
+      ],
+      "losses": []
+    },
+    "alias": {
+      "verdict_changes": 59,
+      "exact_gains": 24,
+      "exact_losses": 16,
+      "gains": [
+        "s03",
+        "s05"
+      ],
+      "losses": []
+    },
+    "rewrite": {
+      "verdict_changes": 59,
+      "exact_gains": 25,
+      "exact_losses": 16,
+      "gains": [
+        "s03",
+        "s05",
+        "s16"
+      ],
+      "losses": []
+    }
+  },
+  "direct_to_split_3": {
+    "plain": {
+      "verdict_changes": 80,
+      "exact_gains": 16,
+      "exact_losses": 29,
+      "gains": [],
+      "losses": []
+    },
+    "alias": {
+      "verdict_changes": 80,
+      "exact_gains": 16,
+      "exact_losses": 29,
+      "gains": [],
+      "losses": []
+    },
+    "rewrite": {
+      "verdict_changes": 80,
+      "exact_gains": 16,
+      "exact_losses": 30,
+      "gains": [],
+      "losses": []
+    }
+  }
+}

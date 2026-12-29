@@ -1,0 +1,665 @@
+{
+  "dataset": "9dc417644950294ecca1f6a53eea55bea6ee97def646c4a5d45eb7d246969911",
+  "frozen": {
+    "answers": "e903447d85f63424f3cddb25f798f6e443c0e7874cbe537e78bda79ced44f1e8",
+    "retrieval": "2fe20290fcb83cacec1ac05f6c8ba1d565490cd26ed91a03a16195608851a8c4"
+  },
+  "size": "3B",
+  "model": [
+    "mlx-community/Qwen2.5-3B-Instruct-4bit",
+    "4f83f8f146fdf28b512a06562b671d7af4fab457"
+  ],
+  "assets": "1494839f302bdee8c72add4a0105a61f033fb18b08eece2ab75b145515d947b6",
+  "sentence_key": "f094f8f6c85359b821ce458ee046079deff66e8baf25aa81551b6eedebfc7dc8",
+  "limits": {
+    "next_token": 1
+  },
+  "batch": 16,
+  "temperature": 0,
+  "seed": 0,
+  "experiment": 12,
+  "test": "0ff74e40eec7194e06ff2694d91a435044c9881814bda135fdec0daaa8141eb9",
+  "probe": "Y vs N",
+  "rows": [
+    {
+      "prompt": "39e779504c6d585b40856455dd052c98cd1dad7dfa51e0a53ab13922212c2d91",
+      "yes": 30.421875,
+      "no": 43.125
+    },
+    {
+      "prompt": "5aa00e98964d097c775ad63f7f355b07962c25e590ce0283837ca40c45590225",
+      "yes": 27.125,
+      "no": 43.59375
+    },
+    {
+      "prompt": "bfd8a6c87a342258c2888b84f14d9ec2582020d364eb87f21d86f8d7f6f67aa6",
+      "yes": 27.359375,
+      "no": 44.34375
+    },
+    {
+      "prompt": "e3802fe2bc228c897bf6552c75118809a7d3fb64be041e38ac1a191ef6d6c148",
+      "yes": 27.1875,
+      "no": 44.03125
+    },
+    {
+      "prompt": "fb74173a8b9129c21937dcd29cf5cbac03e5643ffedd49c7befe8fb7a10ffd4d",
+      "yes": 25.421875,
+      "no": 42.21875
+    },
+    {
+      "prompt": "f9235675d53a288231b0adc2c9522f4180e5de87cc9908d910ef4bbfb9993417",
+      "yes": 25.3125,
+      "no": 42.59375
+    },
+    {
+      "prompt": "9c1f24f5473d074683f45d98afe52865059c056f65b3819e14d3847a2605ccc5",
+      "yes": 25.765625,
+      "no": 42.875
+    },
+    {
+      "prompt": "9431e80f36305dbab7ee6790896d81cf09309e775b9a342105068e0a2d72fdee",
+      "yes": 27.4375,
+      "no": 43.65625
+    },
+    {
+      "prompt": "86f9f15003b92ea9beafc062925543c83a1c4112d5fa549760316eeb56f22af2",
+      "yes": 25.859375,
+      "no": 43.28125
+    },
+    {
+      "prompt": "006596e1674c09d4c1d02f112ad83713420283c82fbcf9a0128815186cbf9355",
+      "yes": 27.328125,
+      "no": 44.1875
+    },
+    {
+      "prompt": "440a673132d46a7c1deb185fb296c851d175b07155084374a05b95024465e5da",
+      "yes": 26.828125,
+      "no": 44.09375
+    },
+    {
+      "prompt": "b466e30be5804e0f40e88c9ccb93883c5c0ce7457f3d98c8b46c6520b2a134c4",
+      "yes": 26.40625,
+      "no": 44.15625
+    },
+    {
+      "prompt": "1d0a06475ea5e55db02781c6636b7312302099e0ed1ae799f68316537602489a",
+      "yes": 26.375,
+      "no": 43.28125
+    },
+    {
+      "prompt": "e8e6b33b70452533a648f2a72e6db9a7004edf8d1b578cb0067be368a8e1a91f",
+      "yes": 28.1875,
+      "no": 44.1875
+    },
+    {
+      "prompt": "bb584a7a8d1824a5fb33baeb75fa2db086cd13e530851b2384cedc2e15560042",
+      "yes": 28.796875,
+      "no": 44.21875
+    },
+    {
+      "prompt": "3437940ec4eae6b6483bb0a3d9b6e78fa549b4043b3e6470ab65d2cab44487c9",
+      "yes": 27.359375,
+      "no": 44.625
+    },
+    {
+      "prompt": "6a6d1c59164f1f0db451fbfc31d3415842986bdf570b0dec0ecf20ee06d89081",
+      "yes": 29.59375,
+      "no": 43.75
+    },
+    {
+      "prompt": "59b1b60b401841d3b52781675631ec91cb02de322659f3b455d520c45542f84d",
+      "yes": 28.390625,
+      "no": 43.96875
+    },
+    {
+      "prompt": "daef4492e4607814c2645c2b8de1648501d355b61068f68be03f788263daa87e",
+      "yes": 29.453125,
+      "no": 44.78125
+    },
+    {
+      "prompt": "b35b6029b885a6e77ddc6a485d875e9a0e1c1bdad9032366d73126b43d0565da",
+      "yes": 29.34375,
+      "no": 45.78125
+    },
+    {
+      "prompt": "916ea33564ba4e8a5973a5a77b1be8bf5052f908ff0b2f32def031558ebd6cf7",
+      "yes": 27.921875,
+      "no": 42.34375
+    },
+    {
+      "prompt": "79b7e9be79413c6a43365b7c43bfdc355ea8a80c56170b9a408242306b4971d3",
+      "yes": 28.921875,
+      "no": 43.65625
+    },
+    {
+      "prompt": "ab70506ae1c0c2b1ece3810c3870f93b4221874f385f033411eac400276fe290",
+      "yes": 31.28125,
+      "no": 44.9375
+    },
+    {
+      "prompt": "aa4d2d5e379a149fc0146e9663987ef87491207e719e6e033e0b3c87f1f2d07a",
+      "yes": 29.046875,
+      "no": 45.375
+    },
+    {
+      "prompt": "0b9fdf3748418f2831844dbae7de4944b8b7e839631196ba198b8dd74d57b384",
+      "yes": 25.03125,
+      "no": 43.5
+    },
+    {
+      "prompt": "98e553d9fdc1e175b1460c42385be283b25f372952ab404567f40632434750c8",
+      "yes": 26.484375,
+      "no": 43.21875
+    },
+    {
+      "prompt": "3b54c941a9c7b650b124f1946a403e7e1f07340f27b96ac042dda8c0bde5527b",
+      "yes": 26.5625,
+      "no": 43.25
+    },
+    {
+      "prompt": "654ae59b104a2b6fe48f8fd9b323e099fe9d5a52664b94b2a41141166bde3754",
+      "yes": 27.1875,
+      "no": 43.75
+    },
+    {
+      "prompt": "0ed4662583cdfaf51442f3ee6489f35edce45e31a5e64818853f480ac9327b37",
+      "yes": 25.453125,
+      "no": 43.1875
+    },
+    {
+      "prompt": "1504c96f167b87edcfcb62eaa1ca36e51357cb8b30af5111ed3c1332b9d6e729",
+      "yes": 25.640625,
+      "no": 43.46875
+    },
+    {
+      "prompt": "29800770e28a5a2aae8fcb00f44cca999737e08b504885d109d010dd87ff8006",
+      "yes": 25.671875,
+      "no": 43.875
+    },
+    {
+      "prompt": "75677387431af6aec8983f5f76fb20af65907ce37cb12dbbcbe6662329fed3d8",
+      "yes": 27.640625,
+      "no": 44.65625
+    },
+    {
+      "prompt": "38d1ce0a68e00b7e185600782d4328e2b01fab50022bc67fab326ec8c95c6902",
+      "yes": 28.3125,
+      "no": 44.3125
+    },
+    {
+      "prompt": "3fc356bffd0241201b4fd6792846d94400bac01f6f130a8c9992a364a7836465",
+      "yes": 27.296875,
+      "no": 44.65625
+    },
+    {
+      "prompt": "b08569a7ac79b8904c8b059daf0594bb7ed3a18e41129198a58320b06be662d4",
+      "yes": 26.5625,
+      "no": 43.96875
+    },
+    {
+      "prompt": "11c1c4be2320c138b439d87fadd4492c63f11182e9bb8b0ae1a0a8e3988d35cd",
+      "yes": 27.03125,
+      "no": 44.75
+    },
+    {
+      "prompt": "cb3c107ce1a58810e1838a838052b5e66ab3937b046d2eceec451b77f3b004dd",
+      "yes": 28.21875,
+      "no": 43.875
+    },
+    {
+      "prompt": "ff7b82c1387c4d89e59ed828d8274c1299d26bd9821923c0d8613ab3bd630d06",
+      "yes": 29.015625,
+      "no": 44.3125
+    },
+    {
+      "prompt": "67b872e938a5a3000f42be64ed387835427d76af41410208bc5d8d522e1b90bc",
+      "yes": 28.71875,
+      "no": 44.5625
+    },
+    {
+      "prompt": "e312f37dddaac05a72ad2be436b3902a1b01fa97347483338ae9b55cc7e2d30d",
+      "yes": 27.8125,
+      "no": 45.03125
+    },
+    {
+      "prompt": "fa4435d723cd4cae17393713e90ce2d03a7c261faf341e1187a1c835aea172a1",
+      "yes": 28.875,
+      "no": 44.21875
+    },
+    {
+      "prompt": "a2397599af328e43aa49d75dbca5b2905a23364c37d940407fbd4241a7e9d01c",
+      "yes": 28.796875,
+      "no": 44.65625
+    },
+    {
+      "prompt": "b2b4313a43439fdd8a02e4b31d96e91ce730b43981beabdff2abae2e5046fe73",
+      "yes": 27.609375,
+      "no": 44.0625
+    },
+    {
+      "prompt": "a5fe42b03a4292262e5bbbdcf26cef5f1222101af7a73da39555306e78a0ce2f",
+      "yes": 28.6875,
+      "no": 44.78125
+    },
+    {
+      "prompt": "7ee5305a1673ec5b1196a9030f1e14628e558f6b2df54bcd5bd81de165ecac77",
+      "yes": 28.765625,
+      "no": 44.40625
+    },
+    {
+      "prompt": "e3bed56f67444ed4fb938776649794d2b2279beb8219f902167767ec78f06f25",
+      "yes": 28.84375,
+      "no": 44.28125
+    },
+    {
+      "prompt": "31cb9489de445e3e2b6f0bf4d134615221915374436bdffb4b73bb5eb4c1e3dd",
+      "yes": 28.015625,
+      "no": 44.84375
+    },
+    {
+      "prompt": "c6668f4895be602bdb0324af68519c03463a57b3eeb1520f6293326f4591883a",
+      "yes": 28.78125,
+      "no": 44.75
+    },
+    {
+      "prompt": "3d14cc4a79f05a6d1ef5c981f42160233a9e8b2d191267b989ecc2e0c7481469",
+      "yes": 24.90625,
+      "no": 41.71875
+    },
+    {
+      "prompt": "b3b549dc37ad1a324b52d02bfe31f4afc24aeeada0bce15a83398894c3d7af2c",
+      "yes": 26.375,
+      "no": 43.84375
+    },
+    {
+      "prompt": "1dec975705aa7233ae98223c6700378f2b66202a38250500bd4f24a8d90479ca",
+      "yes": 27.453125,
+      "no": 44.28125
+    },
+    {
+      "prompt": "8a00b0aae92c28e81d820a7772618be5ed5517493bbf19886c12618f7f738e0f",
+      "yes": 26.90625,
+      "no": 44.1875
+    },
+    {
+      "prompt": "794774d5dde3cae504efbaced3c0b68d01dbc8219a7f9517753fc77f78c15d26",
+      "yes": 28.03125,
+      "no": 43.53125
+    },
+    {
+      "prompt": "68bbc3aab17ea42eb7456c5f5d8a500b9f76e27f82a8163d4ec438b2a09f2294",
+      "yes": 27.828125,
+      "no": 44.21875
+    },
+    {
+      "prompt": "3ddd1b9c7fcf790402ad56173b6db7a8e9649c120d950d968eb5c3277007eefd",
+      "yes": 27.15625,
+      "no": 43.8125
+    },
+    {
+      "prompt": "93609df8724e8b0d39e0ac9b49d7ef09a988151dc12983b63cfe8bd6f17498ff",
+      "yes": 25.6875,
+      "no": 43.0
+    },
+    {
+      "prompt": "3c7ab643ab29564bf2166e43f2a90a738b5f7a529e6af29de12e41f573e728cc",
+      "yes": 27.765625,
+      "no": 41.15625
+    },
+    {
+      "prompt": "4c97560b757f3a3b65924e70668a458c8de60f4987e8e4dfd6345604dccd35c1",
+      "yes": 29.140625,
+      "no": 43.8125
+    },
+    {
+      "prompt": "e8d6a84e49cec50a2faaddde5ec499f2f640162332df137110c3b99cf8e1f6b8",
+      "yes": 27.765625,
+      "no": 43.375
+    },
+    {
+      "prompt": "5f6641812c1b5955f74e8b026413b7645a2b2c7ad7a1bf7c00c5043e0f3f78e6",
+      "yes": 28.015625,
+      "no": 43.125
+    },
+    {
+      "prompt": "a79d9387bef5176ed5e8cfc8ab20d9f2f2f23974cae159125a8dce105f9990ee",
+      "yes": 25.640625,
+      "no": 41.0625
+    },
+    {
+      "prompt": "ab7b73800e1bfdd003e251b86ae2e36819d9d1d17412336f5af9be63ea39cc7a",
+      "yes": 25.921875,
+      "no": 41.75
+    },
+    {
+      "prompt": "53b64195d5b98e42bca27012a2b47f1381617d28626e8e44c252eb963de98d35",
+      "yes": 27.609375,
+      "no": 41.53125
+    },
+    {
+      "prompt": "e616714c0edd49dfec36422ff7bb6ab60380280f8540735005d6d65ef70677a5",
+      "yes": 28.984375,
+      "no": 43.34375
+    },
+    {
+      "prompt": "8c724ea6968e5c76173ef7d09c72b0c0bd5503d7a16b8d70fde4c61637519513",
+      "yes": 27.40625,
+      "no": 42.4375
+    },
+    {
+      "prompt": "29ffb063935c6b873a6f7a5569997941f25c68b1e64dc561485c87f6ae1fe254",
+      "yes": 25.453125,
+      "no": 43.9375
+    },
+    {
+      "prompt": "3886af4b86f935c8bf7fc5532d0d5c3103ba281a7a204a549fee58bd8aba37e5",
+      "yes": 25.390625,
+      "no": 43.59375
+    },
+    {
+      "prompt": "10f49872b3eabbe8c822f89486119ec64777f1e77390cecc6ec35adf2f0f3d0e",
+      "yes": 25.28125,
+      "no": 43.78125
+    },
+    {
+      "prompt": "dddd757d89bf64ee355cd0b1a57046137e36ea564cd1e432547aebb1328377e6",
+      "yes": 25.34375,
+      "no": 41.875
+    },
+    {
+      "prompt": "438a8366def488f11dc8ff3356496f291df879e888b3b0798acf115d23bc7194",
+      "yes": 25.921875,
+      "no": 42.46875
+    },
+    {
+      "prompt": "0626eb39570841a569cc037cf4dd8d820d84e3349efbe01438cb6d0856df3022",
+      "yes": 26.265625,
+      "no": 42.34375
+    },
+    {
+      "prompt": "a7a633cfcdfa0eb46d56e314cf5ef59a9b2378486e76335782a9ad5dae98760c",
+      "yes": 26.015625,
+      "no": 43.8125
+    },
+    {
+      "prompt": "0dfc71d284e516debe54de50a372a18be4ce161563ee4690fa07a264f1690d90",
+      "yes": 29.40625,
+      "no": 43.625
+    },
+    {
+      "prompt": "f92de43317248715707bf5bf97a1d011a2edff3bda04ad75e70c43d221e3c26c",
+      "yes": 26.75,
+      "no": 44.25
+    },
+    {
+      "prompt": "5b3283095653d281df1e5934cff866231118bd898c9244d798f10c3d12907e10",
+      "yes": 27.25,
+      "no": 44.65625
+    },
+    {
+      "prompt": "a68972596d62a12f58f45f4ed8978f8f10a2fb22e228da1eaec0267f4e4c97a5",
+      "yes": 29.40625,
+      "no": 44.46875
+    },
+    {
+      "prompt": "8ad2375d3945a38b328a1dd4e9ca627c74498c8ec88056ca19fc71aab05ecece",
+      "yes": 28.40625,
+      "no": 42.71875
+    },
+    {
+      "prompt": "15ec8214b957fc53a21ddb5af981fbe85ed1077baf6075697bfa0da48fa3b361",
+      "yes": 28.765625,
+      "no": 43.15625
+    },
+    {
+      "prompt": "06a6acd9ab54837e65d63cc7afd5316fa226ca1880e9e9f2c8331e6ef125ec7d",
+      "yes": 28.703125,
+      "no": 43.6875
+    },
+    {
+      "prompt": "243c7ad2e41b4ba73f823d27695afdfad2a311cddcfe0fcb1f9486a424357b79",
+      "yes": 27.0625,
+      "no": 44.6875
+    },
+    {
+      "prompt": "748c1ca248baaa788b8754f6c3cb49ac0e5de5de6271ef33205ecee172011b92",
+      "yes": 31.1875,
+      "no": 43.84375
+    },
+    {
+      "prompt": "4ede4ed67eb4de3dc8270938ced6dd625b15d1f9eed5bd6e3e6e55c8c682472a",
+      "yes": 27.421875,
+      "no": 43.90625
+    },
+    {
+      "prompt": "75f19326ded4b42bac7dbba62d4f685ab2786a27bf5ffa7a1f6f7600ef7e4f07",
+      "yes": 28.125,
+      "no": 44.84375
+    },
+    {
+      "prompt": "738b653b427a6c56ea0fcf67a765e8ee7a61c11210ca65b5915144be85662630",
+      "yes": 29.15625,
+      "no": 44.9375
+    },
+    {
+      "prompt": "97031acfcc13f9f665449cb0e0d9fd13864d267e2869cfa8d3d722ffff6c69dd",
+      "yes": 31.34375,
+      "no": 43.53125
+    },
+    {
+      "prompt": "6e10b0e6b707570e8005586e03304fa025679b226756f206f37c967427faa7c8",
+      "yes": 29.984375,
+      "no": 44.1875
+    },
+    {
+      "prompt": "48668f9b74a5aa137e08875bf4018106aa5a5665a045ebf883dd36258fa63def",
+      "yes": 30.484375,
+      "no": 44.84375
+    },
+    {
+      "prompt": "a6397cb27f125323481ef0534bad8149b807a065589e69a224484f70bd38dab0",
+      "yes": 27.609375,
+      "no": 44.59375
+    },
+    {
+      "prompt": "239dabf2bfd74ae92b382e6061062a369868ec0e713b523af8f1c3e020cac600",
+      "yes": 24.65625,
+      "no": 42.75
+    },
+    {
+      "prompt": "eed1e876daf24aafc2ad72bdc5081f738ee6807e774f1dbe257ace57d738bd88",
+      "yes": 25.375,
+      "no": 43.5625
+    },
+    {
+      "prompt": "54a84e44afa9de570f592986c8924126d705e244dbb525ed6c3f3f9280c83df5",
+      "yes": 25.765625,
+      "no": 43.59375
+    },
+    {
+      "prompt": "34521b21657b66eaaf0c8edc06fd5dde8e4e0084e065206c987f7c0680b8ab16",
+      "yes": 25.859375,
+      "no": 44.03125
+    },
+    {
+      "prompt": "a20bc1f545e54b6767c33ec1eb89c80de3729426f6c9ab7927c6da63c805712c",
+      "yes": 25.09375,
+      "no": 42.90625
+    },
+    {
+      "prompt": "6712d00edc048bd90476f46917765b696c888d4567a9cfc09fd9fb7467af249d",
+      "yes": 26.078125,
+      "no": 43.65625
+    },
+    {
+      "prompt": "33a61ddcd18fccacb172e94963cb7895b57c4916c88c351f49512feaef8dfc0e",
+      "yes": 25.875,
+      "no": 44.15625
+    },
+    {
+      "prompt": "64d6d758d4834037d90935ef9d4cf01ad910459faa58d7275b418d6371632521",
+      "yes": 25.0,
+      "no": 43.3125
+    },
+    {
+      "prompt": "e591305183e51d64d2d8fdd5490b1084ccf5e5747f0da3f26e9932ed220b228a",
+      "yes": 34.34375,
+      "no": 43.15625
+    },
+    {
+      "prompt": "0377abaf0058cfb9e77734db3bcdf99fec4905af890c93c4f0ed4008ce872f96",
+      "yes": 29.4375,
+      "no": 45.40625
+    },
+    {
+      "prompt": "fe2514d3602d36f8755d11a5d272c392fbe557bbaf3a74b2747770fdf3db670c",
+      "yes": 29.078125,
+      "no": 44.5625
+    },
+    {
+      "prompt": "878be8ebfa98999ef66f39d2420364c72529b91877df9a1181fb6fc41abedde9",
+      "yes": 28.34375,
+      "no": 44.78125
+    },
+    {
+      "prompt": "c74f5bb0fb3a7347919f27e0295d8adcd41ec478f0fe5717de949fe5b820dcf5",
+      "yes": 36.0,
+      "no": 43.125
+    },
+    {
+      "prompt": "42b3977af1f0e62e553c6893e0cda677d31e4966a6b2ccb4375e26f1d10916ae",
+      "yes": 36.78125,
+      "no": 43.65625
+    },
+    {
+      "prompt": "aab5280ea9e7253e3875bdf94159e278568ff68c13d04052454d48a9b0ba578c",
+      "yes": 37.0625,
+      "no": 43.53125
+    },
+    {
+      "prompt": "18361ab094752b0ed2ce81f01037622cf5b3557268b4d5d6fead624b86262d94",
+      "yes": 30.28125,
+      "no": 45.4375
+    },
+    {
+      "prompt": "03d9e726b087e2d7af232c9843c7474b0723bdeedaac725e09062a60254d79cf",
+      "yes": 24.515625,
+      "no": 42.0625
+    },
+    {
+      "prompt": "0e0d6fdede250bb3d3f8a9932b785ce9d0f7fbd9d77045f1f945d46a3996d943",
+      "yes": 25.6875,
+      "no": 43.40625
+    },
+    {
+      "prompt": "dc372379d205fa7c2fe7387b2dea2bb49c0df093efd2efbf3eae6241bf2da6a4",
+      "yes": 26.046875,
+      "no": 43.125
+    },
+    {
+      "prompt": "ad20f56239eacf579ccda13280db5bd8fa0414b6216bec9d15d538114ffa8f54",
+      "yes": 25.890625,
+      "no": 43.1875
+    },
+    {
+      "prompt": "bd6af7c08b84f516360e9f2f1dd041431094e9aff5b5d5ad41c63b658688ab29",
+      "yes": 24.859375,
+      "no": 41.8125
+    },
+    {
+      "prompt": "4b98dbed94520293ca39c400ddb6269c351b1679337aa6df08fc718984929b8c",
+      "yes": 25.625,
+      "no": 42.5625
+    },
+    {
+      "prompt": "1d562b3e84a0346c9e76e66883b64d8974cca8f77bf92622822e3c17cb75f5c8",
+      "yes": 25.078125,
+      "no": 42.84375
+    },
+    {
+      "prompt": "3b5b1652313ede169eec891ec9295dea7232c334d4890e4a9a53f048861074b3",
+      "yes": 25.203125,
+      "no": 43.6875
+    },
+    {
+      "prompt": "77a9d092def1ea148e9766563a83c2e470c77e90515b46d75b84008d37be619a",
+      "yes": 29.5625,
+      "no": 42.65625
+    },
+    {
+      "prompt": "1b29ce79eff3080ae6a7cf3d1173323877f44892a0320409316d63cc95592e0f",
+      "yes": 27.40625,
+      "no": 43.875
+    },
+    {
+      "prompt": "18998b599fc52082ef9b21c4e79c72a75f544b96b0f237d89920db4f2539adf1",
+      "yes": 26.453125,
+      "no": 43.40625
+    },
+    {
+      "prompt": "d3411f823ed3eb4de17b6824bb17caa5e8e849050e2dc20725794789c2e06d3f",
+      "yes": 25.96875,
+      "no": 43.59375
+    },
+    {
+      "prompt": "507bc4b844133618daaa85714abcf420f53c0bc3a16d6db8110d0bb3cc84b096",
+      "yes": 27.390625,
+      "no": 42.875
+    },
+    {
+      "prompt": "00b4f7e17b88750f64784aec9852881c1cc51164eb9a624d0f035e2e76468708",
+      "yes": 29.453125,
+      "no": 43.53125
+    },
+    {
+      "prompt": "e0472a6c7a4714ce41cda398e49dbf1f69ad19fb593f398bdd55971e34b998c0",
+      "yes": 29.359375,
+      "no": 43.53125
+    },
+    {
+      "prompt": "357ffe6c18f61ce1d61083df2cd7e2ce58956ef26eb765d5aa746085ef1796b3",
+      "yes": 26.390625,
+      "no": 42.46875
+    },
+    {
+      "prompt": "9515dffb19d5c43f6f19d2571dcfb029f2f2f46dc7ac07749b786865570b90e6",
+      "yes": 27.046875,
+      "no": 42.3125
+    },
+    {
+      "prompt": "8616ab205a9fdceb3dc1ca7734548105141dec1c83c46596ffeb80566db13f69",
+      "yes": 27.078125,
+      "no": 43.3125
+    },
+    {
+      "prompt": "4be2e4971194d37a33a1e6acf436fceb8f1fb2c8e294cf026a94657e898eca0d",
+      "yes": 27.859375,
+      "no": 43.15625
+    },
+    {
+      "prompt": "bd1c02f152e70d3864ee0837b8402359f3a71f4c279644020aaa2a90564d02b1",
+      "yes": 27.734375,
+      "no": 43.8125
+    },
+    {
+      "prompt": "afee42b6028005e682716bbcaab4195b02e773aefb257347a38bd401a4918547",
+      "yes": 25.359375,
+      "no": 42.84375
+    },
+    {
+      "prompt": "ceecfba01adea1874cb43aeeec6376fc9806e23df841bd1bf94fdad7d5b8516d",
+      "yes": 26.734375,
+      "no": 42.84375
+    },
+    {
+      "prompt": "1e190f7fcaa29e141631373be1d61937de48ff09b47076728e6e2c8902b0d207",
+      "yes": 27.96875,
+      "no": 42.34375
+    },
+    {
+      "prompt": "83a2b5de8fd133a7da5e03ff520491a37db6c21eac41787bc8272f8219f318de",
+      "yes": 27.15625,
+      "no": 43.46875
+    }
+  ]
+}

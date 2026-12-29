@@ -1,0 +1,54 @@
+{
+  "1.5B": {
+    "first": {
+      "relevant": 7,
+      "unrelated": 15,
+      "both": 6,
+      "invalid": 0
+    },
+    "plain": {
+      "relevant": 4,
+      "unrelated": 16,
+      "both": 4,
+      "invalid": 0
+    },
+    "alias": {
+      "relevant": 3,
+      "unrelated": 16,
+      "both": 3,
+      "invalid": 0
+    },
+    "rewrite": {
+      "relevant": 5,
+      "unrelated": 16,
+      "both": 5,
+      "invalid": 0
+    }
+  },
+  "3B": {
+    "first": {
+      "relevant": 0,
+      "unrelated": 16,
+      "both": 0,
+      "invalid": 0
+    },
+    "plain": {
+      "relevant": 0,
+      "unrelated": 16,
+      "both": 0,
+      "invalid": 0
+    },
+    "alias": {
+      "relevant": 0,
+      "unrelated": 16,
+      "both": 0,
+      "invalid": 0
+    },
+    "rewrite": {
+      "relevant": 0,
+      "unrelated": 16,
+      "both": 0,
+      "invalid": 0
+    }
+  }
+}

@@ -80,6 +80,14 @@ def cutoff(training, held):
     return max(options, key=quality)
 
 
+def diagnostic(row, scores, thresholds):
+    threshold = thresholds[row['id']]
+    values = [scores[fp] for fp in row['parts']]
+    choices = ['Y' if val > threshold else 'N' for val in values]
+    return dict(threshold=threshold, values=values, choices=choices,
+                decision=run.combine(row['text'], row['facts'], choices))
+
+
 def audit(rows, scores):
     import meaning_score as score
 
@@ -102,8 +110,7 @@ def audit(rows, scores):
                           tied=sum(v == 0 for v in gaps.values()), gaps=gaps)
     adjusted = []
     for row in rows:
-        new = ['Y' if scores[fp] > thresholds[row['id']] else 'N' for fp in row['parts']]
-        label = run.combine(row['text'], row['facts'], new)
+        label = diagnostic(row, scores, thresholds)['decision']
         adjusted.append(row | dict(decisions={'adjusted': label}))
     groups = score.grouped(adjusted)
     stats = {w: score.summary(groups, 'adjusted', w) for w in run.WORDS}
