@@ -171,7 +171,17 @@ def interior_design():
                           prompt=prior.fingerprint(msg)), msg
 
 
-DESIGNS = {'main':design, 'deletions':deletion_design, 'interior':interior_design}
+def remedy_design():
+    """Run the unchanged guided and gate strategies on the same interior questions."""
+    for base, _ in interior_design():
+        for method in ('guided', 'gate'):
+            visible, msg = prepare(base['context'], base['query'], method)
+            require(msg is not None, 'Interior probe unexpectedly blocked')
+            yield base | dict(method=method, visible=visible, prompt=prior.fingerprint(msg)), msg
+
+
+DESIGNS = {'main': design, 'deletions': deletion_design, 'interior': interior_design,
+           'remedies': remedy_design}
 
 
 def jobs(probe='main'):
@@ -229,7 +239,7 @@ if __name__ == '__main__':
     parser.add_argument('--size', choices=prior.FAMILIES, required=True)
     parser.add_argument('--out', type=Path, default=dataio.ROOT / 'run' / 'temporal')
     probes = parser.add_mutually_exclusive_group()
-    for name in ('deletions', 'interior'):
+    for name in ('deletions', 'interior', 'remedies'):
         probes.add_argument('--'+name, dest='probe', action='store_const', const=name, default='main')
     args = parser.parse_args()
     generate(args.models.expanduser().resolve(), args.size, args.out, args.probe)

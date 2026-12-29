@@ -50,3 +50,38 @@ As an exploratory safeguard on these present-tense questions, withhold a substan
 ## Additional interior-date control
 
 The high value score on 1.5B prompted another diagnostic before the new inputs were generated. The two original dates appear verbatim in the records as interval endpoints. Literal alignment could produce the right choice without comparing dates. Repeat just the two-order direct switch with 17 March and 17 October 2025. Both are strictly inside the corresponding intervals. Neither occurs in the notes. Only the requested date changes. Report all four correct texts, values and citations on the same 12 policies, with per-state counts. These 48 calls per size are a separate exploratory comparison. A difference indicates sensitivity to this date change. It cannot identify the model's internal algorithm.
+
+## Follow-up on interior dates
+
+After both direct readers scored zero on the all-four interior value check, repeat those exact inputs with the two existing interventions. Keep the order, IDs, questions, grading, system prompts and selector fixed. Score text, joint, value and value plus rank across both dates and orders. Show each date separately. The gate sees the same input across orders. Record the 48 guided calls and 24 distinct gated calls per size in a fourth, exploratory log. This is a follow-up on observed failures, without an independent test set.
+
+## Reproduce
+
+For an offline replay from the eight saved generation logs, run from the repository root with Python 3.11 or newer. This rebuilds the inputs, checks the saved prompt fingerprints, rescores the responses and compares the report, observations, metrics and viewer byte for byte.
+
+```sh
+python3 -B temporal_score.py --check
+python3 -B -m unittest -q tests.test_temporal tests.test_temporal_view
+```
+
+For fresh inference use the [local reader environment](EXPERIMENT-3.md#reproduce) on Apple silicon with both pinned readers already cached. Keep each series in its own log. Run the following in the activated environment. The generator refuses to overwrite completed or partial logs.
+
+```sh
+set -e
+export TOKENIZERS_PARALLELISM=false HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1
+python models.py --models models --readers-only --check-only
+OUT=$(mktemp -d)
+for size in 1.5B 3B; do
+    python temporal_run.py --models models --size "$size" --out "$OUT"
+    python temporal_run.py --models models --size "$size" --out "$OUT" --deletions
+    python temporal_run.py --models models --size "$size" --out "$OUT" --interior
+    python temporal_run.py --models models --size "$size" --out "$OUT" --remedies
+done
+python temporal_score.py --folder "$OUT"
+python temporal_score.py --folder "$OUT" --check
+for file in "$OUT"/[13]*B*.json; do
+    cmp "$file" "results/temporal/$(basename "$file")"
+done
+```
+
+The final comparison tests equality to the saved generation logs. Replay and re-inference are separate checks. A different MLX build or hardware can change greedy decoding. Keep a divergent run separate for review.
