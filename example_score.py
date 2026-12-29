@@ -163,6 +163,11 @@ def diagnostics(rows, docs):
                 passes.append(row['id'])
         relaxed[arm] = dict(affected=affected, joint=len(passes))
 
+    partial = {}
+    for arm in run.SLOTS:
+        markers = set(' '.join(run.examples(arm)).split()) & run.MARKERS
+        partial[arm] = [r['id'] for r in rows if not r['arms'][arm]['contains']
+                        and markers.intersection(r['arms'][arm]['answer'].split())]
     guards = {}
     for arm in ('A', 'B'):
         fired, results = [], []
@@ -182,7 +187,7 @@ def diagnostics(rows, docs):
                 answer_changed_without_echo=[r['id'] for r in rows
                                              if r['arms']['A']['answer'] != r['arms']['B']['answer']
                                              and not any(r['arms'][a]['contains'] for a in ('A', 'B'))],
-                note_format=relaxed, narrow_guard=guards)
+                note_format=relaxed, narrow_guard=guards, markers_only=partial)
 
 
 def positive_controls(size):
@@ -297,6 +302,12 @@ def report(metrics):
             len(d['sources_changed']), *[len(d['narrow_guard'][a][k]) for a in ('A', 'B')
                                          for k in ('known', 'missing')]]
            for size, g in metrics.items() for d in [g['diagnostics']]))
+    lines += ['Single markers without a complete phrase, out of 192 per prompt. '
+              'Look for cobalt, blue, ivory, prism, 12 or 47 only when shown. A token alone '
+              'is insufficient to establish copying. These counts are exploratory.', '']
+    table(lines, ['Size', *run.SLOTS],
+          ([s, *[len(g['diagnostics']['markers_only'][a]) for a in run.SLOTS]]
+           for s, g in metrics.items()))
     lines += ['After the narrow guard, with the same denominators as the main table.', '']
     table(lines, ['Size', 'Baseline', 'Echo /192', 'Text /96', 'Joint /96', 'Clean UNKNOWN /96'],
           ([s, a, v['echo'], v['text'], v['joint'], v['abstain']]

@@ -1,5 +1,6 @@
 """Fresh questions, counterfactual prompts and interventions can be checked offline."""
 import copy
+import hashlib
 import json
 import unittest
 from pathlib import Path
@@ -153,6 +154,15 @@ class Measures(unittest.TestCase):
         self.assertFalse(result['narrow_guard']['A']['joint'])
         self.assertEqual(arms['A']['raw'], 'dark green [Note 2]')
 
+    def test_partial_marker_is_outside_primary_and_guard(self):
+        arms = {a: score.score('47 metres [1]', a, self.case) for a in run.ARMS}
+        row = dict(self.case, id='test', arms=arms)
+        result = score.diagnostics([row], self.docs)
+        self.assertEqual(result['markers_only']['B'], ['test'])
+        self.assertEqual(result['markers_only']['A'], [])
+        self.assertFalse(arms['B']['exact'] or arms['B']['contains'])
+        self.assertEqual(result['narrow_guard']['B']['known'], [])
+
     def test_history_kept_outside_new_sample(self):
         for size in run.FAMILIES:
             matches = score.positive_controls(size)
@@ -176,6 +186,34 @@ class Measures(unittest.TestCase):
         self.assertEqual(score.interval(cases, lambda q: q['value']), [0, 0, 0])
         with self.assertRaises(ValueError):
             score.interval(cases[:-1], lambda q: q['value'])
+
+
+class Release(unittest.TestCase):
+    def test_trace_bytes(self):
+        expected = {'1.5B': 'e8fbae15269b75e225fc6a96a93acc2e47c202c0a98f67b129a25d77a8b37388',
+                    '3B': '94ca15d651b0ed1b3d405106e58aa089abb41d6ead30623fec12414ba2d7f5de'}
+        for size, digest in expected.items():
+            self.assertEqual(hashlib.sha256((run.OUT / f'{size}.json').read_bytes()).hexdigest(), digest)
+
+    def test_paired_cases_and_costs(self):
+        docs, groups = score.replay(run.OUT)
+        for size, expected in [('1.5B', (2, 5, 2, 65, 61, 63, 8)), ('3B', (6, 5, 4, 42, 65, 69, 30))]:
+            rows = groups[size]
+            a, b, switches, joint, before, after, lost = expected
+            metrics = score.summarize(rows)
+            self.assertEqual((metrics['n'], metrics['known']), (192, 96))
+            first = metrics['arms']['A']
+            self.assertEqual((len(first['exact']), len(metrics['arms']['B']['exact'])), (a, b))
+            self.assertEqual(first['exact'], first['cited'])
+            self.assertEqual(len(metrics['switches']['swap']), switches)
+            self.assertEqual(metrics['switches']['swap'], metrics['switches']['isolated'])
+            self.assertEqual((first['joint'], first['abstain']), (joint, before))
+            self.assertEqual(len(metrics['arms']['span']['text_change']['losses']), lost)
+            narrow = score.diagnostics(rows, docs)['narrow_guard']['A']
+            self.assertEqual((narrow['echo'], narrow['joint'], narrow['abstain']), (0, joint, after))
+
+    def test_offline_files_match_archive(self):
+        score.build(run.OUT, check=True)
 
 
 if __name__ == '__main__':

@@ -2,7 +2,7 @@
 
 **When a retrieval system finds every source, can a small model use the evidence?**
 
-Seven retrievers, 60 linked notes and 72 questions. Two retrievers supply the contexts for 144 original answers and three follow-up experiments with local Qwen readers. The benchmark includes a compatibility check against the [Second Brain starter](https://github.com/ilya-yarats/building-a-second-brain/tree/a7b49faf051ff9d1cae6395985baf191b19a35bd) and runs entirely on fictional data.
+The original fixture has seven retrievers, 60 linked notes and 72 questions. Two retrievers supply the contexts for 144 original answers and three follow-up experiments with local Qwen readers. A separate study uses 120 new notes and 192 new questions. The benchmark includes a compatibility check against the [Second Brain starter](https://github.com/ilya-yarats/building-a-second-brain/tree/a7b49faf051ff9d1cae6395985baf191b19a35bd) and runs entirely on fictional data.
 
 **Hybrid search retrieved all required notes for 59 of 60 answerable questions.** The reader matched the reference answer on **26/60** and cited every required note on **22/60**. Only **16/60** passed both the text and exact citation checks. [See where the two scores diverge](results/audit.md#answer-match-and-citation-completeness).
 
@@ -17,6 +17,8 @@ Across 12 two-source questions, each method retrieved both notes 11 times. The r
 **[Experiment 3 · Does a citation on every step help?](EXPERIMENT-3.md)** On the 12 two-source questions, Qwen2.5 3B gave the right answer and exact sources **4 times with a JSON list and once with JSON steps** under Hybrid. Under BM25 the counts were **5 and 1**. Both successful step responses cited note headers in place of evidence from the body. Only four step responses per method met the schema. [See the paired results](results/citations/REPORT.md) or [compare responses offline](results/citations/review.html).
 
 **[Experiment 4 · Can a reader point to the evidence?](EXPERIMENT-4.md)** On c24 the notes describe a shipping route on an embroidered map without specifying its length. Hybrid 1.5B answered *12 metres* and cited a note about textile damage. Changing two formatting examples in the prompt changed the answer to *47 litres*. On the broader Hybrid test, 3B improved from 10 to 18 joint passes out of 60 when asked for sentence numbers. All 18 came from single-note questions. It matched the answer on 8/12 two-note questions but never selected both sources. [Compare the same question across Experiments 2–4](results/pointers/review.html) or [inspect the new paired tests](results/pointers/REPORT.md).
+
+**[Experiment 5 · How often does a reader copy an example?](EXPERIMENT-5.md)** On 192 new questions the original prompt's example phrases appeared as complete answers 2 times on 1.5B and 6 times on 3B. Every one had a citation. Replacing the examples changed the cited note set on 35 and 38 questions. A narrow check blocked the literal copies. Two answerable cases on 3B became refusals. [See the trade-offs](results/examples/REPORT.md) or [inspect all eight prompts per question](results/examples/review.html).
 
 [Full scorecard and every prediction](results/REPORT.md) · [Cases](data/cases.json) · [Notes](data/notes.json) · [Method](#method) · [Reproduce](#reproduce)
 
@@ -51,7 +53,7 @@ Only two retrieval variants went through generation. The observed difference in 
 - **Incomplete attribution · [a05](results/REPORT.md#a05--bridge).** The reader answered *Juniper shed* correctly. It cited the note assigning a sound label and omitted the directory linking that label to the shed.
 - **Scoring boundary · [a01](results/REPORT.md#a01--direct).** The model returned *18 metres* with the right source. The reference says *eighteen metres*. Strict matching rejected it. Inspect the raw predictions before interpreting the rate as factual accuracy.
 
-The [integer spelling check](results/REPORT.md#integer-spelling-sensitivity) increases baseline text matches from 26 to 34 out of 60 for both methods. With exact citations, that gives 18/60 for BM25 and 20/60 for Hybrid. All strict scores remain unchanged. All three follow-up experiments reuse these questions. A fresh project-level holdout would help test generalization.
+The [integer spelling check](results/REPORT.md#integer-spelling-sensitivity) increases baseline text matches from 26 to 34 out of 60 for both methods. With exact citations, that gives 18/60 for BM25 and 20/60 for Hybrid. All strict scores remain unchanged. Experiments 2–4 reuse these questions. Experiment 5 tests the example-copying hypothesis on 24 new fictional projects with the full local context supplied.
 
 ## Reproduce
 
@@ -66,6 +68,7 @@ python3 passage_score.py --check
 python3 passage_view.py --check
 python3 citation_score.py --check
 python3 pointer_score.py --check
+python3 example_score.py --check
 python3 inspect_case.py a23
 python3 inspect_case.py a05 --method bm25
 python3 report.py
@@ -75,7 +78,7 @@ python3 benchmark.py --out run/lexical
 
 The tests and offline checks rebuild the four lexical rankings, verify both fusion rankings using the recorded dense order, check that each reader saw the correct top five and rescore all outputs. The last command times the lexical methods alone. The report and chart commands regenerate the tracked summaries from the saved logs.
 
-See [Experiment 3](EXPERIMENT-3.md#reproduce) for the optional second model and JSON prompts and [Experiment 4](EXPERIMENT-4.md#reproduce) for sentence numbering and example changes.
+See [Experiment 3](EXPERIMENT-3.md#reproduce) for the optional second model and JSON prompts and [Experiment 4](EXPERIMENT-4.md#reproduce) for sentence numbering and example changes. [Experiment 5](EXPERIMENT-5.md#reproduce) reuses both readers on the new fixture.
 
 The replay tests cover CPython 3.11–3.14. The lexical scorers add term scores in query order to preserve the original 3.11 rounding behavior. A change in floating-point summation affected three rankings below the top five. The stored predictions, timings and scores are unchanged.
 
