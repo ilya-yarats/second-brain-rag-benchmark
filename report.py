@@ -2,13 +2,23 @@
 import argparse
 import json
 import random
+import re
 from collections import defaultdict
 from pathlib import Path
 from statistics import mean
 
-from benchmark import averages, generation, percentile, retrieval
+from benchmark import averages, generation, normalize, percentile, retrieval
 from dataio import ROOT, dataset_id, dump, load
-from search import methods
+from search import fuse, methods
+
+
+INTEGER_WORDS = {
+    'zero': '0', 'one': '1', 'two': '2', 'three': '3', 'four': '4', 'five': '5',
+    'six': '6', 'seven': '7', 'eight': '8', 'nine': '9', 'ten': '10', 'eleven': '11',
+    'twelve': '12', 'thirteen': '13', 'fourteen': '14', 'fifteen': '15', 'sixteen': '16',
+    'seventeen': '17', 'eighteen': '18', 'nineteen': '19', 'twenty': '20', 'thirty': '30',
+    'forty': '40', 'fifty': '50', 'sixty': '60', 'seventy': '70', 'eighty': '80', 'ninety': '90',
+}
 
 
 def require(ok, msg):
@@ -32,6 +42,41 @@ def paired_interval(deltas):
 def profile(times):
     require(all(isinstance(t, (float, int)) and 0 < t < 1e6 for t in times), "Invalid latencies")
     return {key: round(percentile(times, p), 3) for key, p in [('p50_ms', .50), ('p95_ms', .95)]}
+
+
+def integer_match(output, reference):
+    """Fold only a leading integer. Keep signs, decimal separators and units intact."""
+    words = normalize(reference).split()
+    if not any(t in INTEGER_WORDS or t.isdigit() for t in words):
+        return normalize(re.sub(r'\[\d+\]', '', output)) == normalize(reference)
+    # Separate the tokens around a citation so 1[2]8 cannot become 18.
+    answer = re.sub(r'\[\d+\]', ' ', output)
+    expected = reference.casefold().split()
+    actual = answer.casefold().split()
+    if not actual:
+        return False
+    for tokens in (expected, actual):
+        tokens[0] = INTEGER_WORDS.get(tokens[0], tokens[0])
+    return actual == expected
+
+
+def diagnostics(queries, rankings, answers, scored):
+    bridges = {i: set(q['gold']) for i, q in queries.items() if q['kind'] == 'bridge'}
+    bridge = {}
+    for name, table in rankings.items():
+        counts = {f'all{k}': sum(gold <= set(table[i][:k]) for i, gold in bridges.items())
+                  for k in (2, 3, 5)}
+        bridge[name] = {'n': len(bridges), **counts}
+    numerals = {}
+    for name, rows in scored.items():
+        matches = {i: integer_match(answers[name][i]['output'], q['answer'])
+                   for i, q in queries.items() if q['gold']}
+        numerals[name] = {
+            'n': len(matches), 'matches': sum(matches.values()),
+            'with_exact_citations': sum(rows[i]['citations'] for i in matches if matches[i]),
+            'changed': [i for i in matches if matches[i] != rows[i]['em']],
+        }
+    return {'bridge': bridge, 'numerals': numerals}
 
 
 def score(folder):
@@ -60,6 +105,10 @@ def score(folder):
         slices = {k: averages(rows[name][i] for i in queries if queries[i]['kind'] == k)
                   for k in kinds if k != 'unanswerable'}
         summary['retrieval'][name] = {'overall': overall, 'slices': slices}
+    for i in queries:
+        bm25, dense, linked = (rankings[m][i] for m in ('bm25', 'dense', 'linked'))
+        require(rankings['fusion'][i] == fuse(bm25, dense), f'Stale fusion {i}')
+        require(rankings['graph_fusion'][i] == fuse(bm25, dense, linked), f'Stale graph_fusion {i}')
     answers = defaultdict(dict)
     for r in reader_log['results']:
         i, name = r['case'], r['method']
@@ -78,6 +127,7 @@ def score(folder):
         changes = {i: table[left][i][metric] - table[right][i][metric]
                    for i in queries if metric in table[left][i]}
         summary['differences'][f'{left} minus {right} / {metric}'] = paired_interval(changes)
+    summary['diagnostics'] = diagnostics(queries, rankings, answers, scored)
     return summary, queries, rankings, answers, scored
 
 
@@ -105,6 +155,13 @@ def render(folder):
     for method, section in s['retrieval'].items():
         fields = [percent(section['slices'][k]['complete5']) for k in ('direct','paraphrase','conflict','bridge')]
         lines.append('| ' + ' | '.join([method] + fields) + ' |')
+    lines += ['', '## Two-source questions by retrieval depth', '',
+              'All@k counts questions with both required notes in the first k results. '
+              'These counts describe the saved rankings. The reader always received five notes.', '',
+              '| Method | All@2 | All@3 | All@5 |', '|:--|--:|--:|--:|']
+    for method, row in s['diagnostics']['bridge'].items():
+        counts = [f"{row[key]}/{row['n']}" for key in ('all2', 'all3', 'all5')]
+        lines.append('| ' + ' | '.join([method] + counts) + ' |')
     lines += ['', '## Local reader · Qwen2.5 1.5B Instruct, 4-bit', '',
               'Answer match and citation completeness are independent checks on the same 60 questions. '
               'Answer match compares normalized text. Completeness requires every reference note, '
@@ -119,6 +176,16 @@ def render(folder):
             values = [row[key] for row in scored[method].values() if key in row]
             fields.append(f'{sum(values)}/{len(values)} ({percent(r[key])})')
         lines.append('| ' + ' | '.join([method] + fields + [str(r['p50_ms']), str(r['p95_ms'])]) + ' |')
+    lines += ['', '## Integer spelling sensitivity', '',
+              'This separate check treats a leading English number word (zero through twenty or '
+              'multiples of ten from thirty through ninety) like its digits. For numeric references '
+              'it preserves signs, punctuation and units. Other references use the original text check. '
+              'The exact citation check and all strict scores stay unchanged.', '',
+              '| Context | Text match | Text match with exact citations | Changed text matches |',
+              '|:--|--:|--:|:--|']
+    for method, row in s['diagnostics']['numerals'].items():
+        lines.append(f"| {method} | {row['matches']}/{row['n']} | {row['with_exact_citations']}/{row['n']} "
+                     f"| {', '.join(row['changed']) or 'none'} |")
     lines += ['', '## Paired differences', '', 'Percentage points. Percentile intervals resample 12 projects in pairs, '
               '5,000 draws with seed 71. These describe sensitivity to this small fixture.', '',
               '| Difference | Estimate | 95% interval |', '|:--|--:|--:|']
