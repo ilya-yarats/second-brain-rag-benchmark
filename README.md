@@ -2,7 +2,7 @@
 
 **When a retrieval system finds every source, can a small model use the evidence?**
 
-Seven retrievers, 60 linked notes and 72 questions. Two of the retrievers feed the same local Qwen reader for 144 recorded answers. The benchmark includes a compatibility check against the [Second Brain starter](https://github.com/ilya-yarats/building-a-second-brain/tree/a7b49faf051ff9d1cae6395985baf191b19a35bd) and runs entirely on fictional data.
+Seven retrievers, 60 linked notes and 72 questions. Two retrievers supply the contexts for 144 original answers and two follow-up experiments with local Qwen readers. The benchmark includes a compatibility check against the [Second Brain starter](https://github.com/ilya-yarats/building-a-second-brain/tree/a7b49faf051ff9d1cae6395985baf191b19a35bd) and runs entirely on fictional data.
 
 **Hybrid search retrieved all required notes for 59 of 60 answerable questions.** The reader matched the reference answer on **26/60** and cited every required note on **22/60**. Only **16/60** passed both the text and exact citation checks. [See where the two scores diverge](results/audit.md#answer-match-and-citation-completeness).
 
@@ -12,7 +12,9 @@ Start with **b23**. The model answers *90 minutes* but cites a policy about ackn
 
 Across 12 two-source questions, each method retrieved both notes 11 times. The reader never cited both. These counts describe one frozen run on synthetic data.
 
-**[Experiment 2 · What if the model picks supporting sentences first?](EXPERIMENT-2.md)** I kept the same five notes in the same order for each question. On the 60 answerable questions with hybrid search, the count of exact answers with the correct source set fell from **16 to 7**. A more permissive parser brought it to **12**. In a separate check, I supplied both supporting sentences for four partially cited answers. Qwen got all four answers right and cited only one note each time. [Inspect the four cases and the complete results](results/extraction/REPORT.md) or [download the offline viewer in Russian](results/extraction/review.html).
+**[Experiment 2 · What if the model picks supporting sentences first?](EXPERIMENT-2.md)** With the same five notes, Hybrid fell from 16 to 7 joint passes out of 60. The revised check counts only sources shown to the final reader. Eight accidental matches in the [original release](https://github.com/ilya-yarats/second-brain-rag-benchmark/blob/ec5d16c90391ad0e868af662608dd5ee61e8cd6e/results/extraction/REPORT.md) came from empty selections. The exact set count falls from 22 to 14. The joint score stays at 7. A more permissive selection parser yields 12 joint passes. [Inspect four cases with a missing citation](results/extraction/REPORT.md) or [download the offline viewer in Russian](results/extraction/review.html).
+
+**[Experiment 3 · Does a citation on every step help?](EXPERIMENT-3.md)** On the 12 two-source questions, Qwen2.5 3B gave the right answer and exact sources **4 times with a JSON list and once with JSON steps** under Hybrid. Under BM25 the counts were **5 and 1**. Both successful step responses cited note headers in place of evidence from the body. Only four step responses per method met the schema. [See the paired results](results/citations/REPORT.md) or [compare responses offline](results/citations/review.html).
 
 [Full scorecard and every prediction](results/REPORT.md) · [Cases](data/cases.json) · [Notes](data/notes.json) · [Method](#method) · [Reproduce](#reproduce)
 
@@ -37,7 +39,7 @@ With three-way fusion, **10 of the 26 matching answers** lacked at least one req
 | BM25 + MiniLM | 76.7% | **98.3%** | 0.874 | 9.573 ms |
 | BM25 + MiniLM + linked text | **83.3%** | **98.3%** | 0.902 | 10.302 ms |
 
-**Engineering decision.** Keep BM25 as the low-latency baseline. If coverage of multi-note evidence matters, test two-way fusion first. Adding the linked branch gave no extra complete sets here. One-hop expansion alone pushed relevant notes down on some queries. The reader remains the limiting step under the strict citation metric.
+**Engineering decision.** Keep BM25 as the low-latency baseline. With five slots, two-way fusion matched three-way fusion on complete sets across all 60 answerable questions. One-hop expansion alone pushed relevant notes down on some queries. Both BM25 and three-way fusion found both required notes in the top five for 11/12 linked questions. With only two slots, [coverage](results/REPORT.md#two-source-questions-by-retrieval-depth) fell to 9/12 and 3/12 respectively. The reader always saw five notes.
 
 Only two retrieval variants went through generation. The observed difference in fully correct responses is small. Its paired project-bootstrap interval spans zero, from −3.3 to +10.0 percentage points. These data do not establish a general winner.
 
@@ -47,7 +49,7 @@ Only two retrieval variants went through generation. The observed difference in 
 - **Incomplete attribution · [a05](results/REPORT.md#a05--bridge).** The reader answered *Juniper shed* correctly. It cited the note assigning a sound label and omitted the directory linking that label to the shed.
 - **Scoring boundary · [a01](results/REPORT.md#a01--direct).** The model returned *18 metres* with the right source. The reference says *eighteen metres*. Strict matching rejected it. Inspect the raw predictions before interpreting the rate as factual accuracy.
 
-The [sentence selection experiment](EXPERIMENT-2.md) reuses these questions for a paired comparison. A fresh project-level holdout would help test whether the results generalize. A separate numeric-equivalence metric would quantify formatting errors while preserving the strict baseline.
+The [integer spelling check](results/REPORT.md#integer-spelling-sensitivity) increases baseline text matches from 26 to 34 out of 60 for both methods. With exact citations, that gives 18/60 for BM25 and 20/60 for Hybrid. All strict scores remain unchanged. The two follow-up experiments reuse these questions. A fresh project-level holdout would help test generalization.
 
 ## Reproduce
 
@@ -58,6 +60,9 @@ Python 3.11 and the standard library suffice. No account, model download or API 
 ```bash
 python3 -m unittest -v
 python3 audit.py --check
+python3 passage_score.py --check
+python3 passage_view.py --check
+python3 citation_score.py --check
 python3 inspect_case.py a23
 python3 inspect_case.py a05 --method bm25
 python3 report.py
@@ -65,7 +70,9 @@ python3 chart.py
 python3 benchmark.py --out run/lexical
 ```
 
-The tests rebuild the four lexical rankings, verify both fusion rankings using the recorded dense order, check that each reader saw the correct top five and rescore all outputs. The last command times the lexical methods alone. The report and chart commands regenerate the tracked summaries from the saved logs.
+The tests and offline checks rebuild the four lexical rankings, verify both fusion rankings using the recorded dense order, check that each reader saw the correct top five and rescore all outputs. The last command times the lexical methods alone. The report and chart commands regenerate the tracked summaries from the saved logs.
+
+See [Experiment 3 reproduction](EXPERIMENT-3.md#reproduce) for the optional second model and JSON prompts.
 
 The replay tests cover CPython 3.11–3.14. The lexical scorers add term scores in query order to preserve the original 3.11 rounding behavior. A change in floating-point summation affected three rankings below the top five. The stored predictions, timings and scores are unchanged.
 
@@ -122,7 +129,7 @@ MiniLM uses a single-thread CPU ONNX session, masked mean pooling and unit-norma
 
 **Scoring.** Hit@k counts questions with at least one relevant result. All@5 requires every relevant note. Recall@5 averages the fraction of relevant notes retrieved per question. MRR uses the full first relevant rank. nDCG@5 uses binary relevance. Only 60 answerable cases enter these metrics. Reader scores use those same 60 cases and a separate abstention denominator of 12.
 
-**Reader.** Both systems use the [same prompt](reader.py), greedy decoding, a 32-token cap and alternating evaluation order. Exact match compares case-folded word tokens after removing bracketed source indices. Numeric spelling, missing units and extra words matter. Abstention requires UNKNOWN without a citation.
+**Original reader.** Both systems use the [same prompt](reader.py), greedy decoding, a 32-token cap and alternating evaluation order. Exact match compares case-folded word tokens after removing bracketed source indices. Numeric spelling, missing units and extra words matter. Abstention requires UNKNOWN without a citation.
 
 **Answer match and citation completeness.** The scorecard measures text match (`em`) and citation completeness (`citation_complete`) separately on all 60 answerable questions. Completeness counts responses citing every required note, even with extra citations or a text mismatch. The exact set check (`citations`) also rejects extra or invalid references. Both citation checks give 22/60 here. The strict joint score (`grounded`) requires an answer match and the exact set. These checks compare predictions with labels. They cannot establish factual accuracy or whether the cited text supports a claim.
 

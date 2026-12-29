@@ -7,6 +7,7 @@ from tempfile import NamedTemporaryFile
 from urllib.request import HTTPRedirectHandler, build_opener
 
 REVISIONS = {
+    "reader3": ("mlx-community/Qwen2.5-3B-Instruct-4bit", "4f83f8f146fdf28b512a06562b671d7af4fab457"),
     "dense": ("sentence-transformers/all-MiniLM-L6-v2", "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"),
     "reader": ("mlx-community/Qwen2.5-1.5B-Instruct-4bit", "8b403126fc14f14cfc99bb4cfa72ecbc129ea677"),
 }
@@ -25,6 +26,16 @@ FILES = {
     "reader/tokenizer_config.json": (7308, "f7c61e32b7a17d19bf8e7037dcb74079a833e53ea9801f24008cac68458f03b7"),
     "reader/vocab.json": (2776833, "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"),
 }
+
+
+# The two readers share tokenizer assets. Keep the larger model opt-in.
+FILES.update({name.replace("reader/", "reader3/"): spec for name, spec in FILES.items()
+              if name.startswith("reader/")})
+FILES.update({
+    "reader3/config.json": (785, "ceb97c46fe17f523ac42c0f0254fd18d9589f8725f0bbbe0bef541f8ef84547a"),
+    "reader3/model.safetensors": (1736293090, "f212cf6fb9923281a09c135e05d43a052ee5ef7121f5b1dc0b0fb2de80f97cfd"),
+    "reader3/model.safetensors.index.json": (66290, "7edb73f1af3c860b1344ece4abe04b258246afdfeba4cb39d3b84a0459890bee"),
+})
 
 
 class SecureRedirect(HTTPRedirectHandler):
@@ -64,27 +75,36 @@ def download(path, name):
             tmp.unlink(missing_ok=True)
 
 
+def prepare(root, families, check_only):
+    for family in families:
+        folder = root / family
+        if folder.is_symlink():
+            raise ValueError(f"Unexpected symlink for {family}")
+        for item in folder.rglob("*"):
+            if item.is_symlink() or (not item.is_dir() and item.relative_to(root).as_posix() not in FILES):
+                raise ValueError(f"Unexpected asset in {family}. Use a dedicated cache.")
+    for name in FILES:
+        if name.split("/", 1)[0] not in families:
+            continue
+        path = root / name
+        if not check_only and not path.exists():
+            download(path, name)
+        else:
+            verify(path, name)
+        print(f"Verified {name}")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--models", type=Path, required=True, help="Dedicated cache directory")
     parser.add_argument("--check-only", action="store_true", help="Verify without network or writes")
+    parser.add_argument("--readers-only", action="store_true",
+                        help="Experiment 3 only, fetch or verify both readers and skip MiniLM")
     args = parser.parse_args()
     root = args.models.expanduser().resolve()
     try:
-        for family in REVISIONS:
-            folder = root / family
-            if folder.is_symlink():
-                raise ValueError(f"Unexpected symlink for {family}")
-            for item in folder.rglob("*"):
-                if item.is_symlink() or (not item.is_dir() and item.relative_to(root).as_posix() not in FILES):
-                    raise ValueError(f"Unexpected asset in {family}. Use a dedicated cache.")
-        for name in FILES:
-            path = root / name
-            if not args.check_only and not path.exists():
-                download(path, name)
-            else:
-                verify(path, name)
-            print(f"Verified {name}")
+        prepare(root, ("reader", "reader3") if args.readers_only else ("dense", "reader"),
+                args.check_only)
     except (ValueError, OSError) as exc:
         parser.exit(1, f"{exc}\n")
 
