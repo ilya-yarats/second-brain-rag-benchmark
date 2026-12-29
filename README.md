@@ -2,7 +2,7 @@
 
 **When a retrieval system finds every source, can a small model use the evidence?**
 
-The original fixture has seven retrievers, 60 linked notes and 72 questions. Two retrievers supply the contexts for 144 original answers and three follow-up experiments with local Qwen readers. A separate study uses 120 new notes and 192 new questions. The benchmark includes a compatibility check against the [Second Brain starter](https://github.com/ilya-yarats/building-a-second-brain/tree/a7b49faf051ff9d1cae6395985baf191b19a35bd) and runs entirely on fictional data.
+The original fixture has seven retrievers, 60 linked notes and 72 questions. Two retrievers supply the contexts for 144 original answers and follow-up experiments with local Qwen readers. Experiment 5 uses 120 new notes and 192 new questions. Experiment 6 revisits the original 12 two-source questions. The benchmark includes a compatibility check against the [Second Brain starter](https://github.com/ilya-yarats/building-a-second-brain/tree/a7b49faf051ff9d1cae6395985baf191b19a35bd) and runs entirely on fictional data.
 
 **Hybrid search retrieved all required notes for 59 of 60 answerable questions.** The reader matched the reference answer on **26/60** and cited every required note on **22/60**. Only **16/60** passed both the text and exact citation checks. [See where the two scores diverge](results/audit.md#answer-match-and-citation-completeness).
 
@@ -19,6 +19,8 @@ Across 12 two-source questions, each method retrieved both notes 11 times. The r
 **[Experiment 4 · Can a reader point to the evidence?](EXPERIMENT-4.md)** On c24 the notes describe a shipping route on an embroidered map without specifying its length. Hybrid 1.5B answered *12 metres* and cited a note about textile damage. Changing two formatting examples in the prompt changed the answer to *47 litres*. On the broader Hybrid test, 3B improved from 10 to 18 joint passes out of 60 when asked for sentence numbers. All 18 came from single-note questions. It matched the answer on 8/12 two-note questions but never selected both sources. [Compare the same question across Experiments 2–4](results/pointers/review.html) or [inspect the new paired tests](results/pointers/REPORT.md).
 
 **[Experiment 5 · How often does a reader copy an example?](EXPERIMENT-5.md)** On 192 new questions the original prompt's example phrases appeared as complete answers 2 times on 1.5B and 6 times on 3B. Every one had a citation. Replacing the examples changed the cited note set on 35 and 38 questions. A narrow check blocked the literal copies. Two answerable cases on 3B became refusals. [See the trade-offs](results/examples/REPORT.md) or [inspect all eight prompts per question](results/examples/review.html).
+
+**[Experiment 6 · Does the answer follow both sources?](EXPERIMENT-6.md)** Change the connecting fact, swap the two answers in the lookup, then do both. Direct 1.5B tracked all four versions on 0/12 questions and 3B on 1/12. In that single case the filter color followed both edits, but the reader never cited the note identifying the microscope. [Inspect the interventions](results/bridge/REPORT.md) or [compare individual edits offline](results/bridge/review.html).
 
 [Full scorecard and every prediction](results/REPORT.md) · [Cases](data/cases.json) · [Notes](data/notes.json) · [Method](#method) · [Reproduce](#reproduce)
 
@@ -69,6 +71,7 @@ python3 passage_view.py --check
 python3 citation_score.py --check
 python3 pointer_score.py --check
 python3 example_score.py --check
+python3 bridge_score.py --check
 python3 inspect_case.py a23
 python3 inspect_case.py a05 --method bm25
 python3 report.py
@@ -78,7 +81,7 @@ python3 benchmark.py --out run/lexical
 
 The tests and offline checks rebuild the four lexical rankings, verify both fusion rankings using the recorded dense order, check that each reader saw the correct top five and rescore all outputs. The last command times the lexical methods alone. The report and chart commands regenerate the tracked summaries from the saved logs.
 
-See [Experiment 3](EXPERIMENT-3.md#reproduce) for the optional second model and JSON prompts and [Experiment 4](EXPERIMENT-4.md#reproduce) for sentence numbering and example changes. [Experiment 5](EXPERIMENT-5.md#reproduce) reuses both readers on the new fixture.
+See [Experiment 3](EXPERIMENT-3.md#reproduce) for the optional second model and JSON prompts and [Experiment 4](EXPERIMENT-4.md#reproduce) for sentence numbering and example changes. [Experiment 5](EXPERIMENT-5.md#reproduce) reuses both readers on the new fixture. [Experiment 6](EXPERIMENT-6.md#reproduce) runs paired edits and deletions with the same readers.
 
 The replay tests cover CPython 3.11–3.14. The lexical scorers add term scores in query order to preserve the original 3.11 rounding behavior. A change in floating-point summation affected three rankings below the top five. The stored predictions, timings and scores are unchanged.
 
