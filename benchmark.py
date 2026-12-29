@@ -36,7 +36,8 @@ def generation(output, context, case):
     if not evidence:
         return {"abstain": int(exact and not cited)}
     correct = cited == evidence
-    return dict(em=int(exact), citations=int(correct), grounded=int(exact and correct))
+    return dict(em=int(exact), citation_complete=int(evidence <= cited),
+                citations=int(correct), grounded=int(exact and correct))
 
 
 def averages(rows):

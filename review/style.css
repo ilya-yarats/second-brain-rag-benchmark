@@ -131,10 +131,15 @@ h2 {
   color: white;
   border-radius: 12px;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   padding: 18px 0;
 }
 .stat {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-rows: auto 1fr auto;
+  align-items: baseline;
+  column-gap: 4px;
   padding: 0 24px;
   border-left: 1px solid #ffffff2b;
 }
@@ -157,7 +162,12 @@ h2 {
   display: block;
   font-size: 14px;
 }
+.stat small,
 .scale {
+  grid-column: 1 / -1;
+}
+.scale {
+  align-self: end;
   margin-top: 12px;
   background: #ffffff22;
   height: 4px;
@@ -447,6 +457,9 @@ dialog p {
     grid-template-columns: repeat(2, 1fr);
     gap: 17px 0;
     padding: 14px 0;
+  }
+  .stat:last-child {
+    grid-column: 1 / -1;
   }
   .stat:nth-child(odd) {
     border: 0;

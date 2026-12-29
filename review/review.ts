@@ -29,11 +29,15 @@ const ids = (items: string[]) => items.map(text).join(', ')
 const answerable = data.cases.filter((c) => c.gold.length)
 const unknown = data.cases.filter((c) => !c.gold.length)
 const complete = (c: Item) => c.gold.every((id) => c[method].context.includes(id))
+const allCited = (c: Item) => c.gold.every((id) => c[method].cited.includes(id))
 const pass = (c: Item) => c[method].exact && c[method].sourceMatch
 const filters = () => ({
   'All questions': data.cases,
   'Matching answer, citation error': answerable.filter(
     (c) => c[method].exact && !c[method].sourceMatch,
+  ),
+  'All cited, text differs': answerable.filter(
+    (c) => allCited(c) && !c[method].exact,
   ),
   'Two sources required': answerable.filter((c) => c.gold.length === 2),
   'Missing context': answerable.filter((c) => !complete(c)),
@@ -67,7 +71,8 @@ function metrics() {
   el('stats').innerHTML =
     stat('Evidence retrieved', answerable.filter(complete).length, answerable.length) +
     stat('Answer match', answerable.filter((c) => c[method].exact).length, answerable.length) +
-    stat('Answer + sources', answerable.filter(pass).length, answerable.length) +
+    stat('All required notes cited', answerable.filter(allCited).length, answerable.length) +
+    stat('Strict pass', answerable.filter(pass).length, answerable.length) +
     stat('Correct abstention', unknown.filter(pass).length, unknown.length)
 }
 
@@ -167,7 +172,9 @@ function checkProposal() {
   const result = !matches
     ? !complete(current)
       ? 'Missing note outside top five'
-      : 'Source set differs'
+      : current.gold.length && current.gold.every((id) => proposed.has(id))
+        ? 'All required notes cited, plus extras'
+        : 'Source set differs'
     : r.exact
       ? 'Answer and sources match'
       : 'Sources match, answer still differs'

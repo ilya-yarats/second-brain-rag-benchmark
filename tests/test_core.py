@@ -122,6 +122,21 @@ class ReaderTests(unittest.TestCase):
             with self.subTest(output=output):
                 self.assertEqual(generation(output, context, case)['grounded'], 0)
 
+    def test_citation_completeness_is_independent_of_text_and_extra_sources(self):
+        case = {'answer': 'blue', 'gold': ['a', 'b']}
+        for output, em, complete, exact_set, joint in [
+            ('blue [1] [1]', 1, 0, 0, 0),
+            ('red [1] [2]', 0, 1, 1, 0),
+            ('blue [1] [2] [3]', 1, 1, 0, 0),
+            ('blue [1] [2] [4]', 1, 1, 0, 0),
+            ('blue [1] [2] [1]', 1, 1, 1, 1),
+            ('red', 0, 0, 0, 0),
+        ]:
+            with self.subTest(output=output):
+                scores = generation(output, ['a', 'b', 'c'], case)
+                self.assertEqual(scores, dict(em=em, citation_complete=complete,
+                                              citations=exact_set, grounded=joint))
+
     def test_abstention_needs_an_explicit_uncited_unknown(self):
         case = {'gold': [], 'answer': 'UNKNOWN'}
         for output, expected in [('UNKNOWN', 1), ('', 0), ('UNKNOWN [1]', 0), ('blue', 0)]:

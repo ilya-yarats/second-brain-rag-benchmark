@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="408" viewBox="0 0 1060 408" role="img" aria-labelledby="title desc">
-<title id="title">Evidence coverage and exact answers with citations</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="502" viewBox="0 0 1060 502" role="img" aria-labelledby="title desc">
+<title id="title">Answer match and citation completeness</title>
 <desc id="desc">Paired results for 60 answerable questions. Bars show counts out of 60.</desc>
-<rect width="1060" height="408" rx="14" fill="#f6f8fb"/>
+<rect width="1060" height="502" rx="14" fill="#f6f8fb"/>
 <g font-family="system-ui, sans-serif" fill="#122741">
-<text x="36" y="48" font-size="26" font-weight="650">Where answers lose their evidence</text>
+<text x="36" y="48" font-size="26" font-weight="650">Answer match and citation completeness</text>
 <text x="36" y="80" font-size="17" fill="#52657c">60 answerable questions  /  5 notes per prompt  /  same local reader</text>
 <circle cx="636" cy="40" r="7" fill="#538bc7"/>
 <text x="651" y="46" font-size="17" font-weight="550">BM25</text>
@@ -16,19 +16,26 @@
 <rect x="321" y="148" width="600" height="22" rx="4" fill="#e0e7ef"/>
 <rect x="321" y="148" width="590" height="22" rx="4" fill="#09786f"/>
 <text x="1019" y="166" font-weight="600" text-anchor="end" font-size="18">59 / 60</text>
-<text x="36" y="243" font-size="19" font-weight="550">Exact answer</text>
+<text x="36" y="243" font-size="19" font-weight="550">Answer match</text>
 <rect x="321" y="212" width="600" height="22" rx="4" fill="#e0e7ef"/>
 <rect x="321" y="212" width="260" height="22" rx="4" fill="#538bc7"/>
 <text x="1019" y="230" font-weight="600" text-anchor="end" font-size="18">26 / 60</text>
 <rect x="321" y="242" width="600" height="22" rx="4" fill="#e0e7ef"/>
 <rect x="321" y="242" width="260" height="22" rx="4" fill="#09786f"/>
 <text x="1019" y="260" font-weight="600" text-anchor="end" font-size="18">26 / 60</text>
-<text x="36" y="337" font-size="19" font-weight="550">Exact answer + citations</text>
+<text x="36" y="337" font-size="19" font-weight="550">All required notes cited</text>
 <rect x="321" y="306" width="600" height="22" rx="4" fill="#e0e7ef"/>
-<rect x="321" y="306" width="140" height="22" rx="4" fill="#538bc7"/>
-<text x="1019" y="324" font-weight="600" text-anchor="end" font-size="18">14 / 60</text>
+<rect x="321" y="306" width="220" height="22" rx="4" fill="#538bc7"/>
+<text x="1019" y="324" font-weight="600" text-anchor="end" font-size="18">22 / 60</text>
 <rect x="321" y="336" width="600" height="22" rx="4" fill="#e0e7ef"/>
-<rect x="321" y="336" width="160" height="22" rx="4" fill="#09786f"/>
-<text x="1019" y="354" font-weight="600" text-anchor="end" font-size="18">16 / 60</text>
-<text x="36" y="389" fill="#52657c" font-size="15">Each metric uses the same 60 cases. Abstention is scored separately on 12 additional questions.</text>
+<rect x="321" y="336" width="220" height="22" rx="4" fill="#09786f"/>
+<text x="1019" y="354" font-weight="600" text-anchor="end" font-size="18">22 / 60</text>
+<text x="36" y="431" font-size="19" font-weight="550">Answer + exact citation set</text>
+<rect x="321" y="400" width="600" height="22" rx="4" fill="#e0e7ef"/>
+<rect x="321" y="400" width="140" height="22" rx="4" fill="#538bc7"/>
+<text x="1019" y="418" font-weight="600" text-anchor="end" font-size="18">14 / 60</text>
+<rect x="321" y="430" width="600" height="22" rx="4" fill="#e0e7ef"/>
+<rect x="321" y="430" width="160" height="22" rx="4" fill="#09786f"/>
+<text x="1019" y="448" font-weight="600" text-anchor="end" font-size="18">16 / 60</text>
+<text x="36" y="483" fill="#52657c" font-size="15">Each metric uses the same 60 cases. Abstention is scored separately on 12 additional questions.</text>
 </g></svg>

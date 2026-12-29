@@ -4,6 +4,8 @@
 
 Seven retrievers, 60 linked notes and 72 questions. Two of the retrievers feed the same local Qwen reader for 144 recorded answers. The benchmark includes a compatibility check against the [Second Brain starter](https://github.com/ilya-yarats/building-a-second-brain/tree/a7b49faf051ff9d1cae6395985baf191b19a35bd) and runs entirely on fictional data.
 
+**Hybrid search retrieved all required notes for 59 of 60 answerable questions.** The reader matched the reference answer on **26/60** and cited every required note on **22/60**. Only **16/60** passed both the text and exact citation checks. [See where the two scores diverge](results/audit.md#answer-match-and-citation-completeness).
+
 **Try it in a minute.** [Open the citation audit](results/audit.md) or download [the offline interactive viewer](results/review.html) using GitHub’s Download raw file button. Open the HTML in your browser. No account, network connection, or model is needed.
 
 Start with **b23**. The model answers *90 minutes* but cites a policy about acknowledging alerts within seven minutes. In Hybrid search, deselect [3] and select [1] and [2]. The source set now matches the two steps needed to justify the answer. Switch to BM25 to see how the same question produced a different citation error. Trial edits never change the saved scores.
@@ -14,11 +16,16 @@ Across 12 two-source questions, each method retrieved both notes 11 times. The r
 
 [Full scorecard and every prediction](results/REPORT.md) · [Cases](data/cases.json) · [Notes](data/notes.json) · [Method](#method) · [Reproduce](#reproduce)
 
-![BM25 retrieved complete evidence for 57 of 60 cases and three-way fusion for 59. The reader returned 14 and 16 exact answers with complete citations respectively.](results/evidence.svg)
+![Out of 60 questions, BM25 and three-way fusion retrieved all required notes for 57 and 59. Each had 26 answer matches and 22 responses citing every required note. Strict passes were 14 and 16.](results/evidence.svg)
 
 ## What changed
 
-Three-way rank fusion recovered the full evidence set in **59 of 60** answerable cases, up from **57** with BM25. Both runs produced 26 exact answer matches. Requiring the correct source set reduced that count to 16 for fusion and 14 for BM25. On the other 12 questions, where no answer existed, the reader correctly abstained 8 times with fusion and 7 times with BM25.
+| Search method | All required notes in top 5 | Answer match | All required notes cited | Answer + exact citation set | Correct abstention |
+|:--|--:|--:|--:|--:|--:|
+| BM25 | 57/60 | 26/60 | 22/60 | 14/60 | 7/12 |
+| Three-way fusion | 59/60 | 26/60 | 22/60 | 16/60 | 8/12 |
+
+With three-way fusion, **10 of the 26 matching answers** lacked at least one required citation. In [a05](results/REPORT.md#a05--bridge), the reader named the right shed but omitted the directory that identifies it. The reverse also happened. **Six responses** cited every required note while the text differed. In [a01](results/REPORT.md#a01--direct), the reader used a numeral where the reference spelled out the number.
 
 | Search method | Hit@1 | All@5 | MRR | p95 per query |
 |:--|--:|--:|--:|--:|
@@ -115,6 +122,8 @@ MiniLM uses a single-thread CPU ONNX session, masked mean pooling and unit-norma
 
 **Scoring.** Hit@k counts questions with at least one relevant result. All@5 requires every relevant note. Recall@5 averages the fraction of relevant notes retrieved per question. MRR uses the full first relevant rank. nDCG@5 uses binary relevance. Only 60 answerable cases enter these metrics. Reader scores use those same 60 cases and a separate abstention denominator of 12.
 
-**Reader.** Both systems use the [same prompt](reader.py), greedy decoding, a 32-token cap and alternating evaluation order. Exact match compares case-folded word tokens after removing bracketed source indices. Numeric spelling, missing units and extra words matter. Citation scoring compares the set of cited note IDs with the full reference set. The strict joint score requires both. This checks attribution against labels and does not judge semantic entailment. Abstention requires UNKNOWN without a citation.
+**Reader.** Both systems use the [same prompt](reader.py), greedy decoding, a 32-token cap and alternating evaluation order. Exact match compares case-folded word tokens after removing bracketed source indices. Numeric spelling, missing units and extra words matter. Abstention requires UNKNOWN without a citation.
+
+**Answer match and citation completeness.** The scorecard measures text match (`em`) and citation completeness (`citation_complete`) separately on all 60 answerable questions. Completeness counts responses citing every required note, even with extra citations or a text mismatch. The exact set check (`citations`) also rejects extra or invalid references. Both citation checks give 22/60 here. The strict joint score (`grounded`) requires an answer match and the exact set. These checks compare predictions with labels. They cannot establish factual accuracy or whether the cited text supports a claim.
 
 **Timing.** Each retriever warmed up on the full set before ten shuffled passes over all 72 questions. Nearest-rank p50 and p95 cover query processing and ranking, including query encoding, with an in-memory index. Model loading, document encoding and disk I/O are excluded. Reader time covers prompt formatting, tokenization and generation after warm-up. Each reader condition runs once per question. The [raw retrieval log](results/retrieval.json) includes all 5,040 timings. The [reader log](results/answers.json) stores the contexts, outputs and timings. The [machine-readable scorecard](results/summary.json) includes paired intervals and results by question type.

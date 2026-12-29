@@ -327,6 +327,7 @@
   "reader": {
     "bm25": {
       "em": 0.433333,
+      "citation_complete": 0.366667,
       "citations": 0.366667,
       "grounded": 0.233333,
       "abstain": 0.583333,
@@ -335,6 +336,7 @@
     },
     "graph_fusion": {
       "em": 0.433333,
+      "citation_complete": 0.366667,
       "citations": 0.366667,
       "grounded": 0.266667,
       "abstain": 0.666667,

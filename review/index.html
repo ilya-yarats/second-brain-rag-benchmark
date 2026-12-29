@@ -42,7 +42,7 @@
  <h2>How scoring works</h2>
  <p>Switch between BM25 and a hybrid of BM25, MiniLM and linked text. The same local model saw five notes in rank order. Numbers in brackets refer to that order.</p>
  <p><b>Evidence retrieved</b> counts questions where all required notes were in the top five. <b>Answer match</b> compares word tokens after removing citations and ignoring case and punctuation. “18” and “eighteen” differ.</p>
- <p><b>Answer + sources</b> requires an exact answer and exactly the reference note IDs. This checks attribution against labels. It cannot establish whether a statement is true.</p>
+ <p><b>All required notes cited</b> counts responses citing every reference note, regardless of answer text or extra citations. <b>Strict pass</b> requires an answer match and exactly the reference note IDs. This checks attribution against labels. It cannot establish whether a statement is true.</p>
  <p>These scores use 60 answerable questions. For the other 12, only an uncited UNKNOWN passes. Changing a citation in the sandbox leaves all recorded scores intact.</p>
 </dialog>
 <script type="application/json" id="data">/*DATA*/</script>

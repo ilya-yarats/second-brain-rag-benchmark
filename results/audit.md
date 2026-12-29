@@ -2,6 +2,15 @@
 
 A correct answer can hide a broken chain of evidence. This audit separates what the reader received from what it cited.
 
+## Answer match and citation completeness
+
+Each row partitions 60 answerable questions. A complete citation set includes every required note. Extra citations still fail the strict check in the [scorecard](REPORT.md).
+
+| Context | Text matches, all cited | Text matches, missing notes | Text differs, all cited | Text differs, missing notes |
+|:--|--:|--:|--:|--:|
+| `bm25` | 14 | 12 | 8 | 26 |
+| `graph_fusion` | 16 | 10 | 6 | 28 |
+
 ## Two notes needed
 
 Each bridge question requires two notes. The first identifies an entity and the second supplies the requested fact. Each method passes five ranked notes to the same local reader.

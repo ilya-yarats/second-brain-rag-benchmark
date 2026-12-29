@@ -29,6 +29,7 @@ class CitationAudit(unittest.TestCase):
                     self.assertTrue(set(row['context']) <= self.payload['notes'].keys())
                     if case['gold']:
                         self.assertEqual(row['exact'], metrics['em'])
+                        self.assertEqual(set(case['gold']) <= set(row['cited']), metrics['citation_complete'])
                         self.assertEqual(row['sourceMatch'], metrics['citations'])
                     else:
                         self.assertEqual(row['exact'] and row['sourceMatch'], metrics['abstain'])
@@ -46,6 +47,11 @@ class CitationAudit(unittest.TestCase):
         self.assertEqual(example['graph_fusion']['cited'], ['B15'])
         self.assertEqual(audit.mismatch(example, 'bm25'), 'partial')
         self.assertEqual(audit.mismatch(example, 'graph_fusion'), 'wrong')
+
+    def test_text_and_citation_overlap_excludes_abstentions(self):
+        report = audit.render(self.payload)
+        self.assertIn('| `bm25` | 14 | 12 | 8 | 26 |', report)
+        self.assertIn('| `graph_fusion` | 16 | 10 | 6 | 28 |', report)
 
     def test_error_breakdown(self):
         for m, totals in [('bm25', {'none': 6, 'partial': 6}),

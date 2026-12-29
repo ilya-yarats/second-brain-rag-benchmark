@@ -57,7 +57,18 @@ def render(payload):
         '# Citation audit', '',
         'A correct answer can hide a broken chain of evidence. '
         'This audit separates what the reader received from what it cited.', '',
-        '## Two notes needed', '',
+        '## Answer match and citation completeness', '',
+        f'Each row partitions {len(cases)} answerable questions. A complete citation set includes '
+        'every required note. Extra citations still fail the strict check in the [scorecard](REPORT.md).', '',
+        '| Context | Text matches, all cited | Text matches, missing notes | Text differs, all cited | Text differs, missing notes |',
+        '|:--|--:|--:|--:|--:|',
+    ]
+    for m in METHODS:
+        counts = Counter((c[m]['exact'], set(c['gold']) <= set(c[m]['cited'])) for c in cases)
+        lines.append(f"| `{m}` | {counts[True, True]} | {counts[True, False]} "
+                     f"| {counts[False, True]} | {counts[False, False]} |")
+    lines += [
+        '', '## Two notes needed', '',
         'Each bridge question requires two notes. The first identifies an entity '
         'and the second supplies the requested fact. Each method passes five ranked '
         'notes to the same local reader.', '',

@@ -106,33 +106,44 @@ def render(folder):
         fields = [percent(section['slices'][k]['complete5']) for k in ('direct','paraphrase','conflict','bridge')]
         lines.append('| ' + ' | '.join([method] + fields) + ' |')
     lines += ['', '## Local reader · Qwen2.5 1.5B Instruct, 4-bit', '',
-              '| Context | Exact answer | Exact evidence set | Both | Abstain | p50 ms | p95 ms |',
-              '|:--|--:|--:|--:|--:|--:|--:|']
+              'Answer match and citation completeness are independent checks on the same 60 questions. '
+              'Answer match compares normalized text. Completeness requires every reference note, '
+              'even if the answer differs or the reader cites extra notes. '
+              'The exact set check also rejects extra or invalid citations. '
+              'Strict pass requires an answer match and the exact set.', '',
+              '| Context | Answer match | All required notes cited | Exact citation set | Strict pass | Abstain | p50 ms | p95 ms |',
+              '|:--|--:|--:|--:|--:|--:|--:|--:|']
     for method, r in s['reader'].items():
-        fields = [percent(r[k]) for k in ('em', 'citations', 'grounded', 'abstain')]
+        fields = []
+        for key in ('em', 'citation_complete', 'citations', 'grounded', 'abstain'):
+            values = [row[key] for row in scored[method].values() if key in row]
+            fields.append(f'{sum(values)}/{len(values)} ({percent(r[key])})')
         lines.append('| ' + ' | '.join([method] + fields + [str(r['p50_ms']), str(r['p95_ms'])]) + ' |')
     lines += ['', '## Paired differences', '', 'Percentage points. Percentile intervals resample 12 projects in pairs, '
               '5,000 draws with seed 71. These describe sensitivity to this small fixture.', '',
               '| Difference | Estimate | 95% interval |', '|:--|--:|--:|']
     for key, (diff, lo, hi) in s['differences'].items():
         lines.append(f'| {key} | {diff*100:+.1f} | [{lo*100:+.1f}, {hi*100:+.1f}] |')
+    summary_lines = len(lines)
     lines += ['', '## Inspect each prediction', '',
               'Numbers in brackets refer to the context list immediately to the left, starting at 1. '
-              'Pass requires a matching answer and exact evidence set, or UNKNOWN with no citations on an unanswerable case.',
+              'For unanswerable questions only the pass column applies. It requires UNKNOWN without citations.',
               '', '[Source notes](../data/notes.json) · [Questions and labels](../data/cases.json)', '']
     for i, q in queries.items():
         lines += [f"### {i} · {q['kind']}", '', q['query'], '',
                   f"Expected **{q['answer']}** · Evidence {', '.join(q['gold']) or 'none'}", '',
-                  '| Method | Context | Raw output | Pass |', '|:--|:--|:--|:--|']
+                  '| Method | Context | Raw output | Answer match | All required notes cited | Pass |',
+                  '|:--|:--|:--|:--|:--|:--|']
         for method in ('bm25', 'graph_fusion'):
             r = answers[method][i]
             m = scored[method][i]
-            passed = 'yes' if m.get('grounded', m.get('abstain')) else 'no'
-            lines.append(f"| {method} | {', '.join(r['context'])} | {cell(r['output'])} | {passed} |")
+            checks = ('em', 'citation_complete', 'grounded') if q['gold'] else (None, None, 'abstain')
+            flags = ['—' if key is None else 'yes' if m[key] else 'no' for key in checks]
+            lines.append(f"| {method} | {', '.join(r['context'])} | {cell(r['output'])} | {' | '.join(flags)} |")
         lines.append('')
     dump(folder / 'summary.json', s)
     (folder / 'REPORT.md').write_text('\n'.join(lines))
-    print('\n'.join(lines[:39]))
+    print('\n'.join(lines[:summary_lines]))
 
 
 if __name__ == '__main__':
