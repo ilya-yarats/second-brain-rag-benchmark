@@ -1,0 +1,290 @@
+[
+  {
+    "id": "d01",
+    "question": "Which door is used for parcel pickup at Orchard Steps?",
+    "notes": [
+      {
+        "body": "From April 1, 2025 through June 30, 2025, parcels at Orchard Steps go to the green door.",
+        "answer": "green door",
+        "start": "2025-04-01",
+        "end": "2025-06-30"
+      },
+      {
+        "body": "The blue door handles Orchard Steps parcels from July 1, 2025 through October 31, 2025.",
+        "answer": "blue door",
+        "start": "2025-07-01",
+        "end": "2025-10-31"
+      }
+    ]
+  },
+  {
+    "id": "d02",
+    "question": "What does the Poppy Vale print room charge per poster?",
+    "notes": [
+      {
+        "body": "Poppy Vale charges six tokens a poster. The rate took effect on 15 November 2023. Its last day was 29 February 2024.",
+        "answer": "six tokens",
+        "start": "2023-11-15",
+        "end": "2024-02-29"
+      },
+      {
+        "body": "Starting 1 March 2024, the print room charges four tokens at Poppy Vale. The price stays in effect through 31 May 2024.",
+        "answer": "four tokens",
+        "start": "2024-03-01",
+        "end": "2024-05-31"
+      }
+    ]
+  },
+  {
+    "id": "d03",
+    "question": "Where should Birch Yard visitors return their badges?",
+    "notes": [
+      {
+        "body": "Badges go to the kiosk at Birch Yard from 2024-01-10 through 2024-02-28. A receipt is optional.",
+        "answer": "kiosk",
+        "start": "2024-01-10",
+        "end": "2024-02-28"
+      },
+      {
+        "body": "From 2024-02-29 until 2024-05-01 (exclusive), guests at Birch Yard leave badges at the welcome desk.",
+        "answer": "welcome desk",
+        "start": "2024-02-29",
+        "end": "2024-04-30"
+      }
+    ]
+  },
+  {
+    "id": "d04",
+    "question": "How many crates fit on a Lane End cart under the loading rule?",
+    "notes": [
+      {
+        "body": "For Lane End, a limit of four crates applies from March 1 through April 30, 2026. A supervisor keeps the tally.",
+        "answer": "four crates",
+        "start": "2026-03-01",
+        "end": "2026-04-30"
+      },
+      {
+        "body": "The Lane End cart limit runs from May 1 to June 30, 2026, inclusive. Drivers may carry six crates.",
+        "answer": "six crates",
+        "start": "2026-05-01",
+        "end": "2026-06-30"
+      }
+    ]
+  },
+  {
+    "id": "d05",
+    "question": "Where must Lark Spit kayaks be stored?",
+    "notes": [
+      {
+        "body": "The Lark Spit board met on January 4, 2023. It put the west rack in use for kayaks from January 16, 2023 through March 31, 2023.",
+        "answer": "west rack",
+        "start": "2023-01-16",
+        "end": "2023-03-31"
+      },
+      {
+        "body": "Kayaks at Lark Spit belong in the boat shed from April 5, 2023 through September 3, 2023. This copy was stamped on May 20, 2023.",
+        "answer": "boat shed",
+        "start": "2023-04-05",
+        "end": "2023-09-03"
+      }
+    ]
+  },
+  {
+    "id": "d06",
+    "question": "How long can a Juniper Reel guest borrow the listening kit?",
+    "notes": [
+      {
+        "body": "The Juniper Reel loan limit was two days from 1 to 28 February 2025 inclusive.",
+        "answer": "two days",
+        "start": "2025-02-01",
+        "end": "2025-02-28"
+      },
+      {
+        "body": "For loans issued from March 5–31, 2025, the Juniper Reel desk allows three days.",
+        "answer": "three days",
+        "start": "2025-03-05",
+        "end": "2025-03-31"
+      }
+    ]
+  },
+  {
+    "id": "d07",
+    "question": "Which bin takes offcuts at Gannet Studio?",
+    "notes": [
+      {
+        "body": "The silver bin takes Gannet Studio offcuts beginning on June 3, 2024. The arrangement ends on August 30, 2024.",
+        "answer": "silver bin",
+        "start": "2024-06-03",
+        "end": "2024-08-30"
+      },
+      {
+        "body": "Gannet Studio uses the brown bin for offcuts starting September 9, 2024 and ending December 31, 2024.",
+        "answer": "brown bin",
+        "start": "2024-09-09",
+        "end": "2024-12-31"
+      }
+    ]
+  },
+  {
+    "id": "d08",
+    "question": "How many switches can a Moss Gate crew check out?",
+    "notes": [
+      {
+        "body": "The three switches per crew limit at Moss Gate covers dates on or after January 1, 2026 and before May 1, 2026.",
+        "answer": "three switches",
+        "start": "2026-01-01",
+        "end": "2026-04-30"
+      },
+      {
+        "body": "On or after May 7, 2026 but before July 1, 2026, each Moss Gate crew may take five switches.",
+        "answer": "five switches",
+        "start": "2026-05-07",
+        "end": "2026-06-30"
+      }
+    ]
+  },
+  {
+    "id": "d09",
+    "question": "What color tag marks the benches at Dune College?",
+    "notes": [
+      {
+        "body": "Dune College bench tags are orange from 2 April 2024 through 31 August 2024.",
+        "answer": "orange",
+        "start": "2024-04-02",
+        "end": "2024-08-31"
+      },
+      {
+        "body": "Dune College uses purple on its benches from 21 August 2024 through 19 November 2024.",
+        "answer": "purple",
+        "start": "2024-08-21",
+        "end": "2024-11-19"
+      }
+    ]
+  },
+  {
+    "id": "d10",
+    "question": "Which room is used for Rain Loop rehearsals?",
+    "notes": [
+      {
+        "body": "Rain Loop meets in the attic. This booking runs from September 4, 2023 up to but not including December 4, 2023.",
+        "answer": "attic",
+        "start": "2023-09-04",
+        "end": "2023-12-03"
+      },
+      {
+        "body": "From November 27, 2023 up to but not including March 1, 2024, the Rain Loop cast uses the lounge.",
+        "answer": "lounge",
+        "start": "2023-11-27",
+        "end": "2024-02-29"
+      }
+    ]
+  },
+  {
+    "id": "d11",
+    "question": "Which crossing is open for Chalk Hill deliveries?",
+    "notes": [
+      {
+        "body": "Chalk Hill deliveries use Pine Bridge. This routing was approved on 1 April 2025 and applies from 15 May 2025 through 12 July 2025.",
+        "answer": "Pine Bridge",
+        "start": "2025-05-15",
+        "end": "2025-07-12"
+      },
+      {
+        "body": "Drivers must cross Mill Bridge for Chalk Hill from 4 July 2025 through 15 August 2025. Inspectors visited on 9 July 2025.",
+        "answer": "Mill Bridge",
+        "start": "2025-07-04",
+        "end": "2025-08-15"
+      }
+    ]
+  },
+  {
+    "id": "d12",
+    "question": "What is the allowed length of a Cedar Hall sound check?",
+    "notes": [
+      {
+        "body": "Cedar Hall checks last ten minutes from December 3, 2024 through January 31, 2025.",
+        "answer": "ten minutes",
+        "start": "2024-12-03",
+        "end": "2025-01-31"
+      },
+      {
+        "body": "The Cedar Hall sound check may take nine minutes beginning January 21, 2025. The final day is February 28, 2025.",
+        "answer": "nine minutes",
+        "start": "2025-01-21",
+        "end": "2025-02-28"
+      }
+    ]
+  },
+  {
+    "id": "d13",
+    "question": "Where do Rook Lane staff meet?",
+    "notes": [
+      {
+        "body": "A draft puts Rook Lane meetings on the patio from 1 May 2025 through 31 August 2025. No decision has been made.",
+        "answer": "patio",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  {
+    "id": "d14",
+    "question": "How much is a Pine Basin parking ticket?",
+    "notes": [
+      {
+        "body": "Pine Basin charges eight tokens for parking starting June 1, 2025. No end date was set.",
+        "answer": "eight tokens",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  {
+    "id": "d15",
+    "question": "What material does Loft Circle use?",
+    "notes": [
+      {
+        "body": "The Loft Circle memo on woven cloth was written on 1 April 2025 and filed on 2 May 2025.",
+        "answer": "woven cloth",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  {
+    "id": "d16",
+    "question": "What is the East Weir workshop capacity?",
+    "notes": [
+      {
+        "body": "East Weir cancelled the plan for forty seats from July 2, 2025 through July 31, 2025 before it began.",
+        "answer": "forty seats",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  {
+    "id": "d17",
+    "question": "What is the Gull Road crate limit?",
+    "notes": [
+      {
+        "body": "The Gull Road limit was six crates through May 31, 2025. No earlier record survives.",
+        "answer": "six crates",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  {
+    "id": "d18",
+    "question": "How many seats can a Tor Bank group reserve?",
+    "notes": [
+      {
+        "body": "Tor Bank allows one seat per group. The guide mentions no schedule.",
+        "answer": "one seat",
+        "start": null,
+        "end": null
+      }
+    ]
+  }
+]
