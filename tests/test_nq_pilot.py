@@ -68,6 +68,11 @@ class EvidencePilot(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Stale reader inputs"):
             reader_predictions(self.inputs, self.raw)
 
+    def test_unscored_locator_tampering_fails_offline(self):
+        self.refs[self.key]["locators"][self.pid]["tokens"] = [-1, -1]
+        with self.assertRaisesRegex(ValueError, "Reference key differs"):
+            replay(self.inputs, self.refs, self.audit, self.raw)
+
     def test_adjacent_is_a_location_not_an_evidence_label(self):
         adj = [p for p in read("pairs.json") if p["role"] == "adjacent"]
         self.assertEqual(Counter(p["audit"] for p in adj), {"N": 17, "S": 3})

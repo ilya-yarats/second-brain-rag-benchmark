@@ -10,8 +10,10 @@ python3.11 -B -m unittest -q tests.test_nq_pilot
 python3.11 -B -m nq_pilot.score
 ```
 
-The scorer reconstructs the messages, verifies their hashes, checks the input
-panel and label coverage, replays both rankings in both input orders, then
+The scorer reconstructs the messages, verifies their hashes and checks the
+canonical digest of the complete frozen reference key, including token ranges
+and revision URLs. It validates panel and label coverage, replays both rankings
+in both input orders, then
 compares the serialized pairs and metrics with the recorded files. Message hashes
 bind each observation to an input. They cannot authenticate the model output.
 Use `--out run/nq/replay` on the scoring command for separate output files.

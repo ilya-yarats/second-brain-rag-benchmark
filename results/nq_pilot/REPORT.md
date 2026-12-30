@@ -104,9 +104,32 @@ asked for review there.
   no population estimate, full-retrieval score or estimate of generated answer
   accuracy. No live system was changed.
 
-The next useful check is a second blind reading of the disputed claims and
-a fresh article split with independently proposed answers. Keep multiple
-valid sources and report unresolved cases separately.
+## Independent spot check
+
+A second reviewer read seven deliberately selected passages from the inputs
+before seeing the key, first judgments or predictions. The review was performed
+on commit `b9233d26cd47591e5e778848ab0488aefb51099c`. The reviewer also
+reconstructed all 60 passages and independently confirmed the top-choice counts.
+
+| Passage | Initial | Second | Issue |
+|---|---|---|---|
+| `791a0377` | N | U | Concert tour vs album membership |
+| `7f6abc6f` | S | S | Explicit fusion definition |
+| `f344992c` | N | N | Missing classification |
+| `abc8689d` | U | U | Two opening dates |
+| `b54f5e42` | S | S | Paraphrased location |
+| `8e2a768b` | U | U | Lyrics vs tune |
+| `bd687007` | S | U | Two clubs mentioned near a reference to a home stand |
+
+Both disputed passages received U from the reader. Neither ranked first under
+either policy. Substituting both second readings gives 21 S, 30 N and 9 U.
+Among those 30 N, text matching approves two and the reader approves one.
+All top-choice results are unchanged. The original ledger is preserved.
+Five agreements in seven targeted examples cannot estimate overall reliability.
+
+The next useful check is a fresh article split with independently proposed
+answers and two blinded readings per passage. Keep multiple valid sources and
+report unresolved cases separately.
 
 [Replay instructions, provenance and data license](README.md) ·
 [Per-passage results](pairs.json) · [Raw reader outputs](reader.json) ·

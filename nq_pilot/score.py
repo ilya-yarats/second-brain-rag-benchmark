@@ -12,6 +12,10 @@ from . import RESULTS, contains, digest, normalized, read, render, save
 from .build import QUOTAS
 from .verify import prompts
 
+# Digest of the complete key rebuilt from the verified shard, including offsets
+# and revision URLs that do not affect any ranking or score.
+REFERENCE_SHA256 = "ab604595be69ca28ecfdb4c1a2e4034a2431cc3853258f33b39bccd66b6d226a"
+
 
 def require(ok, message):
     if not ok:
@@ -84,6 +88,7 @@ def check_panel(inputs, refs, audit):
         reverse = dict(case, passages=dict(reversed(panel.items())))
         require(rankings(case) == rankings(reverse), f"Order-sensitive ranking {key}")
     require(seen == audit.keys(), "Missing or extra judgments")
+    require(digest(render(refs)) == REFERENCE_SHA256, "Reference key differs from frozen panel")
 
 
 def counts(rows, field):
