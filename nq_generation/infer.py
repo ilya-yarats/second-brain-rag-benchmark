@@ -101,7 +101,10 @@ def run(root, data, dest, stage, smoke=False):
     ckpt = dest / f"{stage}.jsonl"
     completed = []
     if ckpt.exists():
-        lines = ckpt.read_text().splitlines()
+        raw_log = ckpt.read_bytes()
+        if not raw_log.endswith(b"\n"):
+            raise ValueError("Incomplete checkpoint line. Preserve the log and recover complete lines separately.")
+        lines = raw_log.split(b"\n")[:-1]
         if json.loads(lines[0]) != header:
             raise ValueError("Checkpoint configuration mismatch")
         completed = [json.loads(s) for s in lines[1:]]
