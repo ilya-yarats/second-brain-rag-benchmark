@@ -1,0 +1,31 @@
+{
+  "articles": 2115,
+  "corpus_sha256": "c42faf0d15822749d45299abcd386da7e0b1f4986b593ed51029be2eba4194fe",
+  "eligible": {
+    "clear": 300,
+    "lower": 98,
+    "null": 652
+  },
+  "excluded": {
+    "annotation_type": 44,
+    "empty": 22,
+    "multi_span": 196,
+    "no_paragraph": 224,
+    "no_unique_consensus": 701,
+    "pilot_or_unresolved": 1,
+    "quota": 848,
+    "same_title": 2
+  },
+  "exclusions_sha256": "2ac10bc762a6f34739443eb2687e520991c66ec332ea19e12f4cc7c7e66df0a3",
+  "flagged": [],
+  "key_sha256": "6173e519cc2ac9aeb786c802fec76508064404cc78b5ba2d094d63ceacdb0d66",
+  "locators": 51716,
+  "paragraphs": 51684,
+  "queries_sha256": "0d11f6eb77878acda5aa7feb60b11365454776e36f84993b17abec3b87c6b7e5",
+  "revision": "e8103d566bef4154c2c12b17c6095ec5275840cc",
+  "rows": 2238,
+  "shards": [
+    "b919537b9fb8bd4a2cfa3dd4e80d330efd699bae29f0b5d82dd52107949c71bb",
+    "5563dcb73c204dc6e35cf74db9c6f66357eb7e546e4f5cbe4bbb6f625574f8db"
+  ]
+}
