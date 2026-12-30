@@ -34,8 +34,9 @@ The search and proposal were saved once per question. [3 · Protocol](../../docs
 | All five annotators left the original page unanswered | 40 | — | 37 | 3 | 0 |
 | Total | 200 | 104/160 | 165 | 31 | 4 |
 
-All 160 reference questions had an accepted location in the index. It ranked
-first for 44 (27.5%) and in the first five for 104 (65%). Among those 104,
+The paragraph index covered 160 of 164 accepted locations, at least one
+per reference question. An accepted location ranked first for 44 of 160
+questions (27.5%) and in the first five for 104 (65%). Among those 104,
 83 proposals were UNKNOWN, 18 failed the format and three passed. Even when
 the accepted paragraph ranked first, 32 of 44 were refusals. In 82 of the 83
 refusals with a retrieved reference, that paragraph contained the normalized
@@ -126,6 +127,17 @@ For the tallest building in [Las Vegas](https://en.wikipedia.org/w/index.php?tit
 the reader accepted the height of an observation tower. The cited paragraph
 explicitly excludes that tower from the category of buildings. This is a useful
 future test of exceptions within a single paragraph.
+
+## Reproduction checks
+
+We rebuilt the sample from both pinned source files and reproduced all 200
+ordered BM25 lists. A separate check matched 200 questions, their original
+annotations and 990 paragraph locators (986 unique search results and four
+control selections) to the source records. A citation receives location credit
+only for the displayed article revision and paragraph. Another article with
+identical wording cannot lend its location. Every retrieved paragraph here
+had a single locator. The prompt isolation tests and replay instructions are
+in the [local guide](README.md).
 
 ## Limits and next experiment
 

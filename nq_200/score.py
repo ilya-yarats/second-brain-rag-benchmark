@@ -70,7 +70,13 @@ def validate_sample(qs, refs, ranks, docs):
 
 
 def location(doc, ref):
+    """Credit the displayed article and position. Other copies share only text.
+
+    The builder retains the first locator's title in the index and prompt.
+    Giving credit to an unseen article would mask source attribution errors.
+    """
     loc = doc["locators"][0]
+    require(loc["title"] == doc["title"], "Displayed source differs from locator")
     return loc["url"] == ref["url"] and loc["candidate"] in ref["locations"]
 
 

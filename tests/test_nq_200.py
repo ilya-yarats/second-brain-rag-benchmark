@@ -78,6 +78,16 @@ class Protocol(unittest.TestCase):
         self.assertEqual(alt["k"]["pid"], "prev")
         self.assertEqual(neighbors({"p": docs["p"]}, {"k": ("q", "a", "p", docs["p"])}), {})
 
+    def test_duplicate_text_cannot_credit_an_unseen_article(self):
+        from nq_200.score import location
+        first = dict(title="First", url="rev1", candidate=5)
+        second = dict(title="Second", url="rev2", candidate=6)
+        ref = dict(url="rev2", locations=[6])
+        self.assertFalse(location(dict(title="First", locators=[first, second]), ref))
+        self.assertTrue(location(dict(title="Second", locators=[second, first]), ref))
+        with self.assertRaisesRegex(ValueError, "Displayed source"):
+            location(dict(title="First", locators=[second, first]), ref)
+
     def test_excluded_and_locators(self):
         meta = load("index.json")
         excluded = load("excluded.json")
