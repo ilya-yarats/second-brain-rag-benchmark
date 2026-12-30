@@ -1,0 +1,53 @@
+{
+  "articles": 1977,
+  "corpus_sha256": "553fca2b5d0ff563de6df32907a705895e9c615c3521823d7ef1b895380a9b13",
+  "eligible": {
+    "clear": 288,
+    "lower": 105,
+    "null": 649
+  },
+  "excluded": {
+    "annotation_type": 51,
+    "empty": 24,
+    "multi_span": 156,
+    "no_paragraph": 201,
+    "no_unique_consensus": 594,
+    "prior_source": 169,
+    "quota": 841,
+    "same_title": 1
+  },
+  "exclusions_sha256": "eb782537b4864673812671c9aee22ded5095a45844149735f5b3cd011e21e7a7",
+  "flagged": [],
+  "key_sha256": "c31caf6fef4004fc21635bfc10087d0bd547446d81141055ee4232781f8dd423",
+  "locators": 47500,
+  "paragraphs": 47468,
+  "passages_sha256": "6da66526cc4466246794a08f9c04c262f2b6e66487b0f2a733e3593a2dfdc329",
+  "prior_corpus_sha256": "c42faf0d15822749d45299abcd386da7e0b1f4986b593ed51029be2eba4194fe",
+  "queries_sha256": "d0e84c442e33e694876751eb519dadbaad2973e08f9df04e71e25a78df7144d6",
+  "ranking_sha256": "4845b7dbee46a69241f68387d01856b16c1234f4a258aa767de42ce9c3e41470",
+  "revision": "e8103d566bef4154c2c12b17c6095ec5275840cc",
+  "rows": 2237,
+  "seed": "nq-generation-v1",
+  "shard_numbers": [
+    3,
+    4
+  ],
+  "shards": [
+    "6eef9059390bd60620d304d666851e696420b1910f2121d31ebd8f9812d7cdd7",
+    "e103d41d9821dda8edd5d2f1ee709953a1720d4aaeac08d0c3debfc598b429fb"
+  ],
+  "unindexable_locations": {
+    "2ca34607ae8c7cb1": [
+      0
+    ],
+    "3653edbe06caf829": [
+      30
+    ],
+    "4a335313e398f01f": [
+      0
+    ],
+    "4ea3f16ad713299d": [
+      0
+    ]
+  }
+}
