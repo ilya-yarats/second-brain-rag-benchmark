@@ -83,14 +83,19 @@ def check_results(batch, inputs, family):
         require(isinstance(row["raw"], str) and row["ms"] >= 0, "Invalid observation")
 
 
-def infer(root, kind, dest):
+def infer(root, kind, dest, extra_inputs=None):
     os.environ.update(HF_HUB_OFFLINE="1", TRANSFORMERS_OFFLINE="1")
     import mlx.core as mx
     from mlx_lm import load as load_model, generate
     from mlx_lm.sample_utils import make_sampler
 
-    family, inputs = (("reader", generation_inputs()) if kind == "generation" else
-                      ("reader3", verification_inputs()))
+    if kind == "generation":
+        family, inputs = "reader", generation_inputs()
+    elif kind == "verification":
+        family, inputs = "reader3", verification_inputs()
+    else:
+        require(kind == "prefix" and extra_inputs, "Unknown inference pass")
+        family, inputs = "reader3", extra_inputs
     config = dict(model=list(REVISIONS[family]), inputs=fingerprint(inputs), seed=0,
                   temperature=0, max_tokens=LIMIT[family], prompt_limit=PROMPT_LIMIT,
                   packages={pkg: version(pkg) for pkg in ("mlx", "mlx-lm", "transformers")})
