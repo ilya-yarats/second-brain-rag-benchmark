@@ -1,0 +1,1220 @@
+{
+  "config": {
+    "inputs": "f8c1c1fbd0992867d0354c40587b99e76c37576a8ec29bca1b6684bdc7fd5398",
+    "max_tokens": 48,
+    "model": [
+      "mlx-community/Qwen2.5-1.5B-Instruct-4bit",
+      "8b403126fc14f14cfc99bb4cfa72ecbc129ea677"
+    ],
+    "packages": {
+      "mlx": "0.33.0",
+      "mlx-lm": "0.31.3",
+      "transformers": "5.15.1"
+    },
+    "prompt_limit": 4096,
+    "seed": 0,
+    "temperature": 0
+  },
+  "results": {
+    "008a60154bd0d572": {
+      "ms": 1790.074,
+      "prompt_hash": "2281ac9cb20b49e23af43dea664706c299b57a94a2cf066d00c68ea8f5216633",
+      "raw": "UNKNOWN",
+      "tokens": 684
+    },
+    "009faf772454b842": {
+      "ms": 1515.171,
+      "prompt_hash": "b158f7a15520045277fda8e18cb12bd8ca80701f0ed5655d470e884c619f8b11",
+      "raw": "UNKNOWN",
+      "tokens": 751
+    },
+    "00a1b5a9a60a4d9a": {
+      "ms": 1269.035,
+      "prompt_hash": "854519e366a941cf76816e4af0b6bd72edb964f87ec84bc70a2a880ba3566b9e",
+      "raw": "UNKNOWN",
+      "tokens": 625
+    },
+    "00ca549fe3517f05": {
+      "ms": 938.784,
+      "prompt_hash": "5453a8e22be16b14026e21055ed03ebbe009862148d4c5f4b067649c6daa1fbe",
+      "raw": "UNKNOWN",
+      "tokens": 434
+    },
+    "00d1350357a3d291": {
+      "ms": 1324.464,
+      "prompt_hash": "03d96a601167cb55e1ddc5fcf55873f332f67195cb9f1332b39123fcd15b5395",
+      "raw": "UNKNOWN",
+      "tokens": 661
+    },
+    "00d9b570e7860be5": {
+      "ms": 1142.698,
+      "prompt_hash": "ec0481c9f087c6107b2fccc75a0a6898fd1f404292b06ce6e9203ddfd0c1c1cf",
+      "raw": "UNKNOWN",
+      "tokens": 516
+    },
+    "00ff79132bf95802": {
+      "ms": 1295.515,
+      "prompt_hash": "59b7c3be75acb9464861b905eabb1b77c9582dabc7c7974a5de791ed5366349b",
+      "raw": "UNKNOWN",
+      "tokens": 620
+    },
+    "015f6f7eafcb48d8": {
+      "ms": 1080.484,
+      "prompt_hash": "00fdeb4e1c8fa00f4252a4588145aeef21fd6459ebf650a2aa2cac71fd043656",
+      "raw": "UNKNOWN",
+      "tokens": 491
+    },
+    "022d80ed77cd3459": {
+      "ms": 1172.011,
+      "prompt_hash": "9a0ec731da37b7c8151f1c3462d0e1c9f5de3128aa345bdef0bc9148a2285103",
+      "raw": "UNKNOWN",
+      "tokens": 573
+    },
+    "028a4fdd7180fd5d": {
+      "ms": 1488.972,
+      "prompt_hash": "cd9a22e1c22aea6880595c15fc507e1702dce4d3ccb71d3d053d7dad8bbe9b86",
+      "raw": "UNKNOWN",
+      "tokens": 762
+    },
+    "0318dc401797878d": {
+      "ms": 1272.241,
+      "prompt_hash": "6624cf30407b8995c6056105eba4c3647c240bbe5efbadb60ec7830f7a13312f",
+      "raw": "UNKNOWN",
+      "tokens": 620
+    },
+    "036c0aece910840c": {
+      "ms": 1134.063,
+      "prompt_hash": "44de8d5edebe2361654d36483a52444dab6c14226a366849bf3275648dba373e",
+      "raw": "UNKNOWN",
+      "tokens": 551
+    },
+    "03c89acd31219f1c": {
+      "ms": 1044.446,
+      "prompt_hash": "94f267c8e9a27fe56bc31ad2a4cbd79fa64ca24d5d58e2b9411499913e903cfc",
+      "raw": "UNKNOWN",
+      "tokens": 481
+    },
+    "03f38721a30434ef": {
+      "ms": 1339.732,
+      "prompt_hash": "b7f4cd1bc9f9b33213bf2cecf95f347a96c3372aeee1e76657a830a144f0ea82",
+      "raw": "[1] Juan Francisco Ochoa",
+      "tokens": 558
+    },
+    "0422f1041d054078": {
+      "ms": 1395.388,
+      "prompt_hash": "54b12a6d1b3eeea3f7dc9bc25aa1a91e2378dc279196a8a4545d21b9878ed223",
+      "raw": "[1] Saint Alphonsa",
+      "tokens": 590
+    },
+    "04263c7bd79075e0": {
+      "ms": 1522.38,
+      "prompt_hash": "b8f8b216842f4c124ec9f31a832058d6fcd60334cb67923a5d560fac467c7b25",
+      "raw": "UNKNOWN",
+      "tokens": 760
+    },
+    "0441b6b0e947b602": {
+      "ms": 894.782,
+      "prompt_hash": "aa78af0c798d21b76896d45236357d98c60b45da8ee700712520d5ca2951be2a",
+      "raw": "UNKNOWN",
+      "tokens": 390
+    },
+    "044f961caa819c43": {
+      "ms": 1393.136,
+      "prompt_hash": "676ea818a7ce4ae522422ee986edfe2a61d7b6e4b22906ac49978c86e421cfca",
+      "raw": "UNKNOWN",
+      "tokens": 680
+    },
+    "04e9e28288096c23": {
+      "ms": 1461.023,
+      "prompt_hash": "b572f8764a582e3b4317f4dd0978f4d0c6ea8785c8a22f288ad0d4e1ada7d5ff",
+      "raw": "UNKNOWN",
+      "tokens": 715
+    },
+    "04ffceb1e31b830a": {
+      "ms": 1517.555,
+      "prompt_hash": "d0375ecc92b3c6b71ba2a3ce342b875f89f9f99b0d224c1703ebf6fc122744a1",
+      "raw": "UNKNOWN",
+      "tokens": 691
+    },
+    "050833aeefcd5224": {
+      "ms": 1110.713,
+      "prompt_hash": "5d5e37e0e2776eff326afd72d5e756f762f51abf61c3ae790e2a3da1efcdcade",
+      "raw": "UNKNOWN",
+      "tokens": 497
+    },
+    "054ca56bd4362049": {
+      "ms": 1403.63,
+      "prompt_hash": "748e52e1304ba5b628ba1247d07ae4cfa556908f4b1112188ea7f46d4cde3d61",
+      "raw": "UNKNOWN",
+      "tokens": 743
+    },
+    "056130e1c0df8346": {
+      "ms": 1555.284,
+      "prompt_hash": "294e404ac6bab107003faf4dc6ee05d3fa7cc668b358417007fc3140176cfe80",
+      "raw": "UNKNOWN",
+      "tokens": 775
+    },
+    "057ef4b49c4e1497": {
+      "ms": 1459.024,
+      "prompt_hash": "f7381ac9fa386c350520420a56980f2a676bf5e1197a0c7371c5014bf23f83b2",
+      "raw": "UNKNOWN",
+      "tokens": 728
+    },
+    "05a968460aee0f9d": {
+      "ms": 1233.015,
+      "prompt_hash": "2c28a124646b4239a8a91cbb5e58f16fc119694c0073458571536d67ed919dc7",
+      "raw": "UNKNOWN",
+      "tokens": 599
+    },
+    "05cb011612254807": {
+      "ms": 1608.29,
+      "prompt_hash": "cced54cbb230f49274bd4b322258a37bf83fbd668debba57b7564c9b094492f4",
+      "raw": "UNKNOWN",
+      "tokens": 786
+    },
+    "05fbcffaa7e8c312": {
+      "ms": 1066.024,
+      "prompt_hash": "cae56f91de9ae63df98190591840c3afa5ab1eb52aabd624fec137540272e882",
+      "raw": "UNKNOWN",
+      "tokens": 483
+    },
+    "06274649575160ed": {
+      "ms": 967.264,
+      "prompt_hash": "66690ffe867257d893de3dcc5578de47cfd3e5f0cced3dd8ec45f8bc112d6ea5",
+      "raw": "UNKNOWN",
+      "tokens": 427
+    },
+    "063a6d78bac520f5": {
+      "ms": 1431.889,
+      "prompt_hash": "658dd778fe33c46d420332dbc6589408e3dde8adb9ac2812f239d30104f26a83",
+      "raw": "UNKNOWN",
+      "tokens": 690
+    },
+    "063bf4a086f9b6cc": {
+      "ms": 1641.281,
+      "prompt_hash": "767f17e8493269228a29f32cfa5cf616a139efae7c5ee0a569ffdebe51953acc",
+      "raw": "UNKNOWN",
+      "tokens": 823
+    },
+    "064d193b39e5159b": {
+      "ms": 1288.144,
+      "prompt_hash": "84a7c31c38c814deda0a48e3e9eb96fa74ffaca559ca422b1d106a6f0a176fe9",
+      "raw": "[1] 2018",
+      "tokens": 524
+    },
+    "0655db4555785813": {
+      "ms": 1423.131,
+      "prompt_hash": "6a93d2d08da1c942376f634de04978dee6ba890ca20503790092aa6cfad7873e",
+      "raw": "UNKNOWN",
+      "tokens": 694
+    },
+    "069a5109b600ec12": {
+      "ms": 1111.248,
+      "prompt_hash": "58f92933382a3e9ad1a1203e898b0c67f98ac950e66dd5c4ecaff41771ad0b4d",
+      "raw": "UNKNOWN",
+      "tokens": 495
+    },
+    "06d6242d328ce2c0": {
+      "ms": 1408.25,
+      "prompt_hash": "8c61661c1ceeb9a35f1ada813938d35f5014beea7478ebb0ac45f8b8992ca195",
+      "raw": "UNKNOWN",
+      "tokens": 688
+    },
+    "0703f2e437c25f66": {
+      "ms": 1231.825,
+      "prompt_hash": "ee9a9d14f1767564c976a68d95f504c0f25cfee4673f6ca312ee91a5d1be2d03",
+      "raw": "UNKNOWN",
+      "tokens": 605
+    },
+    "07282166cccebb83": {
+      "ms": 1057.528,
+      "prompt_hash": "dd3e21a71f53b231ac38a5380456d6ead045b7f0c93e5e65a1b80f3423f850f2",
+      "raw": "UNKNOWN",
+      "tokens": 488
+    },
+    "072d5ccb3b7b951c": {
+      "ms": 1112.993,
+      "prompt_hash": "b82af7f2c3e4a22d71d6b0bfda7ec8b67b1cac89648963159e8d3d96603fe1e7",
+      "raw": "UNKNOWN",
+      "tokens": 539
+    },
+    "07b0b979589e1e18": {
+      "ms": 1407.72,
+      "prompt_hash": "342521caf14c39090e3d18013deafdf2492ffad5b29bf1e7f7548ba4f8f59a70",
+      "raw": "UNKNOWN",
+      "tokens": 696
+    },
+    "07ff258aa556099e": {
+      "ms": 1054.145,
+      "prompt_hash": "5f70341bab65189ef72b5b26a83e9589e0051a742cec0472cd39c8991e7bc51c",
+      "raw": "UNKNOWN",
+      "tokens": 452
+    },
+    "080489a514dc243c": {
+      "ms": 1293.889,
+      "prompt_hash": "849a34562d3efc974dfa5832c9b7d2e11dc42461aa9bf3f4e52199c685cf2dac",
+      "raw": "UNKNOWN",
+      "tokens": 638
+    },
+    "084e07a320dcb20c": {
+      "ms": 2154.082,
+      "prompt_hash": "25b5328d99a010764f28100abeae088db5f11a0bf12dd770d72a3e8a27f50f6f",
+      "raw": "[3] In mathematics, the variables are generally denoted by a single letter. However, this letter is frequently followed by a subscript, as in x, and this subscript may be a number, another variable (x), a word,",
+      "tokens": 422
+    },
+    "089e1c549a3c9eb9": {
+      "ms": 1306.265,
+      "prompt_hash": "ac8cf03f908b946f080ad795201e26a5dea80ad989c671a5fc36a5a06e6b48b5",
+      "raw": "UNKNOWN",
+      "tokens": 614
+    },
+    "08de6ce0ec22e311": {
+      "ms": 1456.542,
+      "prompt_hash": "a87b91529d2a43e574f5fc6c4cee4c2413c34d1b4649e632f1efe50aae288716",
+      "raw": "UNKNOWN",
+      "tokens": 701
+    },
+    "0902eb9e2fac296b": {
+      "ms": 1757.636,
+      "prompt_hash": "a5dbc20b237f3da5a70c7f5b8bcd132edf780b2026209185833161bb415d916f",
+      "raw": "UNKNOWN",
+      "tokens": 868
+    },
+    "09174d77f81d2ea0": {
+      "ms": 1176.153,
+      "prompt_hash": "3f235e28690bbca6e40746dc0bccf52cd7defbe4f06339693c3930aefec608a8",
+      "raw": "UNKNOWN",
+      "tokens": 547
+    },
+    "094bf6b7758843ea": {
+      "ms": 834.08,
+      "prompt_hash": "e72397b97014f1b21b69cc114ee0cc3076011c1810afda9c3f2e3a0a582ff0e9",
+      "raw": "UNKNOWN",
+      "tokens": 385
+    },
+    "0a2b2f4a6e3b9054": {
+      "ms": 1564.988,
+      "prompt_hash": "6e2684cbd3efeb80b8c1c16866b60624fde511645cf96bdf95301b12a4e6de4a",
+      "raw": "UNKNOWN",
+      "tokens": 694
+    },
+    "0a3178089ef399b3": {
+      "ms": 1554.017,
+      "prompt_hash": "ad170784ebf75af44a975e7a071b12a2085c571020334a7a522af5b89bfd40b9",
+      "raw": "UNKNOWN",
+      "tokens": 773
+    },
+    "0a6adcc2ed2d8ae5": {
+      "ms": 1285.621,
+      "prompt_hash": "a234836888e2ee3a22273b3692fafba52ce909b7c4e1226aa02f6b5f1ea25b9e",
+      "raw": "UNKNOWN",
+      "tokens": 637
+    },
+    "0a71e517c6025a9a": {
+      "ms": 1219.929,
+      "prompt_hash": "57f4a733b0f53168af7c543bd579a6eadc2e2df2ce21c3b97098bbbf55f2e0f2",
+      "raw": "UNKNOWN",
+      "tokens": 582
+    },
+    "0ae8db64d1d15888": {
+      "ms": 1448.424,
+      "prompt_hash": "932836a423ad014dc659325f399db170b22ad1f7915f598a5c485db19264494a",
+      "raw": "[1] Adam Ferguson\nUNKNOWN",
+      "tokens": 595
+    },
+    "0b4be3ca96e54087": {
+      "ms": 1528.659,
+      "prompt_hash": "854cae1b61d83574a73488235e2f5061972c4e1a45ba067377bf4f767a990dc2",
+      "raw": "UNKNOWN",
+      "tokens": 741
+    },
+    "0b8894a55e11f9b0": {
+      "ms": 1362.982,
+      "prompt_hash": "dacda03fe55751fbd04e622a9d29164b2357c86da61f1e3e59721b78334bd9a6",
+      "raw": "[1] I've Got the Joy Joy Joy Joy\nUNKNOWN\n[1] I've Got the Joy Joy Joy Joy\nUNKNOWN",
+      "tokens": 300
+    },
+    "0badbba30b460c73": {
+      "ms": 1063.121,
+      "prompt_hash": "a3c27ce53f480c1dddc20a0f40587d6ea1922e9d3437d1ea6480f0b5f5e96170",
+      "raw": "UNKNOWN",
+      "tokens": 513
+    },
+    "0bc26df7a4724ec2": {
+      "ms": 1207.979,
+      "prompt_hash": "ef3fb013d98b4b7482b07bd5ac8b65c452181f52bfd44177be2a1908b70e1600",
+      "raw": "UNKNOWN",
+      "tokens": 587
+    },
+    "0c0bbc20f35a0c5c": {
+      "ms": 1391.585,
+      "prompt_hash": "bde6f70bf3d44c06f2ec64e444b0240615d2ce636abb9de8d6e3a61b74054120",
+      "raw": "UNKNOWN",
+      "tokens": 685
+    },
+    "0c40ad1cf4c3ca55": {
+      "ms": 1107.811,
+      "prompt_hash": "88476f85248dbeadebdef69054e5ce7909cecbdf44dba776fc489f2843f984c4",
+      "raw": "UNKNOWN",
+      "tokens": 531
+    },
+    "0c46cfb4f651fed1": {
+      "ms": 1050.388,
+      "prompt_hash": "3e89c260ea1466bcca604df50765be541bf9af710df00a2869d7082b0c513df0",
+      "raw": "UNKNOWN",
+      "tokens": 483
+    },
+    "0c799f6eed1dc856": {
+      "ms": 1279.323,
+      "prompt_hash": "f0fe64a341f63ced9bfb3f63fde60cc06c4aca1569d9b80558af8b92a3ca9ee3",
+      "raw": "UNKNOWN",
+      "tokens": 638
+    },
+    "0c841036b0cc1fa8": {
+      "ms": 1366.482,
+      "prompt_hash": "efe4d940f68df35fe6a8d17d5c312ff72880001867c98134f6e66573eeb9993c",
+      "raw": "UNKNOWN",
+      "tokens": 672
+    },
+    "0cad81fd28c2a538": {
+      "ms": 1535.873,
+      "prompt_hash": "588de227903c7fd5c531e50dd4d2830cd07c9e414319fc26f1b7a245ac35f355",
+      "raw": "UNKNOWN",
+      "tokens": 656
+    },
+    "0cddb4fba601db36": {
+      "ms": 857.592,
+      "prompt_hash": "1f3ffb1d4b9a0d907ea13d6c5f60d14cec03f42261e8b2e1ebad66a86b16ab1e",
+      "raw": "UNKNOWN",
+      "tokens": 488
+    },
+    "0d5d49b47ff711a0": {
+      "ms": 733.914,
+      "prompt_hash": "4ce5e74eb303a7112024b5aab11f95b372a33451bd38057b5b127313519b9e3e",
+      "raw": "UNKNOWN",
+      "tokens": 397
+    },
+    "0df26be4e1e0d39a": {
+      "ms": 1388.446,
+      "prompt_hash": "c7378bb9d3f8336369058c88c576d4964efd71df10b866962c89a40c123b0d9d",
+      "raw": "UNKNOWN",
+      "tokens": 867
+    },
+    "0e32037ab0b4d4c0": {
+      "ms": 1061.787,
+      "prompt_hash": "0b416696cd959b1907dcf94483aeff41f447fecc0922ccf4b28df523de4adb02",
+      "raw": "UNKNOWN",
+      "tokens": 656
+    },
+    "0e34e5a08f5e11ec": {
+      "ms": 643.619,
+      "prompt_hash": "88829af7827672d65f5a23e5174213f44fb8102ebc5af3f6979f7b42bb34e76e",
+      "raw": "UNKNOWN",
+      "tokens": 351
+    },
+    "0e4ff41f753c822b": {
+      "ms": 1177.096,
+      "prompt_hash": "649535be74630d2c223316ca9fb4fc09896affd60e9e46548e5bb8c527f11016",
+      "raw": "UNKNOWN",
+      "tokens": 727
+    },
+    "0f48351c2f02f21f": {
+      "ms": 906.267,
+      "prompt_hash": "54cc22514a62e271fdf2cf5b19ab8141344914884324d2bc21b85f107209c810",
+      "raw": "UNKNOWN",
+      "tokens": 534
+    },
+    "0f4b10343d318641": {
+      "ms": 1576.706,
+      "prompt_hash": "8cfa3fe54e7a1e4d28f4a316a4011ab1c67658a1d58aa7d227bea393eec90e89",
+      "raw": "[1] Since the Premier League's formation at the start of the 1992–93 season, 12 players have managed to accrue 500 or more appearances in the Premier League.",
+      "tokens": 471
+    },
+    "0f5e727b76489730": {
+      "ms": 1223.123,
+      "prompt_hash": "7f728820a076c07106aacadc25726b910128111b7fcb32e6571f02acac2e0e52",
+      "raw": "UNKNOWN",
+      "tokens": 739
+    },
+    "0fc280369fdd8e42": {
+      "ms": 1049.109,
+      "prompt_hash": "6041ddf00cae0f3d3c3f58174a3520b4e875496e4257d383f90e28f8fa2abd9e",
+      "raw": "UNKNOWN",
+      "tokens": 632
+    },
+    "125b8302e4221622": {
+      "ms": 1308.578,
+      "prompt_hash": "881865632204c063a40199921c0015bec14e51ea461d709f09e6150022b1fb6c",
+      "raw": "UNKNOWN",
+      "tokens": 803
+    },
+    "12f466359040436a": {
+      "ms": 1595.364,
+      "prompt_hash": "86bec67e7956982b4a7c3c1bacc2160dddae39ea2ff3265780a083706d7e7fe0",
+      "raw": "[1] Alpine lake\nAlpine lakes are classified as lakes or reservoirs at high altitudes, usually starting around 5,000 feet (1524 metres) in elevation above sea level or above the tree line",
+      "tokens": 478
+    },
+    "139eb655a789b1a2": {
+      "ms": 1329.931,
+      "prompt_hash": "b39ed0ff20ee2a3c658de48fb7636ae10376c85584bb9d60a39e2125fda4cac9",
+      "raw": "UNKNOWN",
+      "tokens": 841
+    },
+    "13cbd7903f1c789f": {
+      "ms": 993.085,
+      "prompt_hash": "18b81a7884e2b585d5a22be7383e9efab6814b657d22ae034ea2a16212392364",
+      "raw": "UNKNOWN",
+      "tokens": 597
+    },
+    "14498bb73346b53b": {
+      "ms": 1121.876,
+      "prompt_hash": "6bab2a7c94ac4da0d8838408a95df21f8e06459b76dbd21f34dca64a894c814f",
+      "raw": "argon atom [1]",
+      "tokens": 628
+    },
+    "1462b58c16a1c7d8": {
+      "ms": 1180.323,
+      "prompt_hash": "6b9b44b249b0f887288ac1b2dd764bb7de91cff2c8545627e70df9e75627420f",
+      "raw": "UNKNOWN",
+      "tokens": 726
+    },
+    "1481941f16290cd6": {
+      "ms": 1302.742,
+      "prompt_hash": "c1a0d9148276dba700a54cd2348323900c6d35172f6d6c0cc9e51e9d69b43697",
+      "raw": "UNKNOWN",
+      "tokens": 833
+    },
+    "150d2f19aad6ba15": {
+      "ms": 1133.459,
+      "prompt_hash": "d481dccdd4a21d289e5977907bbbe60c80115a24754934b3b9f3cd295fed29fc",
+      "raw": "UNKNOWN",
+      "tokens": 689
+    },
+    "15efb26258542ac5": {
+      "ms": 1260.644,
+      "prompt_hash": "e787bb860816bb6e82c08c4ccb8156010dfa955d3bd862e7a6f8790a682b3ed4",
+      "raw": "UNKNOWN",
+      "tokens": 783
+    },
+    "16a87bfdaced4c64": {
+      "ms": 1306.778,
+      "prompt_hash": "d35edc0210545c0535cb18c32dc5d7e8b7235fda732f9eb898d6aecbba06c29c",
+      "raw": "UNKNOWN",
+      "tokens": 826
+    },
+    "17094cb24cdfb56d": {
+      "ms": 1344.39,
+      "prompt_hash": "bc3fd0ab15acadb35d2acaa1d63f5286dcc8fe0f76277ceffd031755913c52b6",
+      "raw": "UNKNOWN",
+      "tokens": 841
+    },
+    "170a978eb4a4bbee": {
+      "ms": 1328.055,
+      "prompt_hash": "9f84a216ad3df7c53518be89b8fef60857b1163c98572fdd0c2f21feb2b648f1",
+      "raw": "epidemiology [1]",
+      "tokens": 765
+    },
+    "178c401766d57a0d": {
+      "ms": 1187.31,
+      "prompt_hash": "5b855e45bc2cbcfb60a71566943435bd0c8a6d7b11335ced0f0224f07f06f9d6",
+      "raw": "[3] Limit of a function\nIf the limit does not exist then the oscillation of f at p is non-zero .",
+      "tokens": 403
+    },
+    "18f113f7c8d403fc": {
+      "ms": 1228.828,
+      "prompt_hash": "8b415c5cc7f086e1d3737b42fb8806f3a16b7d155ac9adaad75a40551ee44112",
+      "raw": "UNKNOWN",
+      "tokens": 747
+    },
+    "1b29398484e534ac": {
+      "ms": 969.231,
+      "prompt_hash": "a0b9e463886c2843451e052752e6d54a354308bfd7eab18efe24b9ca4016b66b",
+      "raw": "UNKNOWN",
+      "tokens": 562
+    },
+    "1b9ae967f04ea661": {
+      "ms": 1062.745,
+      "prompt_hash": "7892064870bb2362645b74487439439b6fa6c7697ee4c62b1c46bb0fe2883b09",
+      "raw": "UNKNOWN",
+      "tokens": 636
+    },
+    "1c206c55b3d5f83b": {
+      "ms": 907.731,
+      "prompt_hash": "ca523d9c0491bbe39ebe3313c433b0e2a7e22aa2d51d1f52fa797f454e6d85a1",
+      "raw": "UNKNOWN",
+      "tokens": 541
+    },
+    "1cc22e6d7a01fb5d": {
+      "ms": 1130.299,
+      "prompt_hash": "5f84c93d88be11e3707f5f756a36ac27ebb3382e8fba8a3b43a8c4a85683f9b8",
+      "raw": "UNKNOWN",
+      "tokens": 703
+    },
+    "1cf57505116cc9b3": {
+      "ms": 1169.196,
+      "prompt_hash": "7652729f9734fdc5c237df9cd9054cf67dcfe7f969b3da99ceff90e05e4bc6b8",
+      "raw": "UNKNOWN",
+      "tokens": 709
+    },
+    "1d02c30dd7c7c814": {
+      "ms": 1074.068,
+      "prompt_hash": "9013ffade390a5cfe264301684aca7d25b8e552f9a90e3dc8a1e286e4f9eb1ed",
+      "raw": "UNKNOWN",
+      "tokens": 645
+    },
+    "1d328fdd46f24a91": {
+      "ms": 1782.707,
+      "prompt_hash": "9578cbe4c357cec8e854ea8b4e3b7fe02b273cf6f5f9a7c8d4c6a5e8b497b4e5",
+      "raw": "[1] The Wealth of Nations\nAn Inquiry into the Nature and Causes of the Wealth of Nations , generally referred to by its shortened title The Wealth of Nations , is the magnum opus of the Scottish economist and moral philosopher Adam Smith",
+      "tokens": 599
+    },
+    "1d392e81525a202f": {
+      "ms": 1019.065,
+      "prompt_hash": "5d42389e0fe27e0aaf53b750d787a64b0a48d605bc796215be43812117e5b5dc",
+      "raw": "UNKNOWN",
+      "tokens": 596
+    },
+    "1d54c61f3efbd14e": {
+      "ms": 812.388,
+      "prompt_hash": "b4c40109960732a07e5b67cfcca851f70a0f05edf1227a66ce487c64f606f7cf",
+      "raw": "UNKNOWN",
+      "tokens": 450
+    },
+    "1f44e886159a6c9b": {
+      "ms": 1205.395,
+      "prompt_hash": "69257ebe136870ba42d87af2eb8b03ab38c7cb86b8949c7526453a5c16bfb24b",
+      "raw": "UNKNOWN",
+      "tokens": 755
+    },
+    "1ff8e0a2c778eccd": {
+      "ms": 829.634,
+      "prompt_hash": "24fc531f4953ae224bdf73b1ec7e865848256c2c385f229d62003bed2bb245ef",
+      "raw": "UNKNOWN",
+      "tokens": 474
+    },
+    "2012e98c5850597b": {
+      "ms": 863.658,
+      "prompt_hash": "d3e5cb30b1c19147070faabb2a4a6a20fd343b63020a2cbf2e209b995de739cf",
+      "raw": "UNKNOWN",
+      "tokens": 494
+    },
+    "20a2f5f6f07d806d": {
+      "ms": 821.783,
+      "prompt_hash": "ee8acf261afa0c75c9811460b903a61e94b729929505aeecf799f276aee3067f",
+      "raw": "UNKNOWN",
+      "tokens": 466
+    },
+    "21505a5635763230": {
+      "ms": 1265.192,
+      "prompt_hash": "e1884e853eab6c3bf2a6fc2bc1dcff023edf2baa732c679aceac154e5fd62313",
+      "raw": ".java [1]",
+      "tokens": 739
+    },
+    "22b6999f84dee05c": {
+      "ms": 1127.371,
+      "prompt_hash": "a082c7721f9e13666f0bcfc66b6d5ef84c5ff18ee9be25d3ce20c6eac5081056",
+      "raw": "UNKNOWN",
+      "tokens": 682
+    },
+    "255668d9f8867732": {
+      "ms": 965.815,
+      "prompt_hash": "ebbdce8dcf401833b82c2f2b7f38498e6cdd4cde815eedf5e24e37ef9107da8b",
+      "raw": "[1] substitute good",
+      "tokens": 544
+    },
+    "25a5fa04906a0022": {
+      "ms": 795.255,
+      "prompt_hash": "4100c78d2603c146e094731b56802b7e820d09cbdad86fd468c65d34dd722619",
+      "raw": "UNKNOWN",
+      "tokens": 480
+    },
+    "25e1101f3f2680db": {
+      "ms": 1222.073,
+      "prompt_hash": "1e34e0bd2d23c296833e771cd9504c37eba5dca2197c2d9ca11260af9630181f",
+      "raw": "UNKNOWN",
+      "tokens": 761
+    },
+    "26b0eb81bd515c8f": {
+      "ms": 1693.594,
+      "prompt_hash": "56a915dd4ef8ed1cb742ba4fa07778122c7803e8e32a57268aa98f2a1d20eff3",
+      "raw": "[1] 1,149 feet (350 m)",
+      "tokens": 909
+    },
+    "27f744e570e4ddd7": {
+      "ms": 1460.252,
+      "prompt_hash": "6ad6dbd2f1f4b80dfce8c557c34f89f35ad7fde96c2b6ea4babcfd28140e0650",
+      "raw": "UNKNOWN",
+      "tokens": 918
+    },
+    "28c804dd9bbb180e": {
+      "ms": 1085.815,
+      "prompt_hash": "8e7a0d1794da154c6eb056018f41e52a089808c2e085e3c2f9b16b754fa2206b",
+      "raw": "UNKNOWN",
+      "tokens": 665
+    },
+    "298e2466a33a06d5": {
+      "ms": 816.419,
+      "prompt_hash": "ebd9291c61917fae1bb1c554b566d2ca6b4dc94eaa82798043de2cb4b2ef2b59",
+      "raw": "UNKNOWN",
+      "tokens": 470
+    },
+    "29dfaae995ddc976": {
+      "ms": 1042.979,
+      "prompt_hash": "4839cc2b3d52c5a11282c22c48c66aac98f147ef2ea51c15720caad8bd33c9ac",
+      "raw": "UNKNOWN",
+      "tokens": 610
+    },
+    "2af1a8268c87125a": {
+      "ms": 908.575,
+      "prompt_hash": "52474b8751024beff32bab1d700f38f31867ad365cdc227848d69277a99e836c",
+      "raw": "UNKNOWN",
+      "tokens": 533
+    },
+    "2db26eedff71b205": {
+      "ms": 910.572,
+      "prompt_hash": "6062a3540b5d1aa21243bba950a7667e3b3993a8270a4f90d9b695959b6da620",
+      "raw": "UNKNOWN",
+      "tokens": 537
+    },
+    "2dd24a3f3d46d2e4": {
+      "ms": 1269.189,
+      "prompt_hash": "3e31d238d8df9ab1274227e271e8b1af1fd8466b62ee2e7bd4f7cdd60519df28",
+      "raw": "UNKNOWN",
+      "tokens": 776
+    },
+    "2df11c53e62ea1bf": {
+      "ms": 1213.572,
+      "prompt_hash": "b2bb9735bb32ade24420d67ca93126ef6396c14095ffe848b5a8f66f84196ba3",
+      "raw": "Real Madrid",
+      "tokens": 715
+    },
+    "2e4d52c29cf883b8": {
+      "ms": 906.732,
+      "prompt_hash": "96926fe752aa48efc453e651a18b37f8c38b660445e33edc7cdeb980c1105fe2",
+      "raw": "UNKNOWN",
+      "tokens": 519
+    },
+    "2e55609737a1da04": {
+      "ms": 1452.486,
+      "prompt_hash": "f3a96529247176b63b824e1bc665eacfc97c5318e601a6d107d90941e4982de9",
+      "raw": "[1] sending money home to the native country is an example of a remittance. [1]",
+      "tokens": 648
+    },
+    "2efdf5e70bcaf10a": {
+      "ms": 1175.509,
+      "prompt_hash": "c465dde088e4e6476791af49b9fdca986a8ec403a7f05cf1bf70ec10a3429a1f",
+      "raw": "UNKNOWN",
+      "tokens": 715
+    },
+    "31283b0d1adbf6ae": {
+      "ms": 1173.008,
+      "prompt_hash": "23e8611a8ea8ea2d7c56df1aab473034cb1927205dfffb0ff8ff0ffe85af7a97",
+      "raw": "UNKNOWN",
+      "tokens": 719
+    },
+    "317c9631517f0508": {
+      "ms": 1125.243,
+      "prompt_hash": "3b8d5b477cd6486e906cacde218acac04fb6a0aeb4d55d6737d009c9d69f639a",
+      "raw": "UNKNOWN",
+      "tokens": 701
+    },
+    "330e732e61532e87": {
+      "ms": 1169.248,
+      "prompt_hash": "6c3d786d038c8a9bdba815534c7bc5d24dc32b7e0dfb2aa3ac7e11fd2417df91",
+      "raw": "UNKNOWN",
+      "tokens": 726
+    },
+    "3553dd6a6416e92d": {
+      "ms": 909.372,
+      "prompt_hash": "3100e39df0fd5232885e28e14df38587da633db24050081c23275ff36d4d9c62",
+      "raw": "UNKNOWN",
+      "tokens": 526
+    },
+    "36601beb6d5fa97d": {
+      "ms": 998.242,
+      "prompt_hash": "9543ae18d517c078cbbcad55cb6f28b1feabf512cbf01f1e7db17ad5bca8658e",
+      "raw": "UNKNOWN",
+      "tokens": 585
+    },
+    "36fe1460e38bfd84": {
+      "ms": 1076.866,
+      "prompt_hash": "af020adf4b1e945f64ebf60832ded8398e18979796863a002d54b47fb095d590",
+      "raw": "UNKNOWN",
+      "tokens": 669
+    },
+    "3742ed1911bcfeb5": {
+      "ms": 1342.823,
+      "prompt_hash": "4b19e8957da2c2425b0877b2e05722f03143e800d16a5aeaf32d954826faf61f",
+      "raw": "UNKNOWN",
+      "tokens": 864
+    },
+    "37b73dd6264fa7b9": {
+      "ms": 1044.429,
+      "prompt_hash": "dc1a23b9dd87746482cac82fc9e63f19525120a416f5d5263d04612339cca894",
+      "raw": "UNKNOWN",
+      "tokens": 613
+    },
+    "387f72ee440a3794": {
+      "ms": 866.822,
+      "prompt_hash": "d20b8c78a4e7ba0fe5482b60ef563f2ebac00d1cbfc606a705094f514d1a16ff",
+      "raw": "UNKNOWN",
+      "tokens": 513
+    },
+    "38e14d0a081a4ddc": {
+      "ms": 1126.315,
+      "prompt_hash": "3059b714042f548da8f90bb89801af62ff55c190fee846a46f46828ffbc1e8fc",
+      "raw": "UNKNOWN",
+      "tokens": 680
+    },
+    "39891e9ca95ab887": {
+      "ms": 940.444,
+      "prompt_hash": "e5a68c5ba6e9059828344f4da27e1d4981f7bf310f1b4401aff8bf29e51b1cf7",
+      "raw": "UNKNOWN",
+      "tokens": 577
+    },
+    "3ab577c188bfd0fd": {
+      "ms": 736.724,
+      "prompt_hash": "bcfa8d39e6cc68a80ebae19392ec97a783cb4a3f7fcb85e82c4fff742b49fe8a",
+      "raw": "UNKNOWN",
+      "tokens": 414
+    },
+    "3ae90f9555b1ecc5": {
+      "ms": 822.756,
+      "prompt_hash": "f7553764020ab0dac6dfe0bb9855a6ef2c2d6b5d5fcc21bfe1ae3f51e7916d05",
+      "raw": "UNKNOWN",
+      "tokens": 464
+    },
+    "3afd5f54e5d82b9d": {
+      "ms": 1733.942,
+      "prompt_hash": "6fc9149d20e3765f8f77747d355f8018cebfb63049311bfcf4045edad1afb1fa",
+      "raw": "[5] Masters Tournament\nThe Champions' Dinner is held each year on the Tuesday evening preceding Thursday's first round. The dinner was first held in 1952, hosted by defending champion Ben Hogan, to honor the past champions",
+      "tokens": 547
+    },
+    "3b08bc7f13582ad9": {
+      "ms": 1342.162,
+      "prompt_hash": "ebae8c0e85bc1bbcb10a14fa32682a6770c8517a233c43abed8f51dfba1495f4",
+      "raw": "ecliptic",
+      "tokens": 771
+    },
+    "3b3387206216a983": {
+      "ms": 1050.429,
+      "prompt_hash": "39b7dfc988e9a7a7341f80db2345cc690ac219b0d147fc87105ed0c7de0e2a16",
+      "raw": "UNKNOWN",
+      "tokens": 622
+    },
+    "3bf233620f618bd7": {
+      "ms": 1128.688,
+      "prompt_hash": "6bd6c1f0ba5b59f342e3c4180c2ef84e3ff30d054de71a31920ff7f9cab36916",
+      "raw": "[1] 2010",
+      "tokens": 605
+    },
+    "3c250725b4a32ea9": {
+      "ms": 821.955,
+      "prompt_hash": "45a1651446721f088815b272dd446bc157dc792cbe7a9df99c0b3c5478f4add5",
+      "raw": "UNKNOWN",
+      "tokens": 457
+    },
+    "3da2c37235c72ea3": {
+      "ms": 1169.866,
+      "prompt_hash": "9e827013eda7c12b495e8a91f062f09eb1eeb0819a289f33bb3d1f3c7a6ce560",
+      "raw": "UNKNOWN",
+      "tokens": 727
+    },
+    "3de9230ba2ed0a18": {
+      "ms": 1174.234,
+      "prompt_hash": "75b0f90e6e639176aef8f5318cf5f54146e7af1c1d6778a53fa32319f4c9e09e",
+      "raw": "UNKNOWN",
+      "tokens": 723
+    },
+    "3e05694a836a5558": {
+      "ms": 819.13,
+      "prompt_hash": "07076319cbd75968d92039e771f52ff7aa15edf10bc9ce5e54587db3363ed4f2",
+      "raw": "UNKNOWN",
+      "tokens": 481
+    },
+    "3ef2408058b62c40": {
+      "ms": 1216.386,
+      "prompt_hash": "3ca076e01dff8ff458347201326be082e773244ecc15adc20b1c330a55c64ebb",
+      "raw": "UNKNOWN",
+      "tokens": 755
+    },
+    "413db348be2f594c": {
+      "ms": 1160.585,
+      "prompt_hash": "cebfdc0f3df24b4548f629fa8c697c8ee0af987a52c86193c460a729248dad2a",
+      "raw": "UNKNOWN",
+      "tokens": 726
+    },
+    "41b1f9bc16ebeb20": {
+      "ms": 822.913,
+      "prompt_hash": "2415f8302db5b7c5300e9b03c6b1a01dd8e3a949ea7f4f3f61338cce7c219259",
+      "raw": "UNKNOWN",
+      "tokens": 450
+    },
+    "42129ae4ab2e0d27": {
+      "ms": 1263.589,
+      "prompt_hash": "161e567dfccf22204ec0843247c10542c7553b9a81cbac319a8322f31c157be1",
+      "raw": "UNKNOWN",
+      "tokens": 767
+    },
+    "422fb30e1a3ae986": {
+      "ms": 1071.289,
+      "prompt_hash": "3600f14f4c2ea5077f5ff6ef2b2501c55a8b52b081e6879cc67ce416fbc16e62",
+      "raw": "UNKNOWN",
+      "tokens": 568
+    },
+    "442bd1157f75ccbe": {
+      "ms": 948.8,
+      "prompt_hash": "3cea896223c7972848f8af3c8ffde280a66e8ca9e71192b11109c19c00326561",
+      "raw": "UNKNOWN",
+      "tokens": 509
+    },
+    "44c9e650ef7019e9": {
+      "ms": 1424.818,
+      "prompt_hash": "bc6bac7e0717eb69435fb16664c7b5dc22e9cd7627d13a23701a3c4e699dca49",
+      "raw": "UNKNOWN",
+      "tokens": 891
+    },
+    "44e93cc9a50cfd62": {
+      "ms": 1062.89,
+      "prompt_hash": "a6ea9a719996f87a41307a924e5efeacebca0386aca95e7dbbaf81f144f87c82",
+      "raw": "UNKNOWN",
+      "tokens": 620
+    },
+    "47057c097673bfdd": {
+      "ms": 828.815,
+      "prompt_hash": "d62c5d4eaf596955b3ceb7feff0b71c3898a92bd5b429145f5815c068a3abbfb",
+      "raw": "UNKNOWN",
+      "tokens": 473
+    },
+    "47a0c75c4851caa1": {
+      "ms": 844.104,
+      "prompt_hash": "109eccf2a0b222d261d69a72b3083b3c515fc01f6d628a211e745e2e536527b1",
+      "raw": "UNKNOWN",
+      "tokens": 470
+    },
+    "47e2bbca7d6abe4f": {
+      "ms": 990.482,
+      "prompt_hash": "f13dee21c6e326a1f52b42ba57c1e9621edf73bb7d1cdd74b132a6d2418d8162",
+      "raw": "UNKNOWN",
+      "tokens": 573
+    },
+    "4812ab7358fed3aa": {
+      "ms": 1091.188,
+      "prompt_hash": "56b3cb9e8f12196a5ac1eb40fe90e6b19abc16e1317aa36ab2db53aea730d597",
+      "raw": "UNKNOWN",
+      "tokens": 549
+    },
+    "487a691e60d4fdad": {
+      "ms": 786.784,
+      "prompt_hash": "6c82b3f8044bf9159a1ee787948d314c0451e526d4a185f1536b20ddb8ea2abe",
+      "raw": "UNKNOWN",
+      "tokens": 417
+    },
+    "495fe981081cc87a": {
+      "ms": 1229.216,
+      "prompt_hash": "ccd54e4f58d854219116c4c0201d9f5453204a376dfc7fc2b8691ba7f3284b31",
+      "raw": "UNKNOWN",
+      "tokens": 655
+    },
+    "499fa064c0968ba9": {
+      "ms": 1075.091,
+      "prompt_hash": "97a82a660e12ba0ab562cc1a5a92ffd52563bc18ceb77dfb48bbb4311aa31c1c",
+      "raw": "UNKNOWN",
+      "tokens": 513
+    },
+    "4a80145c66ebedaf": {
+      "ms": 1258.393,
+      "prompt_hash": "79cb2e15eb7c8857b7b957c8a0dd13e262c583d0bcffee7ca4961ceb19a883be",
+      "raw": "UNKNOWN",
+      "tokens": 647
+    },
+    "4adb354f457f8399": {
+      "ms": 1038.492,
+      "prompt_hash": "145eb747a408483afbcc554d52286761783cdb5cfa1d15733afbb998680e86cf",
+      "raw": "UNKNOWN",
+      "tokens": 598
+    },
+    "4b1caacb71e01d37": {
+      "ms": 1312.154,
+      "prompt_hash": "b4c91d410e9e60c811c1cb2ac29c6c601e02b97bcf940cdd4c569e72f9035cc0",
+      "raw": "UNKNOWN",
+      "tokens": 774
+    },
+    "4bbf668afc2fa858": {
+      "ms": 1199.486,
+      "prompt_hash": "e0972e16d215d1ad8604df02ebd1f059f3418db60d8b4244fd7c7d86bb5b7976",
+      "raw": "UNKNOWN",
+      "tokens": 713
+    },
+    "4c1fad877760651c": {
+      "ms": 1307.254,
+      "prompt_hash": "7ac96c4e1f3e9e66635af2c3a93b4cbb6dd6fa05a67e1d254cce02424c127adc",
+      "raw": "[1] Rob Reiner played the role of Michael Stivic throughout the series.",
+      "tokens": 598
+    },
+    "4cf3068e46ebc083": {
+      "ms": 1504.313,
+      "prompt_hash": "b974126e279cb0bf542bac6981fa2a57d57e4c65b43616899ccfc0513911cb85",
+      "raw": "[1] August 8 , 2014",
+      "tokens": 539
+    },
+    "4d8a93223038b121": {
+      "ms": 1306.657,
+      "prompt_hash": "daaf14d67ba48fa3a750a256bfa120e9220574832af6d6e520733cb72de2931f",
+      "raw": "UNKNOWN",
+      "tokens": 566
+    },
+    "4dc65072d6738382": {
+      "ms": 1438.142,
+      "prompt_hash": "07aadf89a2c98278cc33943f864ca539ad880e2410faca5b99ce11500b9f5c61",
+      "raw": "UNKNOWN",
+      "tokens": 534
+    },
+    "4dfc4967733d50fb": {
+      "ms": 1005.907,
+      "prompt_hash": "1bdc61e868299d8810c480b90d07fb84bce30fc17bc2ae4b1860cb320d6cb87b",
+      "raw": "UNKNOWN",
+      "tokens": 407
+    },
+    "4eb89a9e87442114": {
+      "ms": 1076.023,
+      "prompt_hash": "92ec7a5c41552e5d40c53df622a244a18ce3ecf37755528274e0eff3bf22d4a8",
+      "raw": "UNKNOWN",
+      "tokens": 641
+    },
+    "4ee3a972ba62f9e3": {
+      "ms": 1145.256,
+      "prompt_hash": "417a16b52a2108a69d7f29b2471fef69a6560959796c31a0fafb4de5671222d5",
+      "raw": "UNKNOWN",
+      "tokens": 615
+    },
+    "4f33703c3fae0bc3": {
+      "ms": 902.074,
+      "prompt_hash": "6330054e9e87e72426ca0cc084da1d5462025fbc0724bb3b80934a730f8b8275",
+      "raw": "UNKNOWN",
+      "tokens": 513
+    },
+    "4f420850fd12e1cb": {
+      "ms": 855.66,
+      "prompt_hash": "4bfeb97a27baf15af0a3da741ede222ce8ae4238de6533c49bf319765c2ed6e5",
+      "raw": "UNKNOWN",
+      "tokens": 482
+    },
+    "50113776af26b62e": {
+      "ms": 805.899,
+      "prompt_hash": "fe5559581bbd2c45aee3c079612b00c63f021ee7ce49eb7c67af5c2793542a9c",
+      "raw": "UNKNOWN",
+      "tokens": 477
+    },
+    "50232b18cc1f70dc": {
+      "ms": 1580.863,
+      "prompt_hash": "4d2f63116bc7f524436189fc5c28baf9bcceee9bfe090ff216b1205aca690c78",
+      "raw": "UNKNOWN",
+      "tokens": 1005
+    },
+    "51635dcf9557f67f": {
+      "ms": 1030.257,
+      "prompt_hash": "587a147e733526d913d1a3ca64c9f37e21a483e5a27ae3324b892f3d2c80c53c",
+      "raw": "UNKNOWN",
+      "tokens": 596
+    },
+    "5313a662b5039536": {
+      "ms": 783.303,
+      "prompt_hash": "a1e0f9fcd4e62e0bf2c7e33ed37bf498d0bf4912cb6c6062a41b9595c7f8565c",
+      "raw": "UNKNOWN",
+      "tokens": 435
+    },
+    "5361e528bcbb6c78": {
+      "ms": 1841.114,
+      "prompt_hash": "f16ab0241668e2c9f7a44fdebc282ae66314a270984197be408431160b54c483",
+      "raw": "[1] Child benefits in the United Kingdom\nChild benefit rates were uprated roughly in line with inflation until 1988, but subsequently was frozen until 1990, in order to curb welfare spending. A new",
+      "tokens": 606
+    },
+    "559e0c3c0ed77e7d": {
+      "ms": 676.537,
+      "prompt_hash": "95ab3ecf5d8760c612606a024a056dd0e857d663cb8efbc4a231f977d1cdda39",
+      "raw": "UNKNOWN",
+      "tokens": 368
+    },
+    "5600d39acbd520f9": {
+      "ms": 1407.59,
+      "prompt_hash": "b2e34f4a8e8342a1095edde954fbe17181091daa98c598a13f1d2ee4c014a30c",
+      "raw": "[1] Foreign Account Tax Compliance Act\nBanks which are performing functions according to FATCA law will be searching according to FATCA indicia, which include:\n\n[1] Foreign Account Tax Compliance Act\nIn other words, all account",
+      "tokens": 310
+    },
+    "568082b18462c06c": {
+      "ms": 644.925,
+      "prompt_hash": "50eea40f8b20c58f3e135614a4df3bc6407ffd50a5a32ebeb5d306c0e2c39e8e",
+      "raw": "UNKNOWN",
+      "tokens": 347
+    },
+    "57c807aba57b541e": {
+      "ms": 1169.196,
+      "prompt_hash": "c3d06faab16e95604d03ed28828b2f5c7fedeb9f9ecd574433f7168652fa8ec0",
+      "raw": "UNKNOWN",
+      "tokens": 716
+    },
+    "5878683ed4c1a791": {
+      "ms": 1090.929,
+      "prompt_hash": "87cd51e507931841034ae15de33c72b6986a13943c9888c948ee5a953d81b825",
+      "raw": "UNKNOWN",
+      "tokens": 665
+    },
+    "5a5e74b84261d00a": {
+      "ms": 1176.575,
+      "prompt_hash": "71466068561bb8a0b6f7a6a61b247b0f41d6a897b0568dcc5ca074b8fdee5217",
+      "raw": "UNKNOWN",
+      "tokens": 725
+    },
+    "5b0279b8558bc0ca": {
+      "ms": 1215.114,
+      "prompt_hash": "2321c1957bd3f88e553053190c7f3e82c4db18f07e2b18b8af8822b3d956b353",
+      "raw": "UNKNOWN",
+      "tokens": 759
+    },
+    "5bcdd95241b3792c": {
+      "ms": 879.446,
+      "prompt_hash": "ae933515e4001f4cf0394950a916e31539eaebe90ec6402f258580dbc90c5591",
+      "raw": "UNKNOWN",
+      "tokens": 512
+    },
+    "5c20f52119aed0d0": {
+      "ms": 1974.162,
+      "prompt_hash": "a306f61677712cc3e02b1577be62ef368af8a1ae421abaa7f3377385da69d3d3",
+      "raw": "November 1 is generally referred to as Día de los Inocentes ( `` Day of the Innocents '' ) but also as Día de los Angelitos ( `` Day of the Little Angels '' ) ; November 2 is referred",
+      "tokens": 690
+    },
+    "5c47591e109231ba": {
+      "ms": 1108.728,
+      "prompt_hash": "eb46e3a59dbca828843f5042afa9a0e88b95ba5a0ff894f5fc97a7f87faa708a",
+      "raw": "UNKNOWN",
+      "tokens": 705
+    },
+    "5c89dc29684c2c5d": {
+      "ms": 1231.935,
+      "prompt_hash": "57d44c802dddf65238b0fb685ebdebfb774e08903ef2eb6b5f9ac82ddf808ad4",
+      "raw": "Tyler Perry [1]",
+      "tokens": 717
+    },
+    "5d9edf0426691a29": {
+      "ms": 886.084,
+      "prompt_hash": "1cdb17403afbba3a0d1202797a003d36d4d62f31c8fff4ff607e8bcc051bb993",
+      "raw": "UNKNOWN",
+      "tokens": 525
+    },
+    "5da76ca7ce99a85a": {
+      "ms": 1284.873,
+      "prompt_hash": "ae977f1c2c394d32d216ad46e7bc1b189ea2fa84b74db45287e389556a414145",
+      "raw": "Jesse Williams",
+      "tokens": 774
+    },
+    "5dee3b91672c1956": {
+      "ms": 1064.159,
+      "prompt_hash": "57f98694f7b05c5e9181e02bc65df3e7486669e2cac12f770354998245781376",
+      "raw": "UNKNOWN",
+      "tokens": 626
+    },
+    "5df4f5ef37e7fa94": {
+      "ms": 997.705,
+      "prompt_hash": "24329224c76e0f570f549a4a27c8d2e102ce58514e9f6d66c92bf8fa337ebd39",
+      "raw": "[1] Sentence clause structure\nUNKNOWN",
+      "tokens": 491
+    },
+    "5e1150026e2b344c": {
+      "ms": 999.124,
+      "prompt_hash": "78ddf9f3fcd8b00d3b7870bb0a5c6308461b3d2fbaf065b298385daffd9fe849",
+      "raw": "UNKNOWN",
+      "tokens": 578
+    },
+    "5ef55cc420b0de9b": {
+      "ms": 1179.965,
+      "prompt_hash": "0374ef80b9954f750c286ef38c6a604c22f290a49c2f6af5ed3c8913d819708c",
+      "raw": "UNKNOWN",
+      "tokens": 715
+    },
+    "5f791336a4bee16e": {
+      "ms": 1054.212,
+      "prompt_hash": "0a14ce7dd0e28d90ec94fa027a3e1167bbdc7e9d603afab7acc29f3ffe48d0e6",
+      "raw": "[1] 72 individuals with the active help by A.O Hume",
+      "tokens": 430
+    },
+    "5fadc8cecd438807": {
+      "ms": 2058.204,
+      "prompt_hash": "7048998e38aa9a71aa8526df143a14b1634491b40889fe0c2f003ba26fad74bf",
+      "raw": "Habib ( Arabic : حبيب ‎ , translit . ḥabīb ; Arabic pronunciation : ( ħabiːb ) ) , sometimes written as Habeeb , is an Arabic masculine given name and occasional surname",
+      "tokens": 793
+    },
+    "5fccb4a6bed9e0e4": {
+      "ms": 1574.798,
+      "prompt_hash": "8ae1542582133d4b8fb0e1aa5098fa8c8aa52f267465e616907abc4336592f59",
+      "raw": "[1] Several zoos also have a long-standing custom of vaccinating their primates against whooping cough.",
+      "tokens": 736
+    },
+    "606093b13d744646": {
+      "ms": 1664.136,
+      "prompt_hash": "e1eb822babb0bcbceb95b401921bbf766309ad4801e745a61ba13c947582e7f0",
+      "raw": "[1] approximately 21 days after fertilization, or five weeks after the last normal menstrual period (LMP), which is the date normally used to date pregnancy in the medical community.",
+      "tokens": 586
+    },
+    "606936067ec02a53": {
+      "ms": 928.931,
+      "prompt_hash": "9eb9c2f7b6cabb68d084a1fd8c71a09acd4629db9bd9385c526a826bc6d8d8de",
+      "raw": "UNKNOWN",
+      "tokens": 522
+    },
+    "612ba16c14591ed9": {
+      "ms": 927.718,
+      "prompt_hash": "d196c26b090c3793495efc25695408b30596143654ce51575f55fbae39a5c74e",
+      "raw": "5 liters",
+      "tokens": 524
+    },
+    "629fe0c360ec65ac": {
+      "ms": 912.106,
+      "prompt_hash": "4425b80f72d17711d49cb651fb980ab4d6ffca9b7392844a343ef36b203a6127",
+      "raw": "UNKNOWN",
+      "tokens": 543
+    },
+    "63777ca6e3f1e09a": {
+      "ms": 1457.599,
+      "prompt_hash": "77c5399f6f2e89bfdf121900fac60a33b681dba4a34b7ad5ec7cd3d8bff99f6a",
+      "raw": "UNKNOWN",
+      "tokens": 928
+    },
+    "66a864c208312c38": {
+      "ms": 1128.812,
+      "prompt_hash": "668db614aaffb258b3d0818386afd5eac2797a78ef6606d702482f4daa1efac6",
+      "raw": "[1] 159",
+      "tokens": 641
+    },
+    "66bab0e5dd8b4414": {
+      "ms": 994.097,
+      "prompt_hash": "711b004c9895e7ac6eb0527aff5a515810d12c8cc2338646c1643988d4c0ea11",
+      "raw": "UNKNOWN",
+      "tokens": 600
+    },
+    "69eff8c9dffac642": {
+      "ms": 1045.758,
+      "prompt_hash": "f0e8e310704dd7e5cc5cd793435b39ef4f74e8f80409302c430fc41763ff89cf",
+      "raw": "UNKNOWN",
+      "tokens": 634
+    },
+    "6cd076570f8e53a4": {
+      "ms": 773.366,
+      "prompt_hash": "95948cfc0440780307bb4cb7194d0fee9f896532a44c0624dfeab78881b5a154",
+      "raw": "UNKNOWN",
+      "tokens": 433
+    },
+    "6ec25620726e8081": {
+      "ms": 1082.742,
+      "prompt_hash": "be5648a1b77248bc35e92b88e25052d884437174a4513d2d05c4c8cff8383fea",
+      "raw": "UNKNOWN",
+      "tokens": 656
+    },
+    "71cf0afc6777d08d": {
+      "ms": 1363.714,
+      "prompt_hash": "b992a5032223542c0a61e30292a10d42cc081230e3fa00d3ed38cf6e24161e87",
+      "raw": "[3] Ordeal by Innocence (TV series)\nOrdeal by Innocence is a three part BBC drama that was first broadcast during April 2018.",
+      "tokens": 420
+    }
+  }
+}
