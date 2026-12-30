@@ -156,3 +156,35 @@ class FrozenRun(unittest.TestCase):
         with patch("nq_200.score.snapshot", return_value={}):
             with self.assertRaisesRegex(ValueError, "manifest"):
                 replay()
+
+
+class Diagnostics(unittest.TestCase):
+    def test_control_boundaries(self):
+        from nq_200.format_check import failure
+        self.assertEqual(failure("[1] 159"), ("prefix", (0, "159")))
+        for text in ("[1] x [1]", "[6] x", "[1] x\nUNKNOWN", "missing", "[1] x\ny"):
+            self.assertIsNone(failure(text)[1])
+
+    def test_format_pass_is_separate(self):
+        from nq_200.format_check import summarize
+        analysis = summarize()
+        self.assertEqual(analysis, load("format/review.json"))
+        pairs = load("pairs.json")
+        self.assertEqual(set(analysis["failures"]),
+                         {k for k, r in pairs.items() if r["ordinary"] == "malformed"})
+        self.assertEqual(len(analysis["prefix"]), 14)
+        self.assertFalse(any(pairs[k]["evidence"] for k in analysis["prefix"]))
+
+    def test_figures_and_stage_accounting(self):
+        from nq_200.diagnostics import diagnostic
+        from nq_200.figure import render
+        from nq_200 import OUT
+        data = diagnostic()
+        self.assertEqual(data, load("diagnostics.json"))
+        self.assertEqual(render(), (OUT / "delivery.svg").read_text(encoding="utf8"))
+        self.assertEqual(sum(data["retrieval"]["reference"]["top5"].values()), 104)
+        self.assertEqual(sum(data["retrieval"]["reference"]["missed"].values()), 56)
+        m = load("metrics.json")
+        self.assertEqual(sum(m["transitions"].values()), 200)
+        self.assertEqual(m["intervals"]["net_1"]["count"], 1)
+        self.assertFalse(m["further_filter_testing"])
