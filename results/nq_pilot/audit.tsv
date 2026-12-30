@@ -1,0 +1,61 @@
+passage	label	reason
+abc8689d	U	The date covers suites. Standard rooms opened separately and the question leaves scope open.
+b91bb36b	N	The opening is for Pop Century.
+dd85e896	N	No opening date.
+670b913b	S	The song appears on the named album.
+791a0377	N	Performing a song on a tour supporting an album does not establish track membership.
+901edc32	N	A different recording and album.
+1ff1ecf3	S	Direct definition of the vascular middle layer.
+22f05612	N	Functions alone do not identify the vascular layer.
+6b2c14d4	S	Vascular tunic is an explicit alias for this eye layer.
+216ca6db	U	Disney owes royalties but the text leaves the exact payee implicit and mentions both the family and the company.
+bc28d142	N	A recording with no royalty information.
+be2f3517	N	A copyright ruling does not establish the destination of royalties.
+1d6affa3	N	Term limits without an incumbent.
+58c6b1f9	S	Names the incumbent at the time of writing.
+a69d89ae	N	Eighteenth century history without the requested officeholder.
+4e20d939	U	Links somatic neurons to skeletal muscles without establishing the converse for all neurons.
+f344992c	N	Muscle fiber is generic and the classification requested is missing.
+ff7c4e97	N	Positional development does not establish this class.
+088549be	S	The finale explicitly reveals the full name.
+62c75141	S	The opening identifies the character by name.
+e61539ac	N	Casting the actress does not give the character name.
+7bf53e63	S	Explicit human location.
+b54f5e42	S	Below the right lobe of the liver gives the equivalent anatomical relation.
+dab32fd7	N	Diseases and symptoms do not specify this relation.
+861d647d	S	Names both the band and the TV theme.
+d04e1293	S	The title identifies the recording by the band and the paragraph identifies it as the theme.
+db240e26	N	No Cops theme connection.
+1ed65c96	S	Names the latest championship at the snapshot and lists earlier wins.
+32d37f79	N	Stadium history without championships.
+3dcfd9c8	N	Founding and Hall of Fame without a Super Bowl win.
+70260b9b	N	Staffing history without a city.
+9821ea5d	N	School outreach in a region does not locate the museum.
+c29a0109	S	Direct city and state.
+7f6abc6f	S	Directly names the process involving fusion.
+fb4203cf	U	Describes a specific form of fertilization without establishing the general fusion definition.
+fd01d530	S	Defines the union as fertilization.
+421d06b7	N	Villains without an actress.
+95862126	S	The article title and film credit identify the performer.
+9a1b45e6	N	Comic creators without the film performer.
+2f7d9c81	S	Explicit official status in Nepal.
+b1fe7e01	N	Calendar mechanics without official status.
+b4a54734	U	Historical designation and subsequent recognition of another calendar leave present official status unclear.
+63002be8	U	Gives the fields for pilots but does not identify the first unit or establish that all of it trained there.
+68d767a1	N	Historical priority with no training field.
+c3a800f1	N	Identifies the units without training facilities.
+31af8ab6	S	Names the heir apparent at the snapshot.
+3200503d	N	Counts of eligible descendants without the successor.
+fe0c8dc9	N	Counsellor duties without the successor.
+47603672	N	Versions without the original writer.
+60191896	N	Translator of a version rather than the original author.
+8e2a768b	U	The text distinguishes poem author from tune composer. The question only asks who wrote the song.
+135605d7	N	Allowing loops does not define the edge.
+30b2d535	S	Exact definition with aliases.
+378bb7df	N	Describes degree without naming the edge.
+5c8f8c5a	S	The schedule change gives the new release date for the sequel at the snapshot.
+87cf1e44	N	Plot summary without a release date.
+f14a49db	S	Gives the scheduled US release date for the upcoming film.
+2dacca05	S	Explicitly names the current stadium.
+b7f40771	N	Air disaster without stadium information.
+bd687007	S	The named ground has the club's home stand and its supporters, identifying the venue.
