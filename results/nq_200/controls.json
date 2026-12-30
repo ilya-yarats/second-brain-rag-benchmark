@@ -1,0 +1,66 @@
+{
+  "14498bb73346b53b/adjacent": {
+    "a": "N",
+    "audit": "N",
+    "b": "N",
+    "code": "b64709f776a7",
+    "ms": 852.834,
+    "verdict": "N"
+  },
+  "14498bb73346b53b/empty": {
+    "a": "N",
+    "audit": "N",
+    "b": "N",
+    "code": "a822f558caeb",
+    "ms": 660.141,
+    "verdict": "N"
+  },
+  "170a978eb4a4bbee/adjacent": {
+    "a": "U",
+    "audit": "U",
+    "b": "U",
+    "code": "2203ebadf7f4",
+    "ms": 777.786,
+    "verdict": "U"
+  },
+  "170a978eb4a4bbee/empty": {
+    "a": "N",
+    "audit": "N",
+    "b": "N",
+    "code": "ebb8111597ba",
+    "ms": 694.17,
+    "verdict": "U"
+  },
+  "21505a5635763230/adjacent": {
+    "a": "N",
+    "audit": "N",
+    "b": "N",
+    "code": "70eef7ac61cb",
+    "ms": 1015.323,
+    "verdict": "N"
+  },
+  "21505a5635763230/empty": {
+    "a": "N",
+    "audit": "N",
+    "b": "N",
+    "code": "ddb2742e14b0",
+    "ms": 659.405,
+    "verdict": "U"
+  },
+  "5c89dc29684c2c5d/adjacent": {
+    "a": "N",
+    "audit": "N",
+    "b": "N",
+    "code": "bcecfb4d847b",
+    "ms": 752.473,
+    "verdict": "N"
+  },
+  "5c89dc29684c2c5d/empty": {
+    "a": "N",
+    "audit": "N",
+    "b": "N",
+    "code": "94b0b9e8bed0",
+    "ms": 665.096,
+    "verdict": "N"
+  }
+}

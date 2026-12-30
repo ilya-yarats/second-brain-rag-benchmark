@@ -123,7 +123,11 @@ class FrozenRun(unittest.TestCase):
     def test_single_proposal_and_all_transitions(self):
         pairs, controls = paired()
         self.assertEqual(len(pairs), 200)
-        self.assertEqual(sum(k.endswith("/empty") for k in controls), 20)
+        eligible = sorted(k for k, r in pairs.items() if r["ordinary"] == "delivered")
+        self.assertEqual({k for k in controls if k.endswith("/empty")},
+                         {k + "/empty" for k in eligible[:20]})
+        self.assertEqual(len(eligible), 4)
+        self.assertEqual(len(controls), 8)
         self.assertEqual(sum(k.endswith("/adjacent") for k in controls), len(load("neighbors.json")))
         for row in pairs.values():
             if row["checked"] == "delivered":
@@ -131,8 +135,19 @@ class FrozenRun(unittest.TestCase):
                 self.assertEqual(row["evidence"]["verdict"], "S")
             if row["group"] == "null":
                 self.assertIsNone(row["exact"])
-        self.assertTrue(any(r["evidence"] and r["evidence"]["audit"] == "S" and
-                            r["accepted_location"] is False for r in pairs.values()))
+        self.assertEqual(sum(r["accepted_location"] is True for r in pairs.values()), 2)
+
+    def test_support_and_exact_location_can_diverge(self):
+        from nq_pilot import read
+        example = next(p for p in read("pairs.json") if p["passage"] == "b54f5e42")
+        self.assertEqual((example["audit"], example["held"]), ("S", False))
+        row = dict(ordinary="delivered", exact=True, f1=1, group="clear",
+                   accepted_location=example["held"], evidence=dict(audit=example["audit"]))
+        scores = tally([row], "ordinary")
+        self.assertEqual((scores["correct_supported"], scores["joint"]), (1, 0))
+        reverse = [r for r in load("pairs.json").values()
+                   if r["accepted_location"] and r["evidence"]["audit"] == "N"]
+        self.assertEqual(len(reverse), 1)
 
     def test_rebuild_scores(self):
         self.assertEqual(load("manifest.json"), snapshot())
