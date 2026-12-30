@@ -1,0 +1,198 @@
+{
+  "audit": {
+    "N": 31,
+    "S": 22,
+    "U": 7
+  },
+  "by_role": {
+    "adjacent": {
+      "exact": 0,
+      "exact_support": {},
+      "held_hits": 0,
+      "held_n": 19,
+      "held_reachable": 18,
+      "held_support": {},
+      "n": 20,
+      "reader_approved": {
+        "S": 2
+      },
+      "support": {
+        "N": 17,
+        "S": 3
+      },
+      "supported_off_reference": 3
+    },
+    "original": {
+      "exact": 20,
+      "exact_support": {
+        "S": 14,
+        "U": 6
+      },
+      "held_hits": 17,
+      "held_n": 19,
+      "held_reachable": 18,
+      "held_support": {
+        "S": 13,
+        "U": 4
+      },
+      "n": 20,
+      "reader_approved": {
+        "S": 12,
+        "U": 4
+      },
+      "support": {
+        "S": 14,
+        "U": 6
+      },
+      "supported_off_reference": 1
+    },
+    "third": {
+      "exact": 0,
+      "exact_support": {},
+      "held_hits": 1,
+      "held_n": 19,
+      "held_reachable": 18,
+      "held_support": {
+        "S": 1
+      },
+      "n": 20,
+      "reader_approved": {
+        "N": 1,
+        "S": 2,
+        "U": 1
+      },
+      "support": {
+        "N": 14,
+        "S": 5,
+        "U": 1
+      },
+      "supported_off_reference": 4
+    }
+  },
+  "confusion": {
+    "mention": {
+      "N": {
+        "N": 28,
+        "S": 3
+      },
+      "S": {
+        "N": 1,
+        "S": 21
+      },
+      "U": {
+        "S": 7
+      }
+    },
+    "reader": {
+      "N": {
+        "N": 27,
+        "S": 1,
+        "U": 3
+      },
+      "S": {
+        "N": 1,
+        "S": 16,
+        "U": 5
+      },
+      "U": {
+        "N": 1,
+        "S": 5,
+        "U": 1
+      }
+    }
+  },
+  "empty_context": {
+    "N": 15,
+    "U": 5
+  },
+  "locations": {
+    "bm25": {
+      "exact": 15,
+      "exact_support": {
+        "S": 11,
+        "U": 4
+      },
+      "held_hits": 13,
+      "held_n": 19,
+      "held_reachable": 18,
+      "held_support": {
+        "S": 10,
+        "U": 3
+      },
+      "n": 20,
+      "reader_approved": {
+        "S": 10,
+        "U": 3
+      },
+      "support": {
+        "N": 4,
+        "S": 12,
+        "U": 4
+      },
+      "supported_off_reference": 2
+    },
+    "mention_first": {
+      "exact": 19,
+      "exact_support": {
+        "S": 13,
+        "U": 6
+      },
+      "held_hits": 16,
+      "held_n": 19,
+      "held_reachable": 18,
+      "held_support": {
+        "S": 12,
+        "U": 4
+      },
+      "n": 20,
+      "reader_approved": {
+        "S": 12,
+        "U": 4
+      },
+      "support": {
+        "S": 14,
+        "U": 6
+      },
+      "supported_off_reference": 2
+    }
+  },
+  "pairs": 60,
+  "questions": 20,
+  "repeat_alternatives": {
+    "N": 3,
+    "S": 7,
+    "U": 1
+  },
+  "sensitivity": {
+    "all_neighbor_sections": {
+      "N": 19,
+      "S": 3
+    },
+    "excluding_answer_titles": {
+      "approved": {
+        "mention": {
+          "N": 3,
+          "S": 17,
+          "U": 6
+        },
+        "reader": {
+          "N": 1,
+          "S": 13,
+          "U": 4
+        }
+      },
+      "audit": {
+        "N": 30,
+        "S": 18,
+        "U": 6
+      }
+    },
+    "strict_hits": {
+      "bm25": 10,
+      "mention_first": 11
+    },
+    "strict_n": 13
+  },
+  "title_contains_answer": 2,
+  "top_changed": 4
+}

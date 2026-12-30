@@ -40,3 +40,5 @@ Two additional queries, for TypeScript and healthcare data, returned no passages
 ## Earlier research
 
 The [original RAG study](ARCHIVE.md) explored citation errors and refusals using controlled synthetic data. Its [13 experiments](https://github.com/ilya-yarats/second-brain-rag-benchmark/releases/tag/v1.0.0), [FastAPI service](service/README.md) and [regression reports](results/selector-gate.md) remain available for reproduction at their existing paths. The current browser application uses a separate source index and evaluation. None of those historical cases are loaded or scored in it.
+
+The [real-question pilot](results/nq_pilot/REPORT.md) checks whether the selected paragraph actually supports a proposed answer. It compares two ways to choose a citation across 20 Natural Questions articles. [Replay the pilot offline](results/nq_pilot/README.md).
