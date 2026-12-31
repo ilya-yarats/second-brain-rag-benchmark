@@ -19,9 +19,12 @@ deliverables. Research results do not automatically change the app.
 | [2.6](../results/nq_search/REPORT.md) | Reranked MiniLM found 143 of 160 development references versus 112 for BM25. | Complete |
 | [2.7](../results/nq_final/REPORT.md) | Compare the four frozen pipelines on 500 unused Natural Questions queries. | Complete |
 | [v2.0.0](../RELEASE-v2.0.0.md) | Evidence, code, [article](../ARTICLE-v2.pdf), limitations and [offline cases](../results/nq_final/explorer.ru.html). | [GitHub release](https://github.com/ilya-yarats/second-brain-rag-benchmark/releases/tag/v2.0.0) |
-| Series 3 | Test transfer to new document types, then assess a private local use case with separate permission. | Future |
+| [3.1](../results/nq_inpage/REPORT.md) | Searching the visible articles again left top-five hits at 121/160 on new questions. Only three misses were reachable by adding candidates. [Design](plans/nq-inpage.md) | Complete locally |
+| [3.2](../results/nq_rerank/REPORT.md) | Reranking twenty fixed candidates raised top-five hits from 136 to 140 of 156 new references with both the trained score and three-way rank fusion. The primary test remained inconclusive. [Design](plans/nq-rerank.md) | Complete locally |
+| 3.3 | Compare the baseline and three-way rank fusion on previously unindexed public articles. Set a useful effect size and sample size first. Separately check alternative supporting passages. | Proposed |
+| Later | Test transfer to new document types, then assess a private local use case with separate permission. | Future |
 
-## Closing decision
+## Closing decision for series 2
 
 Series 2 is complete. Against BM25, the combined pipeline produced 18 fewer
 unsupported deliveries per 500 (paired 95% interval 9 to 28 fewer) and
@@ -30,9 +33,9 @@ remaining 70 retrieval misses still had the right article in view.
 The 330/400 annotated hits missed the required 340. Keep the pipeline
 for research. The application and its defaults remain unchanged.
 
-The leading follow-up is a fixed-budget comparison of dense search,
-reranking and selection within retrieved pages. Use previously unseen
-public material and blinded external adjudication of disputed examples.
+The first follow-up tested selection within retrieved pages using
+previously untested public questions. Blinded external adjudication of
+disputed answers remains open for future answer-level studies.
 Private collections and integration into the live app remain separate decisions.
 
 ## Original decision criteria for the second series

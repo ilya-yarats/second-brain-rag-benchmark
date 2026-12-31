@@ -1,0 +1,24 @@
+{
+  "features": [
+    "paragraph",
+    "cosine",
+    "bm25",
+    "sentence",
+    "title_recall",
+    "body_recall",
+    "length",
+    "number"
+  ],
+  "pairs": 7182,
+  "queries": 378,
+  "weights": [
+    0.401695641,
+    0.660441667,
+    0.237286365,
+    0.394018077,
+    -0.018701378,
+    0.179400139,
+    -0.045503016,
+    0.108273567
+  ]
+}

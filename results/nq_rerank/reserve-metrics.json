@@ -1,0 +1,310 @@
+{
+  "arms": {
+    "baseline": {
+      "changed": 0,
+      "conditional": 0.9006622516556292,
+      "first": 78,
+      "hits": 136,
+      "max_tokens": 747,
+      "mean_tokens": 440.64,
+      "mrr": 0.6458333333333334,
+      "null_changed": 0
+    },
+    "blend": {
+      "changed": 77,
+      "conditional": 0.9006622516556292,
+      "first": 77,
+      "hits": 136,
+      "max_tokens": 747,
+      "mean_tokens": 444.51,
+      "mrr": 0.65,
+      "null_changed": 15
+    },
+    "bm25": {
+      "changed": 190,
+      "conditional": 0.7814569536423841,
+      "first": 45,
+      "hits": 118,
+      "max_tokens": 720,
+      "mean_tokens": 456.19,
+      "mrr": 0.46762820512820513,
+      "null_changed": 38
+    },
+    "dense": {
+      "changed": 183,
+      "conditional": 0.8675496688741722,
+      "first": 73,
+      "hits": 131,
+      "max_tokens": 747,
+      "mean_tokens": 403.12,
+      "mrr": 0.6088675213675214,
+      "null_changed": 35
+    },
+    "fusion": {
+      "changed": 152,
+      "conditional": 0.9271523178807947,
+      "first": 79,
+      "hits": 140,
+      "max_tokens": 747,
+      "mean_tokens": 441.45,
+      "mrr": 0.6664529914529914,
+      "null_changed": 30
+    },
+    "learned": {
+      "changed": 145,
+      "conditional": 0.9271523178807947,
+      "first": 81,
+      "hits": 140,
+      "max_tokens": 723,
+      "mean_tokens": 432.33,
+      "mrr": 0.683974358974359,
+      "null_changed": 31
+    },
+    "sentence": {
+      "changed": 138,
+      "conditional": 0.8874172185430463,
+      "first": 69,
+      "hits": 134,
+      "max_tokens": 747,
+      "mean_tokens": 445.06,
+      "mrr": 0.6087606837606838,
+      "null_changed": 30
+    }
+  },
+  "best_case_p": 6.103515625e-05,
+  "comparisons": {
+    "blend": {
+      "after": 136,
+      "before": 136,
+      "ci": [
+        -5,
+        5
+      ],
+      "delta": 0,
+      "gain_ranks": {
+        "6": 3
+      },
+      "gains": [
+        "dace2ef60e4649b3",
+        "e85f28102c18a741",
+        "f07a51c5803d323b"
+      ],
+      "losses": [
+        "2baedc3a88407fb9",
+        "351742fb4e1ac112",
+        "533a2333911392fe"
+      ],
+      "mrr5_delta": 0.004166666666666667,
+      "n": 156,
+      "p": 1.0,
+      "top1_delta": -0.00641025641025641
+    },
+    "bm25": {
+      "after": 118,
+      "before": 136,
+      "ci": [
+        -28,
+        -8
+      ],
+      "delta": -18,
+      "gain_ranks": {
+        "10": 1,
+        "11": 1,
+        "6": 2,
+        "8": 1
+      },
+      "gains": [
+        "02b3f535f3732ded",
+        "308652129969882f",
+        "82ca86d683cb4852",
+        "ca03c08b9e38465d",
+        "e85f28102c18a741"
+      ],
+      "losses": [
+        "2baedc3a88407fb9",
+        "2c59ac7d0e616fc6",
+        "33f7103682c19eca",
+        "351742fb4e1ac112",
+        "351f0318c8d73942",
+        "3da8e42e09b08697",
+        "4aa5392fa845aa33",
+        "58c0999153d785cf",
+        "59851bab4ddd0021",
+        "65ef265d0ef47df1",
+        "69751ce539b2a8b5",
+        "6c3f676608d06853",
+        "6cf274c131d90526",
+        "7c541a109dbdae51",
+        "8614e0631beec737",
+        "94178900d5ddf704",
+        "ac84855dd289b017",
+        "c6733b31977dcd02",
+        "cb755af6c3e6d43d",
+        "d5892350662910e9",
+        "e2c6a9001f69ceb4",
+        "eec3154a6634f1ca",
+        "fc62651c1630ded9"
+      ],
+      "mrr5_delta": -0.1782051282051282,
+      "n": 156,
+      "p": 0.0009122341871261597,
+      "top1_delta": -0.21153846153846154
+    },
+    "dense": {
+      "after": 131,
+      "before": 136,
+      "ci": [
+        -13,
+        3
+      ],
+      "delta": -5,
+      "gain_ranks": {
+        "10": 1,
+        "6": 3,
+        "7": 1,
+        "8": 2
+      },
+      "gains": [
+        "08c69a1a7e91352a",
+        "308652129969882f",
+        "4246e1df4f91236a",
+        "8950e59b120f63c3",
+        "ca03c08b9e38465d",
+        "dace2ef60e4649b3",
+        "e85f28102c18a741"
+      ],
+      "losses": [
+        "178a9fe4a6b074d6",
+        "2baedc3a88407fb9",
+        "33f7103682c19eca",
+        "351f0318c8d73942",
+        "37470da3450de4de",
+        "473a137c2480c093",
+        "4aa20c21501f518c",
+        "813137b7c655d7db",
+        "b61db17260dd253b",
+        "bbbcc65af5d564bd",
+        "c07ed38dfb5baea4",
+        "e2c6a9001f69ceb4"
+      ],
+      "mrr5_delta": -0.036965811965811966,
+      "n": 156,
+      "p": 0.359283447265625,
+      "top1_delta": -0.03205128205128205
+    },
+    "fusion": {
+      "after": 140,
+      "before": 136,
+      "ci": [
+        -2,
+        10
+      ],
+      "delta": 4,
+      "gain_ranks": {
+        "10": 1,
+        "6": 4,
+        "8": 2
+      },
+      "gains": [
+        "02b3f535f3732ded",
+        "08c69a1a7e91352a",
+        "308652129969882f",
+        "4246e1df4f91236a",
+        "ca03c08b9e38465d",
+        "dace2ef60e4649b3",
+        "e85f28102c18a741"
+      ],
+      "losses": [
+        "2baedc3a88407fb9",
+        "33f7103682c19eca",
+        "e2c6a9001f69ceb4"
+      ],
+      "mrr5_delta": 0.02061965811965812,
+      "n": 156,
+      "p": 0.34375,
+      "top1_delta": 0.00641025641025641
+    },
+    "learned": {
+      "after": 140,
+      "before": 136,
+      "ci": [
+        -2,
+        10
+      ],
+      "delta": 4,
+      "gain_ranks": {
+        "6": 4,
+        "7": 1,
+        "8": 2
+      },
+      "gains": [
+        "02b3f535f3732ded",
+        "08c69a1a7e91352a",
+        "4246e1df4f91236a",
+        "8950e59b120f63c3",
+        "ca03c08b9e38465d",
+        "dace2ef60e4649b3",
+        "e85f28102c18a741"
+      ],
+      "losses": [
+        "2baedc3a88407fb9",
+        "33f7103682c19eca",
+        "7c541a109dbdae51"
+      ],
+      "mrr5_delta": 0.038141025641025644,
+      "n": 156,
+      "p": 0.34375,
+      "top1_delta": 0.019230769230769232
+    },
+    "sentence": {
+      "after": 134,
+      "before": 136,
+      "ci": [
+        -8,
+        4
+      ],
+      "delta": -2,
+      "gain_ranks": {
+        "6": 3
+      },
+      "gains": [
+        "02b3f535f3732ded",
+        "dace2ef60e4649b3",
+        "f07a51c5803d323b"
+      ],
+      "losses": [
+        "2baedc3a88407fb9",
+        "33f7103682c19eca",
+        "351742fb4e1ac112",
+        "533a2333911392fe",
+        "58c0999153d785cf"
+      ],
+      "mrr5_delta": -0.03707264957264958,
+      "n": 156,
+      "p": 0.7265625,
+      "top1_delta": -0.057692307692307696
+    }
+  },
+  "hits": 136,
+  "n": 156,
+  "opportunities": 15,
+  "reachable": 151,
+  "total": 196,
+  "training_negatives": {
+    "neither": {
+      "baseline": 74,
+      "learned": 74,
+      "n": 81
+    },
+    "same_article": {
+      "baseline": 43,
+      "learned": 45,
+      "n": 53
+    },
+    "same_passage": {
+      "baseline": 19,
+      "learned": 21,
+      "n": 22
+    }
+  }
+}

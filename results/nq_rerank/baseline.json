@@ -1,0 +1,26 @@
+{
+  "fresh": {
+    "best_case_p": 1.862645149230957e-09,
+    "hits": 121,
+    "n": 160,
+    "opportunities": 30,
+    "reachable": 151,
+    "total": 200
+  },
+  "old": {
+    "best_case_p": 7.105427357601002e-15,
+    "hits": 330,
+    "n": 400,
+    "opportunities": 48,
+    "reachable": 378,
+    "total": 500
+  },
+  "reserve": {
+    "best_case_p": 6.103515625e-05,
+    "hits": 136,
+    "n": 156,
+    "opportunities": 15,
+    "reachable": 151,
+    "total": 196
+  }
+}

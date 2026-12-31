@@ -1,0 +1,365 @@
+{
+  "arms": {
+    "baseline": {
+      "changed": 0,
+      "conditional": 0.8013245033112583,
+      "first": 71,
+      "hits": 121,
+      "max_tokens": 746,
+      "mean_tokens": 449.39,
+      "mrr": 0.565625,
+      "null_changed": 0
+    },
+    "blend": {
+      "changed": 84,
+      "conditional": 0.8211920529801324,
+      "first": 74,
+      "hits": 124,
+      "max_tokens": 731,
+      "mean_tokens": 459.57,
+      "mrr": 0.5813541666666666,
+      "null_changed": 19
+    },
+    "bm25": {
+      "changed": 194,
+      "conditional": 0.7152317880794702,
+      "first": 53,
+      "hits": 108,
+      "max_tokens": 771,
+      "mean_tokens": 477.85,
+      "mrr": 0.45739583333333333,
+      "null_changed": 39
+    },
+    "dense": {
+      "changed": 183,
+      "conditional": 0.8344370860927153,
+      "first": 66,
+      "hits": 126,
+      "max_tokens": 736,
+      "mean_tokens": 427.47,
+      "mrr": 0.5494791666666667,
+      "null_changed": 38
+    },
+    "fusion": {
+      "changed": 166,
+      "conditional": 0.8609271523178808,
+      "first": 80,
+      "hits": 130,
+      "max_tokens": 771,
+      "mean_tokens": 458.7,
+      "mrr": 0.6183333333333334,
+      "null_changed": 30
+    },
+    "learned": {
+      "changed": 151,
+      "conditional": 0.8675496688741722,
+      "first": 80,
+      "hits": 131,
+      "max_tokens": 771,
+      "mean_tokens": 455.69,
+      "mrr": 0.6278125,
+      "null_changed": 29
+    },
+    "sentence": {
+      "changed": 139,
+      "conditional": 0.8278145695364238,
+      "first": 71,
+      "hits": 125,
+      "max_tokens": 750,
+      "mean_tokens": 468.24,
+      "mrr": 0.5742708333333334,
+      "null_changed": 30
+    }
+  },
+  "best_case_p": 1.862645149230957e-09,
+  "comparisons": {
+    "blend": {
+      "after": 124,
+      "before": 121,
+      "ci": [
+        -3,
+        10
+      ],
+      "delta": 3,
+      "gain_ranks": {
+        "6": 4,
+        "7": 2,
+        "8": 1
+      },
+      "gains": [
+        "30e07183535f0944",
+        "4468a17ecbfd74b0",
+        "4b8fbc45f4d03f51",
+        "4be80a1b2ecb67d8",
+        "ba6b4941de570616",
+        "d9a356bca775f2d5",
+        "ed645af1f97ef57c"
+      ],
+      "losses": [
+        "305fa9ae37ae5c25",
+        "4aa7fde7f10ad6d3",
+        "db65287e61803d5d",
+        "f303e7f76270dc07"
+      ],
+      "mrr5_delta": 0.015729166666666666,
+      "n": 160,
+      "p": 0.548828125,
+      "top1_delta": 0.01875
+    },
+    "bm25": {
+      "after": 108,
+      "before": 121,
+      "ci": [
+        -25,
+        -1
+      ],
+      "delta": -13,
+      "gain_ranks": {
+        "10": 1,
+        "13": 1,
+        "14": 1,
+        "17": 1,
+        "6": 1,
+        "7": 3,
+        "8": 2,
+        "9": 2
+      },
+      "gains": [
+        "3c834830f11b5ca2",
+        "4468a17ecbfd74b0",
+        "4b8fbc45f4d03f51",
+        "6b8fd1d7d159c00f",
+        "729cb905f42ac9c9",
+        "9d2742dfac4e5ea4",
+        "b87c57edb7a451bc",
+        "c6139f458b0f35fa",
+        "d82395357790bd32",
+        "e12c722166227af7",
+        "ed645af1f97ef57c",
+        "eee88c82aebf3c58"
+      ],
+      "losses": [
+        "0e1da32a103524fe",
+        "1132954ccc5f39d2",
+        "2b37e997a1072e42",
+        "2c2a138a39db88b8",
+        "2f6a4d996225277a",
+        "305fa9ae37ae5c25",
+        "3099584c173c8224",
+        "319e9cb5f55b9f71",
+        "31f1139695f09edd",
+        "36cb9aa0e0b07faf",
+        "3782dcb76faaa44d",
+        "62153b73afaf5c5f",
+        "80f4a857a2287b5e",
+        "8e28cf76245b55b2",
+        "9b9986ddffffbe0c",
+        "b0f74c39f5bd68f8",
+        "bc55241ec3385775",
+        "bf5a258a572fa31c",
+        "c48dbf219201e71a",
+        "c4a04b39c666d747",
+        "c6983f17b4b95211",
+        "ce23570cce7abd57",
+        "d701a21abb2137b5",
+        "df3596b8550dee9e",
+        "f303e7f76270dc07"
+      ],
+      "mrr5_delta": -0.10822916666666667,
+      "n": 160,
+      "p": 0.04703102743951604,
+      "top1_delta": -0.1125
+    },
+    "dense": {
+      "after": 126,
+      "before": 121,
+      "ci": [
+        -5,
+        15
+      ],
+      "delta": 5,
+      "gain_ranks": {
+        "10": 2,
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "6": 2,
+        "7": 3,
+        "8": 2,
+        "9": 3
+      },
+      "gains": [
+        "1d5f280249d8bdb2",
+        "2a5bef43951522c4",
+        "3c834830f11b5ca2",
+        "4468a17ecbfd74b0",
+        "4b8fbc45f4d03f51",
+        "4be80a1b2ecb67d8",
+        "729cb905f42ac9c9",
+        "880acf8fffdf6f50",
+        "b87c57edb7a451bc",
+        "ba6b4941de570616",
+        "c6139f458b0f35fa",
+        "ce708f257dab2c21",
+        "d82395357790bd32",
+        "e12c722166227af7",
+        "eee88c82aebf3c58"
+      ],
+      "losses": [
+        "0a2ef01c7c8ffbc1",
+        "0e1da32a103524fe",
+        "2b37e997a1072e42",
+        "3099584c173c8224",
+        "7d6479acb83a814e",
+        "99b76831255b142b",
+        "a2cc89a0a1c24ea6",
+        "bc55241ec3385775",
+        "df2a98c86b8d2d00",
+        "f303e7f76270dc07"
+      ],
+      "mrr5_delta": -0.016145833333333335,
+      "n": 160,
+      "p": 0.42435622215270996,
+      "top1_delta": -0.03125
+    },
+    "fusion": {
+      "after": 130,
+      "before": 121,
+      "ci": [
+        1,
+        17
+      ],
+      "delta": 9,
+      "gain_ranks": {
+        "10": 1,
+        "13": 1,
+        "14": 1,
+        "6": 2,
+        "7": 4,
+        "8": 2,
+        "9": 2
+      },
+      "gains": [
+        "3c834830f11b5ca2",
+        "4468a17ecbfd74b0",
+        "4b8fbc45f4d03f51",
+        "4be80a1b2ecb67d8",
+        "729cb905f42ac9c9",
+        "9d2742dfac4e5ea4",
+        "b87c57edb7a451bc",
+        "ba6b4941de570616",
+        "c6139f458b0f35fa",
+        "d82395357790bd32",
+        "e12c722166227af7",
+        "ed645af1f97ef57c",
+        "eee88c82aebf3c58"
+      ],
+      "losses": [
+        "0e1da32a103524fe",
+        "b0f74c39f5bd68f8",
+        "df3596b8550dee9e",
+        "f303e7f76270dc07"
+      ],
+      "mrr5_delta": 0.052708333333333336,
+      "n": 160,
+      "p": 0.049041748046875,
+      "top1_delta": 0.05625
+    },
+    "learned": {
+      "after": 131,
+      "before": 121,
+      "ci": [
+        2,
+        18
+      ],
+      "delta": 10,
+      "gain_ranks": {
+        "10": 1,
+        "13": 1,
+        "14": 1,
+        "6": 2,
+        "7": 4,
+        "8": 2,
+        "9": 3
+      },
+      "gains": [
+        "3c834830f11b5ca2",
+        "4468a17ecbfd74b0",
+        "4b8fbc45f4d03f51",
+        "4be80a1b2ecb67d8",
+        "729cb905f42ac9c9",
+        "9d2742dfac4e5ea4",
+        "b87c57edb7a451bc",
+        "ba6b4941de570616",
+        "c6139f458b0f35fa",
+        "ce708f257dab2c21",
+        "d82395357790bd32",
+        "e12c722166227af7",
+        "ed645af1f97ef57c",
+        "eee88c82aebf3c58"
+      ],
+      "losses": [
+        "0e1da32a103524fe",
+        "3099584c173c8224",
+        "b0f74c39f5bd68f8",
+        "f303e7f76270dc07"
+      ],
+      "mrr5_delta": 0.06218749999999999,
+      "n": 160,
+      "p": 0.0308837890625,
+      "top1_delta": 0.05625
+    },
+    "sentence": {
+      "after": 125,
+      "before": 121,
+      "ci": [
+        -4,
+        12
+      ],
+      "delta": 4,
+      "gain_ranks": {
+        "10": 1,
+        "13": 1,
+        "6": 4,
+        "7": 2,
+        "8": 2
+      },
+      "gains": [
+        "30e07183535f0944",
+        "4468a17ecbfd74b0",
+        "4b8fbc45f4d03f51",
+        "4be80a1b2ecb67d8",
+        "729cb905f42ac9c9",
+        "880acf8fffdf6f50",
+        "ba6b4941de570616",
+        "c6139f458b0f35fa",
+        "d9a356bca775f2d5",
+        "ed645af1f97ef57c"
+      ],
+      "losses": [
+        "305fa9ae37ae5c25",
+        "3099584c173c8224",
+        "3fe87e9e5423b793",
+        "4aa7fde7f10ad6d3",
+        "db65287e61803d5d",
+        "f303e7f76270dc07"
+      ],
+      "mrr5_delta": 0.008645833333333333,
+      "n": 160,
+      "p": 0.454498291015625,
+      "top1_delta": 0.0
+    }
+  },
+  "hits": 121,
+  "n": 160,
+  "opportunities": 30,
+  "reachable": 151,
+  "total": 200,
+  "training_negatives": {
+    "neither": {
+      "baseline": 121,
+      "learned": 131,
+      "n": 160
+    }
+  }
+}

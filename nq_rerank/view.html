@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-__SCRIPT_HASH__'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Пять из двадцати · Natural Questions · 3.2</title>
+<style>
+:root{--ink:#182f31;--muted:#50636a;--line:#d5dedc;--deep:#124f49;--green:#08604b;--mint:#e2f5ea;--rust:#9c3b18}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#f5f6f1;color:var(--ink);font:15px/1.45 system-ui,sans-serif;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+main{margin:24px auto;width:min(1120px,93%)}
+p,h1,h2,h3,blockquote{margin:0}
+h1,h2,blockquote{font:normal 30px/1.14 Georgia,serif}
+h1{font-size:clamp(30px,3.8vw,44px);letter-spacing:-.035em;margin:4px 0 8px}
+h2{font-size:clamp(22px,3vw,30px);margin:8px 0}
+h3{font-size:16px;margin-bottom:8px}
+a,summary{color:var(--green);text-underline-offset:3px}
+summary,select,button{cursor:pointer}
+button,input,select{font:inherit;color:var(--ink);border:1px solid #b6c5c3;border-radius:7px;padding:8px 11px;background:white;min-height:42px}
+button:hover:enabled,select:hover{border-color:var(--green);background:#edf7f3}
+button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid #9458d4;outline-offset:2px}
+label{display:grid;gap:4px;font-weight:600}
+label,small,footer,.note{font-size:13px;color:var(--muted)}
+label select,label input{font-weight:450;font-size:15px}
+header,.filters,nav,.methods{display:grid;gap:12px;align-items:end}
+header{grid-template-columns:1fr auto auto}
+.kicker{letter-spacing:.08em;font-weight:700;font-size:12px;text-transform:uppercase;color:var(--green)}
+#method{margin:7px 0 14px}
+.band{display:flex;background:#143f3b;color:white;padding:15px 17px;border-radius:12px;align-items:stretch;gap:10px}
+.score{padding:0 16px 0 0;flex:auto}
+.score small{color:#c4e5db}
+.score strong{display:block;font-size:clamp(24px,3vw,33px);font-weight:550;line-height:1.2}
+.band button{border-color:#ffffff40;background:#ffffff09;color:white;text-align:left;font-size:13px;flex:1;padding:6px 12px}
+.band button b{display:block;font-size:24px;line-height:1.25;font-weight:600}
+#gain b{color:#abfbc7}
+#loss b{color:#ffc4a7}
+.band button:enabled:hover,.band button[aria-pressed=true]{background:#ffffff20;border-color:white}
+#scope{margin-top:6px}
+.filters{grid-template-columns:1fr 1fr auto;margin:15px 0}
+article,#empty{background:white;border-radius:12px;border:1px solid var(--line)}
+nav{grid-template-columns:1fr auto auto auto;align-items:center;border-bottom:1px solid var(--line);padding:10px 20px}
+nav select{background:#f5f8f7;width:100%}
+#counter{font-size:14px;text-align:center}
+.intro,#empty,section{padding:16px 20px}
+#outcome{font-weight:650;color:var(--deep)}
+#outcome.loss{color:var(--rust)}
+#identifier{font-weight:400;margin-left:10px}
+#diagnosis{margin-bottom:8px}
+.track{display:grid;grid-template-columns:174px repeat(20,1fr);align-items:center;gap:3px;margin:4px 0;font-size:13px}
+.track span{background:#eef1ef;text-align:center;padding:3px 0;border-radius:4px}
+.track span:nth-child(-n+6){background:#d4eadf;color:var(--deep)}
+.track span.mark{font-weight:700;background:var(--deep);color:white}
+.track span.late{background:var(--rust);color:white}
+#reference{margin-top:10px}
+section>p{padding:8px 10px;border-top:2px solid var(--line);margin-top:4px;background:#f7f8f7;color:var(--muted);font-size:13px}
+@media(max-width:770px){
+  .track{grid-template-columns:repeat(20,1fr);gap:1px;font-size:clamp(10px,2.9vw,13px)}
+  .track b{grid-column:1/-1;font-size:13px}
+}
+.methods{grid-template-columns:1fr 1fr;align-items:start;gap:0;border-top:1px solid var(--line)}
+section+section{border-left:1px solid var(--line)}
+details{padding:8px 10px;border-top:1px solid #e6ebe9}
+details.gold{background:var(--mint);border-radius:6px;border-color:transparent}
+summary{font-weight:550}
+summary small{font-weight:450}
+blockquote{font-size:17px;line-height:1.5;margin:9px 0;white-space:pre-wrap}
+footer{margin:18px 0 32px}
+footer p{margin-top:8px}
+@media(max-width:930px){
+  header{grid-template-columns:1fr 1fr}
+  header>div,.score{grid-column:1/-1}
+  .band{display:grid;grid-auto-columns:1fr;grid-auto-flow:column;grid-template-columns:repeat(3,1fr);grid-template-rows:auto auto}
+  .band button{grid-row:2}
+  .filters{grid-template-columns:1fr auto;gap:8px}
+  .filters label:first-child{grid-column:1/-1}
+}
+@media(max-width:700px){
+  .methods{grid-template-columns:1fr}
+  section+section{border-left:none;border-top:1px solid var(--line)}
+  header{grid-template-columns:1fr;gap:8px}
+  header label{grid-template-columns:92px 1fr;align-items:center}
+  label input,label select{font-size:16px}
+  .intro,nav,section{padding:12px}
+  nav{grid-template-columns:1fr auto auto;gap:6px}
+  #jump{grid-column:1/-1}
+  #counter{text-align:left}
+  .band{padding:12px;gap:7px}
+  .band button{padding:5px 7px}
+  #identifier{display:block;margin-left:0}
+}
+</style>
+</head>
+<body>
+<main>
+  <noscript>Для просмотра примеров включите JavaScript. Страница работает без сети.</noscript>
+  <header>
+    <div>
+      <p class="kicker">Natural Questions · Серия 3.2 · Порядок абзацев</p>
+      <h1>Пять из двадцати</h1>
+    </div>
+    <label>Выборка<select id="panel">
+      <option value="reserve">Новые вопросы</option><option value="fresh">Повтор серии 3.1</option>
+      <option value="old">Обучение на v2</option>
+    </select></label>
+    <label>Сравнить с TinyBERT<select id="arm">
+      <option value="learned">Линейная модель</option><option value="dense">MiniLM</option>
+      <option value="bm25">BM25</option><option value="fusion">Слияние рангов</option>
+      <option value="sentence">Лучшее предложение</option><option value="blend">Средняя оценка</option>
+    </select></label>
+  </header>
+  <p id="method"></p>
+  <div class="band">
+    <div class="score"><span>Эталонный абзац в первых пяти</span><strong id="totals"></strong><small id="rates"></small></div>
+    <button id="gain"><b></b>Вошли в пятёрку ↘</button>
+    <button id="loss"><b></b>Выпали из пятёрки ↘</button>
+    <button id="low"><b></b>Оба раза ниже 5-го ↘</button>
+  </div>
+  <p id="scope" class="note"></p>
+  <div class="filters">
+    <label>Поиск по вопросу или ID<input id="find" type="search" placeholder="Введите часть вопроса"></label>
+    <label>Показать примеры<select id="filter">
+      <option value="">Все вопросы</option><option value="gain">Вошли в пятёрку</option>
+      <option value="loss">Выпали из пятёрки</option><option value="low">Оба раза на местах 6–20</option>
+      <option value="kept">В обеих пятёрках</option><option value="outside">Эталон вне двадцатки</option>
+      <option value="null">Без эталона на этой странице</option>
+    </select></label>
+    <button id="reset">Сбросить</button>
+  </div>
+  <p id="empty" hidden>Совпадений нет. Измените запрос или сбросьте фильтры.</p>
+  <article id="card">
+    <nav aria-label="Вопросы">
+      <select id="jump" aria-label="Перейти к вопросу"></select>
+      <b id="counter" aria-live="polite"></b>
+      <button id="prev" aria-label="Предыдущий вопрос">←</button><button id="next" aria-label="Следующий вопрос">→</button>
+    </nav>
+    <div class="intro">
+      <span id="outcome"></span><code id="identifier" class="note"></code>
+      <h2 id="question" lang="en"></h2>
+      <p id="diagnosis"></p>
+      <div id="ranks"></div>
+      <div id="reference"></div>
+    </div>
+    <div class="methods" id="methods"></div>
+  </article>
+  <footer>
+    <p>MiniLM отбирает 20 абзацев. Базовый порядок задаёт оценка TinyBERT по заголовку и абзацу.
+      Меняется только порядок этих же кандидатов. В выдаче остаются первые пять. Здесь можно раскрыть текст любого из двадцати.
+      Для попадания нужны та же редакция и тот же абзац, что в разметке NQ. Другие абзацы тоже могут содержать ответ.
+      Генерацию ответов здесь не проверяли.</p>
+    <p>Выборки из NQ train рассматриваются отдельно. Вопросы и абзацы отобраны для сравнения, разметка HTML снята,
+      пробелы между токенами сохранены, одинаковые тексты объединены. Указан первый источник.
+      Google Research, Kwiatkowski et al. (2019), Natural Questions и авторы Википедии · CC BY-SA 3.0
+      (creativecommons.org/licenses/by-sa/3.0/). Ссылки в раскрытых абзацах открывают историческую редакцию онлайн.
+      Список авторов доступен в истории статьи.</p>
+  </footer>
+</main>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const data = JSON.parse($("data").textContent);
+const samples = {
+  reserve:"Новые вопросы о страницах, уже входивших в индекс v2.",
+  fresh:"Повтор вопросов из серии 3.1. Эту выборку не использовали для обучения линейной модели.",
+  old:"Это обучающая выборка. По ней нельзя судить, как линейная модель работает на новых вопросах."
+};
+const modes = {
+  learned:"Линейная модель обучена на вопросах v2, где эталон входил в первые 20.",
+  dense:"Исходный порядок MiniLM по сходству с вопросом.",
+  bm25:"BM25 учитывает слова из текста 20 абзацев без заголовков.",
+  fusion:"Сумма обратных рангов TinyBERT, MiniLM и BM25 с одинаковыми весами и константой 60.",
+  sentence:"TinyBERT оценивает каждое предложение с заголовком. Абзацу присваивается лучшая оценка.",
+  blend:"Среднее двух оценок TinyBERT с равными весами для абзаца и его лучшего предложения."
+};
+const events = {
+  gain:"Абзац вошёл в пятёрку", loss:"Абзац выпал из пятёрки", low:"Абзац остался ниже пятого места",
+  kept:"Абзац в обеих пятёрках", outside:"Эталон вне двадцатки", null:"Вопрос без эталона"
+};
+let panel, arm, rows;
+function el(tag, text) {
+  const node = document.createElement(tag);
+  node.textContent = text;
+  return node;
+}
+function source(pid, prefix, gold) {
+  const doc = data.docs[pid], box = document.createElement("details");
+  if (gold) box.className = "gold";
+  const label = el("summary",prefix + doc.title);
+  label.append(el("small"," · NQ №" + doc.candidate + (gold ? " · эталон" : "")));
+  const quote = el("blockquote",doc.body);
+  quote.lang = "en";
+  const link = el("a","Википедия · " + doc.oldid);
+  link.href = "https://en.wikipedia.org/w/index.php?oldid=" + doc.oldid;
+  link.rel = "noopener noreferrer";
+  link.target = "_blank";
+  box.append(label,quote,link);
+  return box;
+}
+function show(index) {
+  const row = rows[index], event = row.event[arm];
+  $("jump").selectedIndex = index;
+  $("prev").disabled = index === 0;
+  $("next").disabled = index === rows.length-1;
+  $("counter").textContent = (index+1) + " из " + rows.length;
+  $("identifier").textContent = row.id;
+  $("question").textContent = row.question;
+  $("outcome").className = event;
+  $("outcome").textContent = events[event];
+  const base = row.ids.indexOf(row.target);
+  const rank = row.arms[arm].indexOf(base);
+  const note = event === "null" ? "Для этой страницы нет эталона. Вопрос исключён из подсчёта попаданий." :
+    event === "outside" ? "Эталон входит в подсчёт, но его нет среди 20 кандидатов. Перестановка не может его вернуть." :
+    "Место эталона среди тех же 20 абзацев — " + (base+1) + " → " + (rank+1) + ". В выдачу попадают первые пять.";
+  $("diagnosis").textContent = note;
+  $("reference").replaceChildren();
+  if (row.target) $("reference").append(source(row.target,"",true));
+  $("methods").replaceChildren();
+  $("ranks").replaceChildren();
+  for (const method of ["baseline",arm]) {
+    const order = row.arms[method], pos = order.indexOf(base);
+    const title = method === "baseline" ? "TinyBERT" : $("arm").selectedOptions[0].text;
+    if (pos >= 0) {
+      const track = document.createElement("div");
+      track.className = "track";
+      track.setAttribute("aria-hidden","true");
+      track.append(el("b",title));
+      order.forEach((_,i) => {
+        const cell = el("span",i+1);
+        if (i === pos) cell.className = i < 5 ? "mark" : "mark late";
+        track.append(cell);
+      });
+      $("ranks").append(track);
+    }
+    const col = document.createElement("section");
+    col.append(el("h3",title + (pos < 0 ? "" : " · место " + (pos+1))));
+    order.forEach((pidIndex,i) => {
+      if (i === 5) col.append(el("p","За пределами первой пятёрки"));
+      col.append(source(row.ids[pidIndex],(i+1)+". ",i === pos));
+    });
+    $("methods").append(col);
+  }
+  const hash = "#" + $("panel").value + "/" + arm + "/" + encodeURIComponent(row.id);
+  if (location.hash !== hash) history.replaceState(null,"",hash);
+}
+function filter(id) {
+  const f = $("filter").value, q = $("find").value.trim().toLowerCase();
+  for (const key of ["gain","loss","low"]) $(key).setAttribute("aria-pressed",String(key === f));
+  rows = panel.cases.filter(row => {
+    return (!f || row.event[arm] === f) &&
+      (row.question.toLowerCase().includes(q) || row.id.includes(q));
+  });
+  $("empty").hidden = rows.length !== 0;
+  $("card").hidden = !rows.length;
+  $("jump").replaceChildren(...rows.map(row => new Option(row.question,row.id)));
+  if (rows.length) show(Math.max(0,rows.findIndex(row => row.id === id)));
+}
+function selectGroup(key) {
+  $("filter").value = key;
+  $("find").value = "";
+  filter();
+}
+function refresh(id) {
+  panel = data[$("panel").value];
+  arm = $("arm").value;
+  const stats = panel.counts[arm], n = panel.n;
+  const percent = x => n ? (100*x/n).toLocaleString("ru-RU",{maximumFractionDigits:3}) + "%" : "—";
+  const delta = stats.hits - panel.baseline;
+  const main = $("panel").value === "reserve" && arm === "learned";
+  $("method").textContent = (main ? "Основное сравнение. " : "") + samples[$("panel").value] + " " + modes[arm];
+  $("totals").textContent = panel.baseline + " → " + stats.hits + " из " + n;
+  $("rates").textContent = percent(panel.baseline) + " → " + percent(stats.hits) + " · разница " + (delta > 0 ? "+" : "") + delta;
+  $("scope").textContent = "Всего вопросов — " + panel.cases.length + ", без эталона — " +
+    (panel.cases.length-n) + ", с эталоном вне двадцатки — " + panel.outside + ". Фильтры меняют только список примеров.";
+  for (const key of ["gain","loss","low"]) {
+    $(key).querySelector("b").textContent = stats[key];
+    $(key).disabled = !stats[key];
+  }
+  filter(id);
+}
+function openLink() {
+  const [p,method,id] = location.hash.slice(1).split("/");
+  if (Object.hasOwn(samples,p) && Object.hasOwn(modes,method)) {
+    $("panel").value = p;
+    $("arm").value = method;
+  }
+  $("find").value = $("filter").value = "";
+  refresh(id || data[$("panel").value].cases.find(r => r.event[$("arm").value] === "gain")?.id);
+}
+for (const key of ["gain","loss","low"]) $(key).onclick = () => selectGroup(key);
+$("reset").onclick = () => selectGroup("");
+$("find").oninput = $("filter").onchange = () => filter();
+$("panel").onchange = () => refresh();
+$("arm").onchange = () => refresh($("jump").value);
+$("jump").onchange = () => show($("jump").selectedIndex);
+$("prev").onclick = () => show($("jump").selectedIndex-1);
+$("next").onclick = () => show($("jump").selectedIndex+1);
+window.onhashchange = openLink;
+openLink();
+</script>
+</body>
+</html>
