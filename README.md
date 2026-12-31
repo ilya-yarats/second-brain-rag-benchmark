@@ -62,6 +62,8 @@ Two additional queries, for TypeScript and healthcare data, returned no passages
 
 ## Research beyond the release
 
+[Study 3.2](results/nq_rerank/REPORT.md) compared seven ways to select five of the same twenty paragraphs. A learned score and simple rank fusion each found 140 of 156 references on new questions, up from 136. The primary comparison was inconclusive. [Compare all twenty positions](results/nq_rerank/explorer.ru.html) · [Reproduce offline](results/nq_rerank/README.md)
+
 [Study 3.1](results/nq_inpage/REPORT.md) tested a second search inside articles already in view. The original and expanded searches each found 121 of 160 reference paragraphs. [Inspect the cases](results/nq_inpage/explorer.ru.html) · [Reproduce offline](results/nq_inpage/README.md) · [Research roadmap](docs/ROADMAP.md)
 
 ## Earlier research

@@ -20,7 +20,8 @@ deliverables. Research results do not automatically change the app.
 | [2.7](../results/nq_final/REPORT.md) | Compare the four frozen pipelines on 500 unused Natural Questions queries. | Complete |
 | [v2.0.0](../RELEASE-v2.0.0.md) | Evidence, code, [article](../ARTICLE-v2.pdf), limitations and [offline cases](../results/nq_final/explorer.ru.html). | [GitHub release](https://github.com/ilya-yarats/second-brain-rag-benchmark/releases/tag/v2.0.0) |
 | [3.1](../results/nq_inpage/REPORT.md) | Searching the visible articles again left top-five hits at 121/160 on new questions. Only three misses were reachable by adding candidates. [Design](plans/nq-inpage.md) | Complete locally |
-| 3.2 | Compare ways to rank the original 20 passages for the specific fact requested. Keep five slots, measure displaced hits and check test sensitivity before scoring a new sample. | Proposed |
+| [3.2](../results/nq_rerank/REPORT.md) | Reranking twenty fixed candidates raised top-five hits from 136 to 140 of 156 new references with both the trained score and three-way rank fusion. The primary test remained inconclusive. [Design](plans/nq-rerank.md) | Complete locally |
+| 3.3 | Compare the baseline and three-way rank fusion on previously unindexed public articles. Set a useful effect size and sample size first. Separately check alternative supporting passages. | Proposed |
 | Later | Test transfer to new document types, then assess a private local use case with separate permission. | Future |
 
 ## Closing decision for series 2
