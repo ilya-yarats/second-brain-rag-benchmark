@@ -67,10 +67,11 @@ intervals do not establish safety.
 
 ## What happened when the evidence disappeared?
 
-Each configuration saw 20 empty panels and 20 separate matched pairs with
-the accepted locations present or removed. Passage IDs stayed fixed after
-removal. Removing the target leaves realistic distractors and can also leave
-a second valid source. The panels are small and descriptive.
+Each configuration saw 20 empty panels and 20 matched pairs with the
+accepted locations present or removed. Fifteen questions occurred in both
+control sets. Passage IDs stayed fixed after removal. The remaining passages
+can include plausible distractors and alternative sources. The panels are
+small and descriptive.
 
 * Under ordinary JSON, substantive answer attempts with **no passages**
   occurred on 19/20 for Qwen 1.5B, 0/20 for Qwen 3B, 20/20 for SmolLM3
@@ -82,8 +83,9 @@ a second valid source. The panels are small and descriptive.
   target, unsupported deliveries rose from four to six. Exact supported
   answers fell from five to zero. An empty prompt alone is a weak test.
 * In the 7B JSON arm, removing the accepted locations reduced exact
-  supported answers from nine to zero. Two remaining answers still had
-  clear support for a different wording. In the empty **text** test, 7B
+  supported answers from nine to zero. Two remaining answers had
+  clear support but differed from the reference. One named the singer
+  of a remake instead of the original group. In the empty **text** test, 7B
   sometimes wrote UNKNOWN and then invented a passage. For the dog’s name
   it supplied Toto after the refusal even though no article was shown.
 
@@ -198,7 +200,9 @@ inspection-only candidates, the two readings agreed on 981 (95.8%).
 The remaining 43 were scored as unclear. The two ledgers can share blind
 spots. Counting each ledger separately changed the estimated JSON benefit
 to +30.25 or +29.25, and the unsupported cost to +45 or +46. Counting
-unresolved answers as failures raised the JSON cost to +68.75. See the
+unresolved answers as failures raised the JSON cost to +68.75. For the
+wording effect this broader definition gave −1.25 instead of +3. The
+planned decision rule uses only clear failures. See the
 [full sensitivity analysis](metrics.json).
 
 The following diagnostics never replace a strict score.
