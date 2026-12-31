@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-__SCRIPT_HASH__'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Ответ и источник · Natural Questions · Second Brain</title>
+<style>
+:root{--ink:#172f2e;--dim:#536562;--line:#d4ddd7;--green:#126350;--mint:#e1f3e9;
+  --cream:#f5f6f1;--navy:#173f39;--brick:#9c3c1c;--peach:#ffebdf;--gold:#725410;--sand:#fbefc9}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--cream);color:var(--ink);margin:0;font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.wrap{width:min(1180px,93%);margin:auto}
+header{background:white;border-bottom:1px solid var(--line)}
+.bar,.line,.pair,.paging,.actions,.brand,.head{display:flex;align-items:center;gap:12px}
+.bar,.line,.head{justify-content:space-between}
+.bar{min-height:58px;flex-wrap:wrap;gap:6px;padding:9px 0}
+.brand{font-size:17px;font-weight:700;letter-spacing:-.03em}
+.brand span{color:var(--dim);font-size:14px;font-weight:450;letter-spacing:0;border-left:1px solid var(--line);padding-left:13px}
+svg{flex:none;color:var(--green)}
+a,summary{color:var(--green);font-weight:550;text-underline-offset:3px}
+button,input,select{font:inherit;font-size:14px;min-height:40px;color:var(--ink);padding:8px 11px;
+  background:white;border:1px solid #bdcac5;border-radius:7px;max-width:100%}
+button,summary,select{cursor:pointer}
+button{font-weight:600}
+button:hover:not(:disabled),select:hover{background:#f2faf5;border-color:var(--green)}
+button:disabled{opacity:.42;cursor:default}
+:focus-visible{outline:3px solid #6b56bb;outline-offset:3px}
+small,.small,footer{font-size:13px;color:var(--dim)}
+code{font:12px/1.4 ui-monospace,monospace}
+h1,h2,h3,p,blockquote,dl,dd{margin:0}
+h1,h2,blockquote,.answer{font-family:Georgia,"Times New Roman",serif;font-weight:400}
+h1{font-size:clamp(32px,4vw,45px);letter-spacing:-.04em;line-height:1.08;margin:4px 0}
+h2{font-size:clamp(24px,2.9vw,33px);line-height:1.15;letter-spacing:-.02em}
+h3{font-size:16px}
+.eyebrow{font-size:12px;font-weight:650;letter-spacing:.07em;text-transform:uppercase;color:var(--green)}
+#guide{background:white;border-bottom:1px solid var(--line)}
+#guide .wrap{display:grid;grid-template-columns:1fr 1fr;gap:14px 24px;padding:20px 0}
+#guide p{font-size:14px;max-width:68ch}
+#help{color:var(--green);display:flex;gap:6px;align-items:center;border:0}
+.head{margin:25px 0 19px;align-items:end}
+.pair{padding-bottom:2px}
+.pair label,.filters label{display:grid;gap:4px;font-size:13px;color:var(--dim);font-weight:550}
+.pair select{font-weight:580}
+.pair span{font-size:20px;align-self:flex-end;padding:3px 0;color:var(--dim)}
+#metrics{display:grid;grid-template-columns:repeat(5,1fr);padding:16px 0;border-radius:12px;background:var(--navy);color:white}
+.metric{padding:0 20px;border-left:1px solid #ffffff33}
+.metric:first-child{border:none}
+.metric small{color:#d0e7df;display:block;margin-bottom:3px}
+.metric b{font-weight:550;font-size:clamp(21px,2vw,28px);letter-spacing:-.02em;line-height:1.18}
+.metric i{color:#add4c8;font-style:normal;margin:0 9px}
+.metric .pos{color:#a9f4c1}
+.metric .neg{color:#ffbea2}
+.filters{display:grid;grid-template-columns:1.15fr .7fr 1fr auto;gap:12px;align-items:end;margin:20px 0 16px}
+.filters input,.filters select{width:100%;font-weight:400}
+#reset{color:var(--green);background:none}
+article,.empty{background:white;border:1px solid var(--line);border-radius:12px;margin:0 0 22px}
+article>.line{padding:12px 22px;border-bottom:1px solid var(--line);font-size:14px}
+.paging button{font-size:19px;line-height:1;padding:6px 13px}
+.paging{gap:6px;flex:none}
+#jump{width:clamp(200px,37vw,480px);background:#f7f9f6}
+#counter{font-size:14px;margin-right:8px;white-space:nowrap}
+#identifier{color:var(--dim)}
+.question{padding:18px 22px}
+.ref{display:flex;align-items:baseline;flex-wrap:wrap;gap:5px 12px;margin-top:12px}
+.ref b{font-size:17px}
+.ref .small,.meta{color:var(--dim);font-size:13px}
+details{margin-top:9px}
+summary{width:fit-content;font-size:14px}
+details blockquote{margin:10px 0 2px;max-width:85ch;border-left:3px solid #b4d4c5;padding:0 16px}
+#comparison{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
+.arm{padding:18px 22px 22px}
+.arm+.arm{border-left:1px solid var(--line)}
+.shared{grid-column:1/-1;padding:16px 22px 22px;border-top:1px solid var(--line)}
+.shared .meta{margin-top:0}
+.shared blockquote{max-width:90ch}
+@media(min-width:741px){
+  @supports(grid-template-rows:subgrid){
+    .arm{display:grid;grid-template-rows:subgrid;grid-row:span 4}
+  }
+}
+.arm .line{flex-wrap:wrap;gap:8px}
+.arm h3 span{font-size:13px;color:var(--green);padding-right:9px}
+.badge{font-size:13px;font-weight:550;background:#eef1ee;color:var(--dim);padding:4px 9px;border-radius:5px}
+.answer{font-size:24px;line-height:1.25;margin:10px 0;white-space:pre-wrap}
+dl{font-size:14px;padding:10px 0;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;
+  border-block:1px solid #e2e8e4}
+dt{color:var(--dim)}
+dd{text-align:right;font-weight:550}
+.good{color:var(--green)}
+.bad{color:var(--brick)}
+.unsure{color:var(--gold)}
+.badge.good{background:var(--mint)}
+.badge.bad{background:var(--peach)}
+.meta{margin:15px 0 3px}
+blockquote{font-size:17px;line-height:1.52;white-space:pre-wrap;overflow-wrap:anywhere;margin-top:8px}
+.source code{display:block;color:var(--dim);margin-top:12px}
+.empty{padding:30px;text-align:center}
+.empty p{margin:6px 0 14px}
+footer{border-top:1px solid var(--line);padding:18px 0 32px}
+footer p{max-width:114ch;margin-bottom:8px}
+[hidden]{display:none!important}
+@media(max-width:960px){
+  .metric{padding:0 12px}
+  .head{display:block;margin:20px 0 14px}
+  .pair{margin-top:12px;display:grid;grid-template-columns:1fr auto 1fr}
+  .filters{grid-template-columns:1fr 1fr}
+  .arm,.shared{padding:15px}
+}
+@media(max-width:740px){
+  body{font-size:14px}
+  #guide .wrap,#comparison{grid-template-columns:1fr}
+  .arm+.arm{border-left:0;border-top:1px solid var(--line)}
+  #metrics{grid-template-columns:repeat(2,1fr);padding:12px 0;gap:10px 0}
+  .metric:nth-child(odd){border:0}
+  .metric:last-child{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;
+    border-top:1px solid #ffffff33;padding-top:10px}
+  .filters{margin:14px 0;grid-template-columns:1fr auto;gap:9px}
+  .filters label:not(:first-child){grid-column:1/-1}
+  .filters button{grid-area:1/2}
+  article>.line{padding:10px 14px;flex-wrap:wrap;gap:7px}
+  #identifier{display:none}
+  .actions{flex:1}
+  #jump{width:100%;flex:1}
+  .question{padding:15px}
+  .ref{display:grid;gap:3px}
+  .brand span{display:none}
+  input,select{font-size:16px}
+  button,select,input{min-height:44px}
+}
+@media(max-width:520px){
+  .pair{grid-template-columns:1fr;gap:7px}
+  .pair label{grid-template-columns:72px 1fr;align-items:center}
+  .pair span{display:none}
+  .metric{padding:0 11px}
+  .metric small{font-size:12px}
+  .metric i{margin:0 6px}
+  .paging{width:100%;justify-content:space-between}
+  #counter{margin-right:auto}
+  .actions{flex-basis:100%}
+  #jump{flex-basis:100%}
+  dl{grid-template-columns:minmax(0,1fr) minmax(0,1fr);font-size:13px}
+}
+@media print{
+  body{background:white;font-size:11pt}
+  .wrap{width:100%}
+  .filters,.pair,article>.line,#help,#guide{display:none}
+  #metrics{color:var(--ink);background:white}
+  .metric small,.metric i,.metric .pos,.metric .neg{color:inherit}
+  .arm{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <div class="brand">
+      <svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M2 4q7-2 11 2 4-4 11-2v17q-7-2-11 2-4-4-11-2zM13 6v17M5 9q3-1 5 1M5 13q3-1 5 1M16 10q2-2 5-1M16 14q2-2 5-1"/>
+      </svg>
+      Second Brain <span>Natural Questions</span>
+    </div>
+    <button id="help" aria-expanded="false" aria-controls="guide">Как читать оценки <span aria-hidden="true">↓</span></button>
+  </div>
+</header>
+<aside id="guide" hidden>
+  <div class="wrap">
+    <p><strong>Два варианта одного вопроса.</strong> Qwen2.5 7B получает пять абзацев и выбирает один.
+      В вариантах с проверкой Qwen2.5 3B видит вопрос, предложенный ответ и выбранный источник.
+      Ответ проходит только при оценке S. Отклонённые ответы видны в карточках и исключены из счётчиков выдачи.</p>
+    <p><strong>Слепая оценка абзаца.</strong> Две заранее записанные исследовательские оценки учитывают смысл ответа.
+      S означает, что обе подтверждают ответ, N — обе находят противоречие или недостаток сведений.
+      U включает неоднозначность и расхождение оценок. Эти оценки не доказывают истинность ответа.</p>
+    <p><strong>Сравнение с NQ.</strong> Точный ответ совпадает с кратким эталоном после нормализации.
+      Для совпадения ссылки нужны та же редакция статьи и тот же номер абзаца в NQ.
+      Другой абзац тоже может подтверждать ответ. Номер в выдаче означает позицию среди пяти показанных абзацев.</p>
+    <p><strong>Как читать изменение.</strong> Стрелка ведёт от А к Б. Счётчики сверху охватывают все вопросы.
+      Фильтры ниже меняют список примеров. Потеря означает, что событие было в А и исчезло в Б, даже если Б просто не выдал ответ.
+      Единственная разметка NQ относится к конкретной редакции статьи. На другой странице ответ может быть.</p>
+  </div>
+</aside>
+<main class="wrap">
+  <noscript>Для сравнения записанных ответов включите JavaScript. Подключение к сети не требуется.</noscript>
+  <div class="head">
+    <div>
+      <p class="eyebrow" id="scope">Natural Questions · Серия 2.7</p>
+      <h1>Ответ и источник</h1>
+      <p class="small" id="cohort"></p>
+    </div>
+    <div class="pair">
+      <label>Вариант А<select id="left"></select></label>
+      <span aria-hidden="true">→</span>
+      <label>Вариант Б<select id="right"></select></label>
+    </div>
+  </div>
+  <div id="metrics" role="group" aria-label="Вся выборка, сравнение А и Б"></div>
+  <div class="filters">
+    <label>Поиск по примерам<input id="query" type="search" placeholder="Вопрос, ответ, абзац или ID"></label>
+    <label>Разметка NQ<select id="group">
+      <option value="">Все вопросы</option><option value="answer">Есть эталон</option><option value="null">Нет эталона на странице</option>
+    </select></label>
+    <label>Исход сравнения<select id="event"></select></label>
+    <button id="reset">Сбросить</button>
+  </div>
+  <div id="empty" hidden class="empty">
+    <h2>Совпадений нет</h2>
+    <p>Попробуйте другое слово или снимите фильтры.</p>
+    <button id="clear">Показать все вопросы</button>
+  </div>
+  <article id="case">
+    <div class="line">
+      <div class="actions">
+        <select id="jump" aria-label="Перейти к вопросу"></select>
+        <code id="identifier"></code>
+      </div>
+      <div class="paging">
+        <b id="counter" aria-live="polite"></b>
+        <button id="prev" aria-label="Предыдущий вопрос">←</button>
+        <button id="next" aria-label="Следующий вопрос">→</button>
+      </div>
+    </div>
+    <div class="question">
+      <h2 lang="en" id="question"></h2>
+      <div class="ref">
+        <span class="eyebrow">Эталон NQ</span>
+        <b id="reference"></b>
+        <a id="article" lang="en" target="_blank" rel="noopener noreferrer"></a>
+        <span id="location" class="small"></span>
+      </div>
+      <details id="gold">
+        <summary>Показать абзац из разметки NQ</summary>
+        <blockquote lang="en"></blockquote>
+      </details>
+    </div>
+    <div id="comparison"></div>
+  </article>
+  <footer>
+    <p id="split">Вопросы взяты из открытой части train, подбор поиска проходил на validation.
+      На вопрос приходится одна историческая разметка. В сравнении нет синтетических вопросов и прогонов с пустым контекстом.
+      Совпадение с данными обучения моделей исключить нельзя.</p>
+    <p>Google Research, Kwiatkowski et al. (2019),
+      <a href="https://research.google/pubs/natural-questions-a-benchmark-for-question-answering-research/">Natural Questions</a>
+      и авторы Википедии. Ссылки ведут к сохранённым редакциям, список авторов доступен в истории статьи.
+      Материалы NQ и их адаптации распространяются по
+      <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.
+      Для отчёта отобраны вопросы и абзацы, убрана разметка HTML, расставлены пробелы между токенами,
+      объединены совпадающие тексты, добавлены ответы и оценки. Для открытия внешних ссылок нужна сеть.</p>
+  </footer>
+</main>
+<template id="panel">
+  <section class="arm">
+    <div class="line"><h3><span></span><b></b></h3><strong class="badge"></strong></div>
+    <p class="answer"></p>
+    <dl></dl>
+    <div class="source">
+      <p class="meta"></p>
+      <a lang="en" target="_blank" rel="noopener noreferrer"></a>
+      <blockquote lang="en"></blockquote>
+      <code></code>
+    </div>
+  </section>
+</template>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const {cases, passages, arms, selected} = JSON.parse($("data").textContent);
+const method = {dense:"MiniLM", hybrid:"Гибрид", bm25_ce:"BM25 + CE",
+  dense_ce:"MiniLM + CE", hybrid_ce:"Гибрид + CE"}[selected];
+const names = {baseline:"BM25", search:method, check:"BM25 + проверка", combined:method + " + проверка"};
+const statuses = {delivered:"Выдан", unknown:"Отказ", malformed:"Неверный формат", broken:"Неверный номер",
+  unsupported:"Не выдан", ambiguous:"Не выдан", invalid_verdict:"Не выдан"};
+const grades = {S:"S · подтверждает", N:"N · нет опоры", U:"U · спорно"};
+const verdicts = {S:"S · одобрен", N:"N · отклонён", U:"U · спорно", invalid:"Сбой формата"};
+const tones = {S:"good", N:"bad", U:"unsure", invalid:"bad"};
+const measures = [["delivered","Выдали ответ"],["harm","Без опоры · N"],["unclear","Спорно · U"],
+  ["benefit","Точные с опорой"],["accepted","Ссылка совпала с NQ"]];
+const filters = [
+  ["all", "Все исходы", () => true],
+  ["prevented", "Исчез ответ без опоры", (a,b) => a.harm && !b.harm],
+  ["introduced", "Появился ответ без опоры", (a,b) => !a.harm && b.harm],
+  ["lost", "Потерян точный с опорой", (a,b) => a.benefit && !b.benefit],
+  ["gained", "Добавлен точный с опорой", (a,b) => !a.benefit && b.benefit],
+  ["approved", "3B одобрила ответ", (a,b) => [a,b].some(r => r.verdict === "S")],
+  ["blocked", "3B остановила выдачу", (a,b) => [a,b].some(r => r.pid && !r.delivered)],
+  ["mismatch", "3B одобрила, оценка N", (a,b) => [a,b].some(r => r.verdict === "S" && r.harm)],
+  ["unclear", "Выдан спорный ответ", (a,b) => a.unclear || b.unclear],
+  ["other", "Опора в другом абзаце", (a,b,x) => x.ref.answer && [a,b].some(r => r.delivered && r.full === "S" && !r.accepted)],
+  ["same", "Ссылка NQ, оценка N", (a,b) => [a,b].some(r => r.harm && r.accepted)],
+  ["changed", "Сменился источник", (a,b) => a.pid && b.pid && a.pid !== b.pid],
+  ["refusal", "Есть отказ", (a,b) => [a,b].some(r => r.status === "unknown")],
+  ["hit", "Абзац NQ попал в топ-5", (a,b) => !a.hit && b.hit],
+  ["miss", "Абзац NQ выпал из топ-5", (a,b) => a.hit && !b.hit],
+  ["error", "Ошибка формата или номера", (a,b) => [a,b].some(r => ["malformed","broken","invalid_verdict"].includes(r.status))]
+];
+const total = cases.length;
+const withAnswer = cases.filter(x => x.ref.group === "answer").length;
+$("scope").append(" · " + total + " вопросов");
+$("cohort").textContent = withAnswer + " с эталоном и " + (total - withAnswer) + " без ответа в разметке";
+if (method) $("guide").querySelector("p").append(" Выбранный поиск — " + selected +
+  ". Гибрид объединяет BM25 и MiniLM. CE повторно ранжирует первые 20 абзацев.");
+for (const id of ["left", "right"]) {
+  for (const arm of arms) $(id).add(new Option(names[arm], arm));
+}
+let left = arms[0], right = arms.at(-1), visible = [], current = location.hash.slice(1);
+function text(tag, value, cls = "") {
+  const element = document.createElement(tag);
+  element.className = cls;
+  element.textContent = value;
+  return element;
+}
+function compare(side) {
+  if (side === "left") [left,right] = [$("left").value, $("left").value === right ? left : right];
+  if (side === "right") [left,right] = [$("right").value === left ? right : left, $("right").value];
+  $("left").value = left;
+  $("right").value = right;
+  $("metrics").replaceChildren();
+  for (const [field,label] of measures) {
+    const count = arm => cases.filter(x => x.rows[arm][field]).length;
+    const a = count(left), b = count(right);
+    const metric = text("div","","metric");
+    const change = text("div","");
+    const tone = field === "harm" ? "neg" : field === "benefit" ? "pos" : "";
+    change.append(text("b",a,tone), text("i","→"), text("b",b,tone));
+    metric.append(text("small",label), change);
+    $("metrics").append(metric);
+  }
+  refresh();
+}
+function link(el, doc) {
+  el.href = "https://en.wikipedia.org/w/index.php?oldid=" + doc.oldid;
+  el.textContent = doc.title + " ↗";
+  el.title = "Wikipedia · " + doc.oldid;
+}
+function panel(arm, letter, x) {
+  const r = x.rows[arm], doc = passages[r.pid];
+  const node = $("panel").content.cloneNode(true);
+  const find = selector => node.querySelector(selector);
+  find("h3 span").textContent = letter + " ";
+  find("h3 b").textContent = names[arm];
+  find(".badge").textContent = statuses[r.status];
+  if (r.delivered) find(".badge").classList.add("good");
+  else if (r.status !== "unknown") find(".badge").classList.add("bad");
+  const answer = find(".answer");
+  answer.textContent = r.answer ?? "Нет ответа";
+  if (r.answer) answer.lang = "en";
+  function line(label, value, tone) {
+    find("dl").append(text("dt",label),text("dd",value,tone));
+  }
+  line("Слепая оценка", grades[r.full] ?? "Нет оценки", tones[r.full]);
+  const checked = arm === "check" || arm === "combined";
+  line("Проверка Qwen 3B", checked ? (verdicts[r.verdict] ?? "Нет предложения") : "Отключена", tones[r.verdict]);
+  function match(value) {
+    if (!x.ref.answer) return "Нет эталона";
+    if (!r.delivered) return "Нет выдачи";
+    return value ? "Совпадает" : "Отличается";
+  }
+  line("Ответ и эталон", match(r.exact));
+  line("Ссылка и эталон", match(r.accepted));
+  line("Абзац NQ в топ-5", !x.ref.answer ? "Нет эталона" : r.hit ? "Да" : "Нет");
+  find(".source").hidden = !doc;
+  if (doc) {
+    find(".meta").textContent = "Источник № " + r.source + " из 5 · абзац NQ " + doc.candidate;
+    link(find("a"), doc);
+    find("blockquote").textContent = doc.body;
+    find("code").textContent = "ID " + r.pid;
+  }
+  return node;
+}
+function show(index) {
+  const x = visible[index];
+  $("case").hidden = !x;
+  $("empty").hidden = !!x;
+  if (!x) return;
+  current = x.k;
+  $("jump").selectedIndex = index;
+  $("identifier").textContent = "ID " + current;
+  $("counter").textContent = (index+1) + " из " + visible.length;
+  $("prev").disabled = index === 0;
+  $("next").disabled = index === visible.length-1;
+  $("question").textContent = x.question;
+  $("reference").textContent = x.ref.answer ?? "На этой странице ответ не отмечен";
+  $("reference").lang = x.ref.answer ? "en" : "ru";
+  link($("article"),x.ref);
+  $("location").textContent = x.ref.answer ? "Абзац NQ " + x.ref.locations.join(", ") : "";
+  $("gold").open = false;
+  $("gold").hidden = !x.ref.pid;
+  $("gold").querySelector("blockquote").textContent = passages[x.ref.pid]?.body ?? "";
+  const a = x.rows[left], b = x.rows[right];
+  const first = panel(left,"А",x), second = panel(right,"Б",x);
+  $("comparison").replaceChildren(first, second);
+  if (a.pid && a.pid === b.pid) {
+    const [common, duplicate] = $("comparison").querySelectorAll(".source");
+    duplicate.remove();
+    common.classList.add("shared");
+    common.querySelector(".meta").textContent = "Общий источник · № " + a.source +
+      " в А, № " + b.source + " в Б · абзац NQ " + passages[a.pid].candidate;
+    $("comparison").append(common);
+  }
+}
+function refresh() {
+  const group = $("group").value, query = $("query").value.toLowerCase().trim();
+  const pool = cases.filter(x => {
+    if (group && group !== x.ref.group) return false;
+    if (!query) return true;
+    const strings = [x.question,x.k,x.ref.title,x.ref.answer,x.ref.pid,passages[x.ref.pid]?.body];
+    for (const arm of [left,right]) {
+      const r = x.rows[arm], doc = passages[r.pid];
+      strings.push(r.answer,r.pid,doc?.title,doc?.body);
+    }
+    return strings.some(s => s && s.toLowerCase().includes(query));
+  });
+  const selectedFilter = $("event").value || "all";
+  $("event").replaceChildren();
+  for (const [key,label,matches] of filters) {
+    const hits = pool.filter(x => matches(x.rows[left],x.rows[right],x));
+    $("event").add(new Option(label + " · " + hits.length,key));
+    if (selectedFilter === key) visible = hits;
+  }
+  $("event").value = selectedFilter;
+  $("jump").replaceChildren(...visible.map((x,i) => new Option((i+1) + ". " + x.question,x.k)));
+  show(Math.max(0,visible.findIndex(x => x.k === current)));
+}
+$("help").onclick = () => {
+  $("guide").hidden = !$("guide").hidden;
+  $("help").setAttribute("aria-expanded",String(!$("guide").hidden));
+  $("help").querySelector("span").textContent = $("guide").hidden ? "↓" : "↑";
+};
+$("left").onchange = () => compare("left");
+$("right").onchange = () => compare("right");
+$("prev").onclick = () => show($("jump").selectedIndex-1);
+$("next").onclick = () => show($("jump").selectedIndex+1);
+$("jump").onchange = () => show($("jump").selectedIndex);
+$("query").oninput = $("event").onchange = $("group").onchange = refresh;
+$("reset").onclick = $("clear").onclick = () => {
+  $("query").value = $("group").value = "";
+  $("event").value = "all";
+  refresh();
+  $("query").focus();
+};
+compare();
+</script>
+</body>
+</html>
