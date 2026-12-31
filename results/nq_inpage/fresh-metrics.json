@@ -1,0 +1,174 @@
+{
+  "advance": false,
+  "arms": {
+    "baseline": {
+      "avg_tokens": 449.39,
+      "changed": 0,
+      "first": 71,
+      "hits": 121,
+      "max_tokens": 746,
+      "mrr": 0.565625,
+      "null_changed": 0
+    },
+    "fusion": {
+      "avg_tokens": 471.23,
+      "changed": 165,
+      "first": 68,
+      "hits": 120,
+      "max_tokens": 780,
+      "mrr": 0.55,
+      "null_changed": 33
+    },
+    "global": {
+      "avg_tokens": 453.29,
+      "changed": 80,
+      "first": 74,
+      "hits": 123,
+      "max_tokens": 758,
+      "mrr": 0.5820833333333334,
+      "null_changed": 20
+    },
+    "page": {
+      "avg_tokens": 453.96,
+      "changed": 70,
+      "first": 71,
+      "hits": 121,
+      "max_tokens": 758,
+      "mrr": 0.5651041666666667,
+      "null_changed": 17
+    }
+  },
+  "ceiling": 124,
+  "comparisons": {
+    "fusion": {
+      "after": 120,
+      "before": 121,
+      "ci": [
+        -8,
+        6
+      ],
+      "delta": -1,
+      "gains": [
+        "3c834830f11b5ca2",
+        "4b8fbc45f4d03f51",
+        "4be80a1b2ecb67d8",
+        "59d3c814e85a90d9",
+        "ae569f5fc4d53987",
+        "c6139f458b0f35fa",
+        "ed645af1f97ef57c"
+      ],
+      "gains_by_stage": {
+        "outside": 2,
+        "ranked": 5
+      },
+      "losses": [
+        "2f6a4d996225277a",
+        "305fa9ae37ae5c25",
+        "3099584c173c8224",
+        "31f1139695f09edd",
+        "9b9986ddffffbe0c",
+        "c4a04b39c666d747",
+        "c6983f17b4b95211",
+        "f303e7f76270dc07"
+      ],
+      "mrr5_delta": -0.015625,
+      "n": 160,
+      "p": 1.0,
+      "top1_delta": -0.01875
+    },
+    "global": {
+      "after": 123,
+      "before": 121,
+      "ci": [
+        -3,
+        8
+      ],
+      "delta": 2,
+      "gains": [
+        "161eed0a6452ad09",
+        "2865035e8e7f8a81",
+        "97704c04f2606a34",
+        "a866c170549968bd",
+        "ae569f5fc4d53987"
+      ],
+      "gains_by_stage": {
+        "absent": 4,
+        "outside": 1
+      },
+      "losses": [
+        "2f6a4d996225277a",
+        "db65287e61803d5d",
+        "f303e7f76270dc07"
+      ],
+      "mrr5_delta": 0.016458333333333332,
+      "n": 160,
+      "p": 0.7265625,
+      "top1_delta": 0.01875
+    },
+    "page": {
+      "after": 121,
+      "before": 121,
+      "ci": [
+        -3,
+        3
+      ],
+      "delta": 0,
+      "gains": [
+        "ae569f5fc4d53987"
+      ],
+      "gains_by_stage": {
+        "outside": 1
+      },
+      "losses": [
+        "f303e7f76270dc07"
+      ],
+      "mrr5_delta": -0.0005208333333333332,
+      "n": 160,
+      "p": 1.0,
+      "top1_delta": 0.0
+    },
+    "page_vs_global": {
+      "after": 121,
+      "before": 123,
+      "ci": [
+        -7,
+        3
+      ],
+      "delta": -2,
+      "gains": [
+        "2f6a4d996225277a",
+        "db65287e61803d5d"
+      ],
+      "losses": [
+        "161eed0a6452ad09",
+        "2865035e8e7f8a81",
+        "97704c04f2606a34",
+        "a866c170549968bd"
+      ],
+      "mrr5_delta": -0.016979166666666667,
+      "n": 160,
+      "p": 0.6875,
+      "top1_delta": -0.01875
+    }
+  },
+  "extras": {
+    "max": 521,
+    "median": 20.5,
+    "total": 9204,
+    "zero": 41
+  },
+  "n": 160,
+  "outside_ranks": {
+    "1-5": 1,
+    "21+": 1,
+    "6-20": 1
+  },
+  "stages": {
+    "absent": 8,
+    "hit": 121,
+    "null": 40,
+    "outside": 3,
+    "ranked": 28
+  },
+  "total": 200
+}

@@ -1,0 +1,205 @@
+{
+  "advance": false,
+  "arms": {
+    "baseline": {
+      "avg_tokens": 455.03,
+      "changed": 0,
+      "first": 206,
+      "hits": 330,
+      "max_tokens": 781,
+      "mrr": 0.6327083333333333,
+      "null_changed": 0
+    },
+    "fusion": {
+      "avg_tokens": 472.08,
+      "changed": 414,
+      "first": 180,
+      "hits": 326,
+      "max_tokens": 764,
+      "mrr": 0.5897083333333333,
+      "null_changed": 90
+    },
+    "global": {
+      "avg_tokens": 461.57,
+      "changed": 224,
+      "first": 201,
+      "hits": 329,
+      "max_tokens": 781,
+      "mrr": 0.626,
+      "null_changed": 50
+    },
+    "page": {
+      "avg_tokens": 460.12,
+      "changed": 186,
+      "first": 201,
+      "hits": 329,
+      "max_tokens": 781,
+      "mrr": 0.6252083333333334,
+      "null_changed": 40
+    }
+  },
+  "ceiling": 347,
+  "comparisons": {
+    "fusion": {
+      "after": 326,
+      "before": 330,
+      "ci": [
+        -15,
+        7
+      ],
+      "delta": -4,
+      "gains": [
+        "00090c6e04b0b9e8",
+        "0139abfb9444d15a",
+        "116566aa19235aa0",
+        "21057682210021cf",
+        "30e1480b63506574",
+        "316ecd4ba9480d4b",
+        "3736e8fe1b469626",
+        "3e52d4ab9451b35a",
+        "41fea1af95d1da3f",
+        "4ec687c3fce71ac2",
+        "4f7d46c64cffb6ce",
+        "5b3cae369cd3b6cc",
+        "5e8c183754644b5b",
+        "6e9776a4f22bf4f0",
+        "7f6cc147f3778dc8"
+      ],
+      "gains_by_stage": {
+        "outside": 6,
+        "ranked": 9
+      },
+      "losses": [
+        "05c87d20c9a5bed8",
+        "0b96b9b7cf239b2e",
+        "0cf0abcbdcfae128",
+        "1b61652f03d9aab3",
+        "226931dc5aa9b735",
+        "2bf69e2a2d4d17bd",
+        "331b8c259b81086c",
+        "3e5273317be2f7b9",
+        "4205db76809a2deb",
+        "42621db3c072fdaf",
+        "46976d24aec316ce",
+        "4c2f96c23a171341",
+        "4ff2c8fbb05c72c2",
+        "505dfe1ee1e9b94e",
+        "54b32843d0b91f76",
+        "5ae6843cfe5682ba",
+        "77034398273f3f4e",
+        "849174e9f9630560",
+        "88bdb0d43daa2e01"
+      ],
+      "mrr5_delta": -0.043,
+      "n": 400,
+      "p": 0.6075913612730801,
+      "top1_delta": -0.065
+    },
+    "global": {
+      "after": 329,
+      "before": 330,
+      "ci": [
+        -8,
+        6
+      ],
+      "delta": -1,
+      "gains": [
+        "316ecd4ba9480d4b",
+        "4ec687c3fce71ac2",
+        "4f7d46c64cffb6ce",
+        "63f7482a1c22c19d",
+        "8302a5247e0726b2",
+        "870c0df10bd9f51e"
+      ],
+      "gains_by_stage": {
+        "absent": 1,
+        "outside": 5
+      },
+      "losses": [
+        "0b96b9b7cf239b2e",
+        "0e0311eef8ebdd04",
+        "2bf69e2a2d4d17bd",
+        "4200e8063e420f6a",
+        "4205db76809a2deb",
+        "7e0b78b8f2d253a4",
+        "8403cef6a1e4cd62"
+      ],
+      "mrr5_delta": -0.0067083333333333335,
+      "n": 400,
+      "p": 1.0,
+      "top1_delta": -0.0125
+    },
+    "page": {
+      "after": 329,
+      "before": 330,
+      "ci": [
+        -8,
+        6
+      ],
+      "delta": -1,
+      "gains": [
+        "316ecd4ba9480d4b",
+        "4ec687c3fce71ac2",
+        "4f7d46c64cffb6ce",
+        "63f7482a1c22c19d",
+        "8302a5247e0726b2"
+      ],
+      "gains_by_stage": {
+        "outside": 5
+      },
+      "losses": [
+        "0b581099902f72f2",
+        "0b96b9b7cf239b2e",
+        "2bf69e2a2d4d17bd",
+        "4200e8063e420f6a",
+        "4205db76809a2deb",
+        "8403cef6a1e4cd62"
+      ],
+      "mrr5_delta": -0.0075,
+      "n": 400,
+      "p": 1.0,
+      "top1_delta": -0.0125
+    },
+    "page_vs_global": {
+      "after": 329,
+      "before": 329,
+      "ci": [
+        -4,
+        4
+      ],
+      "delta": 0,
+      "gains": [
+        "0e0311eef8ebdd04",
+        "7e0b78b8f2d253a4"
+      ],
+      "losses": [
+        "0b581099902f72f2",
+        "870c0df10bd9f51e"
+      ],
+      "mrr5_delta": -0.0007916666666666668,
+      "n": 400,
+      "p": 1.0,
+      "top1_delta": 0.0
+    }
+  },
+  "extras": {
+    "max": 388,
+    "median": 21.5,
+    "total": 22325,
+    "zero": 89
+  },
+  "n": 400,
+  "outside_ranks": {
+    "1-5": 5,
+    "21+": 6,
+    "6-20": 6
+  },
+  "stages": {
+    "absent": 10,
+    "hit": 330,
+    "null": 100,
+    "outside": 17,
+    "ranked": 43
+  },
+  "total": 500
+}
