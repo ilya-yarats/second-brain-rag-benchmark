@@ -60,9 +60,11 @@ Two additional queries, for TypeScript and healthcare data, returned no passages
 
 [Reproduce the comparison](evidence/README.md#compare-search-methods) · [Ranking code](evidence/web/search.mjs) · [Evaluation criteria](evidence/web/checks.mjs)
 
-## Earlier research
+## Research beyond the release
 
-The [research roadmap](docs/ROADMAP.md) covers the controlled release, the current public-data series and the decision criteria for a final comparison.
+[Study 3.1](results/nq_inpage/REPORT.md) tested a second search inside articles already in view. The original and expanded searches each found 121 of 160 reference paragraphs. [Inspect the cases](results/nq_inpage/explorer.ru.html) · [Reproduce offline](results/nq_inpage/README.md) · [Research roadmap](docs/ROADMAP.md)
+
+## Earlier research
 
 The [original RAG study](ARCHIVE.md) explored citation errors and refusals using controlled synthetic data. Its [13 experiments](https://github.com/ilya-yarats/second-brain-rag-benchmark/releases/tag/v1.0.0), [FastAPI service](service/README.md) and [regression reports](results/selector-gate.md) remain available for reproduction at their existing paths. The current browser application uses a separate source index and evaluation. None of those historical cases are loaded or scored in it.
 
