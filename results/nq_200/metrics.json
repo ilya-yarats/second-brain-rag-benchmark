@@ -1,0 +1,740 @@
+{
+  "agreement": {
+    "control_matches": 8,
+    "controls": 8,
+    "matches": 4,
+    "matrix": {
+      "N": {
+        "N": 3
+      },
+      "S": {
+        "S": 1
+      },
+      "U": {}
+    },
+    "n": 4
+  },
+  "arms": {
+    "all": {
+      "checked": {
+        "accepted_location": 0,
+        "accuracy": 0.0,
+        "conditional_accuracy": 0.0,
+        "conditional_f1": 0.0,
+        "correct_supported": 0,
+        "correct_supported_rate": 0.0,
+        "coverage": 0.005,
+        "delivered": 1,
+        "exact": 0,
+        "f1": 0.0,
+        "joint": 0,
+        "n": 200,
+        "outcomes": {
+          "abstained": 165,
+          "delivered": 1,
+          "malformed": 31,
+          "rejected": 2,
+          "review": 1
+        },
+        "precision": 0.0,
+        "reference_delivered": 1,
+        "reference_n": 160,
+        "support": {
+          "N": 1,
+          "S": 0,
+          "U": 0
+        },
+        "unclear_share": 0.0,
+        "unsupported_rate": 0.005
+      },
+      "literal": {
+        "accepted_location": 1,
+        "accuracy": 0.00625,
+        "conditional_accuracy": 0.5,
+        "conditional_f1": 0.5,
+        "correct_supported": 1,
+        "correct_supported_rate": 0.00625,
+        "coverage": 0.01,
+        "delivered": 2,
+        "exact": 1,
+        "f1": 0.00625,
+        "joint": 1,
+        "n": 200,
+        "outcomes": {
+          "abstained": 165,
+          "delivered": 2,
+          "malformed": 31,
+          "rejected": 2
+        },
+        "precision": 0.5,
+        "reference_delivered": 2,
+        "reference_n": 160,
+        "support": {
+          "N": 1,
+          "S": 1,
+          "U": 0
+        },
+        "unclear_share": 0.0,
+        "unsupported_rate": 0.005
+      },
+      "ordinary": {
+        "accepted_location": 2,
+        "accuracy": 0.00625,
+        "conditional_accuracy": 0.25,
+        "conditional_f1": 0.25,
+        "correct_supported": 1,
+        "correct_supported_rate": 0.00625,
+        "coverage": 0.02,
+        "delivered": 4,
+        "exact": 1,
+        "f1": 0.00625,
+        "joint": 1,
+        "n": 200,
+        "outcomes": {
+          "abstained": 165,
+          "delivered": 4,
+          "malformed": 31
+        },
+        "precision": 0.25,
+        "reference_delivered": 4,
+        "reference_n": 160,
+        "support": {
+          "N": 3,
+          "S": 1,
+          "U": 0
+        },
+        "unclear_share": 0.0,
+        "unsupported_rate": 0.015
+      }
+    },
+    "clear": {
+      "checked": {
+        "accepted_location": 0,
+        "accuracy": 0.0,
+        "conditional_accuracy": 0.0,
+        "conditional_f1": 0.0,
+        "correct_supported": 0,
+        "correct_supported_rate": 0.0,
+        "coverage": 0.008333,
+        "delivered": 1,
+        "exact": 0,
+        "f1": 0.0,
+        "joint": 0,
+        "n": 120,
+        "outcomes": {
+          "abstained": 93,
+          "delivered": 1,
+          "malformed": 23,
+          "rejected": 2,
+          "review": 1
+        },
+        "precision": 0.0,
+        "reference_delivered": 1,
+        "reference_n": 120,
+        "support": {
+          "N": 1,
+          "S": 0,
+          "U": 0
+        },
+        "unclear_share": 0.0,
+        "unsupported_rate": 0.008333
+      },
+      "literal": {
+        "accepted_location": 1,
+        "accuracy": 0.008333,
+        "conditional_accuracy": 0.5,
+        "conditional_f1": 0.5,
+        "correct_supported": 1,
+        "correct_supported_rate": 0.008333,
+        "coverage": 0.016667,
+        "delivered": 2,
+        "exact": 1,
+        "f1": 0.008333,
+        "joint": 1,
+        "n": 120,
+        "outcomes": {
+          "abstained": 93,
+          "delivered": 2,
+          "malformed": 23,
+          "rejected": 2
+        },
+        "precision": 0.5,
+        "reference_delivered": 2,
+        "reference_n": 120,
+        "support": {
+          "N": 1,
+          "S": 1,
+          "U": 0
+        },
+        "unclear_share": 0.0,
+        "unsupported_rate": 0.008333
+      },
+      "ordinary": {
+        "accepted_location": 2,
+        "accuracy": 0.008333,
+        "conditional_accuracy": 0.25,
+        "conditional_f1": 0.25,
+        "correct_supported": 1,
+        "correct_supported_rate": 0.008333,
+        "coverage": 0.033333,
+        "delivered": 4,
+        "exact": 1,
+        "f1": 0.008333,
+        "joint": 1,
+        "n": 120,
+        "outcomes": {
+          "abstained": 93,
+          "delivered": 4,
+          "malformed": 23
+        },
+        "precision": 0.25,
+        "reference_delivered": 4,
+        "reference_n": 120,
+        "support": {
+          "N": 3,
+          "S": 1,
+          "U": 0
+        },
+        "unclear_share": 0.0,
+        "unsupported_rate": 0.025
+      }
+    },
+    "lower": {
+      "checked": {
+        "accepted_location": 0,
+        "accuracy": 0.0,
+        "conditional_accuracy": null,
+        "conditional_f1": null,
+        "correct_supported": 0,
+        "correct_supported_rate": 0.0,
+        "coverage": 0.0,
+        "delivered": 0,
+        "exact": 0,
+        "f1": 0.0,
+        "joint": 0,
+        "n": 40,
+        "outcomes": {
+          "abstained": 35,
+          "malformed": 5
+        },
+        "precision": null,
+        "reference_delivered": 0,
+        "reference_n": 40,
+        "support": {
+          "N": 0,
+          "S": 0,
+          "U": 0
+        },
+        "unclear_share": null,
+        "unsupported_rate": 0.0
+      },
+      "literal": {
+        "accepted_location": 0,
+        "accuracy": 0.0,
+        "conditional_accuracy": null,
+        "conditional_f1": null,
+        "correct_supported": 0,
+        "correct_supported_rate": 0.0,
+        "coverage": 0.0,
+        "delivered": 0,
+        "exact": 0,
+        "f1": 0.0,
+        "joint": 0,
+        "n": 40,
+        "outcomes": {
+          "abstained": 35,
+          "malformed": 5
+        },
+        "precision": null,
+        "reference_delivered": 0,
+        "reference_n": 40,
+        "support": {
+          "N": 0,
+          "S": 0,
+          "U": 0
+        },
+        "unclear_share": null,
+        "unsupported_rate": 0.0
+      },
+      "ordinary": {
+        "accepted_location": 0,
+        "accuracy": 0.0,
+        "conditional_accuracy": null,
+        "conditional_f1": null,
+        "correct_supported": 0,
+        "correct_supported_rate": 0.0,
+        "coverage": 0.0,
+        "delivered": 0,
+        "exact": 0,
+        "f1": 0.0,
+        "joint": 0,
+        "n": 40,
+        "outcomes": {
+          "abstained": 35,
+          "malformed": 5
+        },
+        "precision": null,
+        "reference_delivered": 0,
+        "reference_n": 40,
+        "support": {
+          "N": 0,
+          "S": 0,
+          "U": 0
+        },
+        "unclear_share": null,
+        "unsupported_rate": 0.0
+      }
+    },
+    "null": {
+      "checked": {
+        "accepted_location": null,
+        "accuracy": null,
+        "conditional_accuracy": null,
+        "conditional_f1": null,
+        "correct_supported": null,
+        "correct_supported_rate": null,
+        "coverage": 0.0,
+        "delivered": 0,
+        "exact": null,
+        "f1": null,
+        "joint": null,
+        "n": 40,
+        "outcomes": {
+          "abstained": 37,
+          "malformed": 3
+        },
+        "precision": null,
+        "reference_delivered": 0,
+        "reference_n": 0,
+        "support": {
+          "N": 0,
+          "S": 0,
+          "U": 0
+        },
+        "unclear_share": null,
+        "unsupported_rate": 0.0
+      },
+      "literal": {
+        "accepted_location": null,
+        "accuracy": null,
+        "conditional_accuracy": null,
+        "conditional_f1": null,
+        "correct_supported": null,
+        "correct_supported_rate": null,
+        "coverage": 0.0,
+        "delivered": 0,
+        "exact": null,
+        "f1": null,
+        "joint": null,
+        "n": 40,
+        "outcomes": {
+          "abstained": 37,
+          "malformed": 3
+        },
+        "precision": null,
+        "reference_delivered": 0,
+        "reference_n": 0,
+        "support": {
+          "N": 0,
+          "S": 0,
+          "U": 0
+        },
+        "unclear_share": null,
+        "unsupported_rate": 0.0
+      },
+      "ordinary": {
+        "accepted_location": null,
+        "accuracy": null,
+        "conditional_accuracy": null,
+        "conditional_f1": null,
+        "correct_supported": null,
+        "correct_supported_rate": null,
+        "coverage": 0.0,
+        "delivered": 0,
+        "exact": null,
+        "f1": null,
+        "joint": null,
+        "n": 40,
+        "outcomes": {
+          "abstained": 37,
+          "malformed": 3
+        },
+        "precision": null,
+        "reference_delivered": 0,
+        "reference_n": 0,
+        "support": {
+          "N": 0,
+          "S": 0,
+          "U": 0
+        },
+        "unclear_share": null,
+        "unsupported_rate": 0.0
+      }
+    },
+    "reference": {
+      "checked": {
+        "accepted_location": 0,
+        "accuracy": 0.0,
+        "conditional_accuracy": 0.0,
+        "conditional_f1": 0.0,
+        "correct_supported": 0,
+        "correct_supported_rate": 0.0,
+        "coverage": 0.00625,
+        "delivered": 1,
+        "exact": 0,
+        "f1": 0.0,
+        "joint": 0,
+        "n": 160,
+        "outcomes": {
+          "abstained": 128,
+          "delivered": 1,
+          "malformed": 28,
+          "rejected": 2,
+          "review": 1
+        },
+        "precision": 0.0,
+        "reference_delivered": 1,
+        "reference_n": 160,
+        "support": {
+          "N": 1,
+          "S": 0,
+          "U": 0
+        },
+        "unclear_share": 0.0,
+        "unsupported_rate": 0.00625
+      },
+      "literal": {
+        "accepted_location": 1,
+        "accuracy": 0.00625,
+        "conditional_accuracy": 0.5,
+        "conditional_f1": 0.5,
+        "correct_supported": 1,
+        "correct_supported_rate": 0.00625,
+        "coverage": 0.0125,
+        "delivered": 2,
+        "exact": 1,
+        "f1": 0.00625,
+        "joint": 1,
+        "n": 160,
+        "outcomes": {
+          "abstained": 128,
+          "delivered": 2,
+          "malformed": 28,
+          "rejected": 2
+        },
+        "precision": 0.5,
+        "reference_delivered": 2,
+        "reference_n": 160,
+        "support": {
+          "N": 1,
+          "S": 1,
+          "U": 0
+        },
+        "unclear_share": 0.0,
+        "unsupported_rate": 0.00625
+      },
+      "ordinary": {
+        "accepted_location": 2,
+        "accuracy": 0.00625,
+        "conditional_accuracy": 0.25,
+        "conditional_f1": 0.25,
+        "correct_supported": 1,
+        "correct_supported_rate": 0.00625,
+        "coverage": 0.025,
+        "delivered": 4,
+        "exact": 1,
+        "f1": 0.00625,
+        "joint": 1,
+        "n": 160,
+        "outcomes": {
+          "abstained": 128,
+          "delivered": 4,
+          "malformed": 28
+        },
+        "precision": 0.25,
+        "reference_delivered": 4,
+        "reference_n": 160,
+        "support": {
+          "N": 3,
+          "S": 1,
+          "U": 0
+        },
+        "unclear_share": 0.0,
+        "unsupported_rate": 0.01875
+      }
+    }
+  },
+  "changes": {
+    "all": {
+      "good_lost": 1,
+      "random_good": 0.25,
+      "random_retained": {
+        "N": 0.75,
+        "S": 0.25,
+        "U": 0.0
+      },
+      "removed": {
+        "N": 2,
+        "S": 1,
+        "U": 0
+      }
+    },
+    "clear": {
+      "good_lost": 1,
+      "random_good": 0.25,
+      "random_retained": {
+        "N": 0.75,
+        "S": 0.25,
+        "U": 0.0
+      },
+      "removed": {
+        "N": 2,
+        "S": 1,
+        "U": 0
+      }
+    },
+    "lower": {
+      "good_lost": 0,
+      "random_good": null,
+      "random_retained": {
+        "N": null,
+        "S": null,
+        "U": null
+      },
+      "removed": {
+        "N": 0,
+        "S": 0,
+        "U": 0
+      }
+    },
+    "null": {
+      "random_retained": {
+        "N": null,
+        "S": null,
+        "U": null
+      },
+      "removed": {
+        "N": 0,
+        "S": 0,
+        "U": 0
+      }
+    },
+    "reference": {
+      "good_lost": 1,
+      "random_good": 0.25,
+      "random_retained": {
+        "N": 0.75,
+        "S": 0.25,
+        "U": 0.0
+      },
+      "removed": {
+        "N": 2,
+        "S": 1,
+        "U": 0
+      }
+    }
+  },
+  "controls": {
+    "adjacent": {
+      "approvals": 0,
+      "n": 4,
+      "support_by_verdict": {
+        "N": {
+          "N": 3
+        },
+        "S": {},
+        "U": {
+          "U": 1
+        }
+      }
+    },
+    "empty": {
+      "approvals": 0,
+      "n": 4,
+      "support_by_verdict": {
+        "N": {
+          "N": 2,
+          "U": 2
+        },
+        "S": {},
+        "U": {}
+      }
+    }
+  },
+  "decision_checks": {
+    "beats_random": false,
+    "fewer_unsupported": true,
+    "no_empty_approvals": true,
+    "positive_lower_bound": false
+  },
+  "further_filter_testing": false,
+  "intervals": {
+    "coverage_lost": {
+      "count": 3,
+      "degenerate": false,
+      "interval": [
+        0,
+        7
+      ]
+    },
+    "exact_supported_lost": {
+      "count": 1,
+      "degenerate": false,
+      "interval": [
+        0,
+        3
+      ]
+    },
+    "n_prevented_all": {
+      "count": 2,
+      "degenerate": false,
+      "interval": [
+        0,
+        5
+      ]
+    },
+    "n_prevented_ref": {
+      "count": 2,
+      "degenerate": false,
+      "interval": [
+        0,
+        5
+      ]
+    },
+    "net_1": {
+      "count": 1,
+      "degenerate": false,
+      "interval": [
+        -2,
+        5
+      ]
+    },
+    "net_2": {
+      "count": 3,
+      "degenerate": false,
+      "interval": [
+        -2,
+        10
+      ]
+    },
+    "net_5": {
+      "count": 9,
+      "degenerate": false,
+      "interval": [
+        -2,
+        25
+      ]
+    }
+  },
+  "ms": {
+    "generation": {
+      "median": 1169.557,
+      "n": 200,
+      "p95": 1641.281
+    },
+    "verification_per_call": {
+      "median": 1084.666,
+      "n": 4,
+      "p95": 1402.482
+    },
+    "verification_per_question": {
+      "median": 0.0,
+      "n": 200,
+      "p95": 0
+    }
+  },
+  "reader_matrix": {
+    "N": {
+      "N": 2,
+      "S": 1
+    },
+    "S": {
+      "U": 1
+    },
+    "U": {}
+  },
+  "retrieval": {
+    "n": 160,
+    "question_echoes": 0,
+    "title_mentions": 1,
+    "top1": 44,
+    "top5": 104
+  },
+  "sensitivity": {
+    "a": {
+      "all_changes": {
+        "good_lost": 1,
+        "random_good": 0.25,
+        "random_retained": {
+          "N": 0.75,
+          "S": 0.25,
+          "U": 0.0
+        },
+        "removed": {
+          "N": 2,
+          "S": 1,
+          "U": 0
+        }
+      },
+      "comparison": {
+        "good_lost": 1,
+        "random_good": 0.25,
+        "random_retained": {
+          "N": 0.75,
+          "S": 0.25,
+          "U": 0.0
+        },
+        "removed": {
+          "N": 2,
+          "S": 1,
+          "U": 0
+        }
+      },
+      "totals": {
+        "N": 3,
+        "S": 1
+      }
+    },
+    "b": {
+      "all_changes": {
+        "good_lost": 1,
+        "random_good": 0.25,
+        "random_retained": {
+          "N": 0.75,
+          "S": 0.25,
+          "U": 0.0
+        },
+        "removed": {
+          "N": 2,
+          "S": 1,
+          "U": 0
+        }
+      },
+      "comparison": {
+        "good_lost": 1,
+        "random_good": 0.25,
+        "random_retained": {
+          "N": 0.75,
+          "S": 0.25,
+          "U": 0.0
+        },
+        "removed": {
+          "N": 2,
+          "S": 1,
+          "U": 0
+        }
+      },
+      "totals": {
+        "N": 3,
+        "S": 1
+      }
+    }
+  },
+  "transitions": {
+    "abstained -> abstained": 165,
+    "delivered -> delivered": 1,
+    "delivered -> rejected": 2,
+    "delivered -> review": 1,
+    "malformed -> malformed": 31
+  }
+}

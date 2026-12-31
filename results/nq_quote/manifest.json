@@ -1,0 +1,20 @@
+{
+  "audit_a.tsv": "db456f7c1dfdad59a7a213c49de740f78cf33db8b52ddab3d149012e0e6d2188",
+  "audit_b.tsv": "1f73ce2a6ee2cee76d0c222e3667faec49d588c2293d53cb8fb9d30831f508a1",
+  "excluded.json": "44be16df058fe70695512180b118626824a892961b8a719509c9a2fdffb34b9d",
+  "gen3-lock.json": "642d5dd6e5faeb1fda0e66fb7184fa3c5303ba7acd4d998841f8f1ad62cb0119",
+  "gen3.json": "58eb35d48092d62cd588e5b57f2787037fa9ec39bea170d37446c34932dc6451",
+  "gen7-lock.json": "70b8b9cdbe4913bd9a126b1a05a643ff3c490e50e42ebfe0ec1f1c3dead6bf8e",
+  "gen7.json": "2f26cc243ec600dbb6b6fca397c60d54328864aa570bb23d5713b8d80b79842f",
+  "index.json": "842f2482db8da847c8c4c4a0d960e1416161031d2fa2af0ec9f7de6b49824276",
+  "key.json": "fd585c71ca91f15711e671662f819dbbbc9616d7dec4a015d0ee7593cadca8dc",
+  "parsed-3b.json": "23ccde85aaef320994146683d84627af31c9959b30fd8b669da6c99d22a9d62b",
+  "parsed-7b.json": "7695dae278f36dee84017a1c524c2a9b4e8fab650114514d46cb9ef78bdf25d4",
+  "passages.json": "da2e886666c9ff953f5998c060dbdf5efaac7ced8714b3960fccf9795bdd27cc",
+  "queries.json": "d43cd2ee1f848c851558ba7a8af3d905fa02b37f0cf40ec8de0aabce63205aac",
+  "ranking.json": "9111f1362ec76482ef0eb4d542709f9c58bcad2eee8d06c755d0060e2453fdf0",
+  "verify3-lock.json": "ff25ee54ffa6b8e8498e6516174d8711fdc19f9ac0fa8f9a2a8a7d13a8b46070",
+  "verify3.json": "167e9ee697b371fc6b89aeaddcb91a686a5667b25e7b6a79438c967386a1c9cf",
+  "verify7-lock.json": "951a1ce3257acab633d28c6cdf745192704cd64ee1156c12aa3b8670dd65cf58",
+  "verify7.json": "224291f77e6c1b056f2a1d70950067922043aa69e975fa720c423e75419e6577"
+}

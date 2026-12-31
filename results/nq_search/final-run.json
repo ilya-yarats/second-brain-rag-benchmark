@@ -1,0 +1,83 @@
+{
+  "candidates_sha256": "41059c9b7ba19399668e533a613cec64b8de33b30b5c39bdb2a87a6cd64eee1d",
+  "ce_pairs": 17214,
+  "ce_requests": 30000,
+  "embeddings_sha256": {
+    "paragraphs": "f2c63d1c9ac28ecec1b3bda8a60858bc9bf3e552a26a1b2c03f9dcbb54c9df81",
+    "queries": "6f1b5955e3cfe241329467f121282ae5a6640786a98d1c90964b433a2b2a4d2b"
+  },
+  "inputs": {
+    "corpus": "b2798794ca13980590dce07954bb694f5a77f3bdac872668bad59f0ae44f650a",
+    "queries": "fff05bdfc356947ce86419b8043bce64aa049d2f27348484f1edd366b4ea9f5a"
+  },
+  "paragraphs": 46708,
+  "protocol": {
+    "assets": {
+      "ce/onnx/model.onnx": {
+        "bytes": 17604619,
+        "sha256": "0eac39ee56a3edf98d0beee17fa1bb368a5a1d8c8671b5afd6dd71677f8d8496"
+      },
+      "ce/tokenizer.json": {
+        "bytes": 711396,
+        "sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+      },
+      "dense/onnx/model.onnx": {
+        "bytes": 90405214,
+        "sha256": "6fd5d72fe4589f189f8ebc006442dbb529bb7ce38f8082112682524616046452"
+      },
+      "dense/tokenizer.json": {
+        "bytes": 466247,
+        "sha256": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037"
+      }
+    },
+    "batch": 16,
+    "ce": "question then passage, truncate only passage, raw logit",
+    "dense": "masked mean then L2 and inner product",
+    "lengths": {
+      "ce": 512,
+      "dense": 256
+    },
+    "passage": "title + LF + body",
+    "pool": 100,
+    "provider": "CPUExecutionProvider",
+    "rerank": 20,
+    "revisions": {
+      "ce": [
+        "cross-encoder/ms-marco-TinyBERT-L2-v2",
+        "81d1926f67cb8eee2c2be17ca9f793c7c3bd20cc"
+      ],
+      "dense": [
+        "sentence-transformers/all-MiniLM-L6-v2",
+        "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+      ]
+    },
+    "rrf_k": 60,
+    "threads": 6,
+    "tie": "ascending_pid",
+    "top": 5
+  },
+  "queries": 500,
+  "rankings_sha256": "b3dd0e715a0eeb23c12f3fe2c0279a8bc09c4a1d89a37f7fc89b7344fb769e71",
+  "runtime": {
+    "architecture": "arm64",
+    "numpy": "2.4.6",
+    "onnxruntime": "1.32.0",
+    "python": "3.11.15",
+    "system": "Darwin",
+    "tokenizers": "0.22.2"
+  },
+  "seconds": {
+    "bm25_index": 1.671,
+    "bm25_search": 93.381,
+    "ce_joint": 17.394,
+    "dense_index": 1085.611,
+    "dense_queries": 1.357,
+    "dense_search": 6.26,
+    "hybrid_search": 0.038
+  },
+  "truncated": {
+    "ce": 0,
+    "paragraphs": 12,
+    "queries": 0
+  }
+}

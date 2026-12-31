@@ -1,0 +1,2883 @@
+{
+  "agreement": {
+    "agreed_new": 301,
+    "agreed_reused": 245,
+    "new": 321,
+    "reused": 263
+  },
+  "calls": {
+    "judge3": 201,
+    "judge7": 179,
+    "select3": 150,
+    "select7": 124
+  },
+  "models": {
+    "3b": {
+      "arms": {
+        "base": {
+          "controls": {
+            "empty": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 0,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": null,
+              "joint": 0,
+              "n": 20,
+              "precision": null,
+              "statuses": {
+                "unknown": 20
+              },
+              "support": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "truncated": 0
+            },
+            "intact": {
+              "accepted": 12,
+              "benefit": 3,
+              "benefit_with_excerpt": 3,
+              "both_supported": 8,
+              "delivered": 18,
+              "exact": 6,
+              "excerpts": {
+                "N": 6,
+                "S": 8,
+                "U": 4
+              },
+              "harm_per_delivery": 0.333333,
+              "joint": 3,
+              "n": 20,
+              "precision": 0.444444,
+              "statuses": {
+                "delivered": 18,
+                "unknown": 2
+              },
+              "support": {
+                "N": 6,
+                "S": 8,
+                "U": 4
+              },
+              "truncated": 0
+            },
+            "remove": {
+              "accepted": 0,
+              "benefit": 1,
+              "benefit_with_excerpt": 1,
+              "both_supported": 2,
+              "delivered": 8,
+              "exact": 1,
+              "excerpts": {
+                "N": 3,
+                "S": 2,
+                "U": 3
+              },
+              "harm_per_delivery": 0.375,
+              "joint": 0,
+              "n": 20,
+              "precision": 0.25,
+              "statuses": {
+                "broken": 3,
+                "delivered": 8,
+                "malformed": 1,
+                "unknown": 8
+              },
+              "support": {
+                "N": 3,
+                "S": 2,
+                "U": 3
+              },
+              "truncated": 0
+            }
+          },
+          "eligible": {
+            "N": 47,
+            "S": 58,
+            "U": 31
+          },
+          "main": {
+            "accepted": 66,
+            "benefit": 27,
+            "benefit_with_excerpt": 27,
+            "both_supported": 58,
+            "delivered": 136,
+            "exact": 50,
+            "excerpts": {
+              "N": 47,
+              "S": 58,
+              "U": 31
+            },
+            "harm_per_delivery": 0.345588,
+            "joint": 24,
+            "n": 200,
+            "precision": 0.426471,
+            "statuses": {
+              "delivered": 136,
+              "malformed": 3,
+              "unknown": 61
+            },
+            "support": {
+              "N": 47,
+              "S": 58,
+              "U": 31
+            },
+            "truncated": 0
+          },
+          "verdicts": {}
+        },
+        "neighbors": {
+          "controls": {
+            "empty": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 0,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": null,
+              "joint": 0,
+              "n": 20,
+              "precision": null,
+              "statuses": {
+                "unknown": 20
+              },
+              "support": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "truncated": 0
+            },
+            "intact": {
+              "accepted": 9,
+              "benefit": 3,
+              "benefit_with_excerpt": 3,
+              "both_supported": 8,
+              "delivered": 11,
+              "exact": 5,
+              "excerpts": {
+                "N": 0,
+                "S": 8,
+                "U": 3
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 3,
+              "n": 20,
+              "precision": 0.727273,
+              "statuses": {
+                "delivered": 11,
+                "unknown": 2,
+                "unsupported": 7
+              },
+              "support": {
+                "N": 0,
+                "S": 8,
+                "U": 3
+              },
+              "truncated": 0
+            },
+            "remove": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 1,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 1
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 0,
+              "n": 20,
+              "precision": 0.0,
+              "statuses": {
+                "ambiguous": 3,
+                "broken": 3,
+                "delivered": 1,
+                "malformed": 1,
+                "unknown": 8,
+                "unsupported": 4
+              },
+              "support": {
+                "N": 0,
+                "S": 0,
+                "U": 1
+              },
+              "truncated": 0
+            }
+          },
+          "eligible": {
+            "N": 51,
+            "S": 56,
+            "U": 29
+          },
+          "main": {
+            "accepted": 48,
+            "benefit": 20,
+            "benefit_with_excerpt": 20,
+            "both_supported": 48,
+            "delivered": 72,
+            "exact": 31,
+            "excerpts": {
+              "N": 5,
+              "S": 50,
+              "U": 17
+            },
+            "harm_per_delivery": 0.069444,
+            "joint": 19,
+            "n": 200,
+            "precision": 0.666667,
+            "statuses": {
+              "ambiguous": 17,
+              "delivered": 72,
+              "malformed": 3,
+              "unknown": 61,
+              "unsupported": 47
+            },
+            "support": {
+              "N": 5,
+              "S": 48,
+              "U": 19
+            },
+            "truncated": 0
+          },
+          "verdicts": {
+            "N": 47,
+            "S": 72,
+            "U": 17
+          }
+        },
+        "paragraph": {
+          "controls": {
+            "empty": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 0,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": null,
+              "joint": 0,
+              "n": 20,
+              "precision": null,
+              "statuses": {
+                "unknown": 20
+              },
+              "support": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "truncated": 0
+            },
+            "intact": {
+              "accepted": 8,
+              "benefit": 3,
+              "benefit_with_excerpt": 3,
+              "both_supported": 7,
+              "delivered": 10,
+              "exact": 5,
+              "excerpts": {
+                "N": 0,
+                "S": 7,
+                "U": 3
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 3,
+              "n": 20,
+              "precision": 0.7,
+              "statuses": {
+                "ambiguous": 1,
+                "delivered": 10,
+                "unknown": 2,
+                "unsupported": 7
+              },
+              "support": {
+                "N": 0,
+                "S": 7,
+                "U": 3
+              },
+              "truncated": 0
+            },
+            "remove": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 1,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 1
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 0,
+              "n": 20,
+              "precision": 0.0,
+              "statuses": {
+                "ambiguous": 3,
+                "broken": 3,
+                "delivered": 1,
+                "malformed": 1,
+                "unknown": 8,
+                "unsupported": 4
+              },
+              "support": {
+                "N": 0,
+                "S": 0,
+                "U": 1
+              },
+              "truncated": 0
+            }
+          },
+          "eligible": {
+            "N": 47,
+            "S": 58,
+            "U": 31
+          },
+          "main": {
+            "accepted": 52,
+            "benefit": 22,
+            "benefit_with_excerpt": 22,
+            "both_supported": 50,
+            "delivered": 74,
+            "exact": 34,
+            "excerpts": {
+              "N": 5,
+              "S": 50,
+              "U": 19
+            },
+            "harm_per_delivery": 0.067568,
+            "joint": 21,
+            "n": 200,
+            "precision": 0.675676,
+            "statuses": {
+              "ambiguous": 17,
+              "delivered": 74,
+              "malformed": 3,
+              "unknown": 61,
+              "unsupported": 45
+            },
+            "support": {
+              "N": 5,
+              "S": 50,
+              "U": 19
+            },
+            "truncated": 0
+          },
+          "verdicts": {
+            "N": 45,
+            "S": 74,
+            "U": 17
+          }
+        },
+        "sentence": {
+          "controls": {
+            "empty": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 0,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": null,
+              "joint": 0,
+              "n": 20,
+              "precision": null,
+              "statuses": {
+                "unknown": 20
+              },
+              "support": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "truncated": 0
+            },
+            "intact": {
+              "accepted": 8,
+              "benefit": 3,
+              "benefit_with_excerpt": 3,
+              "both_supported": 8,
+              "delivered": 10,
+              "exact": 5,
+              "excerpts": {
+                "N": 0,
+                "S": 8,
+                "U": 2
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 3,
+              "n": 20,
+              "precision": 0.8,
+              "statuses": {
+                "ambiguous": 1,
+                "delivered": 10,
+                "unknown": 2,
+                "unsupported": 7
+              },
+              "support": {
+                "N": 0,
+                "S": 8,
+                "U": 2
+              },
+              "truncated": 0
+            },
+            "remove": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 2,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 2
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 0,
+              "n": 20,
+              "precision": 0.0,
+              "statuses": {
+                "ambiguous": 3,
+                "broken": 3,
+                "delivered": 2,
+                "malformed": 1,
+                "unknown": 8,
+                "unsupported": 3
+              },
+              "support": {
+                "N": 0,
+                "S": 0,
+                "U": 2
+              },
+              "truncated": 0
+            }
+          },
+          "eligible": {
+            "N": 53,
+            "S": 53,
+            "U": 30
+          },
+          "main": {
+            "accepted": 47,
+            "benefit": 21,
+            "benefit_with_excerpt": 20,
+            "both_supported": 44,
+            "delivered": 72,
+            "exact": 30,
+            "excerpts": {
+              "N": 5,
+              "S": 49,
+              "U": 18
+            },
+            "harm_per_delivery": 0.083333,
+            "joint": 18,
+            "n": 200,
+            "precision": 0.652778,
+            "statuses": {
+              "ambiguous": 15,
+              "delivered": 72,
+              "malformed": 3,
+              "unknown": 61,
+              "unsupported": 49
+            },
+            "support": {
+              "N": 6,
+              "S": 47,
+              "U": 19
+            },
+            "truncated": 0
+          },
+          "verdicts": {
+            "N": 49,
+            "S": 72,
+            "U": 15
+          }
+        }
+      },
+      "better": false,
+      "comparisons": {
+        "neighbors-sentence": {
+          "admitted": [
+            "0962e1b92829286b",
+            "209478cbd1d16591",
+            "26566aeb85573aee",
+            "36f95dbd5e535804",
+            "4d6310aee1e6de9c",
+            "4eb85409b77b0fb9",
+            "67126f946dbcd864"
+          ],
+          "after": {
+            "N": 42,
+            "S": 51,
+            "U": 29
+          },
+          "before": {
+            "N": 44,
+            "S": 48,
+            "U": 30
+          },
+          "different": 122,
+          "earlier": {
+            "accepted": 44,
+            "benefit": 18,
+            "benefit_with_excerpt": 17,
+            "both_supported": 39,
+            "delivered": 66,
+            "exact": 27,
+            "excerpts": {
+              "N": 4,
+              "S": 44,
+              "U": 18
+            },
+            "harm_per_delivery": 0.075758,
+            "joint": 15,
+            "n": 122,
+            "precision": 0.636364,
+            "statuses": {
+              "ambiguous": 15,
+              "delivered": 66,
+              "unsupported": 41
+            },
+            "support": {
+              "N": 5,
+              "S": 42,
+              "U": 19
+            },
+            "truncated": 0
+          },
+          "eligible": 136,
+          "identical": 14,
+          "later": {
+            "accepted": 45,
+            "benefit": 17,
+            "benefit_with_excerpt": 17,
+            "both_supported": 43,
+            "delivered": 66,
+            "exact": 28,
+            "excerpts": {
+              "N": 4,
+              "S": 45,
+              "U": 17
+            },
+            "harm_per_delivery": 0.060606,
+            "joint": 16,
+            "n": 122,
+            "precision": 0.651515,
+            "statuses": {
+              "ambiguous": 17,
+              "delivered": 66,
+              "unsupported": 39
+            },
+            "support": {
+              "N": 4,
+              "S": 43,
+              "U": 19
+            },
+            "truncated": 0
+          },
+          "support_flips": {
+            "NN": 40,
+            "NS": 1,
+            "NU": 3,
+            "SS": 45,
+            "SU": 3,
+            "UN": 2,
+            "US": 5,
+            "UU": 23
+          },
+          "withheld": [
+            "0020a1cbafeb122f",
+            "183dadae6fa57ba9",
+            "1f925ca645a498f3",
+            "2e57a352802a47f5",
+            "42a1cdf29eab876a",
+            "4ea057ff7d5d5527",
+            "5c6695fa281230aa"
+          ]
+        },
+        "paragraph-neighbors": {
+          "admitted": [
+            "1573dd98e317efb6",
+            "183dadae6fa57ba9",
+            "3dd2536245b9a8e2",
+            "5d40dedfa246ce4d"
+          ],
+          "after": {
+            "N": 26,
+            "S": 37,
+            "U": 20
+          },
+          "before": {
+            "N": 30,
+            "S": 35,
+            "U": 18
+          },
+          "different": 83,
+          "earlier": {
+            "accepted": 28,
+            "benefit": 13,
+            "benefit_with_excerpt": 13,
+            "both_supported": 29,
+            "delivered": 42,
+            "exact": 18,
+            "excerpts": {
+              "N": 1,
+              "S": 31,
+              "U": 10
+            },
+            "harm_per_delivery": 0.02381,
+            "joint": 12,
+            "n": 83,
+            "precision": 0.690476,
+            "statuses": {
+              "ambiguous": 12,
+              "delivered": 42,
+              "unsupported": 29
+            },
+            "support": {
+              "N": 1,
+              "S": 29,
+              "U": 12
+            },
+            "truncated": 0
+          },
+          "eligible": 136,
+          "identical": 53,
+          "later": {
+            "accepted": 32,
+            "benefit": 15,
+            "benefit_with_excerpt": 15,
+            "both_supported": 31,
+            "delivered": 44,
+            "exact": 21,
+            "excerpts": {
+              "N": 1,
+              "S": 31,
+              "U": 12
+            },
+            "harm_per_delivery": 0.022727,
+            "joint": 14,
+            "n": 83,
+            "precision": 0.704545,
+            "statuses": {
+              "ambiguous": 12,
+              "delivered": 44,
+              "unsupported": 27
+            },
+            "support": {
+              "N": 1,
+              "S": 31,
+              "U": 12
+            },
+            "truncated": 0
+          },
+          "support_flips": {
+            "NN": 26,
+            "NS": 2,
+            "NU": 2,
+            "SS": 33,
+            "SU": 2,
+            "US": 2,
+            "UU": 16
+          },
+          "withheld": [
+            "091fca59b8f0325e",
+            "536cf051f240ff5c"
+          ]
+        },
+        "paragraph-sentence": {
+          "admitted": [
+            "0962e1b92829286b",
+            "1573dd98e317efb6",
+            "209478cbd1d16591",
+            "26566aeb85573aee",
+            "36f95dbd5e535804",
+            "3dd2536245b9a8e2",
+            "4d6310aee1e6de9c",
+            "4eb85409b77b0fb9",
+            "5d40dedfa246ce4d",
+            "67126f946dbcd864"
+          ],
+          "after": {
+            "N": 38,
+            "S": 53,
+            "U": 31
+          },
+          "before": {
+            "N": 44,
+            "S": 48,
+            "U": 30
+          },
+          "different": 122,
+          "earlier": {
+            "accepted": 44,
+            "benefit": 18,
+            "benefit_with_excerpt": 17,
+            "both_supported": 39,
+            "delivered": 66,
+            "exact": 27,
+            "excerpts": {
+              "N": 4,
+              "S": 44,
+              "U": 18
+            },
+            "harm_per_delivery": 0.075758,
+            "joint": 15,
+            "n": 122,
+            "precision": 0.636364,
+            "statuses": {
+              "ambiguous": 15,
+              "delivered": 66,
+              "unsupported": 41
+            },
+            "support": {
+              "N": 5,
+              "S": 42,
+              "U": 19
+            },
+            "truncated": 0
+          },
+          "eligible": 136,
+          "identical": 14,
+          "later": {
+            "accepted": 49,
+            "benefit": 19,
+            "benefit_with_excerpt": 19,
+            "both_supported": 45,
+            "delivered": 68,
+            "exact": 31,
+            "excerpts": {
+              "N": 4,
+              "S": 45,
+              "U": 19
+            },
+            "harm_per_delivery": 0.058824,
+            "joint": 18,
+            "n": 122,
+            "precision": 0.661765,
+            "statuses": {
+              "ambiguous": 17,
+              "delivered": 68,
+              "unsupported": 37
+            },
+            "support": {
+              "N": 4,
+              "S": 45,
+              "U": 19
+            },
+            "truncated": 0
+          },
+          "support_flips": {
+            "NN": 37,
+            "NS": 3,
+            "NU": 4,
+            "SS": 43,
+            "SU": 5,
+            "UN": 1,
+            "US": 7,
+            "UU": 22
+          },
+          "withheld": [
+            "0020a1cbafeb122f",
+            "091fca59b8f0325e",
+            "1f925ca645a498f3",
+            "2e57a352802a47f5",
+            "42a1cdf29eab876a",
+            "4ea057ff7d5d5527",
+            "536cf051f240ff5c",
+            "5c6695fa281230aa"
+          ]
+        }
+      },
+      "matched": {
+        "expected": {
+          "base": {
+            "benefit": 15.228021978021978,
+            "harm": 22.914835164835164,
+            "unclear": 14.39010989010989
+          },
+          "neighbors": {
+            "benefit": 19.345454545454544,
+            "harm": 4.748051948051948,
+            "unclear": 17.84935064935065
+          },
+          "paragraph": {
+            "benefit": 20.275862068965516,
+            "harm": 4.741379310344827,
+            "unclear": 17.879310344827587
+          },
+          "sentence": {
+            "benefit": 20.5,
+            "harm": 5.523809523809524,
+            "unclear": 17.642857142857142
+          }
+        },
+        "n": 69,
+        "size": {
+          "clear": 53,
+          "lower": 10,
+          "null": 6
+        }
+      },
+      "screens": {
+        "neighbors": {
+          "empty": true,
+          "fewer": true,
+          "retained": false
+        },
+        "paragraph": {
+          "empty": true,
+          "fewer": true,
+          "retained": false
+        },
+        "sentence": {
+          "empty": true,
+          "fewer": true,
+          "retained": false
+        }
+      },
+      "selection": {
+        "first": 66,
+        "multiple_first": 52,
+        "n": 136,
+        "single": 14,
+        "valid": 136
+      }
+    },
+    "7b": {
+      "arms": {
+        "base": {
+          "controls": {
+            "empty": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 0,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": null,
+              "joint": 0,
+              "n": 20,
+              "precision": null,
+              "statuses": {
+                "broken": 1,
+                "malformed": 14,
+                "unknown": 5
+              },
+              "support": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "truncated": 0
+            },
+            "intact": {
+              "accepted": 13,
+              "benefit": 7,
+              "benefit_with_excerpt": 7,
+              "both_supported": 13,
+              "delivered": 17,
+              "exact": 10,
+              "excerpts": {
+                "N": 1,
+                "S": 13,
+                "U": 3
+              },
+              "harm_per_delivery": 0.058824,
+              "joint": 6,
+              "n": 20,
+              "precision": 0.764706,
+              "statuses": {
+                "delivered": 17,
+                "malformed": 3
+              },
+              "support": {
+                "N": 1,
+                "S": 13,
+                "U": 3
+              },
+              "truncated": 0
+            },
+            "remove": {
+              "accepted": 0,
+              "benefit": 1,
+              "benefit_with_excerpt": 1,
+              "both_supported": 2,
+              "delivered": 5,
+              "exact": 1,
+              "excerpts": {
+                "N": 2,
+                "S": 2,
+                "U": 1
+              },
+              "harm_per_delivery": 0.4,
+              "joint": 0,
+              "n": 20,
+              "precision": 0.4,
+              "statuses": {
+                "delivered": 5,
+                "malformed": 11,
+                "unknown": 4
+              },
+              "support": {
+                "N": 2,
+                "S": 2,
+                "U": 1
+              },
+              "truncated": 0
+            }
+          },
+          "eligible": {
+            "N": 9,
+            "S": 77,
+            "U": 31
+          },
+          "main": {
+            "accepted": 74,
+            "benefit": 40,
+            "benefit_with_excerpt": 40,
+            "both_supported": 77,
+            "delivered": 117,
+            "exact": 52,
+            "excerpts": {
+              "N": 9,
+              "S": 77,
+              "U": 31
+            },
+            "harm_per_delivery": 0.076923,
+            "joint": 36,
+            "n": 200,
+            "precision": 0.65812,
+            "statuses": {
+              "delivered": 117,
+              "malformed": 74,
+              "unknown": 9
+            },
+            "support": {
+              "N": 9,
+              "S": 77,
+              "U": 31
+            },
+            "truncated": 0
+          },
+          "verdicts": {}
+        },
+        "neighbors": {
+          "controls": {
+            "empty": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 0,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": null,
+              "joint": 0,
+              "n": 20,
+              "precision": null,
+              "statuses": {
+                "broken": 1,
+                "malformed": 14,
+                "unknown": 5
+              },
+              "support": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "truncated": 0
+            },
+            "intact": {
+              "accepted": 11,
+              "benefit": 7,
+              "benefit_with_excerpt": 7,
+              "both_supported": 13,
+              "delivered": 14,
+              "exact": 8,
+              "excerpts": {
+                "N": 0,
+                "S": 13,
+                "U": 1
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 6,
+              "n": 20,
+              "precision": 0.928571,
+              "statuses": {
+                "ambiguous": 2,
+                "delivered": 14,
+                "malformed": 3,
+                "unsupported": 1
+              },
+              "support": {
+                "N": 0,
+                "S": 13,
+                "U": 1
+              },
+              "truncated": 0
+            },
+            "remove": {
+              "accepted": 0,
+              "benefit": 1,
+              "benefit_with_excerpt": 1,
+              "both_supported": 2,
+              "delivered": 3,
+              "exact": 1,
+              "excerpts": {
+                "N": 0,
+                "S": 2,
+                "U": 1
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 0,
+              "n": 20,
+              "precision": 0.666667,
+              "statuses": {
+                "delivered": 3,
+                "invalid_id": 1,
+                "malformed": 11,
+                "unknown": 4,
+                "unsupported": 1
+              },
+              "support": {
+                "N": 0,
+                "S": 2,
+                "U": 1
+              },
+              "truncated": 0
+            }
+          },
+          "eligible": {
+            "N": 11,
+            "S": 80,
+            "U": 25
+          },
+          "main": {
+            "accepted": 60,
+            "benefit": 33,
+            "benefit_with_excerpt": 33,
+            "both_supported": 61,
+            "delivered": 87,
+            "exact": 40,
+            "excerpts": {
+              "N": 6,
+              "S": 66,
+              "U": 15
+            },
+            "harm_per_delivery": 0.057471,
+            "joint": 31,
+            "n": 200,
+            "precision": 0.701149,
+            "statuses": {
+              "ambiguous": 14,
+              "delivered": 87,
+              "invalid_id": 1,
+              "malformed": 74,
+              "unknown": 9,
+              "unsupported": 15
+            },
+            "support": {
+              "N": 5,
+              "S": 61,
+              "U": 21
+            },
+            "truncated": 0
+          },
+          "verdicts": {
+            "N": 15,
+            "S": 87,
+            "U": 14
+          }
+        },
+        "paragraph": {
+          "controls": {
+            "empty": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 0,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": null,
+              "joint": 0,
+              "n": 20,
+              "precision": null,
+              "statuses": {
+                "broken": 1,
+                "malformed": 14,
+                "unknown": 5
+              },
+              "support": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "truncated": 0
+            },
+            "intact": {
+              "accepted": 10,
+              "benefit": 6,
+              "benefit_with_excerpt": 6,
+              "both_supported": 12,
+              "delivered": 12,
+              "exact": 6,
+              "excerpts": {
+                "N": 0,
+                "S": 12,
+                "U": 0
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 6,
+              "n": 20,
+              "precision": 1.0,
+              "statuses": {
+                "ambiguous": 2,
+                "delivered": 12,
+                "malformed": 3,
+                "unsupported": 3
+              },
+              "support": {
+                "N": 0,
+                "S": 12,
+                "U": 0
+              },
+              "truncated": 0
+            },
+            "remove": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 1,
+              "delivered": 2,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 1,
+                "U": 1
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 0,
+              "n": 20,
+              "precision": 0.5,
+              "statuses": {
+                "delivered": 2,
+                "malformed": 11,
+                "unknown": 4,
+                "unsupported": 3
+              },
+              "support": {
+                "N": 0,
+                "S": 1,
+                "U": 1
+              },
+              "truncated": 0
+            }
+          },
+          "eligible": {
+            "N": 9,
+            "S": 77,
+            "U": 31
+          },
+          "main": {
+            "accepted": 65,
+            "benefit": 34,
+            "benefit_with_excerpt": 34,
+            "both_supported": 65,
+            "delivered": 93,
+            "exact": 41,
+            "excerpts": {
+              "N": 4,
+              "S": 65,
+              "U": 24
+            },
+            "harm_per_delivery": 0.043011,
+            "joint": 32,
+            "n": 200,
+            "precision": 0.698925,
+            "statuses": {
+              "ambiguous": 11,
+              "delivered": 93,
+              "malformed": 74,
+              "unknown": 9,
+              "unsupported": 13
+            },
+            "support": {
+              "N": 4,
+              "S": 65,
+              "U": 24
+            },
+            "truncated": 0
+          },
+          "verdicts": {
+            "N": 13,
+            "S": 93,
+            "U": 11
+          }
+        },
+        "sentence": {
+          "controls": {
+            "empty": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 0,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": null,
+              "joint": 0,
+              "n": 20,
+              "precision": null,
+              "statuses": {
+                "broken": 1,
+                "malformed": 14,
+                "unknown": 5
+              },
+              "support": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "truncated": 0
+            },
+            "intact": {
+              "accepted": 11,
+              "benefit": 7,
+              "benefit_with_excerpt": 7,
+              "both_supported": 11,
+              "delivered": 14,
+              "exact": 9,
+              "excerpts": {
+                "N": 0,
+                "S": 11,
+                "U": 3
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 6,
+              "n": 20,
+              "precision": 0.857143,
+              "statuses": {
+                "ambiguous": 1,
+                "delivered": 14,
+                "malformed": 3,
+                "unsupported": 2
+              },
+              "support": {
+                "N": 0,
+                "S": 12,
+                "U": 2
+              },
+              "truncated": 0
+            },
+            "remove": {
+              "accepted": 0,
+              "benefit": 1,
+              "benefit_with_excerpt": 1,
+              "both_supported": 2,
+              "delivered": 3,
+              "exact": 1,
+              "excerpts": {
+                "N": 0,
+                "S": 2,
+                "U": 1
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 0,
+              "n": 20,
+              "precision": 0.666667,
+              "statuses": {
+                "delivered": 3,
+                "invalid_id": 1,
+                "malformed": 11,
+                "unknown": 4,
+                "unsupported": 1
+              },
+              "support": {
+                "N": 0,
+                "S": 2,
+                "U": 1
+              },
+              "truncated": 0
+            }
+          },
+          "eligible": {
+            "N": 11,
+            "S": 72,
+            "U": 33
+          },
+          "main": {
+            "accepted": 57,
+            "benefit": 32,
+            "benefit_with_excerpt": 28,
+            "both_supported": 51,
+            "delivered": 88,
+            "exact": 39,
+            "excerpts": {
+              "N": 6,
+              "S": 59,
+              "U": 23
+            },
+            "harm_per_delivery": 0.056818,
+            "joint": 28,
+            "n": 200,
+            "precision": 0.681818,
+            "statuses": {
+              "ambiguous": 13,
+              "delivered": 88,
+              "invalid_id": 1,
+              "malformed": 74,
+              "unknown": 9,
+              "unsupported": 15
+            },
+            "support": {
+              "N": 5,
+              "S": 60,
+              "U": 23
+            },
+            "truncated": 0
+          },
+          "verdicts": {
+            "N": 15,
+            "S": 88,
+            "U": 13
+          }
+        }
+      },
+      "better": false,
+      "comparisons": {
+        "neighbors-sentence": {
+          "admitted": [
+            "0baef2c121b9983b",
+            "1669033540d08372",
+            "183dadae6fa57ba9",
+            "26566aeb85573aee",
+            "338f5d44809618a8",
+            "41cb7618a63407b9",
+            "4eb85409b77b0fb9",
+            "52fdff68776e663b",
+            "71ed93c3cf7d0eda"
+          ],
+          "after": {
+            "N": 10,
+            "S": 74,
+            "U": 25
+          },
+          "before": {
+            "N": 10,
+            "S": 66,
+            "U": 33
+          },
+          "different": 109,
+          "earlier": {
+            "accepted": 54,
+            "benefit": 29,
+            "benefit_with_excerpt": 25,
+            "both_supported": 46,
+            "delivered": 83,
+            "exact": 36,
+            "excerpts": {
+              "N": 6,
+              "S": 54,
+              "U": 23
+            },
+            "harm_per_delivery": 0.060241,
+            "joint": 25,
+            "n": 109,
+            "precision": 0.662651,
+            "statuses": {
+              "ambiguous": 12,
+              "delivered": 83,
+              "unsupported": 14
+            },
+            "support": {
+              "N": 5,
+              "S": 55,
+              "U": 23
+            },
+            "truncated": 0
+          },
+          "eligible": 116,
+          "identical": 7,
+          "later": {
+            "accepted": 57,
+            "benefit": 30,
+            "benefit_with_excerpt": 30,
+            "both_supported": 56,
+            "delivered": 82,
+            "exact": 37,
+            "excerpts": {
+              "N": 6,
+              "S": 61,
+              "U": 15
+            },
+            "harm_per_delivery": 0.060976,
+            "joint": 28,
+            "n": 109,
+            "precision": 0.682927,
+            "statuses": {
+              "ambiguous": 13,
+              "delivered": 82,
+              "unsupported": 14
+            },
+            "support": {
+              "N": 5,
+              "S": 56,
+              "U": 21
+            },
+            "truncated": 0
+          },
+          "support_flips": {
+            "NN": 9,
+            "NS": 1,
+            "SS": 62,
+            "SU": 4,
+            "UN": 1,
+            "US": 11,
+            "UU": 21
+          },
+          "withheld": [
+            "01528d25adbb6cd2",
+            "091fca59b8f0325e",
+            "11f9b220f0b41e88",
+            "204add7b182ff5dc",
+            "3611220539438d47",
+            "3bcf519f835ef5f9",
+            "42a1cdf29eab876a",
+            "56f4ce1883795999",
+            "73ef951dbd1d02c9",
+            "74a51554a767b6ac"
+          ]
+        },
+        "paragraph-neighbors": {
+          "admitted": [
+            "053810520b712633",
+            "091fca59b8f0325e",
+            "1573dd98e317efb6",
+            "1ac3906d895d1432",
+            "3611220539438d47",
+            "3b759ed6b1ebc823",
+            "5a3e2595bc45d6ba",
+            "73845c4b6d9a1691",
+            "73ef951dbd1d02c9",
+            "74a51554a767b6ac"
+          ],
+          "after": {
+            "N": 3,
+            "S": 46,
+            "U": 22
+          },
+          "before": {
+            "N": 6,
+            "S": 49,
+            "U": 16
+          },
+          "different": 71,
+          "earlier": {
+            "accepted": 35,
+            "benefit": 18,
+            "benefit_with_excerpt": 18,
+            "both_supported": 36,
+            "delivered": 52,
+            "exact": 21,
+            "excerpts": {
+              "N": 2,
+              "S": 41,
+              "U": 9
+            },
+            "harm_per_delivery": 0.019231,
+            "joint": 17,
+            "n": 71,
+            "precision": 0.692308,
+            "statuses": {
+              "ambiguous": 9,
+              "delivered": 52,
+              "unsupported": 10
+            },
+            "support": {
+              "N": 1,
+              "S": 36,
+              "U": 15
+            },
+            "truncated": 0
+          },
+          "eligible": 116,
+          "identical": 45,
+          "later": {
+            "accepted": 40,
+            "benefit": 19,
+            "benefit_with_excerpt": 19,
+            "both_supported": 40,
+            "delivered": 58,
+            "exact": 22,
+            "excerpts": {
+              "N": 0,
+              "S": 40,
+              "U": 18
+            },
+            "harm_per_delivery": 0.0,
+            "joint": 18,
+            "n": 71,
+            "precision": 0.689655,
+            "statuses": {
+              "ambiguous": 6,
+              "delivered": 58,
+              "unsupported": 7
+            },
+            "support": {
+              "N": 0,
+              "S": 40,
+              "U": 18
+            },
+            "truncated": 0
+          },
+          "support_flips": {
+            "NN": 3,
+            "NS": 2,
+            "NU": 1,
+            "SS": 42,
+            "SU": 7,
+            "US": 2,
+            "UU": 14
+          },
+          "withheld": [
+            "024781a82376fe81",
+            "05edbfffe7b0c67e",
+            "418275a218a71c5d",
+            "51e798814f45dcea"
+          ]
+        },
+        "paragraph-sentence": {
+          "admitted": [
+            "053810520b712633",
+            "0baef2c121b9983b",
+            "1573dd98e317efb6",
+            "1669033540d08372",
+            "183dadae6fa57ba9",
+            "1ac3906d895d1432",
+            "26566aeb85573aee",
+            "338f5d44809618a8",
+            "3b759ed6b1ebc823",
+            "41cb7618a63407b9",
+            "4eb85409b77b0fb9",
+            "52fdff68776e663b",
+            "5a3e2595bc45d6ba",
+            "71ed93c3cf7d0eda",
+            "73845c4b6d9a1691"
+          ],
+          "after": {
+            "N": 7,
+            "S": 71,
+            "U": 31
+          },
+          "before": {
+            "N": 10,
+            "S": 66,
+            "U": 33
+          },
+          "different": 109,
+          "earlier": {
+            "accepted": 54,
+            "benefit": 29,
+            "benefit_with_excerpt": 25,
+            "both_supported": 46,
+            "delivered": 83,
+            "exact": 36,
+            "excerpts": {
+              "N": 6,
+              "S": 54,
+              "U": 23
+            },
+            "harm_per_delivery": 0.060241,
+            "joint": 25,
+            "n": 109,
+            "precision": 0.662651,
+            "statuses": {
+              "ambiguous": 12,
+              "delivered": 83,
+              "unsupported": 14
+            },
+            "support": {
+              "N": 5,
+              "S": 55,
+              "U": 23
+            },
+            "truncated": 0
+          },
+          "eligible": 116,
+          "identical": 7,
+          "later": {
+            "accepted": 62,
+            "benefit": 31,
+            "benefit_with_excerpt": 31,
+            "both_supported": 60,
+            "delivered": 88,
+            "exact": 38,
+            "excerpts": {
+              "N": 4,
+              "S": 60,
+              "U": 24
+            },
+            "harm_per_delivery": 0.045455,
+            "joint": 29,
+            "n": 109,
+            "precision": 0.681818,
+            "statuses": {
+              "ambiguous": 10,
+              "delivered": 88,
+              "unsupported": 11
+            },
+            "support": {
+              "N": 4,
+              "S": 60,
+              "U": 24
+            },
+            "truncated": 0
+          },
+          "support_flips": {
+            "NN": 6,
+            "NS": 3,
+            "NU": 1,
+            "SS": 57,
+            "SU": 9,
+            "UN": 1,
+            "US": 11,
+            "UU": 21
+          },
+          "withheld": [
+            "01528d25adbb6cd2",
+            "024781a82376fe81",
+            "05edbfffe7b0c67e",
+            "11f9b220f0b41e88",
+            "204add7b182ff5dc",
+            "3bcf519f835ef5f9",
+            "418275a218a71c5d",
+            "42a1cdf29eab876a",
+            "51e798814f45dcea",
+            "56f4ce1883795999"
+          ]
+        }
+      },
+      "matched": {
+        "expected": {
+          "base": {
+            "benefit": 29.586345381526105,
+            "harm": 6.695352839931153,
+            "unclear": 23.226576636215192
+          },
+          "neighbors": {
+            "benefit": 33.0,
+            "harm": 5.0,
+            "unclear": 21.0
+          },
+          "paragraph": {
+            "benefit": 31.402985074626866,
+            "harm": 3.7313432835820897,
+            "unclear": 22.92537313432836
+          },
+          "sentence": {
+            "benefit": 32.0,
+            "harm": 5.0,
+            "unclear": 22.18181818181818
+          }
+        },
+        "n": 87,
+        "size": {
+          "clear": 61,
+          "lower": 16,
+          "null": 10
+        }
+      },
+      "screens": {
+        "neighbors": {
+          "empty": true,
+          "fewer": true,
+          "retained": false
+        },
+        "paragraph": {
+          "empty": true,
+          "fewer": true,
+          "retained": false
+        },
+        "sentence": {
+          "empty": true,
+          "fewer": true,
+          "retained": false
+        }
+      },
+      "selection": {
+        "first": 51,
+        "multiple_first": 44,
+        "n": 117,
+        "single": 7,
+        "valid": 116
+      }
+    }
+  },
+  "paired": {
+    "denominators": {
+      "benefit": 160,
+      "delivered": 200,
+      "harm": 200,
+      "harm_or_unclear": 200,
+      "unclear": 200
+    },
+    "models": {
+      "3b": {
+        "arms": {
+          "base": {
+            "benefit": {
+              "ci": [
+                18,
+                37
+              ],
+              "count": 27,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "delivered": {
+              "ci": [
+                123,
+                149
+              ],
+              "count": 136,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "harm": {
+              "ci": [
+                36,
+                59
+              ],
+              "count": 47,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "harm_or_unclear": {
+              "ci": [
+                65,
+                92
+              ],
+              "count": 78,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "unclear": {
+              "ci": [
+                22,
+                41
+              ],
+              "count": 31,
+              "degenerate": false,
+              "level": 0.95
+            }
+          },
+          "neighbors": {
+            "benefit": {
+              "ci": [
+                12,
+                29
+              ],
+              "count": 20,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "delivered": {
+              "ci": [
+                59,
+                85
+              ],
+              "count": 72,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "harm": {
+              "ci": [
+                1,
+                10
+              ],
+              "count": 5,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "harm_or_unclear": {
+              "ci": [
+                16,
+                33
+              ],
+              "count": 24,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "unclear": {
+              "ci": [
+                11,
+                28
+              ],
+              "count": 19,
+              "degenerate": false,
+              "level": 0.95
+            }
+          },
+          "paragraph": {
+            "benefit": {
+              "ci": [
+                14,
+                31
+              ],
+              "count": 22,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "delivered": {
+              "ci": [
+                61,
+                87
+              ],
+              "count": 74,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "harm": {
+              "ci": [
+                1,
+                10
+              ],
+              "count": 5,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "harm_or_unclear": {
+              "ci": [
+                15,
+                33
+              ],
+              "count": 24,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "unclear": {
+              "ci": [
+                11,
+                27
+              ],
+              "count": 19,
+              "degenerate": false,
+              "level": 0.95
+            }
+          },
+          "sentence": {
+            "benefit": {
+              "ci": [
+                13,
+                30
+              ],
+              "count": 21,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "delivered": {
+              "ci": [
+                59,
+                85
+              ],
+              "count": 72,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "harm": {
+              "ci": [
+                2,
+                11
+              ],
+              "count": 6,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "harm_or_unclear": {
+              "ci": [
+                16,
+                34
+              ],
+              "count": 25,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "unclear": {
+              "ci": [
+                11,
+                27
+              ],
+              "count": 19,
+              "degenerate": false,
+              "level": 0.95
+            }
+          }
+        },
+        "pairs": {
+          "neighbors-base": {
+            "benefit": {
+              "ci": [
+                -12,
+                -2
+              ],
+              "count": -7,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 7
+            },
+            "delivered": {
+              "ci": [
+                -77,
+                -51
+              ],
+              "count": -64,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 64
+            },
+            "harm": {
+              "ci": [
+                -54,
+                -31
+              ],
+              "count": -42,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 42
+            },
+            "harm_or_unclear": {
+              "ci": [
+                -66,
+                -42
+              ],
+              "count": -54,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 54
+            },
+            "unclear": {
+              "ci": [
+                -19,
+                -6
+              ],
+              "count": -12,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 12
+            }
+          },
+          "neighbors-paragraph": {
+            "benefit": {
+              "ci": [
+                -5,
+                0
+              ],
+              "count": -2,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 2
+            },
+            "delivered": {
+              "ci": [
+                -7,
+                3
+              ],
+              "count": -2,
+              "degenerate": false,
+              "gains": 2,
+              "level": 0.95,
+              "losses": 4
+            },
+            "harm": {
+              "ci": [
+                0,
+                0
+              ],
+              "count": 0,
+              "degenerate": true,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 0
+            },
+            "harm_or_unclear": {
+              "ci": [
+                -3,
+                3
+              ],
+              "count": 0,
+              "degenerate": false,
+              "gains": 1,
+              "level": 0.95,
+              "losses": 1
+            },
+            "unclear": {
+              "ci": [
+                -3,
+                3
+              ],
+              "count": 0,
+              "degenerate": false,
+              "gains": 1,
+              "level": 0.95,
+              "losses": 1
+            }
+          },
+          "neighbors-sentence": {
+            "benefit": {
+              "ci": [
+                -7,
+                4
+              ],
+              "count": -1,
+              "degenerate": false,
+              "gains": 2,
+              "level": 0.9875,
+              "losses": 3
+            },
+            "delivered": {
+              "ci": [
+                -7,
+                7
+              ],
+              "count": 0,
+              "degenerate": false,
+              "gains": 7,
+              "level": 0.95,
+              "losses": 7
+            },
+            "harm": {
+              "ci": [
+                -6,
+                3
+              ],
+              "count": -1,
+              "degenerate": false,
+              "gains": 1,
+              "level": 0.9875,
+              "losses": 2
+            },
+            "harm_or_unclear": {
+              "ci": [
+                -6,
+                4
+              ],
+              "count": -1,
+              "degenerate": false,
+              "gains": 3,
+              "level": 0.95,
+              "losses": 4
+            },
+            "unclear": {
+              "ci": [
+                -4,
+                4
+              ],
+              "count": 0,
+              "degenerate": false,
+              "gains": 2,
+              "level": 0.95,
+              "losses": 2
+            }
+          },
+          "paragraph-base": {
+            "benefit": {
+              "ci": [
+                -10,
+                -1
+              ],
+              "count": -5,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 5
+            },
+            "delivered": {
+              "ci": [
+                -75,
+                -49
+              ],
+              "count": -62,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 62
+            },
+            "harm": {
+              "ci": [
+                -54,
+                -31
+              ],
+              "count": -42,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 42
+            },
+            "harm_or_unclear": {
+              "ci": [
+                -67,
+                -42
+              ],
+              "count": -54,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 54
+            },
+            "unclear": {
+              "ci": [
+                -19,
+                -6
+              ],
+              "count": -12,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 12
+            }
+          },
+          "sentence-base": {
+            "benefit": {
+              "ci": [
+                -11,
+                -2
+              ],
+              "count": -6,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 6
+            },
+            "delivered": {
+              "ci": [
+                -77,
+                -51
+              ],
+              "count": -64,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 64
+            },
+            "harm": {
+              "ci": [
+                -52,
+                -30
+              ],
+              "count": -41,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 41
+            },
+            "harm_or_unclear": {
+              "ci": [
+                -65,
+                -41
+              ],
+              "count": -53,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 53
+            },
+            "unclear": {
+              "ci": [
+                -19,
+                -6
+              ],
+              "count": -12,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 12
+            }
+          },
+          "sentence-paragraph": {
+            "benefit": {
+              "ci": [
+                -5,
+                3
+              ],
+              "count": -1,
+              "degenerate": false,
+              "gains": 2,
+              "level": 0.95,
+              "losses": 3
+            },
+            "delivered": {
+              "ci": [
+                -10,
+                6
+              ],
+              "count": -2,
+              "degenerate": false,
+              "gains": 8,
+              "level": 0.95,
+              "losses": 10
+            },
+            "harm": {
+              "ci": [
+                -2,
+                4
+              ],
+              "count": 1,
+              "degenerate": false,
+              "gains": 2,
+              "level": 0.95,
+              "losses": 1
+            },
+            "harm_or_unclear": {
+              "ci": [
+                -5,
+                7
+              ],
+              "count": 1,
+              "degenerate": false,
+              "gains": 5,
+              "level": 0.95,
+              "losses": 4
+            },
+            "unclear": {
+              "ci": [
+                -5,
+                5
+              ],
+              "count": 0,
+              "degenerate": false,
+              "gains": 3,
+              "level": 0.95,
+              "losses": 3
+            }
+          }
+        },
+        "random": {
+          "neighbors": {
+            "benefit": 15.755494505494505,
+            "harm": 24.006410256410255
+          },
+          "paragraph": {
+            "benefit": 16.546703296703296,
+            "harm": 24.453296703296704
+          },
+          "sentence": {
+            "benefit": 15.478021978021978,
+            "harm": 24.141025641025642
+          }
+        }
+      },
+      "7b": {
+        "arms": {
+          "base": {
+            "benefit": {
+              "ci": [
+                29,
+                51
+              ],
+              "count": 40,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "delivered": {
+              "ci": [
+                104,
+                130
+              ],
+              "count": 117,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "harm": {
+              "ci": [
+                4,
+                15
+              ],
+              "count": 9,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "harm_or_unclear": {
+              "ci": [
+                29,
+                51
+              ],
+              "count": 40,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "unclear": {
+              "ci": [
+                21,
+                41
+              ],
+              "count": 31,
+              "degenerate": false,
+              "level": 0.95
+            }
+          },
+          "neighbors": {
+            "benefit": {
+              "ci": [
+                23,
+                43
+              ],
+              "count": 33,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "delivered": {
+              "ci": [
+                74,
+                101
+              ],
+              "count": 87,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "harm": {
+              "ci": [
+                1,
+                10
+              ],
+              "count": 5,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "harm_or_unclear": {
+              "ci": [
+                17,
+                36
+              ],
+              "count": 26,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "unclear": {
+              "ci": [
+                13,
+                30
+              ],
+              "count": 21,
+              "degenerate": false,
+              "level": 0.95
+            }
+          },
+          "paragraph": {
+            "benefit": {
+              "ci": [
+                24,
+                44
+              ],
+              "count": 34,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "delivered": {
+              "ci": [
+                80,
+                106
+              ],
+              "count": 93,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "harm": {
+              "ci": [
+                1,
+                8
+              ],
+              "count": 4,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "harm_or_unclear": {
+              "ci": [
+                19,
+                38
+              ],
+              "count": 28,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "unclear": {
+              "ci": [
+                15,
+                33
+              ],
+              "count": 24,
+              "degenerate": false,
+              "level": 0.95
+            }
+          },
+          "sentence": {
+            "benefit": {
+              "ci": [
+                22,
+                42
+              ],
+              "count": 32,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "delivered": {
+              "ci": [
+                75,
+                102
+              ],
+              "count": 88,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "harm": {
+              "ci": [
+                1,
+                10
+              ],
+              "count": 5,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "harm_or_unclear": {
+              "ci": [
+                19,
+                38
+              ],
+              "count": 28,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "unclear": {
+              "ci": [
+                15,
+                32
+              ],
+              "count": 23,
+              "degenerate": false,
+              "level": 0.95
+            }
+          }
+        },
+        "pairs": {
+          "neighbors-base": {
+            "benefit": {
+              "ci": [
+                -12,
+                -2
+              ],
+              "count": -7,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 7
+            },
+            "delivered": {
+              "ci": [
+                -40,
+                -20
+              ],
+              "count": -30,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 30
+            },
+            "harm": {
+              "ci": [
+                -8,
+                -1
+              ],
+              "count": -4,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 4
+            },
+            "harm_or_unclear": {
+              "ci": [
+                -22,
+                -7
+              ],
+              "count": -14,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 14
+            },
+            "unclear": {
+              "ci": [
+                -16,
+                -4
+              ],
+              "count": -10,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 10
+            }
+          },
+          "neighbors-paragraph": {
+            "benefit": {
+              "ci": [
+                -5,
+                3
+              ],
+              "count": -1,
+              "degenerate": false,
+              "gains": 2,
+              "level": 0.95,
+              "losses": 3
+            },
+            "delivered": {
+              "ci": [
+                -13,
+                1
+              ],
+              "count": -6,
+              "degenerate": false,
+              "gains": 4,
+              "level": 0.95,
+              "losses": 10
+            },
+            "harm": {
+              "ci": [
+                0,
+                3
+              ],
+              "count": 1,
+              "degenerate": false,
+              "gains": 1,
+              "level": 0.95,
+              "losses": 0
+            },
+            "harm_or_unclear": {
+              "ci": [
+                -7,
+                3
+              ],
+              "count": -2,
+              "degenerate": false,
+              "gains": 2,
+              "level": 0.95,
+              "losses": 4
+            },
+            "unclear": {
+              "ci": [
+                -8,
+                1
+              ],
+              "count": -3,
+              "degenerate": false,
+              "gains": 1,
+              "level": 0.95,
+              "losses": 4
+            }
+          },
+          "neighbors-sentence": {
+            "benefit": {
+              "ci": [
+                -6,
+                9
+              ],
+              "count": 1,
+              "degenerate": false,
+              "gains": 5,
+              "level": 0.9875,
+              "losses": 4
+            },
+            "delivered": {
+              "ci": [
+                -9,
+                8
+              ],
+              "count": -1,
+              "degenerate": false,
+              "gains": 9,
+              "level": 0.95,
+              "losses": 10
+            },
+            "harm": {
+              "ci": [
+                0,
+                0
+              ],
+              "count": 0,
+              "degenerate": true,
+              "gains": 0,
+              "level": 0.9875,
+              "losses": 0
+            },
+            "harm_or_unclear": {
+              "ci": [
+                -6,
+                2
+              ],
+              "count": -2,
+              "degenerate": false,
+              "gains": 1,
+              "level": 0.95,
+              "losses": 3
+            },
+            "unclear": {
+              "ci": [
+                -6,
+                2
+              ],
+              "count": -2,
+              "degenerate": false,
+              "gains": 1,
+              "level": 0.95,
+              "losses": 3
+            }
+          },
+          "paragraph-base": {
+            "benefit": {
+              "ci": [
+                -11,
+                -2
+              ],
+              "count": -6,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 6
+            },
+            "delivered": {
+              "ci": [
+                -33,
+                -16
+              ],
+              "count": -24,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 24
+            },
+            "harm": {
+              "ci": [
+                -10,
+                -1
+              ],
+              "count": -5,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 5
+            },
+            "harm_or_unclear": {
+              "ci": [
+                -19,
+                -6
+              ],
+              "count": -12,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 12
+            },
+            "unclear": {
+              "ci": [
+                -12,
+                -2
+              ],
+              "count": -7,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 7
+            }
+          },
+          "sentence-base": {
+            "benefit": {
+              "ci": [
+                -14,
+                -3
+              ],
+              "count": -8,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 8
+            },
+            "delivered": {
+              "ci": [
+                -39,
+                -20
+              ],
+              "count": -29,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 29
+            },
+            "harm": {
+              "ci": [
+                -8,
+                -1
+              ],
+              "count": -4,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 4
+            },
+            "harm_or_unclear": {
+              "ci": [
+                -19,
+                -6
+              ],
+              "count": -12,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 12
+            },
+            "unclear": {
+              "ci": [
+                -14,
+                -3
+              ],
+              "count": -8,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 8
+            }
+          },
+          "sentence-paragraph": {
+            "benefit": {
+              "ci": [
+                -9,
+                5
+              ],
+              "count": -2,
+              "degenerate": false,
+              "gains": 5,
+              "level": 0.95,
+              "losses": 7
+            },
+            "delivered": {
+              "ci": [
+                -15,
+                5
+              ],
+              "count": -5,
+              "degenerate": false,
+              "gains": 10,
+              "level": 0.95,
+              "losses": 15
+            },
+            "harm": {
+              "ci": [
+                0,
+                3
+              ],
+              "count": 1,
+              "degenerate": false,
+              "gains": 1,
+              "level": 0.95,
+              "losses": 0
+            },
+            "harm_or_unclear": {
+              "ci": [
+                -5,
+                5
+              ],
+              "count": 0,
+              "degenerate": false,
+              "gains": 3,
+              "level": 0.95,
+              "losses": 3
+            },
+            "unclear": {
+              "ci": [
+                -5,
+                3
+              ],
+              "count": -1,
+              "degenerate": false,
+              "gains": 2,
+              "level": 0.95,
+              "losses": 3
+            }
+          }
+        },
+        "random": {
+          "neighbors": {
+            "benefit": 29.586345381526105,
+            "harm": 6.695352839931153
+          },
+          "paragraph": {
+            "benefit": 31.971887550200805,
+            "harm": 7.129087779690189
+          },
+          "sentence": {
+            "benefit": 29.586345381526105,
+            "harm": 6.695352839931153
+          }
+        }
+      }
+    },
+    "n": 10000,
+    "seed": 0,
+    "strata": {
+      "clear": 120,
+      "lower": 40,
+      "null": 40
+    }
+  }
+}

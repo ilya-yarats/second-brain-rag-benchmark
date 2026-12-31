@@ -1,0 +1,37 @@
+{
+  "diagnostic": {
+    "decisions": 520,
+    "inputs": "25b7bf75e69c558997ae2f359d57bb8367202e2f78c450d148113c7fb98aca97",
+    "mapping": "c4a6a16e190d75d5e750dab53a3022f23eb580c994291d6fbe9e4db85a5fea96",
+    "model": "reader",
+    "unique": 470
+  },
+  "g3-7b": {
+    "decisions": 520,
+    "inputs": "552bf5f12a39f420cd0b69919eb2bfc08a0024d1ee79ff72c9c0a1be43ce6864",
+    "mapping": "a48a93a41cc0e281f17bfa1188f991a0c52add8bf070c6fd6d44ded6cd65cbe9",
+    "model": "g3-7b",
+    "unique": 520
+  },
+  "g3-smol": {
+    "decisions": 520,
+    "inputs": "552bf5f12a39f420cd0b69919eb2bfc08a0024d1ee79ff72c9c0a1be43ce6864",
+    "mapping": "a48a93a41cc0e281f17bfa1188f991a0c52add8bf070c6fd6d44ded6cd65cbe9",
+    "model": "g3-smol",
+    "unique": 520
+  },
+  "reader": {
+    "decisions": 1300,
+    "inputs": "f85df734697c8d62929a05f521d46f9b4d81aae7de196a4869b64455e16cc341",
+    "mapping": "bb0eb5810b6f735774c45337dd03e214ff40fb062ec29f63bb6f14a13cab1355",
+    "model": "reader",
+    "unique": 1300
+  },
+  "reader3": {
+    "decisions": 1300,
+    "inputs": "f85df734697c8d62929a05f521d46f9b4d81aae7de196a4869b64455e16cc341",
+    "mapping": "bb0eb5810b6f735774c45337dd03e214ff40fb062ec29f63bb6f14a13cab1355",
+    "model": "reader3",
+    "unique": 1300
+  }
+}

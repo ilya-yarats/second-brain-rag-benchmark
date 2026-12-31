@@ -1,0 +1,12 @@
+case	pass	judgment	reason
+14498bb73346b53b	primary	different scope	A specific atom cannot replace the general category requested.
+170a978eb4a4bbee	primary	different term	The proposed discipline and the reference term differ. The citation defines neither.
+21505a5635763230	primary	exact	The required source extension is stated directly.
+5c89dc29684c2c5d	primary	different film	The paragraph is about a later reboot. The second retrieved paragraph names the requested performer.
+03f38721a30434ef	prefix	ambiguous entity	The reference name matches but two companies share a name.
+084e07a320dcb20c	prefix	no reference	The passage supports the main claim despite the original null annotation. The output ends mid-list.
+255668d9f8867732	prefix	alternative evidence	The title and definition jointly support the exact answer in a different paragraph.
+26b0eb81bd515c8f	prefix	explicit exception	The paragraph excludes the taller observation tower from buildings.
+4c1fad877760651c	prefix	equivalent	The full sentence gives the performer by the same name as the reference.
+5f791336a4bee16e	prefix	different scope	The cited group of founders and Hume's assistance do not make this span identical to the reference naming one person.
+064d193b39e5159b	prefix	different event	The proposed year describes a different curling event.

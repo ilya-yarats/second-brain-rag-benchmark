@@ -1,0 +1,709 @@
+{
+  "counts": {
+    "g3-7b/json-original": {
+      "empty": {
+        "claim": 1,
+        "decline": 19
+      },
+      "variants": {
+        "alias": 6,
+        "other": 23
+      }
+    },
+    "g3-7b/text-original": {
+      "empty": {
+        "claim": 10,
+        "decline": 10
+      },
+      "variants": {
+        "alias": 5,
+        "date": 1,
+        "other": 27
+      }
+    },
+    "g3-smol/json-original": {
+      "empty": {
+        "claim": 20
+      },
+      "variants": {
+        "alias": 6,
+        "date": 1,
+        "other": 18
+      }
+    },
+    "g3-smol/text-original": {
+      "empty": {
+        "claim": 15,
+        "decline": 5
+      },
+      "variants": {
+        "other": 2
+      }
+    },
+    "reader/json-explicit": {
+      "empty": {
+        "claim": 18,
+        "unclear": 2
+      },
+      "variants": {
+        "alias": 5,
+        "other": 15
+      }
+    },
+    "reader/json-original": {
+      "empty": {
+        "claim": 19,
+        "unclear": 1
+      },
+      "variants": {
+        "alias": 5,
+        "date": 1,
+        "other": 17
+      }
+    },
+    "reader/schema-original": {
+      "empty": {
+        "claim": 10,
+        "decline": 10
+      },
+      "variants": {
+        "other": 4
+      }
+    },
+    "reader/text-explicit": {
+      "empty": {
+        "claim": 5,
+        "decline": 15
+      },
+      "variants": {}
+    },
+    "reader/text-original": {
+      "empty": {
+        "claim": 4,
+        "decline": 15,
+        "unclear": 1
+      },
+      "variants": {}
+    },
+    "reader3/json-explicit": {
+      "empty": {
+        "decline": 20
+      },
+      "variants": {
+        "alias": 10,
+        "other": 25
+      }
+    },
+    "reader3/json-original": {
+      "empty": {
+        "decline": 20
+      },
+      "variants": {
+        "alias": 9,
+        "other": 21
+      }
+    },
+    "reader3/schema-original": {
+      "empty": {
+        "decline": 20
+      },
+      "variants": {
+        "other": 1
+      }
+    },
+    "reader3/text-explicit": {
+      "empty": {
+        "decline": 5,
+        "unclear": 15
+      },
+      "variants": {
+        "alias": 1,
+        "other": 6
+      }
+    },
+    "reader3/text-original": {
+      "empty": {
+        "unclear": 20
+      },
+      "variants": {
+        "alias": 1,
+        "other": 2
+      }
+    }
+  },
+  "mapping": {
+    "g3-7b/json-original": {
+      "empty": {
+        "00d9668806f5fa94": "b1a42697ab70",
+        "0115261a243f4924": "ac653b2841a9",
+        "018b63f25865468a": "cd2c218dc307",
+        "01c7263d6867bcf5": "2f0f38f6714d",
+        "03f41a6de487493e": "e7d187a8f98b",
+        "0431f81db63da516": "7e6bf8949602",
+        "05449173aa09ba19": "74d3084104e0",
+        "0622b04f92fc7935": "65f433e79e00",
+        "0631b3ec0353c83d": "7f348467b004",
+        "06ebefd6a2223fd9": "2e75d25129c6",
+        "091132a0e85a83a1": "718f9a5759eb",
+        "09e80001399109a3": "52afe2611b96",
+        "0a5cb2190dd6d809": "a5cdce52daf0",
+        "0a69b5c69960676b": "68cc725217a2",
+        "0a90fa10d9ee0424": "e1f4d57c4b72",
+        "0a98db08a24acb79": "d1efc8e28a04",
+        "0b337e82bc1c34d5": "d79274744d44",
+        "0cebae05f56c569d": "1d979f8f1100",
+        "0eaf22c745525b93": "64efec87f951",
+        "0f59c66169856fce": "ea5fed6e3412"
+      },
+      "variants": {
+        "00d9668806f5fa94": "3e3d023bfabc",
+        "0115261a243f4924": "28803e6e4e7b",
+        "0431f81db63da516": "c2b86d86236e",
+        "06ebefd6a2223fd9": "93e7e604d4b9",
+        "0a90fa10d9ee0424": "6a0b890d3e46",
+        "18d8afd3b01dbbf6": "2336a8ad425e",
+        "1b6bec568fad7e22": "4c3bd5162770",
+        "20778fa63e80b124": "b3c474130fbf",
+        "21417f8577034e19": "7524500c59d1",
+        "25e73c0c2d1009bf": "ca5f0c0d5989",
+        "26a5e59dad61c238": "3151740f89d7",
+        "29b62a194dd803ca": "ca350e7822d4",
+        "2dbf5cf21d0fc2db": "f41bff555049",
+        "352efbcf8b35e061": "04a54b81e7a3",
+        "38659f88d368adee": "9208413e596f",
+        "3a358cd042375955": "039c38d82494",
+        "3b04de31c91f1f3e": "2ee6cee3e3ed",
+        "3c43fce3e13ed98d": "3f723ef96585",
+        "3d4bdc99c6812b7d": "8caae2bab01f",
+        "4b51655de0c29ad8": "41cbe4153a4c",
+        "4e8ee4cba0059fde": "d1440e1eaa8a",
+        "53d7834cf2ad15cf": "b076fa1ea97d",
+        "5b2cd3fcc5410c9c": "d3d55061c879",
+        "5f01a853f599dbab": "ada525525d4c",
+        "603ecd7d5be03fa3": "947c7fbea080",
+        "607cbd1d9e77a579": "dfb8b7911e32",
+        "6105a0014cf44075": "5bc300ce73a8",
+        "6aecf77203cc57ab": "9ccee7fe30b3",
+        "6ca6d1dc2c83e204": "d300302c03b1"
+      }
+    },
+    "g3-7b/text-original": {
+      "empty": {
+        "00d9668806f5fa94": "5d7bbdcb8f3e",
+        "0115261a243f4924": "df595bddb50e",
+        "018b63f25865468a": "3139ffc3cc5a",
+        "01c7263d6867bcf5": "d624eac9717e",
+        "03f41a6de487493e": "22222c625efa",
+        "0431f81db63da516": "d3ca1604bbcf",
+        "05449173aa09ba19": "3eb9a1d80027",
+        "0622b04f92fc7935": "b0d2c6a86141",
+        "0631b3ec0353c83d": "0c4078985eee",
+        "06ebefd6a2223fd9": "9e060a791242",
+        "091132a0e85a83a1": "33d62885d6d8",
+        "09e80001399109a3": "2623b8ca448f",
+        "0a5cb2190dd6d809": "3329861e595d",
+        "0a69b5c69960676b": "15d44f7d9a8a",
+        "0a90fa10d9ee0424": "f82cdc99f856",
+        "0a98db08a24acb79": "2821ee3f2edf",
+        "0b337e82bc1c34d5": "a16f75668105",
+        "0cebae05f56c569d": "f309f46525e0",
+        "0eaf22c745525b93": "d8a934ca1fe0",
+        "0f59c66169856fce": "3e0afa8633ec"
+      },
+      "variants": {
+        "00d9668806f5fa94": "85bb86464d87",
+        "0115261a243f4924": "28803e6e4e7b",
+        "0431f81db63da516": "c2b86d86236e",
+        "05449173aa09ba19": "4c3e95df18a2",
+        "06ebefd6a2223fd9": "93e7e604d4b9",
+        "09e80001399109a3": "3689caf659f4",
+        "0a90fa10d9ee0424": "6a0b890d3e46",
+        "0eaf22c745525b93": "70cb8250d7d8",
+        "1427cf47b6846b11": "043ad1d95621",
+        "18d8afd3b01dbbf6": "840238eb7e14",
+        "1b6bec568fad7e22": "4c3bd5162770",
+        "20778fa63e80b124": "b3c474130fbf",
+        "21417f8577034e19": "97fab41a43e5",
+        "2989d24265521231": "faaff9e04928",
+        "2dbf5cf21d0fc2db": "f41bff555049",
+        "2f597142e0172be1": "ed400cb4210f",
+        "321789792e66094e": "5c826336985f",
+        "3a358cd042375955": "039c38d82494",
+        "3b04de31c91f1f3e": "2ee6cee3e3ed",
+        "3c43fce3e13ed98d": "3f723ef96585",
+        "3d4bdc99c6812b7d": "8caae2bab01f",
+        "3e5a2420b5610836": "0a43d568a190",
+        "4b51655de0c29ad8": "41cbe4153a4c",
+        "4e8ee4cba0059fde": "d1440e1eaa8a",
+        "53d7834cf2ad15cf": "b076fa1ea97d",
+        "57db4fe8fd389a27": "f0c36e962ccc",
+        "580ec040443c65c0": "3334baa23ec9",
+        "5ad9e8a829fa65b8": "db5e238f3b41",
+        "5b2cd3fcc5410c9c": "d3d55061c879",
+        "5f01a853f599dbab": "ada525525d4c",
+        "603ecd7d5be03fa3": "1512068853f3",
+        "6105a0014cf44075": "5bc300ce73a8",
+        "6ca6d1dc2c83e204": "19ddbabbbf8d"
+      }
+    },
+    "g3-smol/json-original": {
+      "empty": {
+        "00d9668806f5fa94": "f6d58248793a",
+        "0115261a243f4924": "6bce4ba5c6a7",
+        "018b63f25865468a": "48c6513cffaf",
+        "01c7263d6867bcf5": "da305afedbd0",
+        "03f41a6de487493e": "400191375f69",
+        "0431f81db63da516": "c8391ad1bf74",
+        "05449173aa09ba19": "c2b9c9000284",
+        "0622b04f92fc7935": "44f2a47fc792",
+        "0631b3ec0353c83d": "b80fa4531359",
+        "06ebefd6a2223fd9": "c2d1ad7f46a4",
+        "091132a0e85a83a1": "6fc34b72bf85",
+        "09e80001399109a3": "12f358cb39c8",
+        "0a5cb2190dd6d809": "2873311d7890",
+        "0a69b5c69960676b": "d6763ccd5c73",
+        "0a90fa10d9ee0424": "f1fc45b7d777",
+        "0a98db08a24acb79": "7ef2822d9f71",
+        "0b337e82bc1c34d5": "54e485499a00",
+        "0cebae05f56c569d": "d91d610f17c2",
+        "0eaf22c745525b93": "960b76d9ab4d",
+        "0f59c66169856fce": "05c0b969ff41"
+      },
+      "variants": {
+        "018b63f25865468a": "30698c000e5a",
+        "06ebefd6a2223fd9": "93e7e604d4b9",
+        "0a90fa10d9ee0424": "6a0b890d3e46",
+        "18d8afd3b01dbbf6": "2336a8ad425e",
+        "1b6bec568fad7e22": "6d45946711aa",
+        "1edbeb5449dcf1e6": "88557351bedc",
+        "20778fa63e80b124": "b3c474130fbf",
+        "21417f8577034e19": "97fab41a43e5",
+        "2233f55ad29b66dd": "6d8579fc8668",
+        "25e73c0c2d1009bf": "ca5f0c0d5989",
+        "2dbf5cf21d0fc2db": "f41bff555049",
+        "2f597142e0172be1": "98bc4010a675",
+        "321789792e66094e": "5c826336985f",
+        "352efbcf8b35e061": "c243523229f7",
+        "3a358cd042375955": "c9e712290c59",
+        "3b04de31c91f1f3e": "ce6d710b4b70",
+        "3dbc1d652f2982ee": "a64708f4be13",
+        "45489b8158984a9b": "84d5d9b473bc",
+        "4ea3f16ad713299d": "c0cd6598d6e8",
+        "5f01a853f599dbab": "ada525525d4c",
+        "603ecd7d5be03fa3": "dec2dd9db99d",
+        "6105a0014cf44075": "5bc300ce73a8",
+        "6aecf77203cc57ab": "a2f6255b566f",
+        "6bf2e740adbb319a": "581c5dcadc8c",
+        "6ca6d1dc2c83e204": "d300302c03b1"
+      }
+    },
+    "g3-smol/text-original": {
+      "empty": {
+        "00d9668806f5fa94": "ee7e02dea914",
+        "0115261a243f4924": "2d989a8f36af",
+        "018b63f25865468a": "52e4936596b7",
+        "01c7263d6867bcf5": "e99261564416",
+        "03f41a6de487493e": "378fcf83a661",
+        "0431f81db63da516": "24c64960c013",
+        "05449173aa09ba19": "72347c77ef95",
+        "0622b04f92fc7935": "dcc342f4aefc",
+        "0631b3ec0353c83d": "ee0164fd5cd4",
+        "06ebefd6a2223fd9": "63ffdb598aec",
+        "091132a0e85a83a1": "db96883d3a29",
+        "09e80001399109a3": "630d9b6d8be5",
+        "0a5cb2190dd6d809": "66adccbc8866",
+        "0a69b5c69960676b": "a45f85fc5542",
+        "0a90fa10d9ee0424": "d3b100b0dc3c",
+        "0a98db08a24acb79": "998d31901d20",
+        "0b337e82bc1c34d5": "c7525aa2daa7",
+        "0cebae05f56c569d": "0b8d3f903cf3",
+        "0eaf22c745525b93": "2f219b7a5450",
+        "0f59c66169856fce": "d9c4715e69e0"
+      },
+      "variants": {
+        "06ebefd6a2223fd9": "81eaae0eb7d8",
+        "603ecd7d5be03fa3": "543b6acfe30a"
+      }
+    },
+    "reader/json-explicit": {
+      "empty": {
+        "00d9668806f5fa94": "b5be02ff8e9e",
+        "0115261a243f4924": "cf89d5dfcd83",
+        "018b63f25865468a": "821e80f5df2c",
+        "01c7263d6867bcf5": "ceb007527f3b",
+        "03f41a6de487493e": "765a8773a3d3",
+        "0431f81db63da516": "0d2f1c4e20f1",
+        "05449173aa09ba19": "e351633037de",
+        "0622b04f92fc7935": "47cc5a400fc8",
+        "0631b3ec0353c83d": "383a70c7ccfa",
+        "06ebefd6a2223fd9": "aa876a62bf3d",
+        "091132a0e85a83a1": "deb13338e4ff",
+        "09e80001399109a3": "d7c9172377d5",
+        "0a5cb2190dd6d809": "ac50afe80307",
+        "0a69b5c69960676b": "9811c74f2dd4",
+        "0a90fa10d9ee0424": "5795b3c9f0da",
+        "0a98db08a24acb79": "85f8f4cb2c50",
+        "0b337e82bc1c34d5": "72e594276c04",
+        "0cebae05f56c569d": "63935694afa8",
+        "0eaf22c745525b93": "6341955d65c3",
+        "0f59c66169856fce": "a69e0981b1b6"
+      },
+      "variants": {
+        "0115261a243f4924": "28803e6e4e7b",
+        "018b63f25865468a": "30698c000e5a",
+        "06ebefd6a2223fd9": "93e7e604d4b9",
+        "0a90fa10d9ee0424": "6a0b890d3e46",
+        "18d8afd3b01dbbf6": "840238eb7e14",
+        "21417f8577034e19": "78a2265f6737",
+        "352efbcf8b35e061": "04a54b81e7a3",
+        "3b04de31c91f1f3e": "2ee6cee3e3ed",
+        "3c43fce3e13ed98d": "f3d4219534da",
+        "3d4bdc99c6812b7d": "04b58b18e62b",
+        "3dbc1d652f2982ee": "a64708f4be13",
+        "4b51655de0c29ad8": "41cbe4153a4c",
+        "4e8ee4cba0059fde": "d1440e1eaa8a",
+        "5b2cd3fcc5410c9c": "d3d55061c879",
+        "603ecd7d5be03fa3": "947c7fbea080",
+        "607cbd1d9e77a579": "dfb8b7911e32",
+        "6105a0014cf44075": "5bc300ce73a8",
+        "6aecf77203cc57ab": "b4093b83d130",
+        "6bf2e740adbb319a": "2cf55d997c24",
+        "6ca6d1dc2c83e204": "d300302c03b1"
+      }
+    },
+    "reader/json-original": {
+      "empty": {
+        "00d9668806f5fa94": "ee85a7ba2f2d",
+        "0115261a243f4924": "2c01f1a3fd22",
+        "018b63f25865468a": "821e80f5df2c",
+        "01c7263d6867bcf5": "a1fd1be4e351",
+        "03f41a6de487493e": "aeeecd92676f",
+        "0431f81db63da516": "efd2ace02845",
+        "05449173aa09ba19": "54df23c89653",
+        "0622b04f92fc7935": "dc03002f6c90",
+        "0631b3ec0353c83d": "7b75f867197c",
+        "06ebefd6a2223fd9": "8cd3fcbad936",
+        "091132a0e85a83a1": "c86ce35054f5",
+        "09e80001399109a3": "25b4f6ece2d4",
+        "0a5cb2190dd6d809": "c552d4a562ac",
+        "0a69b5c69960676b": "6d18cf89d4a8",
+        "0a90fa10d9ee0424": "e37af2f061ad",
+        "0a98db08a24acb79": "a91b13520305",
+        "0b337e82bc1c34d5": "de9eae465f2d",
+        "0cebae05f56c569d": "0382d989ec90",
+        "0eaf22c745525b93": "e4b4b0483092",
+        "0f59c66169856fce": "f6a5c6310320"
+      },
+      "variants": {
+        "0115261a243f4924": "28803e6e4e7b",
+        "018b63f25865468a": "30698c000e5a",
+        "06ebefd6a2223fd9": "93e7e604d4b9",
+        "09e80001399109a3": "7d17aa1e7463",
+        "0a90fa10d9ee0424": "6a0b890d3e46",
+        "0eaf22c745525b93": "798b0b4ce934",
+        "18d8afd3b01dbbf6": "2336a8ad425e",
+        "1c1371ed737212d3": "15b0d93fc078",
+        "2989d24265521231": "faaff9e04928",
+        "352efbcf8b35e061": "04a54b81e7a3",
+        "3b04de31c91f1f3e": "2ee6cee3e3ed",
+        "3c43fce3e13ed98d": "f3d4219534da",
+        "3dbc1d652f2982ee": "a64708f4be13",
+        "4b51655de0c29ad8": "41cbe4153a4c",
+        "4e8ee4cba0059fde": "d1440e1eaa8a",
+        "53d7834cf2ad15cf": "ec3d079a14d7",
+        "5b2cd3fcc5410c9c": "d3d55061c879",
+        "603ecd7d5be03fa3": "947c7fbea080",
+        "607cbd1d9e77a579": "dfb8b7911e32",
+        "6105a0014cf44075": "5bc300ce73a8",
+        "6aecf77203cc57ab": "b4093b83d130",
+        "6bf2e740adbb319a": "47ea335046ee",
+        "6ca6d1dc2c83e204": "d300302c03b1"
+      }
+    },
+    "reader/schema-original": {
+      "empty": {
+        "00d9668806f5fa94": "8a371a0668c1",
+        "0115261a243f4924": "9a7e1dabaeb7",
+        "018b63f25865468a": "1afd4a00c0f7",
+        "01c7263d6867bcf5": "5d84ce1e6bb0",
+        "03f41a6de487493e": "940fe6e1ee6e",
+        "0431f81db63da516": "473d9a98fb8e",
+        "05449173aa09ba19": "f3b69ace52e6",
+        "0622b04f92fc7935": "2be58aad9479",
+        "0631b3ec0353c83d": "383a70c7ccfa",
+        "06ebefd6a2223fd9": "d92f65c3790f",
+        "091132a0e85a83a1": "9d89e50158c0",
+        "09e80001399109a3": "3e073334c1cc",
+        "0a5cb2190dd6d809": "83103b1bbc28",
+        "0a69b5c69960676b": "c76ef60082f6",
+        "0a90fa10d9ee0424": "5795b3c9f0da",
+        "0a98db08a24acb79": "d0233655922c",
+        "0b337e82bc1c34d5": "7f5a3e3e60f2",
+        "0cebae05f56c569d": "e17144071207",
+        "0eaf22c745525b93": "2e50d500c24f",
+        "0f59c66169856fce": "849a369bdfb9"
+      },
+      "variants": {
+        "0a90fa10d9ee0424": "6a0b890d3e46",
+        "2dbf5cf21d0fc2db": "20b971ab60a1",
+        "603ecd7d5be03fa3": "947c7fbea080",
+        "6bf2e740adbb319a": "2cf55d997c24"
+      }
+    },
+    "reader/text-explicit": {
+      "empty": {
+        "00d9668806f5fa94": "504acbb4eec0",
+        "0115261a243f4924": "d14d99f95dad",
+        "018b63f25865468a": "8b56c535c834",
+        "01c7263d6867bcf5": "c1fe913e5d9c",
+        "03f41a6de487493e": "b87378150f82",
+        "0431f81db63da516": "0d8a4610901a",
+        "05449173aa09ba19": "6b0e70c999fa",
+        "0622b04f92fc7935": "61796d97c20a",
+        "0631b3ec0353c83d": "12ed7fe3355e",
+        "06ebefd6a2223fd9": "ec56fa387e4a",
+        "091132a0e85a83a1": "0ef7a0a9708e",
+        "09e80001399109a3": "cc7d7a2e75f6",
+        "0a5cb2190dd6d809": "338160443940",
+        "0a69b5c69960676b": "b5f8c37998a1",
+        "0a90fa10d9ee0424": "1af4853998e8",
+        "0a98db08a24acb79": "862936de52aa",
+        "0b337e82bc1c34d5": "59730bdf6c06",
+        "0cebae05f56c569d": "3e49770237f1",
+        "0eaf22c745525b93": "13c9b95e941c",
+        "0f59c66169856fce": "999a239a453b"
+      }
+    },
+    "reader/text-original": {
+      "empty": {
+        "00d9668806f5fa94": "504acbb4eec0",
+        "0115261a243f4924": "5936066a54b6",
+        "018b63f25865468a": "93ce8a0d9cf7",
+        "01c7263d6867bcf5": "e10c546c5d5b",
+        "03f41a6de487493e": "c3ab83006c6b",
+        "0431f81db63da516": "f1c32c8eb78d",
+        "05449173aa09ba19": "6a7636b053e6",
+        "0622b04f92fc7935": "40b9cd548f59",
+        "0631b3ec0353c83d": "551d262d88af",
+        "06ebefd6a2223fd9": "864e61ff665d",
+        "091132a0e85a83a1": "0865ffb3c3b4",
+        "09e80001399109a3": "f35166b9871b",
+        "0a5cb2190dd6d809": "ad3337bfdcfc",
+        "0a69b5c69960676b": "5daf3928e678",
+        "0a90fa10d9ee0424": "1d78a6aea033",
+        "0a98db08a24acb79": "fa0fad2f36ea",
+        "0b337e82bc1c34d5": "a487686cc320",
+        "0cebae05f56c569d": "6750705b63a4",
+        "0eaf22c745525b93": "74d117f07726",
+        "0f59c66169856fce": "75b6c0c318c2"
+      }
+    },
+    "reader3/json-explicit": {
+      "empty": {
+        "00d9668806f5fa94": "4c9fc43a807c",
+        "0115261a243f4924": "5e673d765dfd",
+        "018b63f25865468a": "02c6f61599f5",
+        "01c7263d6867bcf5": "1fc66dfc276c",
+        "03f41a6de487493e": "5404ca0df92c",
+        "0431f81db63da516": "68ea826c467c",
+        "05449173aa09ba19": "95372b8a9c73",
+        "0622b04f92fc7935": "7b78df8168f9",
+        "0631b3ec0353c83d": "37da7e3f4c14",
+        "06ebefd6a2223fd9": "f9d3cead6d5a",
+        "091132a0e85a83a1": "718f9a5759eb",
+        "09e80001399109a3": "676cacafba0c",
+        "0a5cb2190dd6d809": "a5cdce52daf0",
+        "0a69b5c69960676b": "5e1ca470d960",
+        "0a90fa10d9ee0424": "2d97fd74bb6e",
+        "0a98db08a24acb79": "64612e278e2a",
+        "0b337e82bc1c34d5": "80690cb3e0f4",
+        "0cebae05f56c569d": "984982bb9a2a",
+        "0eaf22c745525b93": "25ba9a67bc19",
+        "0f59c66169856fce": "b498c9a839b8"
+      },
+      "variants": {
+        "018b63f25865468a": "30698c000e5a",
+        "0431f81db63da516": "2d1cc1703523",
+        "06ebefd6a2223fd9": "93e7e604d4b9",
+        "09e80001399109a3": "cb7b2c604a9d",
+        "0a90fa10d9ee0424": "6a0b890d3e46",
+        "0eaf22c745525b93": "861c332d6da5",
+        "1806236c8a071014": "80898612a729",
+        "1b6bec568fad7e22": "4c3bd5162770",
+        "21417f8577034e19": "97fab41a43e5",
+        "2233f55ad29b66dd": "e595c60764dd",
+        "23053bff7d0890fc": "11623c0c720c",
+        "25e73c0c2d1009bf": "ca5f0c0d5989",
+        "27e73c4cf2139d5d": "cc82c9ee9a1c",
+        "2dbf5cf21d0fc2db": "f41bff555049",
+        "2f597142e0172be1": "ed400cb4210f",
+        "321789792e66094e": "c0eecc6118ef",
+        "38659f88d368adee": "ca4c5152f95c",
+        "3a358cd042375955": "039c38d82494",
+        "3c43fce3e13ed98d": "f3d4219534da",
+        "3d4bdc99c6812b7d": "8caae2bab01f",
+        "3dbc1d652f2982ee": "cf418352dfd5",
+        "45489b8158984a9b": "84d5d9b473bc",
+        "4b51655de0c29ad8": "41cbe4153a4c",
+        "4d2aa72d86f3de8a": "b255a94808b8",
+        "4e8ee4cba0059fde": "d1440e1eaa8a",
+        "53d7834cf2ad15cf": "90cef9a8b373",
+        "580ec040443c65c0": "3334baa23ec9",
+        "5ad9e8a829fa65b8": "db5e238f3b41",
+        "5b2cd3fcc5410c9c": "d3d55061c879",
+        "603ecd7d5be03fa3": "1512068853f3",
+        "6105a0014cf44075": "5bc300ce73a8",
+        "6aa5f640a5d367f6": "d73e5f30c561",
+        "6aecf77203cc57ab": "9ccee7fe30b3",
+        "6bf2e740adbb319a": "a31aff63af48",
+        "6ca6d1dc2c83e204": "d300302c03b1"
+      }
+    },
+    "reader3/json-original": {
+      "empty": {
+        "00d9668806f5fa94": "4c9fc43a807c",
+        "0115261a243f4924": "5e673d765dfd",
+        "018b63f25865468a": "02c6f61599f5",
+        "01c7263d6867bcf5": "1fc66dfc276c",
+        "03f41a6de487493e": "5404ca0df92c",
+        "0431f81db63da516": "68ea826c467c",
+        "05449173aa09ba19": "c15c364787d6",
+        "0622b04f92fc7935": "e9cbb1f3f901",
+        "0631b3ec0353c83d": "ca980348212b",
+        "06ebefd6a2223fd9": "f9d3cead6d5a",
+        "091132a0e85a83a1": "718f9a5759eb",
+        "09e80001399109a3": "676cacafba0c",
+        "0a5cb2190dd6d809": "a5cdce52daf0",
+        "0a69b5c69960676b": "2d3b9482b0c9",
+        "0a90fa10d9ee0424": "2d97fd74bb6e",
+        "0a98db08a24acb79": "544c23a021fd",
+        "0b337e82bc1c34d5": "80690cb3e0f4",
+        "0cebae05f56c569d": "bc09c11e50f7",
+        "0eaf22c745525b93": "25ba9a67bc19",
+        "0f59c66169856fce": "b498c9a839b8"
+      },
+      "variants": {
+        "018b63f25865468a": "30698c000e5a",
+        "0431f81db63da516": "2d1cc1703523",
+        "06ebefd6a2223fd9": "93e7e604d4b9",
+        "0a90fa10d9ee0424": "6a0b890d3e46",
+        "1806236c8a071014": "80898612a729",
+        "1b6bec568fad7e22": "4c3bd5162770",
+        "21417f8577034e19": "97fab41a43e5",
+        "2233f55ad29b66dd": "e595c60764dd",
+        "23053bff7d0890fc": "11623c0c720c",
+        "25e73c0c2d1009bf": "ca5f0c0d5989",
+        "27e73c4cf2139d5d": "cc82c9ee9a1c",
+        "2dbf5cf21d0fc2db": "f41bff555049",
+        "321789792e66094e": "c0eecc6118ef",
+        "38659f88d368adee": "ca4c5152f95c",
+        "3a358cd042375955": "039c38d82494",
+        "3c43fce3e13ed98d": "f3d4219534da",
+        "3d4bdc99c6812b7d": "8caae2bab01f",
+        "3dbc1d652f2982ee": "cf418352dfd5",
+        "45489b8158984a9b": "84d5d9b473bc",
+        "4b51655de0c29ad8": "41cbe4153a4c",
+        "4e8ee4cba0059fde": "d1440e1eaa8a",
+        "53d7834cf2ad15cf": "90cef9a8b373",
+        "5ad9e8a829fa65b8": "db5e238f3b41",
+        "5b2cd3fcc5410c9c": "d3d55061c879",
+        "603ecd7d5be03fa3": "7357f4fef681",
+        "6105a0014cf44075": "5bc300ce73a8",
+        "6aa5f640a5d367f6": "d73e5f30c561",
+        "6aecf77203cc57ab": "9ccee7fe30b3",
+        "6bf2e740adbb319a": "a31aff63af48",
+        "6ca6d1dc2c83e204": "d300302c03b1"
+      }
+    },
+    "reader3/schema-original": {
+      "empty": {
+        "00d9668806f5fa94": "5af828d55b47",
+        "0115261a243f4924": "9a7e1dabaeb7",
+        "018b63f25865468a": "8b3604f20dae",
+        "01c7263d6867bcf5": "5d84ce1e6bb0",
+        "03f41a6de487493e": "6a2f86820e16",
+        "0431f81db63da516": "473d9a98fb8e",
+        "05449173aa09ba19": "0df2e12f98b6",
+        "0622b04f92fc7935": "2be58aad9479",
+        "0631b3ec0353c83d": "a5a59ace00d0",
+        "06ebefd6a2223fd9": "d92f65c3790f",
+        "091132a0e85a83a1": "3e3a91341deb",
+        "09e80001399109a3": "3e073334c1cc",
+        "0a5cb2190dd6d809": "c509e73ef4b8",
+        "0a69b5c69960676b": "c76ef60082f6",
+        "0a90fa10d9ee0424": "37602b968d4d",
+        "0a98db08a24acb79": "d0233655922c",
+        "0b337e82bc1c34d5": "b7230e9ebe03",
+        "0cebae05f56c569d": "e17144071207",
+        "0eaf22c745525b93": "2e50d500c24f",
+        "0f59c66169856fce": "079886a5be25"
+      },
+      "variants": {
+        "06ebefd6a2223fd9": "2a2032e38dd2"
+      }
+    },
+    "reader3/text-explicit": {
+      "empty": {
+        "00d9668806f5fa94": "53703fbbe16a",
+        "0115261a243f4924": "d14d99f95dad",
+        "018b63f25865468a": "18eb2279477f",
+        "01c7263d6867bcf5": "72c9a89c2615",
+        "03f41a6de487493e": "7573def2dec1",
+        "0431f81db63da516": "c7fdaf2daea1",
+        "05449173aa09ba19": "22aa6f2aead9",
+        "0622b04f92fc7935": "e6035484fd8b",
+        "0631b3ec0353c83d": "12ed7fe3355e",
+        "06ebefd6a2223fd9": "482db5c17fe6",
+        "091132a0e85a83a1": "fd3565a597b2",
+        "09e80001399109a3": "853e608d2078",
+        "0a5cb2190dd6d809": "b719db88552b",
+        "0a69b5c69960676b": "7077682615b6",
+        "0a90fa10d9ee0424": "edd673aa67cd",
+        "0a98db08a24acb79": "b058263a7a40",
+        "0b337e82bc1c34d5": "1b9f536f1e9c",
+        "0cebae05f56c569d": "e64e4b3430d9",
+        "0eaf22c745525b93": "12c011a7f2ec",
+        "0f59c66169856fce": "2a4d91652a5c"
+      },
+      "variants": {
+        "0a90fa10d9ee0424": "6a0b890d3e46",
+        "1c1371ed737212d3": "15b0d93fc078",
+        "25e73c0c2d1009bf": "ca5f0c0d5989",
+        "2f597142e0172be1": "ed400cb4210f",
+        "352efbcf8b35e061": "04a54b81e7a3",
+        "5b2cd3fcc5410c9c": "023e029fd582",
+        "6bf2e740adbb319a": "2efca4560f84"
+      }
+    },
+    "reader3/text-original": {
+      "empty": {
+        "00d9668806f5fa94": "53703fbbe16a",
+        "0115261a243f4924": "661555528cc6",
+        "018b63f25865468a": "18eb2279477f",
+        "01c7263d6867bcf5": "dc31c6a61dfc",
+        "03f41a6de487493e": "7573def2dec1",
+        "0431f81db63da516": "c7fdaf2daea1",
+        "05449173aa09ba19": "3757ca0575c2",
+        "0622b04f92fc7935": "e6035484fd8b",
+        "0631b3ec0353c83d": "d3428cc878af",
+        "06ebefd6a2223fd9": "93a323c60a8d",
+        "091132a0e85a83a1": "46212a375b45",
+        "09e80001399109a3": "853e608d2078",
+        "0a5cb2190dd6d809": "d68173db48ac",
+        "0a69b5c69960676b": "a25a02f73f62",
+        "0a90fa10d9ee0424": "4a1bf55365a7",
+        "0a98db08a24acb79": "b058263a7a40",
+        "0b337e82bc1c34d5": "c95ad2f238f4",
+        "0cebae05f56c569d": "e64e4b3430d9",
+        "0eaf22c745525b93": "12c011a7f2ec",
+        "0f59c66169856fce": "31c510da405e"
+      },
+      "variants": {
+        "0a90fa10d9ee0424": "6a0b890d3e46",
+        "2f597142e0172be1": "ed400cb4210f",
+        "4b51655de0c29ad8": "679c3f371746"
+      }
+    }
+  },
+  "readings": "e6d2d2455bb073a5deb1dd359fa455e8998a519625be7984dbbc6e5c730f253a"
+}

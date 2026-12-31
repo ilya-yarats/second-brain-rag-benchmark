@@ -1,5 +1,28 @@
 # Second Brain · Evidence search
 
+## [Research release v2.0.0](https://github.com/ilya-yarats/second-brain-rag-benchmark/releases/tag/v2.0.0)
+
+[**Can local RAG back up its answers?** (PDF)](ARTICLE-v2.pdf) ·
+[Article text](ARTICLE-v2.md) · [Seven studies](RELEASE-v2.0.0.md) ·
+[Download the offline viewer](https://github.com/ilya-yarats/second-brain-rag-benchmark/releases/download/v2.0.0/explorer.ru.html) ·
+[Reproduce the result](results/nq_final/README.md)
+
+On 500 real search questions from Natural Questions, the baseline returned
+266 answers, 27 without adequate evidence. Reranked semantic search plus
+a paragraph check returned 259 answers, nine without adequate evidence.
+**46 more remained unresolved.** Exact, supported answers rose from 96 to
+107, with a paired interval of -2 to +25 for the change. Search reached
+82.5% of annotated passages in the top five, below the 85% target.
+
+Open the [recorded comparison](results/nq_final/explorer.ru.html) locally
+in a browser. Try the question about [the setting of a novel](results/nq_final/explorer.ru.html#2fcc8b2ce8cf324b).
+The model gave the expected place and cited a paragraph about weddings.
+The [report](results/nq_final/REPORT.md) explains how the evidence was scored.
+The collection contains public Wikipedia snapshots. The application below
+uses a separate index and has not adopted the study pipeline.
+
+## Browser application
+
 [**Ask a question and check the cited line**](https://second-brain-rag-lab.vercel.app/) · [Run it locally](evidence/README.md) · [Inspect the source selection](evidence/scripts/index.py)
 
 A job posting asked about human approval and least privilege. I wanted to know what I could actually show in a code review.
@@ -39,4 +62,16 @@ Two additional queries, for TypeScript and healthcare data, returned no passages
 
 ## Earlier research
 
+The [research roadmap](docs/ROADMAP.md) covers the controlled release, the current public-data series and the decision criteria for a final comparison.
+
 The [original RAG study](ARCHIVE.md) explored citation errors and refusals using controlled synthetic data. Its [13 experiments](https://github.com/ilya-yarats/second-brain-rag-benchmark/releases/tag/v1.0.0), [FastAPI service](service/README.md) and [regression reports](results/selector-gate.md) remain available for reproduction at their existing paths. The current browser application uses a separate source index and evaluation. None of those historical cases are loaded or scored in it.
+
+The [real-question pilot](results/nq_pilot/REPORT.md) checks whether the selected paragraph actually supports a proposed answer. It compares two ways to choose a citation across 20 Natural Questions articles. [Replay the pilot offline](results/nq_pilot/README.md).
+
+The [200-question follow-up](results/nq_200/REPORT.md) runs retrieval and generation end to end. It records how often a usable citation reaches a separate verifier and what that check costs in lost answers. [Replay the comparison](results/nq_200/README.md).
+
+The [generation study](results/nq_generation/REPORT.md) compares four readers on 200 new Natural Questions queries. It separates refusals, formatting failures and citations that do not support the answer. [All 14 conditions](results/nq_generation/TABLES.md) · [Offline replay](results/nq_generation/README.md).
+
+The [verbatim quote study](results/nq_quote/REPORT.md) tests Qwen2.5 3B and 7B on 200 more real questions. It compares checking the full paragraph with requiring an exact quote and checking its meaning. [Detailed results](results/nq_quote/TABLES.md) · [Offline replay](results/nq_quote/README.md).
+
+The [sentence selection study](results/nq_sentence/REPORT.md) keeps those same answers and source IDs fixed. It compares a selected sentence, its immediate neighbors and the full paragraph. [Detailed results](results/nq_sentence/TABLES.md) · [Offline replay](results/nq_sentence/README.md).

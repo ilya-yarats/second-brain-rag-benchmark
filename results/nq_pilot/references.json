@@ -1,0 +1,1022 @@
+{
+  "013a7c65": {
+    "group": "split",
+    "id": "7680180825510539122",
+    "locators": {
+      "abc8689d": {
+        "candidate": 11,
+        "heading": "Lead",
+        "role": "original",
+        "section": 0,
+        "sha256": "4f8c722121df0873fa5078b4f8640cc8e22182743cd37733a1b2a22060d6d4f7",
+        "tokens": [
+          173,
+          253
+        ]
+      },
+      "b91bb36b": {
+        "candidate": 12,
+        "heading": "Overview ( edit )",
+        "role": "adjacent",
+        "section": 1,
+        "sha256": "315a4111b93f36d8f62abf8123fdf17f1ec2aaff0556f36eb2ae51265e6c37c9",
+        "tokens": [
+          289,
+          378
+        ]
+      },
+      "dd85e896": {
+        "candidate": 10,
+        "heading": "Lead",
+        "role": "third",
+        "section": 0,
+        "sha256": "1332f8cd1b453fd27faa20fffd6952a5b041a4a6c144c5ff9279eee8adc2b625",
+        "tokens": [
+          124,
+          173
+        ]
+      }
+    },
+    "short_tokens": [
+      237,
+      241
+    ],
+    "url": "https://en.wikipedia.org/w/index.php?title=Disney%27s_Art_of_Animation_Resort&oldid=799926127",
+    "votes": [
+      11,
+      0,
+      0,
+      11,
+      11
+    ]
+  },
+  "122208e9": {
+    "group": "repeat",
+    "id": "-5345751650770708960",
+    "locators": {
+      "670b913b": {
+        "candidate": 19,
+        "heading": "Lead",
+        "role": "original",
+        "section": 0,
+        "sha256": "d2150ca16c93892e338e1ccda232f088af7d0f5a13e478c784c17122179e4d09",
+        "tokens": [
+          273,
+          360
+        ]
+      },
+      "791a0377": {
+        "candidate": 22,
+        "heading": "Overview ( edit )",
+        "role": "adjacent",
+        "section": 1,
+        "sha256": "4dc0d60cb9c5c788109c6762f524a87fc23bf546a36900763f7c7b021fc27845",
+        "tokens": [
+          610,
+          717
+        ]
+      },
+      "901edc32": {
+        "candidate": 20,
+        "heading": "Lead",
+        "role": "third",
+        "section": 0,
+        "sha256": "71c66b81cda278afc09dcc5c22ae262beacb2c8cebeba881f4a2362c5259be89",
+        "tokens": [
+          360,
+          396
+        ]
+      }
+    },
+    "short_tokens": [
+      305,
+      309
+    ],
+    "url": "https://en.wikipedia.org/w/index.php?title=Sacrifice_(song)&oldid=833955469",
+    "votes": [
+      19,
+      19,
+      19,
+      19,
+      19
+    ]
+  },
+  "2219d4ff": {
+    "group": "repeat",
+    "id": "3587867296617760276",
+    "locators": {
+      "1ff1ecf3": {
+        "candidate": 13,
+        "heading": "Structure ( edit )",
+        "role": "original",
+        "section": 1,
+        "sha256": "df35b54ff62a82ffdc8af82fa215a3629a5a6c49abe831b70ffa9e52429adff3",
+        "tokens": [
+          359,
+          387
+        ]
+      },
+      "22f05612": {
+        "candidate": 19,
+        "heading": "Function ( edit )",
+        "role": "third",
+        "section": 2,
+        "sha256": "dab00d6ae207658bd8825d57fad6f529932b4e2fc41b67337712ab319eab1079",
+        "tokens": [
+          534,
+          598
+        ]
+      },
+      "6b2c14d4": {
+        "candidate": 12,
+        "heading": "Lead",
+        "role": "adjacent",
+        "section": 0,
+        "sha256": "aaef013bd9142a20de3fbbaa5f6203a1e859977366c36760f373cea750a72b2c",
+        "tokens": [
+          204,
+          299
+        ]
+      }
+    },
+    "short_tokens": [
+      360,
+      362
+    ],
+    "url": "https://en.wikipedia.org/w/index.php?title=Uvea&oldid=825197542",
+    "votes": [
+      13,
+      13,
+      13,
+      13,
+      13
+    ]
+  },
+  "32cf677e": {
+    "group": "repeat",
+    "id": "8221988726104372475",
+    "locators": {
+      "216ca6db": {
+        "candidate": 36,
+        "heading": "History",
+        "role": "original",
+        "section": 1,
+        "sha256": "082a9a0f51f95a740ad539ab5ef6721d7842ed55253b4584a7df6ff3b0b434ed",
+        "tokens": [
+          3257,
+          3344
+        ]
+      },
+      "bc28d142": {
+        "candidate": 48,
+        "heading": "Adaptations",
+        "role": "adjacent",
+        "section": 2,
+        "sha256": "95a642e5f46215ff135bd926a5d22cad0dc036a44f061a7db5797787e0edbbc6",
+        "tokens": [
+          3662,
+          3739
+        ]
+      },
+      "be2f3517": {
+        "candidate": 35,
+        "heading": "History",
+        "role": "third",
+        "section": 1,
+        "sha256": "56da9b9b82c1d8699d59744f97b56499286087a1778946f1cc9ef327173e8ad5",
+        "tokens": [
+          3158,
+          3257
+        ]
+      }
+    },
+    "short_tokens": [
+      3283,
+      3286
+    ],
+    "url": "https://en.wikipedia.org/w/index.php?title=Winnie-the-Pooh&oldid=818101348",
+    "votes": [
+      36,
+      36,
+      -1,
+      -1,
+      36
+    ]
+  },
+  "35de9831": {
+    "group": "split",
+    "id": "-7709111104155953766",
+    "locators": {
+      "1d6affa3": {
+        "candidate": 93,
+        "heading": "Lead",
+        "role": "third",
+        "section": 0,
+        "sha256": "4f82e10138b7d4d121d961049ae6c78837afc0ac55887c2e543df2066add7e95",
+        "tokens": [
+          1094,
+          1182
+        ]
+      },
+      "58c6b1f9": {
+        "candidate": 94,
+        "heading": "Lead",
+        "role": "original",
+        "section": 0,
+        "sha256": "7e9889d60ef825ed2a4d3bb3ac5eb98aef3cc0447b96b5659f34342ef61bb2e9",
+        "tokens": [
+          1182,
+          1200
+        ]
+      },
+      "a69d89ae": {
+        "candidate": 96,
+        "heading": "Origin",
+        "role": "adjacent",
+        "section": 1,
+        "sha256": "8d118d11dcd7802c891b5d58c78325e3e6aa9658739e3314b47341e084765757",
+        "tokens": [
+          1622,
+          1725
+        ]
+      }
+    },
+    "short_tokens": [
+      1183,
+      1185
+    ],
+    "url": "https://en.wikipedia.org/w/index.php?title=President_of_the_United_States&oldid=837764569",
+    "votes": [
+      94,
+      0,
+      0,
+      94,
+      94
+    ]
+  },
+  "44e3f4b1": {
+    "group": "repeat",
+    "id": "224088321079691518",
+    "locators": {
+      "4e20d939": {
+        "candidate": 41,
+        "heading": "Anatomy and Physiology ( edit )",
+        "role": "original",
+        "section": 2,
+        "sha256": "80e9e22c67e2213ac68d75051e37715d099c4f9e84d7b17b5097b8af0aaee94e",
+        "tokens": [
+          1279,
+          1362
+        ]
+      },
+      "f344992c": {
+        "candidate": 35,
+        "heading": "Anatomy and Physiology ( edit )",
+        "role": "third",
+        "section": 2,
+        "sha256": "8dbd5428e4d9e121d6430073d6f4d957058dbcb79bb2324718f04e2c126d54c3",
+        "tokens": [
+          1175,
+          1236
+        ]
+      },
+      "ff7c4e97": {
+        "candidate": 20,
+        "heading": "Development ( edit )",
+        "role": "adjacent",
+        "section": 1,
+        "sha256": "4ad08168c24cf4b43f39501a50fa4f214aa79f5f0f5c9b59c97118b5779e553c",
+        "tokens": [
+          748,
+          835
+        ]
+      }
+    },
+    "short_tokens": [
+      1280,
+      1281
+    ],
+    "url": "https://en.wikipedia.org/w/index.php?title=Motor_neuron&oldid=835150311",
+    "votes": [
+      41,
+      41,
+      41,
+      17,
+      -1
+    ]
+  },
+  "4829060a": {
+    "group": "repeat",
+    "id": "-4316845615436935736",
+    "locators": {
+      "088549be": {
+        "candidate": 34,
+        "heading": "Character history ( edit )",
+        "role": "third",
+        "section": 2,
+        "sha256": "45a1f93852717b5d8c04460c188bad8fd8a135123619dc42707fca7d09a9849d",
+        "tokens": [
+          2422,
+          2531
+        ]
+      },
+      "62c75141": {
+        "candidate": 15,
+        "heading": "Lead",
+        "role": "original",
+        "section": 0,
+        "sha256": "ffd835434f86c9f4c1abdad32ce705b822046a0de439ce4759a75d05ae4df3dd",
+        "tokens": [
+          212,
+          310
+        ]
+      },
+      "e61539ac": {
+        "candidate": 19,
+        "heading": "Casting ( edit )",
+        "role": "adjacent",
+        "section": 1,
+        "sha256": "2a3c8722af6599095296b66937669fcd32f5c97f31b9c3d7612a9fd1e62329cd",
+        "tokens": [
+          746,
+          851
+        ]
+      }
+    },
+    "short_tokens": [
+      213,
+      215
+    ],
+    "url": "https://en.wikipedia.org/w/index.php?title=The_Mother_(How_I_Met_Your_Mother)&oldid=802354471",
+    "votes": [
+      15,
+      15,
+      15,
+      15,
+      15
+    ]
+  },
+  "4e547262": {
+    "group": "strong",
+    "id": "2673329117028914160",
+    "locators": {
+      "7bf53e63": {
+        "candidate": 16,
+        "heading": "Lead",
+        "role": "original",
+        "section": 0,
+        "sha256": "8e46c97cfa122deee90fdd19726ddbf8ce5aefcc985b99060ec16fd608f766a9",
+        "tokens": [
+          164,
+          258
+        ]
+      },
+      "b54f5e42": {
+        "candidate": 18,
+        "heading": "Structure ( edit )",
+        "role": "adjacent",
+        "section": 1,
+        "sha256": "4990d1251eb581b472c12248e9a1b9b102b5cefc0622077d22990ddd25f190e6",
+        "tokens": [
+          442,
+          520
+        ]
+      },
+      "dab32fd7": {
+        "candidate": 17,
+        "heading": "Lead",
+        "role": "third",
+        "section": 0,
+        "sha256": "ab5548159e400ab0921c4f62fa425d1bec61ccd38de1418d94e8e57fa0cdb7ba",
+        "tokens": [
+          258,
+          345
+        ]
+      }
+    },
+    "short_tokens": [
+      199,
+      202
+    ],
+    "url": "https://en.wikipedia.org/w/index.php?title=Gallbladder&oldid=821194740",
+    "votes": [
+      16,
+      16,
+      16,
+      16,
+      16
+    ]
+  },
+  "5e524d12": {
+    "group": "repeat",
+    "id": "7735703748660141931",
+    "locators": {
+      "861d647d": {
+        "candidate": 15,
+        "heading": "Lead",
+        "role": "original",
+        "section": 0,
+        "sha256": "548fd950cdc8f4505647b891a3d626fe10dfcab593b7556617f5ee7b9a7e2b1d",
+        "tokens": [
+          174,
+          239
+        ]
+      },
+      "d04e1293": {
+        "candidate": 43,
+        "heading": "In popular culture ( edit )",
+        "role": "third",
+        "section": 3,
+        "sha256": "4d0f7e8d86382f367867f2f30ce9d6d7f39d9562896d20dc277b13b5ae61f9b1",
+        "tokens": [
+          796,
+          875
+        ]
+      },
+      "db240e26": {
+        "candidate": 17,
+        "heading": "History ( edit )",
+        "role": "adjacent",
+        "section": 1,
+        "sha256": "0869b0fcff5d0611aa4e0d7fcbc7cdb73d9af23a9748a4d1591c2353db8901d5",
+        "tokens": [
+          454,
+          484
+        ]
+      }
+    },
+    "short_tokens": [
+      188,
+      190
+    ],
+    "url": "https://en.wikipedia.org/w/index.php?title=Bad_Boys_(Inner_Circle_song)&oldid=838510420",
+    "votes": [
+      15,
+      15,
+      15,
+      15,
+      15
+    ]
+  },
+  "6c6d7645": {
+    "group": "split",
+    "id": "-6965315175406025099",
+    "locators": {
+      "1ed65c96": {
+        "candidate": 70,
+        "heading": "Lead",
+        "role": "original",
+        "section": 0,
+        "sha256": "7bfa9a10d9f18b4708570fb5e2fb28d19fd760250a54bc1936d1b1fbaa340153",
+        "tokens": [
+          608,
+          680
+        ]
+      },
+      "32d37f79": {
+        "candidate": 75,
+        "heading": "Franchise history",
+        "role": "adjacent",
+        "section": 1,
+        "sha256": "143ef92c0219ee3235e4e7434b138dd9aefa1147f7b49f3feb787f9a1372a16d",
+        "tokens": [
+          1540,
+          1592
+        ]
+      },
+      "3dcfd9c8": {
+        "candidate": 71,
+        "heading": "Lead",
+        "role": "third",
+        "section": 0,
+        "sha256": "48865c5295269cd1ffed4a3810162c2aae0adc65b4dc5e6735947178929784cf",
+        "tokens": [
+          680,
+          760
+        ]
+      }
+    },
+    "short_tokens": [
+      660,
+      664
+    ],
+    "url": "https://en.wikipedia.org/w/index.php?title=Philadelphia_Eagles&oldid=837324291",
+    "votes": [
+      70,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "7ee1bcbc": {
+    "group": "strong",
+    "id": "-7008368888638493698",
+    "locators": {
+      "70260b9b": {
+        "candidate": 11,
+        "heading": "History of the museum ( edit )",
+        "role": "adjacent",
+        "section": 1,
+        "sha256": "70c753369fb823b73c6df8ab3acd1547eb880835ea7684d887b3f4b7505f4e92",
+        "tokens": [
+          488,
+          578
+        ]
+      },
+      "9821ea5d": {
+        "candidate": 12,
+        "heading": "History of the museum ( edit )",
+        "role": "third",
+        "section": 1,
+        "sha256": "1e60b126f394415d22e786fb195743c8e2b7a6f902fb9c8994ccaeba4dcfc83b",
+        "tokens": [
+          578,
+          655
+        ]
+      },
+      "c29a0109": {
+        "candidate": 9,
+        "heading": "Lead",
+        "role": "original",
+        "section": 0,
+        "sha256": "eae0ddaa1446403006c877e94c4ed4849c98ded642d143c63a6d16eca372e6ee",
+        "tokens": [
+          152,
+          207
+        ]
+      }
+    },
+    "short_tokens": [
+      162,
+      165
+    ],
+    "url": "https://en.wikipedia.org/w/index.php?title=Country_Music_Hall_of_Fame_and_Museum&oldid=817101743",
+    "votes": [
+      9,
+      2,
+      9,
+      9,
+      9
+    ]
+  },
+  "8a9d6292": {
+    "group": "repeat",
+    "id": "8697610951293426933",
+    "locators": {
+      "7f6abc6f": {
+        "candidate": 26,
+        "heading": "Anatomy ( edit )",
+        "role": "adjacent",
+        "section": 1,
+        "sha256": "c6694a3bfb1d5dfd2cac36180ab2604989becbbd7cd60e22ef1ea0241aaaa65f",
+        "tokens": [
+          573,
+          629
+        ]
+      },
+      "fb4203cf": {
+        "candidate": 25,
+        "heading": "Lead",
+        "role": "third",
+        "section": 0,
+        "sha256": "d1fd864b43d924fa243a377041a199da0511501e85b7e7bc05a3a2a4724f1288",
+        "tokens": [
+          438,
+          464
+        ]
+      },
+      "fd01d530": {
+        "candidate": 23,
+        "heading": "Lead",
+        "role": "original",
+        "section": 0,
+        "sha256": "a2bfb400ee8d886d1c8416267eb2a88c563181ab0ff9e16ec6bcf491bfc679b6",
+        "tokens": [
+          262,
+          319
+        ]
+      }
+    },
+    "short_tokens": [
+      264,
+      265
+    ],
+    "url": "https://en.wikipedia.org/w/index.php?title=Human_fertilization&oldid=816596335",
+    "votes": [
+      23,
+      -1,
+      23,
+      23,
+      24
+    ]
+  },
+  "8aa4cacf": {
+    "group": "split",
+    "id": "-8462578313793667601",
+    "locators": {
+      "421d06b7": {
+        "candidate": 16,
+        "heading": "Lead",
+        "role": "third",
+        "section": 0,
+        "sha256": "dc740665fa6aa24530fe3a81a291fd92cf3ccfd5f99adb14cf079ee0840dfc3f",
+        "tokens": [
+          204,
+          248
+        ]
+      },
+      "95862126": {
+        "candidate": 17,
+        "heading": "Lead",
+        "role": "original",
+        "section": 0,
+        "sha256": "d8ad9a2d7f3242dda807dc86aac918f6e9963672e31132c7b293fdb03aacdb61",
+        "tokens": [
+          248,
+          276
+        ]
+      },
+      "9a1b45e6": {
+        "candidate": 18,
+        "heading": "Publication history ( edit )",
+        "role": "adjacent",
+        "section": 1,
+        "sha256": "73db86fb9419ddec7619fed770a5a9a751a732933254b17d9f2a245fc6893fc3",
+        "tokens": [
+          406,
+          434
+        ]
+      }
+    },
+    "short_tokens": [
+      272,
+      274
+    ],
+    "url": "https://en.wikipedia.org/w/index.php?title=Doctor_Poison&oldid=835962156",
+    "votes": [
+      17,
+      17,
+      17,
+      34,
+      34
+    ]
+  },
+  "9990e47c": {
+    "group": "repeat",
+    "id": "8620612587997496991",
+    "locators": {
+      "2f7d9c81": {
+        "candidate": 4,
+        "heading": "Lead",
+        "role": "third",
+        "section": 0,
+        "sha256": "4884261d38eb3907f86487145027d9d88407db774cf92dd1f6fbb31846b87a53",
+        "tokens": [
+          95,
+          168
+        ]
+      },
+      "b1fe7e01": {
+        "candidate": 9,
+        "heading": "Divisions of a year ( edit )",
+        "role": "adjacent",
+        "section": 1,
+        "sha256": "725a85c1ed07ae08d6b02f1958e08b15575fca1a9b545ef8d7f6baa84916e179",
+        "tokens": [
+          523,
+          565
+        ]
+      },
+      "b4a54734": {
+        "candidate": 7,
+        "heading": "Lead",
+        "role": "original",
+        "section": 0,
+        "sha256": "3c9e46bc301fee5ec1b4dd6d9ebcc7be786ce7eb7735acc4c81cde5301c10247",
+        "tokens": [
+          268,
+          363
+        ]
+      }
+    },
+    "short_tokens": [
+      273,
+      274
+    ],
+    "url": "https://en.wikipedia.org/w/index.php?title=Vikram_Samvat&oldid=822253746",
+    "votes": [
+      7,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  "9b55a30f": {
+    "group": "split",
+    "id": "-7123670178204378853",
+    "locators": {
+      "63002be8": {
+        "candidate": 12,
+        "heading": "Lead",
+        "role": "original",
+        "section": 0,
+        "sha256": "22d42cf327e4ef370000a55e76ab5fb6554d44b26d969f4bc36e3bc0f8b4f082",
+        "tokens": [
+          265,
+          332
+        ]
+      },
+      "68d767a1": {
+        "candidate": 16,
+        "heading": "Origins ( edit )",
+        "role": "adjacent",
+        "section": 1,
+        "sha256": "4fda8559ac7c625837de47f70ef3d73bc15c97095ec40efa0c36f68c339fc2b2",
+        "tokens": [
+          929,
+          1004
+        ]
+      },
+      "c3a800f1": {
+        "candidate": 11,
+        "heading": "Lead",
+        "role": "third",
+        "section": 0,
+        "sha256": "1312f96a27a8f5786f312d21d8064d8ed2f0651b381cc854105aa3d769477603",
+        "tokens": [
+          188,
+          265
+        ]
+      }
+    },
+    "short_tokens": [
+      278,
+      286
+    ],
+    "url": "https://en.wikipedia.org/w/index.php?title=Tuskegee_Airmen&oldid=838231620",
+    "votes": [
+      12,
+      -1,
+      12,
+      -1,
+      -1
+    ]
+  },
+  "ba2412c6": {
+    "group": "strong",
+    "id": "7983190845818424390",
+    "locators": {
+      "31af8ab6": {
+        "candidate": 1,
+        "heading": "Lead",
+        "role": "original",
+        "section": 0,
+        "sha256": "ef91ee48e4c41e841c58bf3d82424f30184c282f38da30cdc4f731778a0c1898",
+        "tokens": [
+          170,
+          282
+        ]
+      },
+      "3200503d": {
+        "candidate": 12,
+        "heading": "Current line of succession ( edit )",
+        "role": "adjacent",
+        "section": 1,
+        "sha256": "dc951addc1b7fbbb343eaea406d1cec73940f9f75abebdf7894ca14844a07d47",
+        "tokens": [
+          688,
+          767
+        ]
+      },
+      "fe0c8dc9": {
+        "candidate": 2,
+        "heading": "Lead",
+        "role": "third",
+        "section": 0,
+        "sha256": "936b746c0b7d8d5b0609c57aee581e17ed8102a5872ac78daac2fb7abd4b8fc0",
+        "tokens": [
+          282,
+          355
+        ]
+      }
+    },
+    "short_tokens": [
+      187,
+      192
+    ],
+    "url": "https://en.wikipedia.org/w/index.php?title=Succession_to_the_British_throne&oldid=838504174",
+    "votes": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "c4b46bb8": {
+    "group": "strong",
+    "id": "4053461415821443645",
+    "locators": {
+      "47603672": {
+        "candidate": 7,
+        "heading": "Lead",
+        "role": "third",
+        "section": 0,
+        "sha256": "29ee3cc299768e3b39bc94b1a40fe0dcd6e7f23c995ca2e0a13a1bbf0f7e023e",
+        "tokens": [
+          166,
+          271
+        ]
+      },
+      "60191896": {
+        "candidate": 30,
+        "heading": "Renditions ( edit )",
+        "role": "adjacent",
+        "section": 1,
+        "sha256": "8dffc3d5d1adc044afeaa350b2e89e3c8e9aedc61a4bdaa8229160dd3118c022",
+        "tokens": [
+          1013,
+          1038
+        ]
+      },
+      "8e2a768b": {
+        "candidate": 6,
+        "heading": "Lead",
+        "role": "original",
+        "section": 0,
+        "sha256": "e79da065c17e41321c2f93b7b3add1eda7cccf31fa6102ead63706c858021724",
+        "tokens": [
+          84,
+          166
+        ]
+      }
+    },
+    "short_tokens": [
+      101,
+      104
+    ],
+    "url": "https://en.wikipedia.org/w/index.php?title=What_a_Friend_We_Have_in_Jesus&oldid=831327264",
+    "votes": [
+      6,
+      6,
+      6,
+      6,
+      6
+    ]
+  },
+  "c6750973": {
+    "group": "strong",
+    "id": "4142183495658071394",
+    "locators": {
+      "135605d7": {
+        "candidate": 1,
+        "heading": "Lead",
+        "role": "third",
+        "section": 0,
+        "sha256": "8cedc29fc032eebb88ec3ceee6f29774fc0511416057a9b7e215cb6a328f7f36",
+        "tokens": [
+          66,
+          108
+        ]
+      },
+      "30b2d535": {
+        "candidate": 0,
+        "heading": "Lead",
+        "role": "original",
+        "section": 0,
+        "sha256": "dab9107054805c70335badd7ac230e0c3e36c85a873b2271509e3a03033494a1",
+        "tokens": [
+          28,
+          66
+        ]
+      },
+      "378bb7df": {
+        "candidate": 6,
+        "heading": "Degree ( edit )",
+        "role": "adjacent",
+        "section": 1,
+        "sha256": "22768e5703116fb95caaafe52e142066bdae620e50ffffd76886cac726232dc6",
+        "tokens": [
+          252,
+          273
+        ]
+      }
+    },
+    "short_tokens": [
+      34,
+      48
+    ],
+    "url": "https://en.wikipedia.org/w/index.php?title=Loop_(graph_theory)&oldid=815655329",
+    "votes": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "cd54354c": {
+    "group": "repeat",
+    "id": "8851020722386421469",
+    "locators": {
+      "5c8f8c5a": {
+        "candidate": 51,
+        "heading": "Production",
+        "role": "third",
+        "section": 3,
+        "sha256": "4ead6b2e84c58294c9f517f077bd1856c8f3b57d6d1e6637ca827638284551e3",
+        "tokens": [
+          3463,
+          3566
+        ]
+      },
+      "87cf1e44": {
+        "candidate": 29,
+        "heading": "Premise",
+        "role": "adjacent",
+        "section": 1,
+        "sha256": "1c119090472850467c624b2a841a3a61b2efb6b8c733bf7b0ac6e3245148104d",
+        "tokens": [
+          625,
+          649
+        ]
+      },
+      "f14a49db": {
+        "candidate": 28,
+        "heading": "Lead",
+        "role": "original",
+        "section": 0,
+        "sha256": "83971e23f6cc2f0d62fcc7e460823823386e1c3c675d7c5ce5b520552e19d78d",
+        "tokens": [
+          518,
+          547
+        ]
+      }
+    },
+    "short_tokens": [
+      531,
+      535
+    ],
+    "url": "https://en.wikipedia.org/w/index.php?title=Deadpool_2&oldid=838535646",
+    "votes": [
+      28,
+      28,
+      28,
+      28,
+      28
+    ]
+  },
+  "d80d921b": {
+    "group": "repeat",
+    "id": "-8650104853556692961",
+    "locators": {
+      "2dacca05": {
+        "candidate": 17,
+        "heading": "Lead",
+        "role": "original",
+        "section": 0,
+        "sha256": "a2cec17ffbe8ff5620221d2f4698ea995ab50a878e7fd97d8186d6a7dcefda0b",
+        "tokens": [
+          252,
+          328
+        ]
+      },
+      "b7f40771": {
+        "candidate": 25,
+        "heading": "History",
+        "role": "adjacent",
+        "section": 1,
+        "sha256": "e07268992feebc625d3f2a005e48995ef384136625c3287c7ecdce9a992e1fbb",
+        "tokens": [
+          1791,
+          1885
+        ]
+      },
+      "bd687007": {
+        "candidate": 55,
+        "heading": "Support",
+        "role": "third",
+        "section": 4,
+        "sha256": "a05a061d557ee8793f9221d8b0ddf911e14ee076f417619ec8bd93b78e8a0e37",
+        "tokens": [
+          5738,
+          5835
+        ]
+      }
+    },
+    "short_tokens": [
+      264,
+      266
+    ],
+    "url": "https://en.wikipedia.org/w/index.php?title=Manchester_United_F.C.&oldid=838521139",
+    "votes": [
+      17,
+      17,
+      17,
+      17,
+      17
+    ]
+  }
+}

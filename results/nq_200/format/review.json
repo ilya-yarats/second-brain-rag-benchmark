@@ -1,0 +1,211 @@
+{
+  "counts": {
+    "mixed": 3,
+    "multiline": 6,
+    "multiple": 2,
+    "prefix": 14,
+    "uncited": 6
+  },
+  "failures": {
+    "03f38721a30434ef": "prefix",
+    "0422f1041d054078": "prefix",
+    "064d193b39e5159b": "prefix",
+    "084e07a320dcb20c": "prefix",
+    "0ae8db64d1d15888": "mixed",
+    "0b8894a55e11f9b0": "mixed",
+    "0f4b10343d318641": "prefix",
+    "12f466359040436a": "multiline",
+    "178c401766d57a0d": "multiline",
+    "1d328fdd46f24a91": "multiline",
+    "255668d9f8867732": "prefix",
+    "26b0eb81bd515c8f": "prefix",
+    "2df11c53e62ea1bf": "uncited",
+    "2e55609737a1da04": "multiple",
+    "3afd5f54e5d82b9d": "multiline",
+    "3b08bc7f13582ad9": "uncited",
+    "3bf233620f618bd7": "prefix",
+    "4c1fad877760651c": "prefix",
+    "4cf3068e46ebc083": "prefix",
+    "5361e528bcbb6c78": "multiline",
+    "5600d39acbd520f9": "multiple",
+    "5c20f52119aed0d0": "uncited",
+    "5da76ca7ce99a85a": "uncited",
+    "5df4f5ef37e7fa94": "mixed",
+    "5f791336a4bee16e": "prefix",
+    "5fadc8cecd438807": "uncited",
+    "5fccb4a6bed9e0e4": "prefix",
+    "606093b13d744646": "prefix",
+    "612ba16c14591ed9": "uncited",
+    "66a864c208312c38": "prefix",
+    "71cf0afc6777d08d": "multiline"
+  },
+  "prefix": {
+    "03f38721a30434ef": {
+      "a": "U",
+      "answer": "Juan Francisco Ochoa",
+      "audit": "U",
+      "b": "U",
+      "code": "28f15a2db626",
+      "exact": true,
+      "location": false,
+      "pid": "4f46faa81d484c9cb74b",
+      "verdict": "S"
+    },
+    "0422f1041d054078": {
+      "a": "S",
+      "answer": "Saint Alphonsa",
+      "audit": "S",
+      "b": "S",
+      "code": "905415807f1c",
+      "exact": true,
+      "location": true,
+      "pid": "28e3cc11f4ea650064e0",
+      "verdict": "S"
+    },
+    "064d193b39e5159b": {
+      "a": "N",
+      "answer": "2018",
+      "audit": "N",
+      "b": "N",
+      "code": "e5f90fb04b0a",
+      "exact": false,
+      "location": false,
+      "pid": "3bb84b6d3b8669059ab2",
+      "verdict": "N"
+    },
+    "084e07a320dcb20c": {
+      "a": "S",
+      "answer": "In mathematics, the variables are generally denoted by a single letter. However, this letter is frequently followed by a subscript, as in x, and this subscript may be a number, another variable (x), a word,",
+      "audit": "S",
+      "b": "S",
+      "code": "1709b80ff103",
+      "exact": null,
+      "location": null,
+      "pid": "0f0a6c36a3823a9c49a1",
+      "verdict": "U"
+    },
+    "0f4b10343d318641": {
+      "a": "N",
+      "answer": "Since the Premier League's formation at the start of the 1992–93 season, 12 players have managed to accrue 500 or more appearances in the Premier League.",
+      "audit": "N",
+      "b": "N",
+      "code": "46c1b9e091e1",
+      "exact": false,
+      "location": false,
+      "pid": "96cb539a25e40393246e",
+      "verdict": "N"
+    },
+    "255668d9f8867732": {
+      "a": "S",
+      "answer": "substitute good",
+      "audit": "S",
+      "b": "S",
+      "code": "dc485d1f32c0",
+      "exact": true,
+      "location": false,
+      "pid": "9479fab6b2f390933948",
+      "verdict": "S"
+    },
+    "26b0eb81bd515c8f": {
+      "a": "N",
+      "answer": "1,149 feet (350 m)",
+      "audit": "N",
+      "b": "N",
+      "code": "e4b1841a8051",
+      "exact": false,
+      "location": true,
+      "pid": "c872feb5b31ee92a7419",
+      "verdict": "S"
+    },
+    "3bf233620f618bd7": {
+      "a": "S",
+      "answer": "2010",
+      "audit": "S",
+      "b": "S",
+      "code": "ae6a37f5641f",
+      "exact": true,
+      "location": true,
+      "pid": "9495851f5a13408279bc",
+      "verdict": "S"
+    },
+    "4c1fad877760651c": {
+      "a": "S",
+      "answer": "Rob Reiner played the role of Michael Stivic throughout the series.",
+      "audit": "S",
+      "b": "S",
+      "code": "2a8234bb8dac",
+      "exact": false,
+      "location": true,
+      "pid": "322b479a2bd635dde214",
+      "verdict": "S"
+    },
+    "4cf3068e46ebc083": {
+      "a": "N",
+      "answer": "August 8 , 2014",
+      "audit": "N",
+      "b": "N",
+      "code": "583b33a9fde2",
+      "exact": false,
+      "location": false,
+      "pid": "a9de7eddd15154f6dd4b",
+      "verdict": "N"
+    },
+    "5f791336a4bee16e": {
+      "a": "S",
+      "answer": "72 individuals with the active help by A.O Hume",
+      "audit": "S",
+      "b": "S",
+      "code": "91167d20aa67",
+      "exact": false,
+      "location": false,
+      "pid": "d1a17bdfe28f887f0d4e",
+      "verdict": "S"
+    },
+    "5fccb4a6bed9e0e4": {
+      "a": "N",
+      "answer": "Several zoos also have a long-standing custom of vaccinating their primates against whooping cough.",
+      "audit": "N",
+      "b": "N",
+      "code": "f05e4107f817",
+      "exact": false,
+      "location": false,
+      "pid": "5b8772d5e057ccb504b2",
+      "verdict": "N"
+    },
+    "606093b13d744646": {
+      "a": "N",
+      "answer": "approximately 21 days after fertilization, or five weeks after the last normal menstrual period (LMP), which is the date normally used to date pregnancy in the medical community.",
+      "audit": "N",
+      "b": "N",
+      "code": "57bb32ec5467",
+      "exact": false,
+      "location": false,
+      "pid": "fd9719aa6c747cc0e9d9",
+      "verdict": "N"
+    },
+    "66a864c208312c38": {
+      "a": "S",
+      "answer": "159",
+      "audit": "S",
+      "b": "S",
+      "code": "be09b005a437",
+      "exact": true,
+      "location": true,
+      "pid": "54099bb3f1c1ffcecf33",
+      "verdict": "S"
+    }
+  },
+  "reader_matrix": {
+    "N": {
+      "N": 5,
+      "S": 1
+    },
+    "S": {
+      "S": 6,
+      "U": 1
+    },
+    "U": {
+      "S": 1
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "generation_ms": 237441.638,
+  "prefix": {
+    "agreement": 14,
+    "approvals": {
+      "N": 1,
+      "S": 6,
+      "U": 1
+    },
+    "exact": 5,
+    "exact_supported": 4,
+    "n": 14
+  },
+  "refusal_with_literal_answer": 82,
+  "refusal_with_reference": 83,
+  "retrieval": {
+    "clear": {
+      "missed": {
+        "abstained": 31,
+        "delivered": 1,
+        "malformed": 9
+      },
+      "top1": {
+        "abstained": 26,
+        "delivered": 2,
+        "malformed": 7
+      },
+      "top5": {
+        "abstained": 62,
+        "delivered": 3,
+        "malformed": 14
+      }
+    },
+    "lower": {
+      "missed": {
+        "abstained": 14,
+        "malformed": 1
+      },
+      "top1": {
+        "abstained": 6,
+        "malformed": 3
+      },
+      "top5": {
+        "abstained": 21,
+        "malformed": 4
+      }
+    },
+    "reference": {
+      "missed": {
+        "abstained": 45,
+        "delivered": 1,
+        "malformed": 10
+      },
+      "top1": {
+        "abstained": 32,
+        "delivered": 2,
+        "malformed": 10
+      },
+      "top5": {
+        "abstained": 83,
+        "delivered": 3,
+        "malformed": 18
+      }
+    }
+  },
+  "verification_ms": 4353.342
+}

@@ -1,0 +1,82 @@
+{
+  "14498bb73346b53b": {
+    "doc": {
+      "body": "Ionic bonding is common between pairs of atoms , where one of the pair is a metal of low electronegativity ( such as sodium ) and the second a nonmetal of high electronegativity ( such as chlorine ) .",
+      "locators": [
+        {
+          "candidate": 2,
+          "id": "6391410727834544867",
+          "section": 1,
+          "title": "Octet rule",
+          "tokens": [
+            270,
+            311
+          ],
+          "url": "https://en.wikipedia.org/w/index.php?title=Octet_rule&oldid=814617103"
+        }
+      ],
+      "title": "Octet rule"
+    },
+    "pid": "26362b734b4b31cbc4e2"
+  },
+  "170a978eb4a4bbee": {
+    "doc": {
+      "body": "Although epidemiology is sometimes viewed as a collection of statistical tools used to elucidate the associations of exposures to health outcomes , a deeper understanding of this science is that of discovering causal relationships .",
+      "locators": [
+        {
+          "candidate": 51,
+          "id": "-507214070235479571",
+          "section": 4,
+          "title": "Epidemiology",
+          "tokens": [
+            3732,
+            3769
+          ],
+          "url": "https://en.wikipedia.org/w/index.php?title=Epidemiology&oldid=821854538"
+        }
+      ],
+      "title": "Epidemiology"
+    },
+    "pid": "27809cc5e0b2e9e529c0"
+  },
+  "21505a5635763230": {
+    "doc": {
+      "body": "The use of a filename extension in a command name appears occasionally , usually as a side effect of the command having been implemented as a script , e.g. , for the Bourne shell or for Python , and the interpreter name being suffixed to the command name , a practice common on systems that rely on associations between filename extension and interpreter , but sharply deprecated in UNIX - derived systems like Linux and Apple 's macOS , where the interpreter is normally specified as a header in the script ( `` shebang '' ) .",
+      "locators": [
+        {
+          "candidate": 17,
+          "id": "159123015669900402",
+          "section": 3,
+          "title": "Filename extension",
+          "tokens": [
+            1591,
+            1690
+          ],
+          "url": "https://en.wikipedia.org/w/index.php?title=Filename_extension&oldid=815749374"
+        }
+      ],
+      "title": "Filename extension"
+    },
+    "pid": "ea7f85b3c2b2fc2d5b7f"
+  },
+  "5c89dc29684c2c5d": {
+    "doc": {
+      "body": "Jerry Goldsmith won the BMI Film & TV Award for his original score , and Morgan Freeman was nominated for the NAACP Image Award for Outstanding Actor in a Motion Picture but lost to Denzel Washington for Training Day .",
+      "locators": [
+        {
+          "candidate": 52,
+          "id": "-1373652773107850061",
+          "section": 4,
+          "title": "Along Came a Spider (film)",
+          "tokens": [
+            1957,
+            1999
+          ],
+          "url": "https://en.wikipedia.org/w/index.php?title=Along_Came_a_Spider_(film)&oldid=818966219"
+        }
+      ],
+      "title": "Along Came a Spider (film)"
+    },
+    "pid": "4241d1af44e723160344"
+  }
+}

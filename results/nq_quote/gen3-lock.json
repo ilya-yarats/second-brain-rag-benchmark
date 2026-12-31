@@ -1,0 +1,9 @@
+{
+  "assignments": 520,
+  "batch": 6,
+  "calls": 520,
+  "inputs": "bb51a3336bd62787a1b92f976748477973f53f8fdeb8788e9f4d9d83e7cce9af",
+  "limit": 128,
+  "mapping": "3733d8f8d32d58f453c938a2178a1ac117d4d00118fdb3fbfe3bb6df2df4f140",
+  "model": "reader3"
+}

@@ -1,0 +1,92 @@
+{
+  "config": {
+    "inputs": "b231398017f531ba461ab152138554e6081b7eaffcb37746ae697aeae4913b8f",
+    "max_tokens": 5,
+    "model": [
+      "mlx-community/Qwen2.5-3B-Instruct-4bit",
+      "4f83f8f146fdf28b512a06562b671d7af4fab457"
+    ],
+    "packages": {
+      "mlx": "0.33.0",
+      "mlx-lm": "0.31.3",
+      "transformers": "5.15.1"
+    },
+    "prompt_limit": 4096,
+    "seed": 0,
+    "temperature": 0
+  },
+  "results": {
+    "14498bb73346b53b": {
+      "ms": 1402.482,
+      "prompt_hash": "e52fec15db0ba96acf3fa50059af3798340da78c2a5dc51f250ae7adb88e046b",
+      "raw": "N",
+      "tokens": 229
+    },
+    "14498bb73346b53b/adjacent": {
+      "ms": 852.834,
+      "prompt_hash": "caebd8621c5ddca7cca4e21837bf24802182c7343d4af2976fcac168fc4ba576",
+      "raw": "N",
+      "tokens": 198
+    },
+    "14498bb73346b53b/empty": {
+      "ms": 660.141,
+      "prompt_hash": "9cfb71492261629e41f11a3255ada7532aa970aff9bf226a0094faf617fa3677",
+      "raw": "N",
+      "tokens": 147
+    },
+    "170a978eb4a4bbee": {
+      "ms": 1223.614,
+      "prompt_hash": "71e525f7243ca8789aa4f5ac483f4e10b23f11bbae34f80a899576131baf0a00",
+      "raw": "N",
+      "tokens": 326
+    },
+    "170a978eb4a4bbee/adjacent": {
+      "ms": 777.786,
+      "prompt_hash": "e5a919c67c78dbf8519788276109da6660e87df88d93c867aa24bdb554997e15",
+      "raw": "U",
+      "tokens": 186
+    },
+    "170a978eb4a4bbee/empty": {
+      "ms": 694.17,
+      "prompt_hash": "881ef2c575c6d3bff3c014c646d60d5f13e53c7a6a613af6939babd4414d834c",
+      "raw": "U",
+      "tokens": 143
+    },
+    "21505a5635763230": {
+      "ms": 945.718,
+      "prompt_hash": "bc79d0b8389d5465b5de251ab5286a47048eb82ede81af253bdc286e9db776d2",
+      "raw": "U",
+      "tokens": 240
+    },
+    "21505a5635763230/adjacent": {
+      "ms": 1015.323,
+      "prompt_hash": "f7bd8911c0da4db205d3292b75731d6276bae3729a6b4e7b80072d44fd0df05e",
+      "raw": "N",
+      "tokens": 246
+    },
+    "21505a5635763230/empty": {
+      "ms": 659.405,
+      "prompt_hash": "7c5bc5bfc01d95ac7efc4a256ddcafab83de129774694f0d602e355f474651e8",
+      "raw": "U",
+      "tokens": 139
+    },
+    "5c89dc29684c2c5d": {
+      "ms": 781.528,
+      "prompt_hash": "2d11ef669dde95a79d8c9a5aab91e27585f4659a4d6ee44772e44fc7d6316b94",
+      "raw": "S",
+      "tokens": 188
+    },
+    "5c89dc29684c2c5d/adjacent": {
+      "ms": 752.473,
+      "prompt_hash": "b600bff9d4a948e43783a9505ff1eefefc0ee4b3365742ab408bb10528546a76",
+      "raw": "N",
+      "tokens": 189
+    },
+    "5c89dc29684c2c5d/empty": {
+      "ms": 665.096,
+      "prompt_hash": "dc69ff6bfc99d81b7a4429a2ab715241da68b2f79ba357ef1ccb6367917e6178",
+      "raw": "N",
+      "tokens": 138
+    }
+  }
+}

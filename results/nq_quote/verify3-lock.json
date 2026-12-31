@@ -1,0 +1,9 @@
+{
+  "assignments": 259,
+  "batch": 6,
+  "calls": 228,
+  "inputs": "0f939126930b932f99fca28b7084b2e8c4aa7f5f7589b08c49f8530f6265c4bb",
+  "limit": 5,
+  "mapping": "bf47de71c2dedaabde8d74a7299decb38b4b5fead06e4bde4638b34b04632108",
+  "model": "g3-7b"
+}
