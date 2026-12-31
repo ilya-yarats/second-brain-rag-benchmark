@@ -18,7 +18,7 @@ deliverables. Research results do not automatically change the app.
 | [2.5](../results/nq_sentence/REPORT.md) | Select by ID and compare evidence windows on fixed answers. Neighbors showed no clear primary advantage. [Protocol](plans/nq-sentence.md) | Complete |
 | [2.6](../results/nq_search/REPORT.md) | Reranked MiniLM found 143 of 160 development references versus 112 for BM25. | Complete |
 | [2.7](../results/nq_final/REPORT.md) | Compare the four frozen pipelines on 500 unused Natural Questions queries. | Complete |
-| [v2.0.0](../RELEASE-v2.0.0.md) | Evidence, code, [article](../ARTICLE-v2.pdf), limitations and [offline cases](../results/nq_final/explorer.ru.html). | Local research release |
+| [v2.0.0](../RELEASE-v2.0.0.md) | Evidence, code, [article](../ARTICLE-v2.pdf), limitations and [offline cases](../results/nq_final/explorer.ru.html). | [GitHub release](https://github.com/ilya-yarats/second-brain-rag-benchmark/releases/tag/v2.0.0) |
 | Series 3 | Test transfer to new document types, then assess a private local use case with separate permission. | Future |
 
 ## Closing decision
@@ -33,7 +33,7 @@ for research. The application and its defaults remain unchanged.
 The leading follow-up is a fixed-budget comparison of dense search,
 reranking and selection within retrieved pages. Use previously unseen
 public material and blinded external adjudication of disputed examples.
-Private collections, integration and external release remain separate.
+Private collections and integration into the live app remain separate decisions.
 
 ## Original decision criteria for the second series
 

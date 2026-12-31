@@ -1,10 +1,10 @@
 # Second Brain · Evidence search
 
-## Research release v2.0.0
+## [Research release v2.0.0](https://github.com/ilya-yarats/second-brain-rag-benchmark/releases/tag/v2.0.0)
 
 [**Can local RAG back up its answers?** (PDF)](ARTICLE-v2.pdf) ·
 [Article text](ARTICLE-v2.md) · [Seven studies](RELEASE-v2.0.0.md) ·
-[Compare 500 questions offline](results/nq_final/explorer.ru.html) ·
+[Download the offline viewer](https://github.com/ilya-yarats/second-brain-rag-benchmark/releases/download/v2.0.0/explorer.ru.html) ·
 [Reproduce the result](results/nq_final/README.md)
 
 On 500 real search questions from Natural Questions, the baseline returned

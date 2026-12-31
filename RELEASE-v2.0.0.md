@@ -1,6 +1,6 @@
 # v2.0.0 · Checking the evidence behind a short answer
 
-Local research release of the Second Brain RAG Benchmark.
+[GitHub release and downloads](https://github.com/ilya-yarats/second-brain-rag-benchmark/releases/tag/v2.0.0) · [SHA-256 checksums](https://github.com/ilya-yarats/second-brain-rag-benchmark/releases/download/v2.0.0/SHA256SUMS)
 
 [Research paper](ARTICLE-v2.pdf) · [Article text](ARTICLE-v2.md) ·
 [Open the offline comparison in Russian](results/nq_final/explorer.ru.html) ·
@@ -93,8 +93,9 @@ notes or credentials are required for replay.
 
 ## Scope and rollback
 
-This local release changes neither the active web app nor stored user data.
+This research release leaves the web app and stored user data unchanged.
 There is no migration. Use the previous checkout or the v1.0.0 tag for the
-historical benchmark. Keep this release branch separate from main until
-integration is authorized. The local archive and its SHA-256 checksums can
-be reviewed without public hosting.
+historical benchmark. The tag and downloadable archive preserve the exact
+research snapshot at `aac09d1`. The publication links on main were added
+after the snapshot. To verify the ZIP, article and viewer, download all four
+assets into one directory and run `shasum -a 256 -c SHA256SUMS`.
