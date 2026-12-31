@@ -16,12 +16,26 @@ deliverables. Research results do not automatically change the app.
 | [2.3](../results/nq_generation/REPORT.md) | Compare four readers, response formats and refusal behavior. | Complete |
 | [2.4](../results/nq_quote/REPORT.md) | Compare copying quotes with verifying the full passage. | Complete |
 | [2.5](../results/nq_sentence/REPORT.md) | Select by ID and compare evidence windows on fixed answers. Neighbors showed no clear primary advantage. [Protocol](plans/nq-sentence.md) | Complete |
-| 2.6 | Compare BM25, dense and hybrid retrieval with and without reranking on real questions. | Planned |
-| 2.7 | Freeze configurations before a final comparison on previously unused questions. | Planned |
-| v2.0 | Package the evidence, code, limitations, technical article and demo for review, including negative results. | Planned |
+| [2.6](../results/nq_search/REPORT.md) | Reranked MiniLM found 143 of 160 development references versus 112 for BM25. | Complete |
+| [2.7](../results/nq_final/REPORT.md) | Compare the four frozen pipelines on 500 unused Natural Questions queries. | Complete |
+| [v2.0.0](../RELEASE-v2.0.0.md) | Evidence, code, [article](../ARTICLE-v2.pdf), limitations and [offline cases](../results/nq_final/explorer.ru.html). | Local research release |
 | Series 3 | Test transfer to new document types, then assess a private local use case with separate permission. | Future |
 
-## Decision for the second series
+## Closing decision
+
+Series 2 is complete. Against BM25, the combined pipeline produced 18 fewer
+unsupported deliveries per 500 (paired 95% interval 9 to 28 fewer) and
+11 more exact supported answers per 400 (interval -2 to 25). Sixty of the
+remaining 70 retrieval misses still had the right article in view.
+The 330/400 annotated hits missed the required 340. Keep the pipeline
+for research. The application and its defaults remain unchanged.
+
+The leading follow-up is a fixed-budget comparison of dense search,
+reranking and selection within retrieved pages. Use previously unseen
+public material and blinded external adjudication of disputed examples.
+Private collections, integration and external release remain separate.
+
+## Original decision criteria for the second series
 
 The 2.4 search found an annotated paragraph in the top five for 112/160
 answerable questions. The 7B paragraph check retained 34 of 40 exact,

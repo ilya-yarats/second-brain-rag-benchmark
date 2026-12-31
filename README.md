@@ -1,5 +1,28 @@
 # Second Brain · Evidence search
 
+## Research release v2.0.0
+
+[**Can local RAG back up its answers?** (PDF)](ARTICLE-v2.pdf) ·
+[Article text](ARTICLE-v2.md) · [Seven studies](RELEASE-v2.0.0.md) ·
+[Compare 500 questions offline](results/nq_final/explorer.ru.html) ·
+[Reproduce the result](results/nq_final/README.md)
+
+On 500 real search questions from Natural Questions, the baseline returned
+266 answers, 27 without adequate evidence. Reranked semantic search plus
+a paragraph check returned 259 answers, nine without adequate evidence.
+**46 more remained unresolved.** Exact, supported answers rose from 96 to
+107, with a paired interval of -2 to +25 for the change. Search reached
+82.5% of annotated passages in the top five, below the 85% target.
+
+Open the [recorded comparison](results/nq_final/explorer.ru.html) locally
+in a browser. Try the question about [the setting of a novel](results/nq_final/explorer.ru.html#2fcc8b2ce8cf324b).
+The model gave the expected place and cited a paragraph about weddings.
+The [report](results/nq_final/REPORT.md) explains how the evidence was scored.
+The collection contains public Wikipedia snapshots. The application below
+uses a separate index and has not adopted the study pipeline.
+
+## Browser application
+
 [**Ask a question and check the cited line**](https://second-brain-rag-lab.vercel.app/) · [Run it locally](evidence/README.md) · [Inspect the source selection](evidence/scripts/index.py)
 
 A job posting asked about human approval and least privilege. I wanted to know what I could actually show in a code review.
