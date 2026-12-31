@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="844" viewBox="0 0 1120 844" role="img" aria-labelledby="title desc">
+<title id="title">Exact supported answers and unsupported deliveries</title>
+<desc id="desc">Paired counts by reader and prompt on 200 real questions. The two measures have different denominators. See TABLES.md for numeric data.</desc>
+<rect width="1120" height="844" fill="#fff"/>
+<g font-family="Helvetica Neue,Arial,sans-serif">
+<text x="38" y="43" font-size="15" fill="#007764" font-weight="650">NATURAL QUESTIONS     /     SERIES 2     /     EXPERIMENT 3</text>
+<text x="38" y="89" font-size="32" fill="#172e3d" font-weight="700">How often did each reader get the evidence right?</text>
+<text x="38" y="125" font-size="19" fill="#172e3d" font-weight="400">Same five search results for each question. Each bar counts answers, with a shared scale.</text>
+<text x="38" y="176" font-size="18" fill="#172e3d" font-weight="650">Reader</text>
+<text x="181" y="176" font-size="18" fill="#172e3d" font-weight="650">Prompt</text>
+<text x="357" y="176" font-size="18" fill="#007764" font-weight="650">Exact + supported / 160</text>
+<text x="357" y="202" font-size="14" fill="#526674" font-weight="400">0</text>
+<text x="496" y="202" font-size="14" fill="#526674" font-weight="400">40</text>
+<text x="635" y="202" font-size="14" fill="#526674" font-weight="400">80</text>
+<text x="744" y="176" font-size="18" fill="#b24124" font-weight="650">Unsupported / 200</text>
+<text x="744" y="202" font-size="14" fill="#526674" font-weight="400">0</text>
+<text x="883" y="202" font-size="14" fill="#526674" font-weight="400">40</text>
+<text x="1022" y="202" font-size="14" fill="#526674" font-weight="400">80</text>
+<path d="M38 212H1070" stroke="#e7eef1" stroke-width="1.5"/>
+<text x="38" y="237" font-size="17" fill="#172e3d" font-weight="650">Qwen 1.5B</text>
+<text x="181" y="237" font-size="17" fill="#172e3d" font-weight="400">Text</text>
+<rect x="357" y="225" width="278.00" height="14" rx="2" fill="#e7eef1"/>
+<rect x="357" y="225" width="3.48" height="14" rx="2" fill="#007764"/>
+<text x="650" y="237" font-size="17" fill="#007764" font-weight="650">1</text>
+<rect x="744" y="225" width="278.00" height="14" rx="2" fill="#e7eef1"/>
+<rect x="744" y="225" width="3.48" height="14" rx="2" fill="#b24124"/>
+<text x="1037" y="237" font-size="17" fill="#b24124" font-weight="650">1</text>
+<text x="181" y="271" font-size="17" fill="#172e3d" font-weight="400">JSON</text>
+<rect x="357" y="259" width="278.00" height="14" rx="2" fill="#e7eef1"/>
+<rect x="357" y="259" width="104.25" height="14" rx="2" fill="#007764"/>
+<text x="650" y="271" font-size="17" fill="#007764" font-weight="650">30</text>
+<rect x="744" y="259" width="278.00" height="14" rx="2" fill="#e7eef1"/>
+<rect x="744" y="259" width="159.85" height="14" rx="2" fill="#b24124"/>
+<text x="1037" y="271" font-size="17" fill="#b24124" font-weight="650">46</text>
+<text x="181" y="305" font-size="17" fill="#172e3d" font-weight="400">Text + rule</text>
+<rect x="357" y="293" width="278.00" height="14" rx="2" fill="#e7eef1"/>
+<rect x="357" y="293" width="0.00" height="14" rx="2" fill="#007764"/>
+<text x="650" y="305" font-size="17" fill="#007764" font-weight="650">0</text>
+<rect x="744" y="293" width="278.00" height="14" rx="2" fill="#e7eef1"/>
+<rect x="744" y="293" width="0.00" height="14" rx="2" fill="#b24124"/>
+<text x="1037" y="305" font-size="17" fill="#b24124" font-weight="650">0</text>
+<text x="181" y="339" font-size="17" fill="#172e3d" font-weight="400">JSON + rule</text>
+<rect x="357" y="327" width="278.00" height="14" rx="2" fill="#e7eef1"/>
+<rect x="357" y="327" width="111.20" height="14" rx="2" fill="#007764"/>
+<text x="650" y="339" font-size="17" fill="#007764" font-weight="650">32</text>
+<rect x="744" y="327" width="278.00" height="14" rx="2" fill="#e7eef1"/>
+<rect x="744" y="327" width="215.45" height="14" rx="2" fill="#b24124"/>
+<text x="1037" y="339" font-size="17" fill="#b24124" font-weight="650">62</text>
+<text x="181" y="373" font-size="17" fill="#172e3d" font-weight="400">Schema</text>
+<rect x="357" y="361" width="278.00" height="14" rx="2" fill="#e7eef1"/>
+<rect x="357" y="361" width="24.32" height="14" rx="2" fill="#007764"/>
+<text x="650" y="373" font-size="17" fill="#007764" font-weight="650">7</text>
+<rect x="744" y="361" width="278.00" height="14" rx="2" fill="#e7eef1"/>
+<rect x="744" y="361" width="59.08" height="14" rx="2" fill="#b24124"/>
+<text x="1037" y="373" font-size="17" fill="#b24124" font-weight="650">17</text>
+<path d="M38 399H1070" stroke="#e7eef1" stroke-width="1.5"/>
+<text x="38" y="424" font-size="17" fill="#172e3d" font-weight="650">Qwen 3B</text>
+<text x="181" y="424" font-size="17" fill="#172e3d" font-weight="400">Text</text>
+<rect x="357" y="412" width="278.00" height="14" rx="2" fill="#e7eef1"/>
+<rect x="357" y="412" width="6.95" height="14" rx="2" fill="#007764"/>
+<text x="650" y="424" font-size="17" fill="#007764" font-weight="650">2</text>
+<rect x="744" y="412" width="278.00" height="14" rx="2" fill="#e7eef1"/>
+<rect x="744" y="412" width="17.38" height="14" rx="2" fill="#b24124"/>
+<text x="1037" y="424" font-size="17" fill="#b24124" font-weight="650">5</text>
+<text x="181" y="458" font-size="17" fill="#172e3d" font-weight="400">JSON</text>
+<rect x="357" y="446" width="278.00" height="14" rx="2" fill="#e7eef1"/>
+<rect x="357" y="446" width="125.10" height="14" rx="2" fill="#007764"/>
+<text x="650" y="458" font-size="17" fill="#007764" font-weight="650">36</text>
+<rect x="744" y="446" width="278.00" height="14" rx="2" fill="#e7eef1"/>
+<rect x="744" y="446" width="194.60" height="14" rx="2" fill="#b24124"/>
+<text x="1037" y="458" font-size="17" fill="#b24124" font-weight="650">56</text>
+<text x="181" y="492" font-size="17" fill="#172e3d" font-weight="400">Text + rule</text>
+<rect x="357" y="480" width="278.00" height="14" rx="2" fill="#e7eef1"/>
+<rect x="357" y="480" width="52.12" height="14" rx="2" fill="#007764"/>
+<text x="650" y="492" font-size="17" fill="#007764" font-weight="650">15</text>
+<rect x="744" y="480" width="278.00" height="14" rx="2" fill="#e7eef1"/>
+<rect x="744" y="480" width="69.50" height="14" rx="2" fill="#b24124"/>
+<text x="1037" y="492" font-size="17" fill="#b24124" font-weight="650">20</text>
+<text x="181" y="526" font-size="17" fill="#172e3d" font-weight="400">JSON + rule</text>
+<rect x="357" y="514" width="278.00" height="14" rx="2" fill="#e7eef1"/>
+<rect x="357" y="514" width="128.57" height="14" rx="2" fill="#007764"/>
+<text x="650" y="526" font-size="17" fill="#007764" font-weight="650">37</text>
+<rect x="744" y="514" width="278.00" height="14" rx="2" fill="#e7eef1"/>
+<rect x="744" y="514" width="132.05" height="14" rx="2" fill="#b24124"/>
+<text x="1037" y="526" font-size="17" fill="#b24124" font-weight="650">38</text>
+<text x="181" y="560" font-size="17" fill="#172e3d" font-weight="400">Schema</text>
+<rect x="357" y="548" width="278.00" height="14" rx="2" fill="#e7eef1"/>
+<rect x="357" y="548" width="6.95" height="14" rx="2" fill="#007764"/>
+<text x="650" y="560" font-size="17" fill="#007764" font-weight="650">2</text>
+<rect x="744" y="548" width="278.00" height="14" rx="2" fill="#e7eef1"/>
+<rect x="744" y="548" width="3.48" height="14" rx="2" fill="#b24124"/>
+<text x="1037" y="560" font-size="17" fill="#b24124" font-weight="650">1</text>
+<path d="M38 586H1070" stroke="#e7eef1" stroke-width="1.5"/>
+<text x="38" y="611" font-size="17" fill="#172e3d" font-weight="650">SmolLM3 3B</text>
+<text x="181" y="611" font-size="17" fill="#172e3d" font-weight="400">Text</text>
+<rect x="357" y="599" width="278.00" height="14" rx="2" fill="#e7eef1"/>
+<rect x="357" y="599" width="3.48" height="14" rx="2" fill="#007764"/>
+<text x="650" y="611" font-size="17" fill="#007764" font-weight="650">1</text>
+<rect x="744" y="599" width="278.00" height="14" rx="2" fill="#e7eef1"/>
+<rect x="744" y="599" width="10.43" height="14" rx="2" fill="#b24124"/>
+<text x="1037" y="611" font-size="17" fill="#b24124" font-weight="650">3</text>
+<text x="181" y="645" font-size="17" fill="#172e3d" font-weight="400">JSON</text>
+<rect x="357" y="633" width="278.00" height="14" rx="2" fill="#e7eef1"/>
+<rect x="357" y="633" width="128.57" height="14" rx="2" fill="#007764"/>
+<text x="650" y="645" font-size="17" fill="#007764" font-weight="650">37</text>
+<rect x="744" y="633" width="278.00" height="14" rx="2" fill="#e7eef1"/>
+<rect x="744" y="633" width="257.15" height="14" rx="2" fill="#b24124"/>
+<text x="1037" y="645" font-size="17" fill="#b24124" font-weight="650">74</text>
+<path d="M38 671H1070" stroke="#e7eef1" stroke-width="1.5"/>
+<text x="38" y="696" font-size="17" fill="#172e3d" font-weight="650">Qwen 7B</text>
+<text x="181" y="696" font-size="17" fill="#172e3d" font-weight="400">Text</text>
+<rect x="357" y="684" width="278.00" height="14" rx="2" fill="#e7eef1"/>
+<rect x="357" y="684" width="152.90" height="14" rx="2" fill="#007764"/>
+<text x="650" y="696" font-size="17" fill="#007764" font-weight="650">44</text>
+<rect x="744" y="684" width="278.00" height="14" rx="2" fill="#e7eef1"/>
+<rect x="744" y="684" width="45.17" height="14" rx="2" fill="#b24124"/>
+<text x="1037" y="696" font-size="17" fill="#b24124" font-weight="650">13</text>
+<text x="181" y="730" font-size="17" fill="#172e3d" font-weight="400">JSON</text>
+<rect x="357" y="718" width="278.00" height="14" rx="2" fill="#e7eef1"/>
+<rect x="357" y="718" width="156.38" height="14" rx="2" fill="#007764"/>
+<text x="650" y="730" font-size="17" fill="#007764" font-weight="650">45</text>
+<rect x="744" y="718" width="278.00" height="14" rx="2" fill="#e7eef1"/>
+<rect x="744" y="718" width="41.70" height="14" rx="2" fill="#b24124"/>
+<text x="1037" y="730" font-size="17" fill="#b24124" font-weight="650">12</text>
+<text x="38" y="785" font-size="16" fill="#172e3d" font-weight="400">Rule = explicit evidence test. Schema = constrained JSON. Other JSON rows use instructions only.</text>
+<text x="38" y="813" font-size="16" fill="#172e3d" font-weight="400">Unclear cases are separate. Refusals and invalid answers earn no credit. Full counts in TABLES.md.</text>
+</g></svg>

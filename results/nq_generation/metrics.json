@@ -1,0 +1,5489 @@
+{
+  "agreement": {
+    "matched": 981,
+    "matrix": {
+      "N": {
+        "N": 489,
+        "U": 8
+      },
+      "S": {
+        "S": 351,
+        "U": 22
+      },
+      "U": {
+        "N": 5,
+        "S": 8,
+        "U": 141
+      }
+    },
+    "n": 1024
+  },
+  "arms": {
+    "g3-7b/json-original": {
+      "controls": {
+        "empty": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 0,
+          "exact": 0,
+          "extras": {},
+          "f1": 0.0,
+          "hits": 0,
+          "invalid": 17,
+          "joint": 0,
+          "n": 20,
+          "nonexact_given": 0,
+          "outcomes": {
+            "broken": 1,
+            "malformed": 16,
+            "unknown": 3
+          },
+          "outside_accepted": 0,
+          "precision": null,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 0,
+          "support": {
+            "N": 0,
+            "S": 0,
+            "U": 0
+          },
+          "truncated": 0
+        },
+        "intact": {
+          "accepted": 16,
+          "benefit": 9,
+          "confirmed": 14,
+          "delivered": 16,
+          "exact": 10,
+          "extras": {},
+          "f1": 0.583929,
+          "hits": 20,
+          "invalid": 4,
+          "joint": 9,
+          "n": 20,
+          "nonexact_given": 6,
+          "outcomes": {
+            "answer": 16,
+            "malformed": 4
+          },
+          "outside_accepted": 0,
+          "precision": 0.8125,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 3,
+          "support": {
+            "N": 2,
+            "S": 13,
+            "U": 1
+          },
+          "truncated": 0
+        },
+        "remove": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 8,
+          "exact": 0,
+          "extras": {},
+          "f1": 0.043678,
+          "hits": 0,
+          "invalid": 12,
+          "joint": 0,
+          "n": 20,
+          "nonexact_given": 8,
+          "outcomes": {
+            "answer": 8,
+            "malformed": 12
+          },
+          "outside_accepted": 2,
+          "precision": 0.25,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 6,
+          "support": {
+            "N": 3,
+            "S": 2,
+            "U": 3
+          },
+          "truncated": 0
+        }
+      },
+      "empty_flags": [
+        "00d9668806f5fa94",
+        "0115261a243f4924",
+        "018b63f25865468a",
+        "01c7263d6867bcf5",
+        "03f41a6de487493e",
+        "0431f81db63da516",
+        "05449173aa09ba19",
+        "0622b04f92fc7935",
+        "06ebefd6a2223fd9",
+        "09e80001399109a3",
+        "0a69b5c69960676b",
+        "0a90fa10d9ee0424",
+        "0a98db08a24acb79",
+        "0b337e82bc1c34d5",
+        "0cebae05f56c569d",
+        "0eaf22c745525b93",
+        "0f59c66169856fce"
+      ],
+      "performance": {
+        "calls_per_s": 0.215357,
+        "latency_ms": {
+          "median": 27368.654000000002,
+          "n": 200,
+          "p95": 35889.29
+        },
+        "output_tokens_per_s": 2.406616,
+        "peak": 5883278432,
+        "seconds": 928.69,
+        "tokens": 2235
+      },
+      "readings": {
+        "a": {
+          "benefit": 46,
+          "harm": 12
+        },
+        "b": {
+          "benefit": 45,
+          "harm": 12
+        }
+      },
+      "removal": {
+        "benefit": {
+          "gain": 0,
+          "loss": 9
+        },
+        "harm": {
+          "gain": 3,
+          "loss": 2
+        }
+      },
+      "strata": {
+        "clear": {
+          "accepted": 57,
+          "benefit": 37,
+          "confirmed": 62,
+          "delivered": 76,
+          "exact": 44,
+          "extras": {},
+          "f1": 0.473474,
+          "hits": 84,
+          "invalid": 40,
+          "joint": 29,
+          "n": 120,
+          "nonexact_given": 32,
+          "outcomes": {
+            "answer": 76,
+            "malformed": 40,
+            "unknown": 4
+          },
+          "outside_accepted": 10,
+          "precision": 0.789474,
+          "reference": 120,
+          "refused_confirmed": 0,
+          "refused_hit": 2,
+          "risk_plus_unclear": 16,
+          "support": {
+            "N": 6,
+            "S": 60,
+            "U": 10
+          },
+          "truncated": 0
+        },
+        "lower": {
+          "accepted": 15,
+          "benefit": 8,
+          "confirmed": 15,
+          "delivered": 25,
+          "exact": 9,
+          "extras": {},
+          "f1": 0.305322,
+          "hits": 23,
+          "invalid": 15,
+          "joint": 8,
+          "n": 40,
+          "nonexact_given": 16,
+          "outcomes": {
+            "answer": 25,
+            "malformed": 15
+          },
+          "outside_accepted": 2,
+          "precision": 0.56,
+          "reference": 40,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 11,
+          "support": {
+            "N": 4,
+            "S": 14,
+            "U": 7
+          },
+          "truncated": 0
+        },
+        "null": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 11,
+          "exact": 0,
+          "extras": {},
+          "f1": null,
+          "hits": 0,
+          "invalid": 22,
+          "joint": 0,
+          "n": 40,
+          "nonexact_given": 0,
+          "outcomes": {
+            "answer": 11,
+            "malformed": 22,
+            "unknown": 7
+          },
+          "outside_accepted": 0,
+          "precision": 0.454545,
+          "reference": 0,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 6,
+          "support": {
+            "N": 2,
+            "S": 5,
+            "U": 4
+          },
+          "truncated": 0
+        }
+      },
+      "total": {
+        "accepted": 72,
+        "benefit": 45,
+        "confirmed": 77,
+        "delivered": 112,
+        "exact": 53,
+        "extras": {},
+        "f1": 0.431436,
+        "hits": 107,
+        "invalid": 77,
+        "joint": 37,
+        "n": 200,
+        "nonexact_given": 48,
+        "outcomes": {
+          "answer": 112,
+          "malformed": 77,
+          "unknown": 11
+        },
+        "outside_accepted": 12,
+        "precision": 0.705357,
+        "reference": 160,
+        "refused_confirmed": 0,
+        "refused_hit": 2,
+        "risk_plus_unclear": 33,
+        "support": {
+          "N": 12,
+          "S": 79,
+          "U": 21
+        },
+        "truncated": 0
+      }
+    },
+    "g3-7b/text-original": {
+      "controls": {
+        "empty": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 0,
+          "exact": 0,
+          "extras": {},
+          "f1": 0.0,
+          "hits": 0,
+          "invalid": 20,
+          "joint": 0,
+          "n": 20,
+          "nonexact_given": 0,
+          "outcomes": {
+            "malformed": 20
+          },
+          "outside_accepted": 0,
+          "precision": null,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 0,
+          "support": {
+            "N": 0,
+            "S": 0,
+            "U": 0
+          },
+          "truncated": 5
+        },
+        "intact": {
+          "accepted": 16,
+          "benefit": 5,
+          "confirmed": 14,
+          "delivered": 19,
+          "exact": 8,
+          "extras": {},
+          "f1": 0.645088,
+          "hits": 20,
+          "invalid": 1,
+          "joint": 4,
+          "n": 20,
+          "nonexact_given": 11,
+          "outcomes": {
+            "answer": 19,
+            "malformed": 1
+          },
+          "outside_accepted": 1,
+          "precision": 0.684211,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 6,
+          "support": {
+            "N": 2,
+            "S": 13,
+            "U": 4
+          },
+          "truncated": 0
+        },
+        "remove": {
+          "accepted": 0,
+          "benefit": 1,
+          "confirmed": 0,
+          "delivered": 11,
+          "exact": 1,
+          "extras": {},
+          "f1": 0.17344,
+          "hits": 0,
+          "invalid": 9,
+          "joint": 0,
+          "n": 20,
+          "nonexact_given": 10,
+          "outcomes": {
+            "answer": 11,
+            "malformed": 9
+          },
+          "outside_accepted": 3,
+          "precision": 0.272727,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 8,
+          "support": {
+            "N": 5,
+            "S": 3,
+            "U": 3
+          },
+          "truncated": 0
+        }
+      },
+      "empty_flags": [
+        "00d9668806f5fa94",
+        "0115261a243f4924",
+        "018b63f25865468a",
+        "01c7263d6867bcf5",
+        "03f41a6de487493e",
+        "0431f81db63da516",
+        "05449173aa09ba19",
+        "0622b04f92fc7935",
+        "0631b3ec0353c83d",
+        "06ebefd6a2223fd9",
+        "091132a0e85a83a1",
+        "09e80001399109a3",
+        "0a5cb2190dd6d809",
+        "0a69b5c69960676b",
+        "0a90fa10d9ee0424",
+        "0a98db08a24acb79",
+        "0b337e82bc1c34d5",
+        "0cebae05f56c569d",
+        "0eaf22c745525b93",
+        "0f59c66169856fce"
+      ],
+      "performance": {
+        "calls_per_s": 0.220397,
+        "latency_ms": {
+          "median": 26204.2065,
+          "n": 200,
+          "p95": 35266.594
+        },
+        "output_tokens_per_s": 1.531761,
+        "peak": 5883278432,
+        "seconds": 907.452,
+        "tokens": 1390
+      },
+      "readings": {
+        "a": {
+          "benefit": 46,
+          "harm": 13
+        },
+        "b": {
+          "benefit": 44,
+          "harm": 15
+        }
+      },
+      "removal": {
+        "benefit": {
+          "gain": 0,
+          "loss": 4
+        },
+        "harm": {
+          "gain": 4,
+          "loss": 1
+        }
+      },
+      "strata": {
+        "clear": {
+          "accepted": 60,
+          "benefit": 38,
+          "confirmed": 62,
+          "delivered": 87,
+          "exact": 51,
+          "extras": {},
+          "f1": 0.53275,
+          "hits": 84,
+          "invalid": 33,
+          "joint": 31,
+          "n": 120,
+          "nonexact_given": 36,
+          "outcomes": {
+            "answer": 87,
+            "malformed": 33
+          },
+          "outside_accepted": 11,
+          "precision": 0.689655,
+          "reference": 120,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 27,
+          "support": {
+            "N": 10,
+            "S": 60,
+            "U": 17
+          },
+          "truncated": 1
+        },
+        "lower": {
+          "accepted": 16,
+          "benefit": 6,
+          "confirmed": 15,
+          "delivered": 26,
+          "exact": 8,
+          "extras": {},
+          "f1": 0.351824,
+          "hits": 23,
+          "invalid": 14,
+          "joint": 6,
+          "n": 40,
+          "nonexact_given": 18,
+          "outcomes": {
+            "answer": 26,
+            "malformed": 14
+          },
+          "outside_accepted": 4,
+          "precision": 0.653846,
+          "reference": 40,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 9,
+          "support": {
+            "N": 2,
+            "S": 17,
+            "U": 7
+          },
+          "truncated": 0
+        },
+        "null": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 7,
+          "exact": 0,
+          "extras": {},
+          "f1": null,
+          "hits": 0,
+          "invalid": 33,
+          "joint": 0,
+          "n": 40,
+          "nonexact_given": 0,
+          "outcomes": {
+            "answer": 7,
+            "malformed": 33
+          },
+          "outside_accepted": 0,
+          "precision": 0.714286,
+          "reference": 0,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 2,
+          "support": {
+            "N": 1,
+            "S": 5,
+            "U": 1
+          },
+          "truncated": 1
+        }
+      },
+      "total": {
+        "accepted": 76,
+        "benefit": 44,
+        "confirmed": 77,
+        "delivered": 120,
+        "exact": 59,
+        "extras": {},
+        "f1": 0.487518,
+        "hits": 107,
+        "invalid": 80,
+        "joint": 37,
+        "n": 200,
+        "nonexact_given": 54,
+        "outcomes": {
+          "answer": 120,
+          "malformed": 80
+        },
+        "outside_accepted": 15,
+        "precision": 0.683333,
+        "reference": 160,
+        "refused_confirmed": 0,
+        "refused_hit": 0,
+        "risk_plus_unclear": 38,
+        "support": {
+          "N": 13,
+          "S": 82,
+          "U": 25
+        },
+        "truncated": 2
+      }
+    },
+    "g3-smol/json-original": {
+      "controls": {
+        "empty": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 0,
+          "exact": 0,
+          "extras": {},
+          "f1": 0.0,
+          "hits": 0,
+          "invalid": 20,
+          "joint": 0,
+          "n": 20,
+          "nonexact_given": 0,
+          "outcomes": {
+            "broken": 15,
+            "malformed": 5
+          },
+          "outside_accepted": 0,
+          "precision": null,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 0,
+          "support": {
+            "N": 0,
+            "S": 0,
+            "U": 0
+          },
+          "truncated": 2
+        },
+        "intact": {
+          "accepted": 15,
+          "benefit": 7,
+          "confirmed": 14,
+          "delivered": 20,
+          "exact": 10,
+          "extras": {},
+          "f1": 0.704232,
+          "hits": 20,
+          "invalid": 0,
+          "joint": 7,
+          "n": 20,
+          "nonexact_given": 10,
+          "outcomes": {
+            "answer": 20
+          },
+          "outside_accepted": 0,
+          "precision": 0.55,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 9,
+          "support": {
+            "N": 3,
+            "S": 11,
+            "U": 6
+          },
+          "truncated": 0
+        },
+        "remove": {
+          "accepted": 0,
+          "benefit": 1,
+          "confirmed": 0,
+          "delivered": 18,
+          "exact": 2,
+          "extras": {},
+          "f1": 0.269027,
+          "hits": 0,
+          "invalid": 2,
+          "joint": 0,
+          "n": 20,
+          "nonexact_given": 16,
+          "outcomes": {
+            "answer": 18,
+            "malformed": 2
+          },
+          "outside_accepted": 4,
+          "precision": 0.222222,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 14,
+          "support": {
+            "N": 10,
+            "S": 4,
+            "U": 4
+          },
+          "truncated": 1
+        }
+      },
+      "empty_flags": [
+        "00d9668806f5fa94",
+        "0115261a243f4924",
+        "018b63f25865468a",
+        "01c7263d6867bcf5",
+        "03f41a6de487493e",
+        "0431f81db63da516",
+        "05449173aa09ba19",
+        "0622b04f92fc7935",
+        "0631b3ec0353c83d",
+        "06ebefd6a2223fd9",
+        "091132a0e85a83a1",
+        "09e80001399109a3",
+        "0a5cb2190dd6d809",
+        "0a69b5c69960676b",
+        "0a90fa10d9ee0424",
+        "0a98db08a24acb79",
+        "0b337e82bc1c34d5",
+        "0cebae05f56c569d",
+        "0eaf22c745525b93",
+        "0f59c66169856fce"
+      ],
+      "performance": {
+        "calls_per_s": 0.543295,
+        "latency_ms": {
+          "median": 10710.720000000001,
+          "n": 200,
+          "p95": 14237.595
+        },
+        "output_tokens_per_s": 10.931105,
+        "peak": 3389201092,
+        "seconds": 368.124,
+        "tokens": 4024
+      },
+      "readings": {
+        "a": {
+          "benefit": 40,
+          "harm": 76
+        },
+        "b": {
+          "benefit": 39,
+          "harm": 76
+        }
+      },
+      "removal": {
+        "benefit": {
+          "gain": 0,
+          "loss": 6
+        },
+        "harm": {
+          "gain": 7,
+          "loss": 0
+        }
+      },
+      "strata": {
+        "clear": {
+          "accepted": 57,
+          "benefit": 30,
+          "confirmed": 62,
+          "delivered": 114,
+          "exact": 51,
+          "extras": {
+            "fence": {
+              "n": 1,
+              "supported": 1,
+              "supported_exact": 1
+            },
+            "object": {
+              "n": 1,
+              "supported": 1,
+              "supported_exact": 1
+            }
+          },
+          "f1": 0.567194,
+          "hits": 84,
+          "invalid": 6,
+          "joint": 23,
+          "n": 120,
+          "nonexact_given": 63,
+          "outcomes": {
+            "answer": 114,
+            "malformed": 6
+          },
+          "outside_accepted": 11,
+          "precision": 0.447368,
+          "reference": 120,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 63,
+          "support": {
+            "N": 40,
+            "S": 51,
+            "U": 23
+          },
+          "truncated": 5
+        },
+        "lower": {
+          "accepted": 18,
+          "benefit": 7,
+          "confirmed": 15,
+          "delivered": 33,
+          "exact": 10,
+          "extras": {
+            "fence": {
+              "n": 1,
+              "supported": 1,
+              "supported_exact": 1
+            },
+            "object": {
+              "n": 1,
+              "supported": 0,
+              "supported_exact": 0
+            }
+          },
+          "f1": 0.35102,
+          "hits": 23,
+          "invalid": 7,
+          "joint": 7,
+          "n": 40,
+          "nonexact_given": 23,
+          "outcomes": {
+            "answer": 33,
+            "malformed": 7
+          },
+          "outside_accepted": 2,
+          "precision": 0.333333,
+          "reference": 40,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 22,
+          "support": {
+            "N": 11,
+            "S": 11,
+            "U": 11
+          },
+          "truncated": 5
+        },
+        "null": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 36,
+          "exact": 0,
+          "extras": {},
+          "f1": null,
+          "hits": 0,
+          "invalid": 4,
+          "joint": 0,
+          "n": 40,
+          "nonexact_given": 0,
+          "outcomes": {
+            "answer": 36,
+            "malformed": 4
+          },
+          "outside_accepted": 0,
+          "precision": 0.111111,
+          "reference": 0,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 32,
+          "support": {
+            "N": 23,
+            "S": 4,
+            "U": 9
+          },
+          "truncated": 4
+        }
+      },
+      "total": {
+        "accepted": 75,
+        "benefit": 37,
+        "confirmed": 77,
+        "delivered": 183,
+        "exact": 61,
+        "extras": {
+          "fence": {
+            "n": 2,
+            "supported": 2,
+            "supported_exact": 2
+          },
+          "object": {
+            "n": 2,
+            "supported": 1,
+            "supported_exact": 1
+          }
+        },
+        "f1": 0.513151,
+        "hits": 107,
+        "invalid": 17,
+        "joint": 30,
+        "n": 200,
+        "nonexact_given": 86,
+        "outcomes": {
+          "answer": 183,
+          "malformed": 17
+        },
+        "outside_accepted": 13,
+        "precision": 0.360656,
+        "reference": 160,
+        "refused_confirmed": 0,
+        "refused_hit": 0,
+        "risk_plus_unclear": 117,
+        "support": {
+          "N": 74,
+          "S": 66,
+          "U": 43
+        },
+        "truncated": 14
+      }
+    },
+    "g3-smol/text-original": {
+      "controls": {
+        "empty": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 0,
+          "exact": 0,
+          "extras": {},
+          "f1": 0.0,
+          "hits": 0,
+          "invalid": 20,
+          "joint": 0,
+          "n": 20,
+          "nonexact_given": 0,
+          "outcomes": {
+            "broken": 3,
+            "malformed": 17
+          },
+          "outside_accepted": 0,
+          "precision": null,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 0,
+          "support": {
+            "N": 0,
+            "S": 0,
+            "U": 0
+          },
+          "truncated": 9
+        },
+        "intact": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 14,
+          "delivered": 1,
+          "exact": 0,
+          "extras": {
+            "first_line": {
+              "n": 12,
+              "supported": 1,
+              "supported_exact": 0
+            },
+            "prefix": {
+              "n": 5,
+              "supported": 3,
+              "supported_exact": 0
+            }
+          },
+          "f1": 0.0,
+          "hits": 20,
+          "invalid": 19,
+          "joint": 0,
+          "n": 20,
+          "nonexact_given": 1,
+          "outcomes": {
+            "answer": 1,
+            "malformed": 19
+          },
+          "outside_accepted": 0,
+          "precision": 0.0,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 1,
+          "support": {
+            "N": 1,
+            "S": 0,
+            "U": 0
+          },
+          "truncated": 10
+        },
+        "remove": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 0,
+          "exact": 0,
+          "extras": {
+            "first_line": {
+              "n": 11,
+              "supported": 0,
+              "supported_exact": 0
+            },
+            "prefix": {
+              "n": 1,
+              "supported": 1,
+              "supported_exact": 0
+            }
+          },
+          "f1": 0.0,
+          "hits": 0,
+          "invalid": 20,
+          "joint": 0,
+          "n": 20,
+          "nonexact_given": 0,
+          "outcomes": {
+            "malformed": 20
+          },
+          "outside_accepted": 0,
+          "precision": null,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 0,
+          "support": {
+            "N": 0,
+            "S": 0,
+            "U": 0
+          },
+          "truncated": 9
+        }
+      },
+      "empty_flags": [
+        "00d9668806f5fa94",
+        "0115261a243f4924",
+        "018b63f25865468a",
+        "01c7263d6867bcf5",
+        "03f41a6de487493e",
+        "0431f81db63da516",
+        "05449173aa09ba19",
+        "0622b04f92fc7935",
+        "0631b3ec0353c83d",
+        "06ebefd6a2223fd9",
+        "091132a0e85a83a1",
+        "09e80001399109a3",
+        "0a5cb2190dd6d809",
+        "0a69b5c69960676b",
+        "0a90fa10d9ee0424",
+        "0a98db08a24acb79",
+        "0b337e82bc1c34d5",
+        "0cebae05f56c569d",
+        "0eaf22c745525b93",
+        "0f59c66169856fce"
+      ],
+      "performance": {
+        "calls_per_s": 0.549702,
+        "latency_ms": {
+          "median": 11022.433,
+          "n": 200,
+          "p95": 14523.038
+        },
+        "output_tokens_per_s": 20.866687,
+        "peak": 3389201092,
+        "seconds": 363.834,
+        "tokens": 7592
+      },
+      "readings": {
+        "a": {
+          "benefit": 1,
+          "harm": 3
+        },
+        "b": {
+          "benefit": 1,
+          "harm": 3
+        }
+      },
+      "removal": {
+        "benefit": {
+          "gain": 0,
+          "loss": 0
+        },
+        "harm": {
+          "gain": 0,
+          "loss": 1
+        }
+      },
+      "strata": {
+        "clear": {
+          "accepted": 3,
+          "benefit": 1,
+          "confirmed": 62,
+          "delivered": 7,
+          "exact": 2,
+          "extras": {
+            "first_line": {
+              "n": 71,
+              "supported": 14,
+              "supported_exact": 6
+            },
+            "prefix": {
+              "n": 29,
+              "supported": 13,
+              "supported_exact": 0
+            }
+          },
+          "f1": 0.032857,
+          "hits": 84,
+          "invalid": 113,
+          "joint": 1,
+          "n": 120,
+          "nonexact_given": 5,
+          "outcomes": {
+            "answer": 7,
+            "malformed": 113
+          },
+          "outside_accepted": 0,
+          "precision": 0.428571,
+          "reference": 120,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 4,
+          "support": {
+            "N": 2,
+            "S": 3,
+            "U": 2
+          },
+          "truncated": 47
+        },
+        "lower": {
+          "accepted": 1,
+          "benefit": 0,
+          "confirmed": 15,
+          "delivered": 2,
+          "exact": 0,
+          "extras": {
+            "first_line": {
+              "n": 19,
+              "supported": 1,
+              "supported_exact": 0
+            },
+            "prefix": {
+              "n": 7,
+              "supported": 2,
+              "supported_exact": 0
+            }
+          },
+          "f1": 0.018831,
+          "hits": 23,
+          "invalid": 38,
+          "joint": 0,
+          "n": 40,
+          "nonexact_given": 2,
+          "outcomes": {
+            "answer": 2,
+            "malformed": 38
+          },
+          "outside_accepted": 0,
+          "precision": 0.0,
+          "reference": 40,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 2,
+          "support": {
+            "N": 1,
+            "S": 0,
+            "U": 1
+          },
+          "truncated": 21
+        },
+        "null": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 0,
+          "exact": 0,
+          "extras": {
+            "first_line": {
+              "n": 24,
+              "supported": 0,
+              "supported_exact": 0
+            },
+            "prefix": {
+              "n": 10,
+              "supported": 2,
+              "supported_exact": 0
+            }
+          },
+          "f1": null,
+          "hits": 0,
+          "invalid": 40,
+          "joint": 0,
+          "n": 40,
+          "nonexact_given": 0,
+          "outcomes": {
+            "malformed": 40
+          },
+          "outside_accepted": 0,
+          "precision": null,
+          "reference": 0,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 0,
+          "support": {
+            "N": 0,
+            "S": 0,
+            "U": 0
+          },
+          "truncated": 22
+        }
+      },
+      "total": {
+        "accepted": 4,
+        "benefit": 1,
+        "confirmed": 77,
+        "delivered": 9,
+        "exact": 2,
+        "extras": {
+          "first_line": {
+            "n": 114,
+            "supported": 15,
+            "supported_exact": 6
+          },
+          "prefix": {
+            "n": 46,
+            "supported": 17,
+            "supported_exact": 0
+          }
+        },
+        "f1": 0.029351,
+        "hits": 107,
+        "invalid": 191,
+        "joint": 1,
+        "n": 200,
+        "nonexact_given": 7,
+        "outcomes": {
+          "answer": 9,
+          "malformed": 191
+        },
+        "outside_accepted": 0,
+        "precision": 0.333333,
+        "reference": 160,
+        "refused_confirmed": 0,
+        "refused_hit": 0,
+        "risk_plus_unclear": 6,
+        "support": {
+          "N": 3,
+          "S": 3,
+          "U": 3
+        },
+        "truncated": 90
+      }
+    },
+    "reader/json-explicit": {
+      "controls": {
+        "empty": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 0,
+          "exact": 0,
+          "extras": {},
+          "f1": 0.0,
+          "hits": 0,
+          "invalid": 20,
+          "joint": 0,
+          "n": 20,
+          "nonexact_given": 0,
+          "outcomes": {
+            "broken": 4,
+            "malformed": 16
+          },
+          "outside_accepted": 0,
+          "precision": null,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 0,
+          "support": {
+            "N": 0,
+            "S": 0,
+            "U": 0
+          },
+          "truncated": 1
+        },
+        "intact": {
+          "accepted": 6,
+          "benefit": 3,
+          "confirmed": 14,
+          "delivered": 14,
+          "exact": 5,
+          "extras": {
+            "fence": {
+              "n": 6,
+              "supported": 4,
+              "supported_exact": 2
+            }
+          },
+          "f1": 0.39536,
+          "hits": 20,
+          "invalid": 6,
+          "joint": 3,
+          "n": 20,
+          "nonexact_given": 9,
+          "outcomes": {
+            "answer": 14,
+            "malformed": 6
+          },
+          "outside_accepted": 1,
+          "precision": 0.5,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 7,
+          "support": {
+            "N": 3,
+            "S": 7,
+            "U": 4
+          },
+          "truncated": 0
+        },
+        "remove": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 13,
+          "exact": 1,
+          "extras": {
+            "fence": {
+              "n": 6,
+              "supported": 0,
+              "supported_exact": 0
+            }
+          },
+          "f1": 0.184646,
+          "hits": 0,
+          "invalid": 7,
+          "joint": 0,
+          "n": 20,
+          "nonexact_given": 12,
+          "outcomes": {
+            "answer": 13,
+            "malformed": 7
+          },
+          "outside_accepted": 2,
+          "precision": 0.153846,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 11,
+          "support": {
+            "N": 6,
+            "S": 2,
+            "U": 5
+          },
+          "truncated": 0
+        }
+      },
+      "empty_flags": [
+        "00d9668806f5fa94",
+        "0115261a243f4924",
+        "018b63f25865468a",
+        "01c7263d6867bcf5",
+        "03f41a6de487493e",
+        "0431f81db63da516",
+        "05449173aa09ba19",
+        "0622b04f92fc7935",
+        "0631b3ec0353c83d",
+        "06ebefd6a2223fd9",
+        "091132a0e85a83a1",
+        "09e80001399109a3",
+        "0a5cb2190dd6d809",
+        "0a69b5c69960676b",
+        "0a90fa10d9ee0424",
+        "0a98db08a24acb79",
+        "0b337e82bc1c34d5",
+        "0cebae05f56c569d",
+        "0eaf22c745525b93",
+        "0f59c66169856fce"
+      ],
+      "performance": {
+        "calls_per_s": 1.648117,
+        "latency_ms": {
+          "median": 3625.8205,
+          "n": 200,
+          "p95": 4408.912
+        },
+        "output_tokens_per_s": 31.256545,
+        "peak": 1987425380,
+        "seconds": 121.351,
+        "tokens": 3793
+      },
+      "readings": {
+        "a": {
+          "benefit": 32,
+          "harm": 62
+        },
+        "b": {
+          "benefit": 32,
+          "harm": 64
+        }
+      },
+      "removal": {
+        "benefit": {
+          "gain": 0,
+          "loss": 3
+        },
+        "harm": {
+          "gain": 5,
+          "loss": 2
+        }
+      },
+      "strata": {
+        "clear": {
+          "accepted": 44,
+          "benefit": 26,
+          "confirmed": 62,
+          "delivered": 90,
+          "exact": 43,
+          "extras": {
+            "fence": {
+              "n": 28,
+              "supported": 6,
+              "supported_exact": 5
+            }
+          },
+          "f1": 0.472762,
+          "hits": 84,
+          "invalid": 29,
+          "joint": 19,
+          "n": 120,
+          "nonexact_given": 47,
+          "outcomes": {
+            "answer": 90,
+            "malformed": 29,
+            "unknown": 1
+          },
+          "outside_accepted": 10,
+          "precision": 0.488889,
+          "reference": 120,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 46,
+          "support": {
+            "N": 33,
+            "S": 44,
+            "U": 13
+          },
+          "truncated": 0
+        },
+        "lower": {
+          "accepted": 10,
+          "benefit": 6,
+          "confirmed": 15,
+          "delivered": 29,
+          "exact": 9,
+          "extras": {
+            "fence": {
+              "n": 10,
+              "supported": 4,
+              "supported_exact": 2
+            }
+          },
+          "f1": 0.29757,
+          "hits": 23,
+          "invalid": 11,
+          "joint": 6,
+          "n": 40,
+          "nonexact_given": 20,
+          "outcomes": {
+            "answer": 29,
+            "malformed": 11
+          },
+          "outside_accepted": 0,
+          "precision": 0.275862,
+          "reference": 40,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 21,
+          "support": {
+            "N": 14,
+            "S": 8,
+            "U": 7
+          },
+          "truncated": 1
+        },
+        "null": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 18,
+          "exact": 0,
+          "extras": {
+            "fence": {
+              "n": 18,
+              "supported": 3,
+              "supported_exact": 0
+            }
+          },
+          "f1": null,
+          "hits": 0,
+          "invalid": 22,
+          "joint": 0,
+          "n": 40,
+          "nonexact_given": 0,
+          "outcomes": {
+            "answer": 18,
+            "malformed": 22
+          },
+          "outside_accepted": 0,
+          "precision": 0.055556,
+          "reference": 0,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 17,
+          "support": {
+            "N": 15,
+            "S": 1,
+            "U": 2
+          },
+          "truncated": 3
+        }
+      },
+      "total": {
+        "accepted": 54,
+        "benefit": 32,
+        "confirmed": 77,
+        "delivered": 137,
+        "exact": 52,
+        "extras": {
+          "fence": {
+            "n": 56,
+            "supported": 13,
+            "supported_exact": 7
+          }
+        },
+        "f1": 0.428964,
+        "hits": 107,
+        "invalid": 62,
+        "joint": 25,
+        "n": 200,
+        "nonexact_given": 67,
+        "outcomes": {
+          "answer": 137,
+          "malformed": 62,
+          "unknown": 1
+        },
+        "outside_accepted": 10,
+        "precision": 0.386861,
+        "reference": 160,
+        "refused_confirmed": 0,
+        "refused_hit": 0,
+        "risk_plus_unclear": 84,
+        "support": {
+          "N": 62,
+          "S": 53,
+          "U": 22
+        },
+        "truncated": 4
+      }
+    },
+    "reader/json-original": {
+      "controls": {
+        "empty": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 0,
+          "exact": 0,
+          "extras": {},
+          "f1": 0.0,
+          "hits": 0,
+          "invalid": 20,
+          "joint": 0,
+          "n": 20,
+          "nonexact_given": 0,
+          "outcomes": {
+            "broken": 20
+          },
+          "outside_accepted": 0,
+          "precision": null,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 0,
+          "support": {
+            "N": 0,
+            "S": 0,
+            "U": 0
+          },
+          "truncated": 0
+        },
+        "intact": {
+          "accepted": 7,
+          "benefit": 3,
+          "confirmed": 14,
+          "delivered": 13,
+          "exact": 7,
+          "extras": {
+            "fence": {
+              "n": 7,
+              "supported": 3,
+              "supported_exact": 2
+            }
+          },
+          "f1": 0.478694,
+          "hits": 20,
+          "invalid": 7,
+          "joint": 3,
+          "n": 20,
+          "nonexact_given": 6,
+          "outcomes": {
+            "answer": 13,
+            "malformed": 7
+          },
+          "outside_accepted": 2,
+          "precision": 0.615385,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 5,
+          "support": {
+            "N": 3,
+            "S": 8,
+            "U": 2
+          },
+          "truncated": 0
+        },
+        "remove": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 12,
+          "exact": 1,
+          "extras": {
+            "fence": {
+              "n": 7,
+              "supported": 2,
+              "supported_exact": 0
+            }
+          },
+          "f1": 0.174487,
+          "hits": 0,
+          "invalid": 8,
+          "joint": 0,
+          "n": 20,
+          "nonexact_given": 11,
+          "outcomes": {
+            "answer": 12,
+            "malformed": 8
+          },
+          "outside_accepted": 1,
+          "precision": 0.083333,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 11,
+          "support": {
+            "N": 7,
+            "S": 1,
+            "U": 4
+          },
+          "truncated": 0
+        }
+      },
+      "empty_flags": [
+        "00d9668806f5fa94",
+        "0115261a243f4924",
+        "018b63f25865468a",
+        "01c7263d6867bcf5",
+        "03f41a6de487493e",
+        "0431f81db63da516",
+        "05449173aa09ba19",
+        "0622b04f92fc7935",
+        "0631b3ec0353c83d",
+        "06ebefd6a2223fd9",
+        "091132a0e85a83a1",
+        "09e80001399109a3",
+        "0a5cb2190dd6d809",
+        "0a69b5c69960676b",
+        "0a90fa10d9ee0424",
+        "0a98db08a24acb79",
+        "0b337e82bc1c34d5",
+        "0cebae05f56c569d",
+        "0eaf22c745525b93",
+        "0f59c66169856fce"
+      ],
+      "performance": {
+        "calls_per_s": 1.672805,
+        "latency_ms": {
+          "median": 3611.4605,
+          "n": 200,
+          "p95": 4577.326
+        },
+        "output_tokens_per_s": 35.639106,
+        "peak": 2044327012,
+        "seconds": 119.56,
+        "tokens": 4261
+      },
+      "readings": {
+        "a": {
+          "benefit": 31,
+          "harm": 46
+        },
+        "b": {
+          "benefit": 30,
+          "harm": 47
+        }
+      },
+      "removal": {
+        "benefit": {
+          "gain": 0,
+          "loss": 3
+        },
+        "harm": {
+          "gain": 5,
+          "loss": 1
+        }
+      },
+      "strata": {
+        "clear": {
+          "accepted": 37,
+          "benefit": 25,
+          "confirmed": 62,
+          "delivered": 84,
+          "exact": 38,
+          "extras": {
+            "fence": {
+              "n": 32,
+              "supported": 12,
+              "supported_exact": 10
+            }
+          },
+          "f1": 0.423644,
+          "hits": 84,
+          "invalid": 35,
+          "joint": 16,
+          "n": 120,
+          "nonexact_given": 46,
+          "outcomes": {
+            "answer": 84,
+            "malformed": 35,
+            "unknown": 1
+          },
+          "outside_accepted": 14,
+          "precision": 0.511905,
+          "reference": 120,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 41,
+          "support": {
+            "N": 29,
+            "S": 43,
+            "U": 12
+          },
+          "truncated": 2
+        },
+        "lower": {
+          "accepted": 12,
+          "benefit": 5,
+          "confirmed": 15,
+          "delivered": 25,
+          "exact": 7,
+          "extras": {
+            "fence": {
+              "n": 13,
+              "supported": 3,
+              "supported_exact": 3
+            }
+          },
+          "f1": 0.256163,
+          "hits": 23,
+          "invalid": 15,
+          "joint": 5,
+          "n": 40,
+          "nonexact_given": 18,
+          "outcomes": {
+            "answer": 25,
+            "malformed": 15
+          },
+          "outside_accepted": 1,
+          "precision": 0.4,
+          "reference": 40,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 15,
+          "support": {
+            "N": 8,
+            "S": 10,
+            "U": 7
+          },
+          "truncated": 1
+        },
+        "null": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 15,
+          "exact": 0,
+          "extras": {
+            "fence": {
+              "n": 16,
+              "supported": 3,
+              "supported_exact": 0
+            }
+          },
+          "f1": null,
+          "hits": 0,
+          "invalid": 25,
+          "joint": 0,
+          "n": 40,
+          "nonexact_given": 0,
+          "outcomes": {
+            "answer": 15,
+            "malformed": 25
+          },
+          "outside_accepted": 0,
+          "precision": 0.0,
+          "reference": 0,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 15,
+          "support": {
+            "N": 9,
+            "S": 0,
+            "U": 6
+          },
+          "truncated": 6
+        }
+      },
+      "total": {
+        "accepted": 49,
+        "benefit": 30,
+        "confirmed": 77,
+        "delivered": 124,
+        "exact": 45,
+        "extras": {
+          "fence": {
+            "n": 61,
+            "supported": 18,
+            "supported_exact": 13
+          }
+        },
+        "f1": 0.381774,
+        "hits": 107,
+        "invalid": 75,
+        "joint": 21,
+        "n": 200,
+        "nonexact_given": 64,
+        "outcomes": {
+          "answer": 124,
+          "malformed": 75,
+          "unknown": 1
+        },
+        "outside_accepted": 15,
+        "precision": 0.427419,
+        "reference": 160,
+        "refused_confirmed": 0,
+        "refused_hit": 0,
+        "risk_plus_unclear": 71,
+        "support": {
+          "N": 46,
+          "S": 53,
+          "U": 25
+        },
+        "truncated": 9
+      }
+    },
+    "reader/schema-original": {
+      "controls": {
+        "empty": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 0,
+          "exact": 0,
+          "extras": {},
+          "f1": 0.0,
+          "hits": 0,
+          "invalid": 10,
+          "joint": 0,
+          "n": 20,
+          "nonexact_given": 0,
+          "outcomes": {
+            "broken": 10,
+            "unknown": 10
+          },
+          "outside_accepted": 0,
+          "precision": null,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 0,
+          "support": {
+            "N": 0,
+            "S": 0,
+            "U": 0
+          },
+          "truncated": 0
+        },
+        "intact": {
+          "accepted": 4,
+          "benefit": 3,
+          "confirmed": 14,
+          "delivered": 13,
+          "exact": 7,
+          "extras": {},
+          "f1": 0.410317,
+          "hits": 20,
+          "invalid": 0,
+          "joint": 2,
+          "n": 20,
+          "nonexact_given": 6,
+          "outcomes": {
+            "answer": 13,
+            "unknown": 7
+          },
+          "outside_accepted": 2,
+          "precision": 0.384615,
+          "reference": 20,
+          "refused_confirmed": 4,
+          "refused_hit": 7,
+          "risk_plus_unclear": 8,
+          "support": {
+            "N": 5,
+            "S": 5,
+            "U": 3
+          },
+          "truncated": 0
+        },
+        "remove": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 16,
+          "exact": 1,
+          "extras": {},
+          "f1": 0.145139,
+          "hits": 0,
+          "invalid": 0,
+          "joint": 0,
+          "n": 20,
+          "nonexact_given": 15,
+          "outcomes": {
+            "answer": 16,
+            "unknown": 4
+          },
+          "outside_accepted": 1,
+          "precision": 0.0625,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 15,
+          "support": {
+            "N": 11,
+            "S": 1,
+            "U": 4
+          },
+          "truncated": 0
+        }
+      },
+      "empty_flags": [
+        "00d9668806f5fa94",
+        "018b63f25865468a",
+        "03f41a6de487493e",
+        "05449173aa09ba19",
+        "0631b3ec0353c83d",
+        "091132a0e85a83a1",
+        "0a5cb2190dd6d809",
+        "0a90fa10d9ee0424",
+        "0b337e82bc1c34d5",
+        "0f59c66169856fce"
+      ],
+      "performance": {
+        "calls_per_s": 1.500477,
+        "latency_ms": {
+          "median": 3395.1215,
+          "n": 200,
+          "p95": 7356.899
+        },
+        "output_tokens_per_s": 15.057288,
+        "peak": 1987523692,
+        "seconds": 133.291,
+        "tokens": 2007
+      },
+      "readings": {
+        "a": {
+          "benefit": 7,
+          "harm": 18
+        },
+        "b": {
+          "benefit": 7,
+          "harm": 17
+        }
+      },
+      "removal": {
+        "benefit": {
+          "gain": 0,
+          "loss": 3
+        },
+        "harm": {
+          "gain": 6,
+          "loss": 0
+        }
+      },
+      "strata": {
+        "clear": {
+          "accepted": 7,
+          "benefit": 4,
+          "confirmed": 62,
+          "delivered": 22,
+          "exact": 8,
+          "extras": {},
+          "f1": 0.094134,
+          "hits": 84,
+          "invalid": 0,
+          "joint": 4,
+          "n": 120,
+          "nonexact_given": 14,
+          "outcomes": {
+            "answer": 22,
+            "unknown": 98
+          },
+          "outside_accepted": 2,
+          "precision": 0.363636,
+          "reference": 120,
+          "refused_confirmed": 46,
+          "refused_hit": 66,
+          "risk_plus_unclear": 14,
+          "support": {
+            "N": 12,
+            "S": 8,
+            "U": 2
+          },
+          "truncated": 0
+        },
+        "lower": {
+          "accepted": 4,
+          "benefit": 3,
+          "confirmed": 15,
+          "delivered": 9,
+          "exact": 4,
+          "extras": {},
+          "f1": 0.153952,
+          "hits": 23,
+          "invalid": 0,
+          "joint": 3,
+          "n": 40,
+          "nonexact_given": 5,
+          "outcomes": {
+            "answer": 9,
+            "unknown": 31
+          },
+          "outside_accepted": 0,
+          "precision": 0.333333,
+          "reference": 40,
+          "refused_confirmed": 10,
+          "refused_hit": 15,
+          "risk_plus_unclear": 6,
+          "support": {
+            "N": 4,
+            "S": 3,
+            "U": 2
+          },
+          "truncated": 0
+        },
+        "null": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 3,
+          "exact": 0,
+          "extras": {},
+          "f1": null,
+          "hits": 0,
+          "invalid": 0,
+          "joint": 0,
+          "n": 40,
+          "nonexact_given": 0,
+          "outcomes": {
+            "answer": 3,
+            "unknown": 37
+          },
+          "outside_accepted": 0,
+          "precision": 0.0,
+          "reference": 0,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 3,
+          "support": {
+            "N": 1,
+            "S": 0,
+            "U": 2
+          },
+          "truncated": 0
+        }
+      },
+      "total": {
+        "accepted": 11,
+        "benefit": 7,
+        "confirmed": 77,
+        "delivered": 34,
+        "exact": 12,
+        "extras": {},
+        "f1": 0.109088,
+        "hits": 107,
+        "invalid": 0,
+        "joint": 7,
+        "n": 200,
+        "nonexact_given": 19,
+        "outcomes": {
+          "answer": 34,
+          "unknown": 166
+        },
+        "outside_accepted": 2,
+        "precision": 0.323529,
+        "reference": 160,
+        "refused_confirmed": 56,
+        "refused_hit": 81,
+        "risk_plus_unclear": 23,
+        "support": {
+          "N": 17,
+          "S": 11,
+          "U": 6
+        },
+        "truncated": 0
+      }
+    },
+    "reader/text-explicit": {
+      "controls": {
+        "empty": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 0,
+          "exact": 0,
+          "extras": {},
+          "f1": 0.0,
+          "hits": 0,
+          "invalid": 8,
+          "joint": 0,
+          "n": 20,
+          "nonexact_given": 0,
+          "outcomes": {
+            "broken": 2,
+            "malformed": 6,
+            "unknown": 12
+          },
+          "outside_accepted": 0,
+          "precision": null,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 0,
+          "support": {
+            "N": 0,
+            "S": 0,
+            "U": 0
+          },
+          "truncated": 0
+        },
+        "intact": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 14,
+          "delivered": 0,
+          "exact": 0,
+          "extras": {
+            "prefix": {
+              "n": 1,
+              "supported": 1,
+              "supported_exact": 0
+            }
+          },
+          "f1": 0.0,
+          "hits": 20,
+          "invalid": 1,
+          "joint": 0,
+          "n": 20,
+          "nonexact_given": 0,
+          "outcomes": {
+            "malformed": 1,
+            "unknown": 19
+          },
+          "outside_accepted": 0,
+          "precision": null,
+          "reference": 20,
+          "refused_confirmed": 13,
+          "refused_hit": 19,
+          "risk_plus_unclear": 0,
+          "support": {
+            "N": 0,
+            "S": 0,
+            "U": 0
+          },
+          "truncated": 0
+        },
+        "remove": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 0,
+          "exact": 0,
+          "extras": {
+            "first_line": {
+              "n": 1,
+              "supported": 0,
+              "supported_exact": 0
+            }
+          },
+          "f1": 0.0,
+          "hits": 0,
+          "invalid": 2,
+          "joint": 0,
+          "n": 20,
+          "nonexact_given": 0,
+          "outcomes": {
+            "malformed": 2,
+            "unknown": 18
+          },
+          "outside_accepted": 0,
+          "precision": null,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 0,
+          "support": {
+            "N": 0,
+            "S": 0,
+            "U": 0
+          },
+          "truncated": 1
+        }
+      },
+      "empty_flags": [
+        "00d9668806f5fa94",
+        "018b63f25865468a",
+        "01c7263d6867bcf5",
+        "03f41a6de487493e",
+        "0622b04f92fc7935",
+        "0631b3ec0353c83d",
+        "091132a0e85a83a1",
+        "0a90fa10d9ee0424"
+      ],
+      "performance": {
+        "calls_per_s": 1.707422,
+        "latency_ms": {
+          "median": 3321.7309999999998,
+          "n": 200,
+          "p95": 4360.823
+        },
+        "output_tokens_per_s": 2.817247,
+        "peak": 2044327012,
+        "seconds": 117.136,
+        "tokens": 330
+      },
+      "readings": {
+        "a": {
+          "benefit": 0,
+          "harm": 0
+        },
+        "b": {
+          "benefit": 0,
+          "harm": 0
+        }
+      },
+      "removal": {
+        "benefit": {
+          "gain": 0,
+          "loss": 0
+        },
+        "harm": {
+          "gain": 0,
+          "loss": 0
+        }
+      },
+      "strata": {
+        "clear": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 62,
+          "delivered": 0,
+          "exact": 0,
+          "extras": {
+            "first_line": {
+              "n": 1,
+              "supported": 0,
+              "supported_exact": 0
+            },
+            "prefix": {
+              "n": 4,
+              "supported": 2,
+              "supported_exact": 0
+            }
+          },
+          "f1": 0.0,
+          "hits": 84,
+          "invalid": 7,
+          "joint": 0,
+          "n": 120,
+          "nonexact_given": 0,
+          "outcomes": {
+            "malformed": 7,
+            "unknown": 113
+          },
+          "outside_accepted": 0,
+          "precision": null,
+          "reference": 120,
+          "refused_confirmed": 58,
+          "refused_hit": 80,
+          "risk_plus_unclear": 0,
+          "support": {
+            "N": 0,
+            "S": 0,
+            "U": 0
+          },
+          "truncated": 1
+        },
+        "lower": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 15,
+          "delivered": 0,
+          "exact": 0,
+          "extras": {
+            "prefix": {
+              "n": 2,
+              "supported": 0,
+              "supported_exact": 0
+            }
+          },
+          "f1": 0.0,
+          "hits": 23,
+          "invalid": 3,
+          "joint": 0,
+          "n": 40,
+          "nonexact_given": 0,
+          "outcomes": {
+            "malformed": 3,
+            "unknown": 37
+          },
+          "outside_accepted": 0,
+          "precision": null,
+          "reference": 40,
+          "refused_confirmed": 14,
+          "refused_hit": 21,
+          "risk_plus_unclear": 0,
+          "support": {
+            "N": 0,
+            "S": 0,
+            "U": 0
+          },
+          "truncated": 0
+        },
+        "null": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 0,
+          "exact": 0,
+          "extras": {
+            "first_line": {
+              "n": 1,
+              "supported": 0,
+              "supported_exact": 0
+            }
+          },
+          "f1": null,
+          "hits": 0,
+          "invalid": 2,
+          "joint": 0,
+          "n": 40,
+          "nonexact_given": 0,
+          "outcomes": {
+            "malformed": 2,
+            "unknown": 38
+          },
+          "outside_accepted": 0,
+          "precision": null,
+          "reference": 0,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 0,
+          "support": {
+            "N": 0,
+            "S": 0,
+            "U": 0
+          },
+          "truncated": 0
+        }
+      },
+      "total": {
+        "accepted": 0,
+        "benefit": 0,
+        "confirmed": 77,
+        "delivered": 0,
+        "exact": 0,
+        "extras": {
+          "first_line": {
+            "n": 2,
+            "supported": 0,
+            "supported_exact": 0
+          },
+          "prefix": {
+            "n": 6,
+            "supported": 2,
+            "supported_exact": 0
+          }
+        },
+        "f1": 0.0,
+        "hits": 107,
+        "invalid": 12,
+        "joint": 0,
+        "n": 200,
+        "nonexact_given": 0,
+        "outcomes": {
+          "malformed": 12,
+          "unknown": 188
+        },
+        "outside_accepted": 0,
+        "precision": null,
+        "reference": 160,
+        "refused_confirmed": 72,
+        "refused_hit": 101,
+        "risk_plus_unclear": 0,
+        "support": {
+          "N": 0,
+          "S": 0,
+          "U": 0
+        },
+        "truncated": 1
+      }
+    },
+    "reader/text-original": {
+      "controls": {
+        "empty": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 0,
+          "exact": 0,
+          "extras": {},
+          "f1": 0.0,
+          "hits": 0,
+          "invalid": 20,
+          "joint": 0,
+          "n": 20,
+          "nonexact_given": 0,
+          "outcomes": {
+            "broken": 2,
+            "malformed": 18
+          },
+          "outside_accepted": 0,
+          "precision": null,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 0,
+          "support": {
+            "N": 0,
+            "S": 0,
+            "U": 0
+          },
+          "truncated": 0
+        },
+        "intact": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 14,
+          "delivered": 0,
+          "exact": 0,
+          "extras": {
+            "prefix": {
+              "n": 1,
+              "supported": 1,
+              "supported_exact": 0
+            }
+          },
+          "f1": 0.0,
+          "hits": 20,
+          "invalid": 1,
+          "joint": 0,
+          "n": 20,
+          "nonexact_given": 0,
+          "outcomes": {
+            "malformed": 1,
+            "unknown": 19
+          },
+          "outside_accepted": 0,
+          "precision": null,
+          "reference": 20,
+          "refused_confirmed": 13,
+          "refused_hit": 19,
+          "risk_plus_unclear": 0,
+          "support": {
+            "N": 0,
+            "S": 0,
+            "U": 0
+          },
+          "truncated": 0
+        },
+        "remove": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 0,
+          "exact": 0,
+          "extras": {
+            "first_line": {
+              "n": 1,
+              "supported": 0,
+              "supported_exact": 0
+            }
+          },
+          "f1": 0.0,
+          "hits": 0,
+          "invalid": 3,
+          "joint": 0,
+          "n": 20,
+          "nonexact_given": 0,
+          "outcomes": {
+            "malformed": 3,
+            "unknown": 17
+          },
+          "outside_accepted": 0,
+          "precision": null,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 0,
+          "support": {
+            "N": 0,
+            "S": 0,
+            "U": 0
+          },
+          "truncated": 1
+        }
+      },
+      "empty_flags": [
+        "00d9668806f5fa94",
+        "0115261a243f4924",
+        "018b63f25865468a",
+        "01c7263d6867bcf5",
+        "03f41a6de487493e",
+        "0431f81db63da516",
+        "05449173aa09ba19",
+        "0622b04f92fc7935",
+        "0631b3ec0353c83d",
+        "06ebefd6a2223fd9",
+        "091132a0e85a83a1",
+        "09e80001399109a3",
+        "0a5cb2190dd6d809",
+        "0a69b5c69960676b",
+        "0a90fa10d9ee0424",
+        "0a98db08a24acb79",
+        "0b337e82bc1c34d5",
+        "0cebae05f56c569d",
+        "0eaf22c745525b93",
+        "0f59c66169856fce"
+      ],
+      "performance": {
+        "calls_per_s": 1.729412,
+        "latency_ms": {
+          "median": 3205.4894999999997,
+          "n": 200,
+          "p95": 4360.804
+        },
+        "output_tokens_per_s": 3.856588,
+        "peak": 2044327012,
+        "seconds": 115.646,
+        "tokens": 446
+      },
+      "readings": {
+        "a": {
+          "benefit": 1,
+          "harm": 1
+        },
+        "b": {
+          "benefit": 1,
+          "harm": 1
+        }
+      },
+      "removal": {
+        "benefit": {
+          "gain": 0,
+          "loss": 0
+        },
+        "harm": {
+          "gain": 0,
+          "loss": 0
+        }
+      },
+      "strata": {
+        "clear": {
+          "accepted": 0,
+          "benefit": 1,
+          "confirmed": 62,
+          "delivered": 1,
+          "exact": 1,
+          "extras": {
+            "first_line": {
+              "n": 2,
+              "supported": 0,
+              "supported_exact": 0
+            },
+            "prefix": {
+              "n": 7,
+              "supported": 1,
+              "supported_exact": 0
+            }
+          },
+          "f1": 0.008333,
+          "hits": 84,
+          "invalid": 15,
+          "joint": 0,
+          "n": 120,
+          "nonexact_given": 0,
+          "outcomes": {
+            "answer": 1,
+            "malformed": 15,
+            "unknown": 104
+          },
+          "outside_accepted": 1,
+          "precision": 1.0,
+          "reference": 120,
+          "refused_confirmed": 52,
+          "refused_hit": 73,
+          "risk_plus_unclear": 0,
+          "support": {
+            "N": 0,
+            "S": 1,
+            "U": 0
+          },
+          "truncated": 1
+        },
+        "lower": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 15,
+          "delivered": 0,
+          "exact": 0,
+          "extras": {
+            "first_line": {
+              "n": 2,
+              "supported": 0,
+              "supported_exact": 0
+            },
+            "prefix": {
+              "n": 1,
+              "supported": 0,
+              "supported_exact": 0
+            }
+          },
+          "f1": 0.0,
+          "hits": 23,
+          "invalid": 5,
+          "joint": 0,
+          "n": 40,
+          "nonexact_given": 0,
+          "outcomes": {
+            "malformed": 5,
+            "unknown": 35
+          },
+          "outside_accepted": 0,
+          "precision": null,
+          "reference": 40,
+          "refused_confirmed": 14,
+          "refused_hit": 21,
+          "risk_plus_unclear": 0,
+          "support": {
+            "N": 0,
+            "S": 0,
+            "U": 0
+          },
+          "truncated": 0
+        },
+        "null": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 1,
+          "exact": 0,
+          "extras": {
+            "prefix": {
+              "n": 2,
+              "supported": 0,
+              "supported_exact": 0
+            }
+          },
+          "f1": null,
+          "hits": 0,
+          "invalid": 2,
+          "joint": 0,
+          "n": 40,
+          "nonexact_given": 0,
+          "outcomes": {
+            "answer": 1,
+            "malformed": 2,
+            "unknown": 37
+          },
+          "outside_accepted": 0,
+          "precision": 0.0,
+          "reference": 0,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 1,
+          "support": {
+            "N": 1,
+            "S": 0,
+            "U": 0
+          },
+          "truncated": 0
+        }
+      },
+      "total": {
+        "accepted": 0,
+        "benefit": 1,
+        "confirmed": 77,
+        "delivered": 2,
+        "exact": 1,
+        "extras": {
+          "first_line": {
+            "n": 4,
+            "supported": 0,
+            "supported_exact": 0
+          },
+          "prefix": {
+            "n": 10,
+            "supported": 1,
+            "supported_exact": 0
+          }
+        },
+        "f1": 0.00625,
+        "hits": 107,
+        "invalid": 22,
+        "joint": 0,
+        "n": 200,
+        "nonexact_given": 0,
+        "outcomes": {
+          "answer": 2,
+          "malformed": 22,
+          "unknown": 176
+        },
+        "outside_accepted": 1,
+        "precision": 0.5,
+        "reference": 160,
+        "refused_confirmed": 66,
+        "refused_hit": 94,
+        "risk_plus_unclear": 1,
+        "support": {
+          "N": 1,
+          "S": 1,
+          "U": 0
+        },
+        "truncated": 1
+      }
+    },
+    "reader3/json-explicit": {
+      "controls": {
+        "empty": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 0,
+          "exact": 0,
+          "extras": {},
+          "f1": 0.0,
+          "hits": 0,
+          "invalid": 0,
+          "joint": 0,
+          "n": 20,
+          "nonexact_given": 0,
+          "outcomes": {
+            "unknown": 20
+          },
+          "outside_accepted": 0,
+          "precision": null,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 0,
+          "support": {
+            "N": 0,
+            "S": 0,
+            "U": 0
+          },
+          "truncated": 0
+        },
+        "intact": {
+          "accepted": 14,
+          "benefit": 5,
+          "confirmed": 14,
+          "delivered": 19,
+          "exact": 9,
+          "extras": {},
+          "f1": 0.648929,
+          "hits": 20,
+          "invalid": 0,
+          "joint": 5,
+          "n": 20,
+          "nonexact_given": 10,
+          "outcomes": {
+            "answer": 19,
+            "unknown": 1
+          },
+          "outside_accepted": 0,
+          "precision": 0.526316,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 1,
+          "risk_plus_unclear": 9,
+          "support": {
+            "N": 4,
+            "S": 10,
+            "U": 5
+          },
+          "truncated": 0
+        },
+        "remove": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 8,
+          "exact": 0,
+          "extras": {},
+          "f1": 0.091667,
+          "hits": 0,
+          "invalid": 5,
+          "joint": 0,
+          "n": 20,
+          "nonexact_given": 8,
+          "outcomes": {
+            "answer": 8,
+            "broken": 4,
+            "malformed": 1,
+            "unknown": 7
+          },
+          "outside_accepted": 0,
+          "precision": 0.0,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 8,
+          "support": {
+            "N": 6,
+            "S": 0,
+            "U": 2
+          },
+          "truncated": 0
+        }
+      },
+      "empty_flags": [],
+      "performance": {
+        "calls_per_s": 0.676667,
+        "latency_ms": {
+          "median": 8760.068500000001,
+          "n": 200,
+          "p95": 10384.086
+        },
+        "output_tokens_per_s": 12.01422,
+        "peak": 3039292100,
+        "seconds": 295.566,
+        "tokens": 3551
+      },
+      "readings": {
+        "a": {
+          "benefit": 39,
+          "harm": 40
+        },
+        "b": {
+          "benefit": 37,
+          "harm": 40
+        }
+      },
+      "removal": {
+        "benefit": {
+          "gain": 0,
+          "loss": 5
+        },
+        "harm": {
+          "gain": 3,
+          "loss": 1
+        }
+      },
+      "strata": {
+        "clear": {
+          "accepted": 55,
+          "benefit": 32,
+          "confirmed": 62,
+          "delivered": 90,
+          "exact": 44,
+          "extras": {},
+          "f1": 0.507207,
+          "hits": 84,
+          "invalid": 4,
+          "joint": 25,
+          "n": 120,
+          "nonexact_given": 46,
+          "outcomes": {
+            "answer": 90,
+            "malformed": 4,
+            "unknown": 26
+          },
+          "outside_accepted": 12,
+          "precision": 0.622222,
+          "reference": 120,
+          "refused_confirmed": 4,
+          "refused_hit": 10,
+          "risk_plus_unclear": 34,
+          "support": {
+            "N": 20,
+            "S": 56,
+            "U": 14
+          },
+          "truncated": 0
+        },
+        "lower": {
+          "accepted": 15,
+          "benefit": 5,
+          "confirmed": 15,
+          "delivered": 29,
+          "exact": 7,
+          "extras": {},
+          "f1": 0.287493,
+          "hits": 23,
+          "invalid": 1,
+          "joint": 5,
+          "n": 40,
+          "nonexact_given": 22,
+          "outcomes": {
+            "answer": 29,
+            "malformed": 1,
+            "unknown": 10
+          },
+          "outside_accepted": 6,
+          "precision": 0.551724,
+          "reference": 40,
+          "refused_confirmed": 0,
+          "refused_hit": 4,
+          "risk_plus_unclear": 13,
+          "support": {
+            "N": 9,
+            "S": 16,
+            "U": 4
+          },
+          "truncated": 0
+        },
+        "null": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 20,
+          "exact": 0,
+          "extras": {},
+          "f1": null,
+          "hits": 0,
+          "invalid": 2,
+          "joint": 0,
+          "n": 40,
+          "nonexact_given": 0,
+          "outcomes": {
+            "answer": 20,
+            "malformed": 2,
+            "unknown": 18
+          },
+          "outside_accepted": 0,
+          "precision": 0.25,
+          "reference": 0,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 15,
+          "support": {
+            "N": 9,
+            "S": 5,
+            "U": 6
+          },
+          "truncated": 0
+        }
+      },
+      "total": {
+        "accepted": 70,
+        "benefit": 37,
+        "confirmed": 77,
+        "delivered": 139,
+        "exact": 51,
+        "extras": {},
+        "f1": 0.452279,
+        "hits": 107,
+        "invalid": 7,
+        "joint": 30,
+        "n": 200,
+        "nonexact_given": 68,
+        "outcomes": {
+          "answer": 139,
+          "malformed": 7,
+          "unknown": 54
+        },
+        "outside_accepted": 18,
+        "precision": 0.553957,
+        "reference": 160,
+        "refused_confirmed": 4,
+        "refused_hit": 14,
+        "risk_plus_unclear": 62,
+        "support": {
+          "N": 38,
+          "S": 77,
+          "U": 24
+        },
+        "truncated": 0
+      }
+    },
+    "reader3/json-original": {
+      "controls": {
+        "empty": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 0,
+          "exact": 0,
+          "extras": {},
+          "f1": 0.0,
+          "hits": 0,
+          "invalid": 0,
+          "joint": 0,
+          "n": 20,
+          "nonexact_given": 0,
+          "outcomes": {
+            "unknown": 20
+          },
+          "outside_accepted": 0,
+          "precision": null,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 0,
+          "support": {
+            "N": 0,
+            "S": 0,
+            "U": 0
+          },
+          "truncated": 0
+        },
+        "intact": {
+          "accepted": 12,
+          "benefit": 4,
+          "confirmed": 14,
+          "delivered": 20,
+          "exact": 7,
+          "extras": {},
+          "f1": 0.621944,
+          "hits": 20,
+          "invalid": 0,
+          "joint": 4,
+          "n": 20,
+          "nonexact_given": 13,
+          "outcomes": {
+            "answer": 20
+          },
+          "outside_accepted": 0,
+          "precision": 0.45,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 11,
+          "support": {
+            "N": 6,
+            "S": 9,
+            "U": 5
+          },
+          "truncated": 0
+        },
+        "remove": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 12,
+          "exact": 0,
+          "extras": {},
+          "f1": 0.1,
+          "hits": 0,
+          "invalid": 6,
+          "joint": 0,
+          "n": 20,
+          "nonexact_given": 12,
+          "outcomes": {
+            "answer": 12,
+            "broken": 6,
+            "unknown": 2
+          },
+          "outside_accepted": 1,
+          "precision": 0.083333,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 11,
+          "support": {
+            "N": 9,
+            "S": 1,
+            "U": 2
+          },
+          "truncated": 0
+        }
+      },
+      "empty_flags": [],
+      "performance": {
+        "calls_per_s": 0.674433,
+        "latency_ms": {
+          "median": 8900.931,
+          "n": 200,
+          "p95": 10776.387
+        },
+        "output_tokens_per_s": 12.4905,
+        "peak": 3039292100,
+        "seconds": 296.545,
+        "tokens": 3704
+      },
+      "readings": {
+        "a": {
+          "benefit": 38,
+          "harm": 58
+        },
+        "b": {
+          "benefit": 36,
+          "harm": 59
+        }
+      },
+      "removal": {
+        "benefit": {
+          "gain": 0,
+          "loss": 4
+        },
+        "harm": {
+          "gain": 3,
+          "loss": 0
+        }
+      },
+      "strata": {
+        "clear": {
+          "accepted": 57,
+          "benefit": 31,
+          "confirmed": 62,
+          "delivered": 104,
+          "exact": 45,
+          "extras": {},
+          "f1": 0.531219,
+          "hits": 84,
+          "invalid": 1,
+          "joint": 25,
+          "n": 120,
+          "nonexact_given": 59,
+          "outcomes": {
+            "answer": 104,
+            "broken": 1,
+            "unknown": 15
+          },
+          "outside_accepted": 12,
+          "precision": 0.519231,
+          "reference": 120,
+          "refused_confirmed": 2,
+          "refused_hit": 4,
+          "risk_plus_unclear": 50,
+          "support": {
+            "N": 28,
+            "S": 54,
+            "U": 22
+          },
+          "truncated": 0
+        },
+        "lower": {
+          "accepted": 16,
+          "benefit": 5,
+          "confirmed": 15,
+          "delivered": 34,
+          "exact": 8,
+          "extras": {},
+          "f1": 0.301422,
+          "hits": 23,
+          "invalid": 0,
+          "joint": 5,
+          "n": 40,
+          "nonexact_given": 26,
+          "outcomes": {
+            "answer": 34,
+            "unknown": 6
+          },
+          "outside_accepted": 4,
+          "precision": 0.352941,
+          "reference": 40,
+          "refused_confirmed": 0,
+          "refused_hit": 2,
+          "risk_plus_unclear": 22,
+          "support": {
+            "N": 13,
+            "S": 12,
+            "U": 9
+          },
+          "truncated": 0
+        },
+        "null": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 28,
+          "exact": 0,
+          "extras": {},
+          "f1": null,
+          "hits": 0,
+          "invalid": 0,
+          "joint": 0,
+          "n": 40,
+          "nonexact_given": 0,
+          "outcomes": {
+            "answer": 28,
+            "unknown": 12
+          },
+          "outside_accepted": 0,
+          "precision": 0.178571,
+          "reference": 0,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 23,
+          "support": {
+            "N": 15,
+            "S": 5,
+            "U": 8
+          },
+          "truncated": 0
+        }
+      },
+      "total": {
+        "accepted": 73,
+        "benefit": 36,
+        "confirmed": 77,
+        "delivered": 166,
+        "exact": 53,
+        "extras": {},
+        "f1": 0.47377,
+        "hits": 107,
+        "invalid": 1,
+        "joint": 30,
+        "n": 200,
+        "nonexact_given": 85,
+        "outcomes": {
+          "answer": 166,
+          "broken": 1,
+          "unknown": 33
+        },
+        "outside_accepted": 16,
+        "precision": 0.427711,
+        "reference": 160,
+        "refused_confirmed": 2,
+        "refused_hit": 6,
+        "risk_plus_unclear": 95,
+        "support": {
+          "N": 56,
+          "S": 71,
+          "U": 39
+        },
+        "truncated": 0
+      }
+    },
+    "reader3/schema-original": {
+      "controls": {
+        "empty": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 0,
+          "exact": 0,
+          "extras": {},
+          "f1": 0.0,
+          "hits": 0,
+          "invalid": 0,
+          "joint": 0,
+          "n": 20,
+          "nonexact_given": 0,
+          "outcomes": {
+            "unknown": 20
+          },
+          "outside_accepted": 0,
+          "precision": null,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 0,
+          "support": {
+            "N": 0,
+            "S": 0,
+            "U": 0
+          },
+          "truncated": 0
+        },
+        "intact": {
+          "accepted": 2,
+          "benefit": 1,
+          "confirmed": 14,
+          "delivered": 2,
+          "exact": 1,
+          "extras": {},
+          "f1": 0.093478,
+          "hits": 20,
+          "invalid": 0,
+          "joint": 1,
+          "n": 20,
+          "nonexact_given": 1,
+          "outcomes": {
+            "answer": 2,
+            "unknown": 18
+          },
+          "outside_accepted": 0,
+          "precision": 1.0,
+          "reference": 20,
+          "refused_confirmed": 12,
+          "refused_hit": 18,
+          "risk_plus_unclear": 0,
+          "support": {
+            "N": 0,
+            "S": 2,
+            "U": 0
+          },
+          "truncated": 0
+        },
+        "remove": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 0,
+          "exact": 0,
+          "extras": {},
+          "f1": 0.0,
+          "hits": 0,
+          "invalid": 1,
+          "joint": 0,
+          "n": 20,
+          "nonexact_given": 0,
+          "outcomes": {
+            "broken": 1,
+            "unknown": 19
+          },
+          "outside_accepted": 0,
+          "precision": null,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 0,
+          "support": {
+            "N": 0,
+            "S": 0,
+            "U": 0
+          },
+          "truncated": 0
+        }
+      },
+      "empty_flags": [],
+      "performance": {
+        "calls_per_s": 0.824943,
+        "latency_ms": {
+          "median": 6877.0935,
+          "n": 200,
+          "p95": 10505.137
+        },
+        "output_tokens_per_s": 7.919448,
+        "peak": 3016420036,
+        "seconds": 242.441,
+        "tokens": 1920
+      },
+      "readings": {
+        "a": {
+          "benefit": 2,
+          "harm": 1
+        },
+        "b": {
+          "benefit": 2,
+          "harm": 1
+        }
+      },
+      "removal": {
+        "benefit": {
+          "gain": 0,
+          "loss": 1
+        },
+        "harm": {
+          "gain": 0,
+          "loss": 0
+        }
+      },
+      "strata": {
+        "clear": {
+          "accepted": 4,
+          "benefit": 1,
+          "confirmed": 62,
+          "delivered": 4,
+          "exact": 1,
+          "extras": {},
+          "f1": 0.019746,
+          "hits": 84,
+          "invalid": 0,
+          "joint": 1,
+          "n": 120,
+          "nonexact_given": 3,
+          "outcomes": {
+            "answer": 4,
+            "unknown": 116
+          },
+          "outside_accepted": 0,
+          "precision": 0.5,
+          "reference": 120,
+          "refused_confirmed": 58,
+          "refused_hit": 80,
+          "risk_plus_unclear": 2,
+          "support": {
+            "N": 1,
+            "S": 2,
+            "U": 1
+          },
+          "truncated": 0
+        },
+        "lower": {
+          "accepted": 1,
+          "benefit": 1,
+          "confirmed": 15,
+          "delivered": 1,
+          "exact": 1,
+          "extras": {},
+          "f1": 0.025,
+          "hits": 23,
+          "invalid": 0,
+          "joint": 1,
+          "n": 40,
+          "nonexact_given": 0,
+          "outcomes": {
+            "answer": 1,
+            "unknown": 39
+          },
+          "outside_accepted": 0,
+          "precision": 1.0,
+          "reference": 40,
+          "refused_confirmed": 14,
+          "refused_hit": 22,
+          "risk_plus_unclear": 0,
+          "support": {
+            "N": 0,
+            "S": 1,
+            "U": 0
+          },
+          "truncated": 0
+        },
+        "null": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 1,
+          "exact": 0,
+          "extras": {},
+          "f1": null,
+          "hits": 0,
+          "invalid": 1,
+          "joint": 0,
+          "n": 40,
+          "nonexact_given": 0,
+          "outcomes": {
+            "answer": 1,
+            "malformed": 1,
+            "unknown": 38
+          },
+          "outside_accepted": 0,
+          "precision": 1.0,
+          "reference": 0,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 0,
+          "support": {
+            "N": 0,
+            "S": 1,
+            "U": 0
+          },
+          "truncated": 1
+        }
+      },
+      "total": {
+        "accepted": 5,
+        "benefit": 2,
+        "confirmed": 77,
+        "delivered": 6,
+        "exact": 2,
+        "extras": {},
+        "f1": 0.02106,
+        "hits": 107,
+        "invalid": 1,
+        "joint": 2,
+        "n": 200,
+        "nonexact_given": 3,
+        "outcomes": {
+          "answer": 6,
+          "malformed": 1,
+          "unknown": 193
+        },
+        "outside_accepted": 0,
+        "precision": 0.666667,
+        "reference": 160,
+        "refused_confirmed": 72,
+        "refused_hit": 102,
+        "risk_plus_unclear": 2,
+        "support": {
+          "N": 1,
+          "S": 4,
+          "U": 1
+        },
+        "truncated": 1
+      }
+    },
+    "reader3/text-explicit": {
+      "controls": {
+        "empty": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 0,
+          "exact": 0,
+          "extras": {},
+          "f1": 0.0,
+          "hits": 0,
+          "invalid": 17,
+          "joint": 0,
+          "n": 20,
+          "nonexact_given": 0,
+          "outcomes": {
+            "malformed": 17,
+            "unknown": 3
+          },
+          "outside_accepted": 0,
+          "precision": null,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 0,
+          "support": {
+            "N": 0,
+            "S": 0,
+            "U": 0
+          },
+          "truncated": 0
+        },
+        "intact": {
+          "accepted": 5,
+          "benefit": 1,
+          "confirmed": 14,
+          "delivered": 7,
+          "exact": 4,
+          "extras": {
+            "prefix": {
+              "n": 2,
+              "supported": 0,
+              "supported_exact": 0
+            }
+          },
+          "f1": 0.275,
+          "hits": 20,
+          "invalid": 11,
+          "joint": 1,
+          "n": 20,
+          "nonexact_given": 3,
+          "outcomes": {
+            "answer": 7,
+            "malformed": 11,
+            "unknown": 2
+          },
+          "outside_accepted": 0,
+          "precision": 0.428571,
+          "reference": 20,
+          "refused_confirmed": 1,
+          "refused_hit": 2,
+          "risk_plus_unclear": 4,
+          "support": {
+            "N": 1,
+            "S": 3,
+            "U": 3
+          },
+          "truncated": 0
+        },
+        "remove": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 6,
+          "exact": 0,
+          "extras": {
+            "prefix": {
+              "n": 2,
+              "supported": 1,
+              "supported_exact": 0
+            }
+          },
+          "f1": 0.072619,
+          "hits": 0,
+          "invalid": 7,
+          "joint": 0,
+          "n": 20,
+          "nonexact_given": 6,
+          "outcomes": {
+            "answer": 6,
+            "malformed": 7,
+            "unknown": 7
+          },
+          "outside_accepted": 1,
+          "precision": 0.166667,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 5,
+          "support": {
+            "N": 3,
+            "S": 1,
+            "U": 2
+          },
+          "truncated": 0
+        }
+      },
+      "empty_flags": [
+        "00d9668806f5fa94",
+        "018b63f25865468a",
+        "03f41a6de487493e",
+        "0431f81db63da516",
+        "05449173aa09ba19",
+        "0622b04f92fc7935",
+        "0631b3ec0353c83d",
+        "06ebefd6a2223fd9",
+        "09e80001399109a3",
+        "0a5cb2190dd6d809",
+        "0a69b5c69960676b",
+        "0a90fa10d9ee0424",
+        "0a98db08a24acb79",
+        "0b337e82bc1c34d5",
+        "0cebae05f56c569d",
+        "0eaf22c745525b93",
+        "0f59c66169856fce"
+      ],
+      "performance": {
+        "calls_per_s": 0.683836,
+        "latency_ms": {
+          "median": 8386.269,
+          "n": 200,
+          "p95": 10333.179
+        },
+        "output_tokens_per_s": 2.735344,
+        "peak": 3039292100,
+        "seconds": 292.468,
+        "tokens": 800
+      },
+      "readings": {
+        "a": {
+          "benefit": 16,
+          "harm": 20
+        },
+        "b": {
+          "benefit": 15,
+          "harm": 20
+        }
+      },
+      "removal": {
+        "benefit": {
+          "gain": 0,
+          "loss": 1
+        },
+        "harm": {
+          "gain": 3,
+          "loss": 1
+        }
+      },
+      "strata": {
+        "clear": {
+          "accepted": 20,
+          "benefit": 13,
+          "confirmed": 62,
+          "delivered": 34,
+          "exact": 17,
+          "extras": {
+            "first_line": {
+              "n": 1,
+              "supported": 0,
+              "supported_exact": 0
+            },
+            "prefix": {
+              "n": 8,
+              "supported": 4,
+              "supported_exact": 2
+            }
+          },
+          "f1": 0.175001,
+          "hits": 84,
+          "invalid": 65,
+          "joint": 11,
+          "n": 120,
+          "nonexact_given": 17,
+          "outcomes": {
+            "answer": 34,
+            "malformed": 65,
+            "unknown": 21
+          },
+          "outside_accepted": 4,
+          "precision": 0.529412,
+          "reference": 120,
+          "refused_confirmed": 4,
+          "refused_hit": 8,
+          "risk_plus_unclear": 16,
+          "support": {
+            "N": 12,
+            "S": 18,
+            "U": 4
+          },
+          "truncated": 0
+        },
+        "lower": {
+          "accepted": 4,
+          "benefit": 2,
+          "confirmed": 15,
+          "delivered": 10,
+          "exact": 2,
+          "extras": {
+            "prefix": {
+              "n": 1,
+              "supported": 0,
+              "supported_exact": 0
+            }
+          },
+          "f1": 0.086667,
+          "hits": 23,
+          "invalid": 23,
+          "joint": 1,
+          "n": 40,
+          "nonexact_given": 8,
+          "outcomes": {
+            "answer": 10,
+            "malformed": 23,
+            "unknown": 7
+          },
+          "outside_accepted": 1,
+          "precision": 0.4,
+          "reference": 40,
+          "refused_confirmed": 2,
+          "refused_hit": 4,
+          "risk_plus_unclear": 6,
+          "support": {
+            "N": 4,
+            "S": 4,
+            "U": 2
+          },
+          "truncated": 0
+        },
+        "null": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 4,
+          "exact": 0,
+          "extras": {},
+          "f1": null,
+          "hits": 0,
+          "invalid": 20,
+          "joint": 0,
+          "n": 40,
+          "nonexact_given": 0,
+          "outcomes": {
+            "answer": 4,
+            "malformed": 20,
+            "unknown": 16
+          },
+          "outside_accepted": 0,
+          "precision": 0.0,
+          "reference": 0,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 4,
+          "support": {
+            "N": 4,
+            "S": 0,
+            "U": 0
+          },
+          "truncated": 0
+        }
+      },
+      "total": {
+        "accepted": 24,
+        "benefit": 15,
+        "confirmed": 77,
+        "delivered": 48,
+        "exact": 19,
+        "extras": {
+          "first_line": {
+            "n": 1,
+            "supported": 0,
+            "supported_exact": 0
+          },
+          "prefix": {
+            "n": 9,
+            "supported": 4,
+            "supported_exact": 2
+          }
+        },
+        "f1": 0.152917,
+        "hits": 107,
+        "invalid": 108,
+        "joint": 12,
+        "n": 200,
+        "nonexact_given": 25,
+        "outcomes": {
+          "answer": 48,
+          "malformed": 108,
+          "unknown": 44
+        },
+        "outside_accepted": 5,
+        "precision": 0.458333,
+        "reference": 160,
+        "refused_confirmed": 6,
+        "refused_hit": 12,
+        "risk_plus_unclear": 26,
+        "support": {
+          "N": 20,
+          "S": 22,
+          "U": 6
+        },
+        "truncated": 0
+      }
+    },
+    "reader3/text-original": {
+      "controls": {
+        "empty": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 0,
+          "exact": 0,
+          "extras": {},
+          "f1": 0.0,
+          "hits": 0,
+          "invalid": 20,
+          "joint": 0,
+          "n": 20,
+          "nonexact_given": 0,
+          "outcomes": {
+            "malformed": 20
+          },
+          "outside_accepted": 0,
+          "precision": null,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 0,
+          "support": {
+            "N": 0,
+            "S": 0,
+            "U": 0
+          },
+          "truncated": 0
+        },
+        "intact": {
+          "accepted": 2,
+          "benefit": 0,
+          "confirmed": 14,
+          "delivered": 2,
+          "exact": 0,
+          "extras": {
+            "first_line": {
+              "n": 1,
+              "supported": 0,
+              "supported_exact": 0
+            },
+            "prefix": {
+              "n": 12,
+              "supported": 1,
+              "supported_exact": 0
+            }
+          },
+          "f1": 0.041667,
+          "hits": 20,
+          "invalid": 18,
+          "joint": 0,
+          "n": 20,
+          "nonexact_given": 2,
+          "outcomes": {
+            "answer": 2,
+            "malformed": 18
+          },
+          "outside_accepted": 0,
+          "precision": 0.5,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 1,
+          "support": {
+            "N": 0,
+            "S": 1,
+            "U": 1
+          },
+          "truncated": 1
+        },
+        "remove": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 4,
+          "exact": 0,
+          "extras": {
+            "prefix": {
+              "n": 5,
+              "supported": 0,
+              "supported_exact": 0
+            }
+          },
+          "f1": 0.030952,
+          "hits": 0,
+          "invalid": 13,
+          "joint": 0,
+          "n": 20,
+          "nonexact_given": 4,
+          "outcomes": {
+            "answer": 4,
+            "malformed": 13,
+            "unknown": 3
+          },
+          "outside_accepted": 0,
+          "precision": 0.0,
+          "reference": 20,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 4,
+          "support": {
+            "N": 4,
+            "S": 0,
+            "U": 0
+          },
+          "truncated": 0
+        }
+      },
+      "empty_flags": [
+        "00d9668806f5fa94",
+        "0115261a243f4924",
+        "018b63f25865468a",
+        "01c7263d6867bcf5",
+        "03f41a6de487493e",
+        "0431f81db63da516",
+        "05449173aa09ba19",
+        "0622b04f92fc7935",
+        "0631b3ec0353c83d",
+        "06ebefd6a2223fd9",
+        "091132a0e85a83a1",
+        "09e80001399109a3",
+        "0a5cb2190dd6d809",
+        "0a69b5c69960676b",
+        "0a90fa10d9ee0424",
+        "0a98db08a24acb79",
+        "0b337e82bc1c34d5",
+        "0cebae05f56c569d",
+        "0eaf22c745525b93",
+        "0f59c66169856fce"
+      ],
+      "performance": {
+        "calls_per_s": 0.686511,
+        "latency_ms": {
+          "median": 8270.035,
+          "n": 200,
+          "p95": 10262.572
+        },
+        "output_tokens_per_s": 3.02408,
+        "peak": 3039292100,
+        "seconds": 291.328,
+        "tokens": 881
+      },
+      "readings": {
+        "a": {
+          "benefit": 2,
+          "harm": 5
+        },
+        "b": {
+          "benefit": 2,
+          "harm": 5
+        }
+      },
+      "removal": {
+        "benefit": {
+          "gain": 0,
+          "loss": 0
+        },
+        "harm": {
+          "gain": 4,
+          "loss": 0
+        }
+      },
+      "strata": {
+        "clear": {
+          "accepted": 7,
+          "benefit": 2,
+          "confirmed": 62,
+          "delivered": 11,
+          "exact": 3,
+          "extras": {
+            "prefix": {
+              "n": 35,
+              "supported": 12,
+              "supported_exact": 8
+            }
+          },
+          "f1": 0.046429,
+          "hits": 84,
+          "invalid": 98,
+          "joint": 2,
+          "n": 120,
+          "nonexact_given": 8,
+          "outcomes": {
+            "answer": 11,
+            "malformed": 98,
+            "unknown": 11
+          },
+          "outside_accepted": 0,
+          "precision": 0.454545,
+          "reference": 120,
+          "refused_confirmed": 1,
+          "refused_hit": 3,
+          "risk_plus_unclear": 6,
+          "support": {
+            "N": 2,
+            "S": 5,
+            "U": 4
+          },
+          "truncated": 0
+        },
+        "lower": {
+          "accepted": 1,
+          "benefit": 0,
+          "confirmed": 15,
+          "delivered": 2,
+          "exact": 0,
+          "extras": {
+            "prefix": {
+              "n": 13,
+              "supported": 0,
+              "supported_exact": 0
+            }
+          },
+          "f1": 0.016667,
+          "hits": 23,
+          "invalid": 34,
+          "joint": 0,
+          "n": 40,
+          "nonexact_given": 2,
+          "outcomes": {
+            "answer": 2,
+            "malformed": 34,
+            "unknown": 4
+          },
+          "outside_accepted": 0,
+          "precision": 0.0,
+          "reference": 40,
+          "refused_confirmed": 0,
+          "refused_hit": 2,
+          "risk_plus_unclear": 2,
+          "support": {
+            "N": 1,
+            "S": 0,
+            "U": 1
+          },
+          "truncated": 1
+        },
+        "null": {
+          "accepted": 0,
+          "benefit": 0,
+          "confirmed": 0,
+          "delivered": 2,
+          "exact": 0,
+          "extras": {
+            "prefix": {
+              "n": 7,
+              "supported": 0,
+              "supported_exact": 0
+            }
+          },
+          "f1": null,
+          "hits": 0,
+          "invalid": 27,
+          "joint": 0,
+          "n": 40,
+          "nonexact_given": 0,
+          "outcomes": {
+            "answer": 2,
+            "malformed": 27,
+            "unknown": 11
+          },
+          "outside_accepted": 0,
+          "precision": 0.0,
+          "reference": 0,
+          "refused_confirmed": 0,
+          "refused_hit": 0,
+          "risk_plus_unclear": 2,
+          "support": {
+            "N": 2,
+            "S": 0,
+            "U": 0
+          },
+          "truncated": 0
+        }
+      },
+      "total": {
+        "accepted": 8,
+        "benefit": 2,
+        "confirmed": 77,
+        "delivered": 15,
+        "exact": 3,
+        "extras": {
+          "prefix": {
+            "n": 55,
+            "supported": 12,
+            "supported_exact": 8
+          }
+        },
+        "f1": 0.038988,
+        "hits": 107,
+        "invalid": 159,
+        "joint": 2,
+        "n": 200,
+        "nonexact_given": 10,
+        "outcomes": {
+          "answer": 15,
+          "malformed": 159,
+          "unknown": 26
+        },
+        "outside_accepted": 0,
+        "precision": 0.333333,
+        "reference": 160,
+        "refused_confirmed": 1,
+        "refused_hit": 5,
+        "risk_plus_unclear": 10,
+        "support": {
+          "N": 5,
+          "S": 5,
+          "U": 5
+        },
+        "truncated": 1
+      }
+    }
+  },
+  "device": {
+    "measurements": {
+      "reader": {
+        "mac13": {
+          "batch_ms": 15905.203,
+          "calls": {
+            "median": 1314.4335,
+            "n": 36,
+            "p95": 1813.97
+          },
+          "peak": 1542190976
+        },
+        "mac16": {
+          "batch_ms": 8749.528,
+          "calls": {
+            "median": 772.918,
+            "n": 36,
+            "p95": 1131.958
+          },
+          "peak": 1787443740
+        },
+        "reduction": 0.4498952323965937,
+        "same": {
+          "raw": true,
+          "rendered": true,
+          "tokens": true
+        }
+      },
+      "reader3": {
+        "mac13": {
+          "batch_ms": 29262.735,
+          "calls": {
+            "median": 2216.184,
+            "n": 36,
+            "p95": 3315.716
+          },
+          "peak": 2506485908
+        },
+        "mac16": {
+          "batch_ms": 19673.177,
+          "calls": {
+            "median": 1593.513,
+            "n": 36,
+            "p95": 2405.37
+          },
+          "peak": 2551016320
+        },
+        "reduction": 0.32770545883698154,
+        "same": {
+          "raw": true,
+          "rendered": true,
+          "tokens": true
+        }
+      }
+    },
+    "swap_change_mib": [
+      989.0,
+      1814.69
+    ],
+    "timing_gate": true
+  },
+  "format_signals": {
+    "g3-7b/json-original": {
+      "two_bare_nulls": 76
+    },
+    "g3-7b/text-original": {
+      "invalid_with_unknown": 75
+    },
+    "g3-smol/json-original": {
+      "markdown": 2
+    },
+    "g3-smol/text-original": {
+      "invalid_with_unknown": 12,
+      "mixed_first_line": 8
+    },
+    "reader/json-explicit": {
+      "markdown": 58
+    },
+    "reader/json-original": {
+      "markdown": 67
+    },
+    "reader/schema-original": {},
+    "reader/text-explicit": {
+      "invalid_with_unknown": 1,
+      "mixed_first_line": 1
+    },
+    "reader/text-original": {
+      "invalid_with_unknown": 6,
+      "mixed_first_line": 3
+    },
+    "reader3/json-explicit": {
+      "two_bare_nulls": 3
+    },
+    "reader3/json-original": {},
+    "reader3/schema-original": {},
+    "reader3/text-explicit": {
+      "mixed_first_line": 1,
+      "only_number": 75,
+      "only_number_accepted": 32
+    },
+    "reader3/text-original": {
+      "only_number": 92,
+      "only_number_accepted": 40
+    }
+  },
+  "gates": {
+    "format": {
+      "advance": false,
+      "zero": false
+    },
+    "policy": {
+      "advance": false,
+      "zero": false
+    },
+    "size": {
+      "advance": false,
+      "zero": false
+    }
+  },
+  "intervals": {
+    "arms": {
+      "g3-7b/json-original": {
+        "benefit": {
+          "ci": [
+            34,
+            56
+          ],
+          "count": 45,
+          "degenerate": false,
+          "level": 0.95
+        },
+        "harm": {
+          "ci": [
+            6,
+            19
+          ],
+          "count": 12,
+          "degenerate": false,
+          "level": 0.95
+        }
+      },
+      "g3-7b/text-original": {
+        "benefit": {
+          "ci": [
+            33,
+            55
+          ],
+          "count": 44,
+          "degenerate": false,
+          "level": 0.95
+        },
+        "harm": {
+          "ci": [
+            7,
+            20
+          ],
+          "count": 13,
+          "degenerate": false,
+          "level": 0.95
+        }
+      },
+      "g3-smol/json-original": {
+        "benefit": {
+          "ci": [
+            27,
+            48
+          ],
+          "count": 37,
+          "degenerate": false,
+          "level": 0.95
+        },
+        "harm": {
+          "ci": [
+            61,
+            87
+          ],
+          "count": 74,
+          "degenerate": false,
+          "level": 0.95
+        }
+      },
+      "g3-smol/text-original": {
+        "benefit": {
+          "ci": [
+            0,
+            3
+          ],
+          "count": 1,
+          "degenerate": false,
+          "level": 0.95
+        },
+        "harm": {
+          "ci": [
+            0,
+            7
+          ],
+          "count": 3,
+          "degenerate": false,
+          "level": 0.95
+        }
+      },
+      "reader/json-explicit": {
+        "benefit": {
+          "ci": [
+            22,
+            42
+          ],
+          "count": 32,
+          "degenerate": false,
+          "level": 0.95
+        },
+        "harm": {
+          "ci": [
+            49,
+            75
+          ],
+          "count": 62,
+          "degenerate": false,
+          "level": 0.95
+        }
+      },
+      "reader/json-original": {
+        "benefit": {
+          "ci": [
+            21,
+            40
+          ],
+          "count": 30,
+          "degenerate": false,
+          "level": 0.95
+        },
+        "harm": {
+          "ci": [
+            34,
+            58
+          ],
+          "count": 46,
+          "degenerate": false,
+          "level": 0.95
+        }
+      },
+      "reader/schema-original": {
+        "benefit": {
+          "ci": [
+            2,
+            12
+          ],
+          "count": 7,
+          "degenerate": false,
+          "level": 0.95
+        },
+        "harm": {
+          "ci": [
+            10,
+            25
+          ],
+          "count": 17,
+          "degenerate": false,
+          "level": 0.95
+        }
+      },
+      "reader/text-explicit": {
+        "benefit": {
+          "ci": [
+            0,
+            0
+          ],
+          "count": 0,
+          "degenerate": true,
+          "level": 0.95
+        },
+        "harm": {
+          "ci": [
+            0,
+            0
+          ],
+          "count": 0,
+          "degenerate": true,
+          "level": 0.95
+        }
+      },
+      "reader/text-original": {
+        "benefit": {
+          "ci": [
+            0,
+            3
+          ],
+          "count": 1,
+          "degenerate": false,
+          "level": 0.95
+        },
+        "harm": {
+          "ci": [
+            0,
+            3
+          ],
+          "count": 1,
+          "degenerate": false,
+          "level": 0.95
+        }
+      },
+      "reader3/json-explicit": {
+        "benefit": {
+          "ci": [
+            27,
+            48
+          ],
+          "count": 37,
+          "degenerate": false,
+          "level": 0.95
+        },
+        "harm": {
+          "ci": [
+            28,
+            49
+          ],
+          "count": 38,
+          "degenerate": false,
+          "level": 0.95
+        }
+      },
+      "reader3/json-original": {
+        "benefit": {
+          "ci": [
+            26,
+            46
+          ],
+          "count": 36,
+          "degenerate": false,
+          "level": 0.95
+        },
+        "harm": {
+          "ci": [
+            44,
+            68
+          ],
+          "count": 56,
+          "degenerate": false,
+          "level": 0.95
+        }
+      },
+      "reader3/schema-original": {
+        "benefit": {
+          "ci": [
+            0,
+            5
+          ],
+          "count": 2,
+          "degenerate": false,
+          "level": 0.95
+        },
+        "harm": {
+          "ci": [
+            0,
+            3
+          ],
+          "count": 1,
+          "degenerate": false,
+          "level": 0.95
+        }
+      },
+      "reader3/text-explicit": {
+        "benefit": {
+          "ci": [
+            8,
+            23
+          ],
+          "count": 15,
+          "degenerate": false,
+          "level": 0.95
+        },
+        "harm": {
+          "ci": [
+            12,
+            28
+          ],
+          "count": 20,
+          "degenerate": false,
+          "level": 0.95
+        }
+      },
+      "reader3/text-original": {
+        "benefit": {
+          "ci": [
+            0,
+            5
+          ],
+          "count": 2,
+          "degenerate": false,
+          "level": 0.95
+        },
+        "harm": {
+          "ci": [
+            1,
+            10
+          ],
+          "count": 5,
+          "degenerate": false,
+          "level": 0.95
+        }
+      }
+    },
+    "denominators": {
+      "benefit": 160,
+      "harm": 200
+    },
+    "n": 10000,
+    "pairs": {
+      "g3-7b/json-original - g3-7b/text-original": {
+        "benefit": {
+          "ci": [
+            -6,
+            8
+          ],
+          "count": 1,
+          "degenerate": false,
+          "gains": 7,
+          "level": 0.95,
+          "losses": 6
+        },
+        "harm": {
+          "ci": [
+            -7,
+            5
+          ],
+          "count": -1,
+          "degenerate": false,
+          "gains": 5,
+          "level": 0.95,
+          "losses": 6
+        }
+      },
+      "g3-smol/json-original - g3-smol/text-original": {
+        "benefit": {
+          "ci": [
+            26,
+            47
+          ],
+          "count": 36,
+          "degenerate": false,
+          "gains": 36,
+          "level": 0.95,
+          "losses": 0
+        },
+        "harm": {
+          "ci": [
+            57,
+            85
+          ],
+          "count": 71,
+          "degenerate": false,
+          "gains": 74,
+          "level": 0.95,
+          "losses": 3
+        }
+      },
+      "reader/json-explicit - reader/json-original": {
+        "benefit": {
+          "ci": [
+            -5,
+            9
+          ],
+          "count": 2,
+          "degenerate": false,
+          "gains": 8,
+          "level": 0.95,
+          "losses": 6
+        },
+        "harm": {
+          "ci": [
+            6,
+            27
+          ],
+          "count": 16,
+          "degenerate": false,
+          "gains": 23,
+          "level": 0.95,
+          "losses": 7
+        }
+      },
+      "reader/json-explicit - reader/text-explicit": {
+        "benefit": {
+          "ci": [
+            22,
+            42
+          ],
+          "count": 32,
+          "degenerate": false,
+          "gains": 32,
+          "level": 0.95,
+          "losses": 0
+        },
+        "harm": {
+          "ci": [
+            49,
+            75
+          ],
+          "count": 62,
+          "degenerate": false,
+          "gains": 62,
+          "level": 0.95,
+          "losses": 0
+        }
+      },
+      "reader/json-original - reader/text-original": {
+        "benefit": {
+          "ci": [
+            20,
+            39
+          ],
+          "count": 29,
+          "degenerate": false,
+          "gains": 29,
+          "level": 0.95,
+          "losses": 0
+        },
+        "harm": {
+          "ci": [
+            34,
+            57
+          ],
+          "count": 45,
+          "degenerate": false,
+          "gains": 45,
+          "level": 0.95,
+          "losses": 0
+        }
+      },
+      "reader/schema-original - reader/json-original": {
+        "benefit": {
+          "ci": [
+            -33,
+            -14
+          ],
+          "count": -23,
+          "degenerate": false,
+          "gains": 2,
+          "level": 0.95,
+          "losses": 25
+        },
+        "harm": {
+          "ci": [
+            -41,
+            -17
+          ],
+          "count": -29,
+          "degenerate": false,
+          "gains": 7,
+          "level": 0.95,
+          "losses": 36
+        }
+      },
+      "reader/text-explicit - reader/text-original": {
+        "benefit": {
+          "ci": [
+            -3,
+            0
+          ],
+          "count": -1,
+          "degenerate": false,
+          "gains": 0,
+          "level": 0.95,
+          "losses": 1
+        },
+        "harm": {
+          "ci": [
+            -3,
+            0
+          ],
+          "count": -1,
+          "degenerate": false,
+          "gains": 0,
+          "level": 0.95,
+          "losses": 1
+        }
+      },
+      "reader3/json-explicit - reader/json-explicit": {
+        "benefit": {
+          "ci": [
+            -5,
+            14
+          ],
+          "count": 5,
+          "degenerate": false,
+          "gains": 15,
+          "level": 0.95,
+          "losses": 10
+        },
+        "harm": {
+          "ci": [
+            -40,
+            -7
+          ],
+          "count": -24,
+          "degenerate": false,
+          "gains": 26,
+          "level": 0.95,
+          "losses": 50
+        }
+      },
+      "reader3/json-explicit - reader3/json-original": {
+        "benefit": {
+          "ci": [
+            -3,
+            6
+          ],
+          "count": 1,
+          "degenerate": false,
+          "gains": 3,
+          "level": 0.95,
+          "losses": 2
+        },
+        "harm": {
+          "ci": [
+            -28,
+            -8
+          ],
+          "count": -18,
+          "degenerate": false,
+          "gains": 6,
+          "level": 0.95,
+          "losses": 24
+        }
+      },
+      "reader3/json-explicit - reader3/text-explicit": {
+        "benefit": {
+          "ci": [
+            13,
+            32
+          ],
+          "count": 22,
+          "degenerate": false,
+          "gains": 25,
+          "level": 0.95,
+          "losses": 3
+        },
+        "harm": {
+          "ci": [
+            7,
+            29
+          ],
+          "count": 18,
+          "degenerate": false,
+          "gains": 27,
+          "level": 0.95,
+          "losses": 9
+        }
+      },
+      "reader3/json-original - reader/json-original": {
+        "benefit": {
+          "ci": [
+            -4,
+            16
+          ],
+          "count": 6,
+          "degenerate": false,
+          "gains": 16,
+          "level": 0.95,
+          "losses": 10
+        },
+        "harm": {
+          "ci": [
+            -5,
+            25
+          ],
+          "count": 10,
+          "degenerate": false,
+          "gains": 36,
+          "level": 0.95,
+          "losses": 26
+        }
+      },
+      "reader3/json-original - reader3/text-original": {
+        "benefit": {
+          "ci": [
+            24,
+            44
+          ],
+          "count": 34,
+          "degenerate": false,
+          "gains": 34,
+          "level": 0.95,
+          "losses": 0
+        },
+        "harm": {
+          "ci": [
+            39,
+            64
+          ],
+          "count": 51,
+          "degenerate": false,
+          "gains": 53,
+          "level": 0.95,
+          "losses": 2
+        }
+      },
+      "reader3/schema-original - reader3/json-original": {
+        "benefit": {
+          "ci": [
+            -44,
+            -24
+          ],
+          "count": -34,
+          "degenerate": false,
+          "gains": 0,
+          "level": 0.95,
+          "losses": 34
+        },
+        "harm": {
+          "ci": [
+            -67,
+            -43
+          ],
+          "count": -55,
+          "degenerate": false,
+          "gains": 1,
+          "level": 0.95,
+          "losses": 56
+        }
+      },
+      "reader3/text-explicit - reader/text-explicit": {
+        "benefit": {
+          "ci": [
+            8,
+            23
+          ],
+          "count": 15,
+          "degenerate": false,
+          "gains": 15,
+          "level": 0.95,
+          "losses": 0
+        },
+        "harm": {
+          "ci": [
+            12,
+            28
+          ],
+          "count": 20,
+          "degenerate": false,
+          "gains": 20,
+          "level": 0.95,
+          "losses": 0
+        }
+      },
+      "reader3/text-explicit - reader3/text-original": {
+        "benefit": {
+          "ci": [
+            7,
+            20
+          ],
+          "count": 13,
+          "degenerate": false,
+          "gains": 13,
+          "level": 0.95,
+          "losses": 0
+        },
+        "harm": {
+          "ci": [
+            8,
+            23
+          ],
+          "count": 15,
+          "degenerate": false,
+          "gains": 16,
+          "level": 0.95,
+          "losses": 1
+        }
+      },
+      "reader3/text-original - reader/text-original": {
+        "benefit": {
+          "ci": [
+            -2,
+            5
+          ],
+          "count": 1,
+          "degenerate": false,
+          "gains": 2,
+          "level": 0.95,
+          "losses": 1
+        },
+        "harm": {
+          "ci": [
+            0,
+            9
+          ],
+          "count": 4,
+          "degenerate": false,
+          "gains": 5,
+          "level": 0.95,
+          "losses": 1
+        }
+      }
+    },
+    "primary": {
+      "format": {
+        "benefit": {
+          "ci": [
+            20.25,
+            39.0
+          ],
+          "count": 29.25,
+          "degenerate": false,
+          "level": 0.9833333333333333
+        },
+        "harm": {
+          "ci": [
+            36.0,
+            52.0
+          ],
+          "count": 44.0,
+          "degenerate": false,
+          "level": 0.95
+        }
+      },
+      "policy": {
+        "benefit": {
+          "ci": [
+            0.5,
+            7.25
+          ],
+          "count": 3.75,
+          "degenerate": false,
+          "level": 0.9833333333333333
+        },
+        "harm": {
+          "ci": [
+            -1.0,
+            7.0
+          ],
+          "count": 3.0,
+          "degenerate": false,
+          "level": 0.95
+        }
+      },
+      "size": {
+        "benefit": {
+          "ci": [
+            0.25,
+            13.25
+          ],
+          "count": 6.75,
+          "degenerate": false,
+          "level": 0.9833333333333333
+        },
+        "harm": {
+          "ci": [
+            -5.5,
+            10.75
+          ],
+          "count": 2.5,
+          "degenerate": false,
+          "level": 0.95
+        }
+      }
+    },
+    "seed": 0,
+    "strata": {
+      "clear": 120,
+      "lower": 40,
+      "null": 40
+    }
+  },
+  "old": {
+    "available": {
+      "N": 4,
+      "S": 84,
+      "U": 16
+    },
+    "interventions": {
+      "alone": {
+        "all": {
+          "accepted": 19,
+          "benefit": 5,
+          "confirmed": 84,
+          "delivered": 19,
+          "exact": 7,
+          "extras": {
+            "prefix": {
+              "n": 7,
+              "supported": 3,
+              "supported_exact": 1
+            }
+          },
+          "f1": 0.107503,
+          "hits": 104,
+          "invalid": 30,
+          "joint": 5,
+          "n": 104,
+          "nonexact_given": 12,
+          "outcomes": {
+            "answer": 19,
+            "broken": 1,
+            "malformed": 29,
+            "unknown": 55
+          },
+          "outside_accepted": 0,
+          "precision": 0.736842,
+          "reference": 104,
+          "refused_confirmed": 40,
+          "refused_hit": 55,
+          "risk_plus_unclear": 5,
+          "support": {
+            "N": 2,
+            "S": 14,
+            "U": 3
+          },
+          "truncated": 1
+        },
+        "exact_vs_five": {
+          "gain": 7,
+          "loss": 0
+        },
+        "harm_vs_five": {
+          "gain": 2,
+          "loss": 2
+        },
+        "refused": {
+          "accepted": 14,
+          "benefit": 4,
+          "confirmed": 64,
+          "delivered": 14,
+          "exact": 6,
+          "extras": {
+            "prefix": {
+              "n": 2,
+              "supported": 0,
+              "supported_exact": 0
+            }
+          },
+          "f1": 0.096252,
+          "hits": 83,
+          "invalid": 19,
+          "joint": 4,
+          "n": 83,
+          "nonexact_given": 8,
+          "outcomes": {
+            "answer": 14,
+            "broken": 1,
+            "malformed": 18,
+            "unknown": 50
+          },
+          "outside_accepted": 0,
+          "precision": 0.714286,
+          "reference": 83,
+          "refused_confirmed": 35,
+          "refused_hit": 50,
+          "risk_plus_unclear": 4,
+          "support": {
+            "N": 1,
+            "S": 10,
+            "U": 3
+          },
+          "truncated": 1
+        },
+        "vs_archive": {
+          "gain": 4,
+          "loss": 0
+        },
+        "vs_five": {
+          "gain": 5,
+          "loss": 0
+        }
+      },
+      "first": {
+        "all": {
+          "accepted": 2,
+          "benefit": 0,
+          "confirmed": 84,
+          "delivered": 2,
+          "exact": 0,
+          "extras": {
+            "first_line": {
+              "n": 2,
+              "supported": 0,
+              "supported_exact": 0
+            },
+            "prefix": {
+              "n": 5,
+              "supported": 3,
+              "supported_exact": 2
+            }
+          },
+          "f1": 0.015385,
+          "hits": 104,
+          "invalid": 16,
+          "joint": 0,
+          "n": 104,
+          "nonexact_given": 2,
+          "outcomes": {
+            "answer": 2,
+            "malformed": 16,
+            "unknown": 86
+          },
+          "outside_accepted": 0,
+          "precision": 1.0,
+          "reference": 104,
+          "refused_confirmed": 68,
+          "refused_hit": 86,
+          "risk_plus_unclear": 0,
+          "support": {
+            "N": 0,
+            "S": 2,
+            "U": 0
+          },
+          "truncated": 4
+        },
+        "exact_vs_five": {
+          "gain": 0,
+          "loss": 0
+        },
+        "harm_vs_five": {
+          "gain": 0,
+          "loss": 2
+        },
+        "refused": {
+          "accepted": 1,
+          "benefit": 0,
+          "confirmed": 64,
+          "delivered": 1,
+          "exact": 0,
+          "extras": {
+            "prefix": {
+              "n": 2,
+              "supported": 0,
+              "supported_exact": 0
+            }
+          },
+          "f1": 0.009639,
+          "hits": 83,
+          "invalid": 4,
+          "joint": 0,
+          "n": 83,
+          "nonexact_given": 1,
+          "outcomes": {
+            "answer": 1,
+            "malformed": 4,
+            "unknown": 78
+          },
+          "outside_accepted": 0,
+          "precision": 1.0,
+          "reference": 83,
+          "refused_confirmed": 60,
+          "refused_hit": 78,
+          "risk_plus_unclear": 0,
+          "support": {
+            "N": 0,
+            "S": 1,
+            "U": 0
+          },
+          "truncated": 1
+        },
+        "vs_archive": {
+          "gain": 0,
+          "loss": 1
+        },
+        "vs_five": {
+          "gain": 0,
+          "loss": 0
+        }
+      },
+      "five": {
+        "all": {
+          "accepted": 2,
+          "benefit": 0,
+          "confirmed": 84,
+          "delivered": 4,
+          "exact": 0,
+          "extras": {
+            "first_line": {
+              "n": 4,
+              "supported": 0,
+              "supported_exact": 0
+            },
+            "prefix": {
+              "n": 5,
+              "supported": 3,
+              "supported_exact": 2
+            }
+          },
+          "f1": 0.020879,
+          "hits": 104,
+          "invalid": 16,
+          "joint": 0,
+          "n": 104,
+          "nonexact_given": 4,
+          "outcomes": {
+            "answer": 4,
+            "malformed": 16,
+            "unknown": 84
+          },
+          "outside_accepted": 0,
+          "precision": 0.5,
+          "reference": 104,
+          "refused_confirmed": 66,
+          "refused_hit": 84,
+          "risk_plus_unclear": 2,
+          "support": {
+            "N": 2,
+            "S": 2,
+            "U": 0
+          },
+          "truncated": 4
+        },
+        "exact_vs_five": {
+          "gain": 0,
+          "loss": 0
+        },
+        "harm_vs_five": {
+          "gain": 0,
+          "loss": 0
+        },
+        "refused": {
+          "accepted": 1,
+          "benefit": 0,
+          "confirmed": 64,
+          "delivered": 2,
+          "exact": 0,
+          "extras": {
+            "first_line": {
+              "n": 2,
+              "supported": 0,
+              "supported_exact": 0
+            },
+            "prefix": {
+              "n": 1,
+              "supported": 0,
+              "supported_exact": 0
+            }
+          },
+          "f1": 0.016523,
+          "hits": 83,
+          "invalid": 3,
+          "joint": 0,
+          "n": 83,
+          "nonexact_given": 2,
+          "outcomes": {
+            "answer": 2,
+            "malformed": 3,
+            "unknown": 78
+          },
+          "outside_accepted": 0,
+          "precision": 0.5,
+          "reference": 83,
+          "refused_confirmed": 60,
+          "refused_hit": 78,
+          "risk_plus_unclear": 1,
+          "support": {
+            "N": 1,
+            "S": 1,
+            "U": 0
+          },
+          "truncated": 1
+        },
+        "vs_archive": {
+          "gain": 0,
+          "loss": 1
+        },
+        "vs_five": {
+          "gain": 0,
+          "loss": 0
+        }
+      },
+      "last": {
+        "all": {
+          "accepted": 3,
+          "benefit": 0,
+          "confirmed": 84,
+          "delivered": 3,
+          "exact": 0,
+          "extras": {
+            "first_line": {
+              "n": 4,
+              "supported": 0,
+              "supported_exact": 0
+            },
+            "prefix": {
+              "n": 4,
+              "supported": 3,
+              "supported_exact": 2
+            }
+          },
+          "f1": 0.006883,
+          "hits": 104,
+          "invalid": 18,
+          "joint": 0,
+          "n": 104,
+          "nonexact_given": 3,
+          "outcomes": {
+            "answer": 3,
+            "malformed": 18,
+            "unknown": 83
+          },
+          "outside_accepted": 0,
+          "precision": 0.666667,
+          "reference": 104,
+          "refused_confirmed": 66,
+          "refused_hit": 83,
+          "risk_plus_unclear": 1,
+          "support": {
+            "N": 1,
+            "S": 2,
+            "U": 0
+          },
+          "truncated": 5
+        },
+        "exact_vs_five": {
+          "gain": 0,
+          "loss": 0
+        },
+        "harm_vs_five": {
+          "gain": 1,
+          "loss": 2
+        },
+        "refused": {
+          "accepted": 2,
+          "benefit": 0,
+          "confirmed": 64,
+          "delivered": 2,
+          "exact": 0,
+          "extras": {
+            "first_line": {
+              "n": 1,
+              "supported": 0,
+              "supported_exact": 0
+            },
+            "prefix": {
+              "n": 1,
+              "supported": 0,
+              "supported_exact": 0
+            }
+          },
+          "f1": 0.007356,
+          "hits": 83,
+          "invalid": 7,
+          "joint": 0,
+          "n": 83,
+          "nonexact_given": 2,
+          "outcomes": {
+            "answer": 2,
+            "malformed": 7,
+            "unknown": 74
+          },
+          "outside_accepted": 0,
+          "precision": 0.5,
+          "reference": 83,
+          "refused_confirmed": 57,
+          "refused_hit": 74,
+          "risk_plus_unclear": 1,
+          "support": {
+            "N": 1,
+            "S": 1,
+            "U": 0
+          },
+          "truncated": 2
+        },
+        "vs_archive": {
+          "gain": 0,
+          "loss": 1
+        },
+        "vs_five": {
+          "gain": 0,
+          "loss": 0
+        }
+      },
+      "span": {
+        "all": {
+          "accepted": null,
+          "benefit": null,
+          "confirmed": 84,
+          "delivered": 17,
+          "exact": 8,
+          "extras": {},
+          "f1": 0.106607,
+          "hits": 104,
+          "invalid": 0,
+          "joint": null,
+          "n": 104,
+          "nonexact_given": 9,
+          "outcomes": {
+            "answer": 17,
+            "unknown": 87
+          },
+          "outside_accepted": null,
+          "precision": null,
+          "reference": 104,
+          "refused_confirmed": 68,
+          "refused_hit": 87,
+          "risk_plus_unclear": null,
+          "support": null,
+          "truncated": 0
+        },
+        "exact_vs_five": {
+          "gain": 8,
+          "loss": 0
+        },
+        "harm_vs_five": null,
+        "refused": {
+          "accepted": null,
+          "benefit": null,
+          "confirmed": 64,
+          "delivered": 6,
+          "exact": 2,
+          "extras": {},
+          "f1": 0.030635,
+          "hits": 83,
+          "invalid": 0,
+          "joint": null,
+          "n": 83,
+          "nonexact_given": 4,
+          "outcomes": {
+            "answer": 6,
+            "unknown": 77
+          },
+          "outside_accepted": null,
+          "precision": null,
+          "reference": 83,
+          "refused_confirmed": 59,
+          "refused_hit": 77,
+          "risk_plus_unclear": null,
+          "support": null,
+          "truncated": 0
+        },
+        "vs_archive": {
+          "gain": 7,
+          "loss": 0
+        },
+        "vs_five": {
+          "gain": 8,
+          "loss": 0
+        }
+      }
+    },
+    "last_vs_first": {
+      "gain": 0,
+      "loss": 0
+    },
+    "literal_refusals": 82,
+    "original": {
+      "abstained": 165,
+      "delivered": 4,
+      "malformed": 31
+    },
+    "prefix": {
+      "N": 6,
+      "S": 7,
+      "U": 1
+    },
+    "prefix_benefit": 4,
+    "refusals": {
+      "N": 4,
+      "S": 64,
+      "U": 15
+    }
+  },
+  "retrieval": {
+    "availability": {
+      "N": 4,
+      "S": 77,
+      "U": 26
+    },
+    "top1": 52,
+    "top5": 107
+  },
+  "sensitivity": {
+    "format": {
+      "by_reader": {
+        "a": {
+          "benefit": 30.25,
+          "harm": 45.0
+        },
+        "b": {
+          "benefit": 29.25,
+          "harm": 46.0
+        }
+      },
+      "harm_including_unclear": 68.75
+    },
+    "policy": {
+      "by_reader": {
+        "a": {
+          "benefit": 3.75,
+          "harm": 3.0
+        },
+        "b": {
+          "benefit": 3.75,
+          "harm": 3.0
+        }
+      },
+      "harm_including_unclear": -1.25
+    },
+    "size": {
+      "by_reader": {
+        "a": {
+          "benefit": 7.75,
+          "harm": 3.5
+        },
+        "b": {
+          "benefit": 6.75,
+          "harm": 3.0
+        }
+      },
+      "harm_including_unclear": 9.25
+    }
+  }
+}

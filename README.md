@@ -44,3 +44,5 @@ The [original RAG study](ARCHIVE.md) explored citation errors and refusals using
 The [real-question pilot](results/nq_pilot/REPORT.md) checks whether the selected paragraph actually supports a proposed answer. It compares two ways to choose a citation across 20 Natural Questions articles. [Replay the pilot offline](results/nq_pilot/README.md).
 
 The [200-question follow-up](results/nq_200/REPORT.md) runs retrieval and generation end to end. It records how often a usable citation reaches a separate verifier and what that check costs in lost answers. [Replay the comparison](results/nq_200/README.md).
+
+The [generation study](results/nq_generation/REPORT.md) compares four readers on 200 new Natural Questions queries. It separates refusals, formatting failures and citations that do not support the answer. [All 14 conditions](results/nq_generation/TABLES.md) · [Offline replay](results/nq_generation/README.md).

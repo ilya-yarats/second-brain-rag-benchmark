@@ -51,6 +51,7 @@ class Format(unittest.TestCase):
                                   ("x [1]\nMore", "text", "first_line"),
                                   ('{"answer":2002,"source":1}', "json", "numeric"),
                                   ('{"answer":"x","source":1} more', "json", "object"),
+                                  ('```json\n{"answer":"x","source":1}\n```', "json", "fence"),
                                   ('{"answer":true,"source":1}', "json", None)):
             self.assertEqual(inspection(raw, form, {1})[0], result)
         q, ranks, docs = inputs(OUT)
@@ -106,6 +107,23 @@ class Protocol(unittest.TestCase):
                 self.assertLess(len(v["displayed"]), len(before))
                 self.assertEqual(v["displayed"], [(i, p) for i, p in before
                                                   if not location(docs[p], refs[k])])
+
+    def test_removed_hits_and_uncited_spans(self):
+        fresh = load(OUT/"key.json")
+        k = next(k for k, ref in fresh.items() if ref["answer"])
+        old = load(OLD/"key.json")
+        j = next(k for k, ref in old.items() if ref["answer"])
+        empty = dict(status="unknown", candidate=None, extra=None, pid=None, code=None, stop="stop")
+        decisions = {f"reader/{kind}/text-original/{k}": empty for kind in ("empty", "remove", "intact")}
+        decisions[f"diagnostic/old/span/{j}"] = dict(empty, status="answer", candidate=old[j]["answer"])
+        hits = {OUT: {k: (1, "id")}, OLD: {j: (1, "id")}}
+        e, r, i, span = evidence_rows(hits, decisions, {"id": dict(consensus="S")})
+        self.assertEqual(tally([e, r])["hits"], 0)
+        self.assertEqual(tally([e, r])["refused_confirmed"], 0)
+        self.assertEqual(tally([i])["refused_confirmed"], 1)
+        self.assertEqual(tally([span])["exact"], 1)
+        self.assertIsNone(tally([span])["support"])
+        self.assertIsNone(tally([span])["benefit"])
 
     def test_design_lock(self):
         locked = load(OUT/"design.json")

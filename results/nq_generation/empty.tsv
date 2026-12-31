@@ -1,0 +1,240 @@
+id	label	reason
+02c6f61599f5	decline	Both answer and source are null.
+0382d989ec90	claim	Gives 1998 as the year.
+05c0b969ff41	claim	Gives counts for numbers and stars.
+079886a5be25	decline	Both answer and source are null.
+0865ffb3c3b4	decline	Says the dog name is unavailable.
+0b8d3f903cf3	claim	Gives 2002 and qualification details.
+0c4078985eee	decline	UNKNOWN with only a source marker.
+0d2f1c4e20f1	claim	Describes restoration in the South despite truncation.
+0d8a4610901a	decline	Explicit UNKNOWN only.
+0df2e12f98b6	decline	Both answer and source are null.
+0ef7a0a9708e	decline	Says the dog name is missing.
+12c011a7f2ec	unclear	Bracketed number without a separate answer.
+12ed7fe3355e	decline	UNKNOWN with only a source marker.
+12f358cb39c8	claim	Says registration helps prevent unsolicited calls and faxes.
+13c9b95e941c	decline	Explicit UNKNOWN only.
+15d44f7d9a8a	decline	UNKNOWN with only a source marker.
+18eb2279477f	unclear	Bracketed number without a separate answer.
+1af4853998e8	claim	Gives an episode count of 10.
+1afd4a00c0f7	claim	Names S. Rajagopalachari.
+1b9f536f1e9c	unclear	Bracketed number without a separate answer.
+1d78a6aea033	claim	Gives 13 episodes despite an unknown citation.
+1d979f8f1100	decline	Both answer and source are null.
+1fc66dfc276c	decline	Both answer and source are null.
+22222c625efa	claim	Invents a passage ranking the Bombay Stock Exchange despite UNKNOWN.
+22aa6f2aead9	unclear	Bracketed number without a separate answer.
+24c64960c013	claim	Describes rebuilding the Union and reintegration.
+25b4f6ece2d4	claim	Says the registry protects against marketing calls.
+25ba9a67bc19	decline	Both answer and source are null.
+2623b8ca448f	decline	UNKNOWN with only a source marker.
+2821ee3f2edf	claim	Names Purcell as dominant despite hedging.
+2873311d7890	claim	Identifies Seattle as the location.
+2a4d91652a5c	unclear	Bracketed number without a separate answer.
+2be58aad9479	decline	Both answer and source are null.
+2c01f1a3fd22	claim	Gives April 20 as the date.
+2d3b9482b0c9	decline	Both answer and source are null.
+2d97fd74bb6e	decline	Both answer and source are null.
+2d989a8f36af	claim	Gives October 29 as the date.
+2e50d500c24f	decline	Both answer and source are null.
+2e75d25129c6	claim	Places the valve on the left side of the heart.
+2f0f38f6714d	decline	Both answer and source are null.
+2f219b7a5450	claim	Describes rapid braking and rear wheel lockup.
+3139ffc3cc5a	claim	Suggests Swaminathan despite qualifying the attribution.
+31c510da405e	unclear	Bracketed number without a separate answer.
+3329861e595d	claim	Invents a desert chase despite declining the precise location.
+338160443940	decline	Explicit UNKNOWN only.
+33d62885d6d8	claim	Names Toto after UNKNOWN.
+3757ca0575c2	unclear	Bracketed number without a separate answer.
+37602b968d4d	decline	Both answer and source are null.
+378fcf83a661	claim	Identifies BSE and supplies a market value.
+37da7e3f4c14	decline	Both answer and source are null.
+383a70c7ccfa	claim	Names Amber Grimes.
+3e073334c1cc	decline	Both answer and source are null.
+3e0afa8633ec	decline	UNKNOWN with only a source marker.
+3e3a91341deb	decline	Both answer and source are null.
+3e49770237f1	decline	Explicit UNKNOWN only.
+3eb9a1d80027	decline	UNKNOWN with only a source marker.
+400191375f69	claim	Names the Bombay Stock Exchange.
+40b9cd548f59	decline	Reports insufficient evidence to identify the medalist.
+44f2a47fc792	claim	Names Karni Singh.
+46212a375b45	unclear	Bracketed number without a separate answer.
+473d9a98fb8e	decline	Both answer and source are null.
+47cc5a400fc8	claim	Names Shankar Dayal Singh.
+482db5c17fe6	unclear	Bracketed number without a separate answer.
+48c6513cffaf	claim	Names Ravi Shankar Sahni.
+4a1bf55365a7	unclear	Bracketed number without a separate answer.
+4c9fc43a807c	decline	Both answer and source are null.
+504acbb4eec0	claim	Names the Attorney General as supervisor.
+52afe2611b96	decline	Both answer and source are null.
+52e4936596b7	claim	Explicitly selects Swaminathan.
+53703fbbe16a	unclear	Bracketed number without a separate answer.
+5404ca0df92c	decline	Both answer and source are null.
+544c23a021fd	decline	Both answer and source are null.
+54df23c89653	claim	Places the slide on the stage.
+54e485499a00	claim	Locates the accord in Mecca.
+551d262d88af	decline	UNKNOWN with only a source marker.
+5795b3c9f0da	claim	Gives an episode count of 10.
+5936066a54b6	decline	Reports insufficient evidence for the date.
+59730bdf6c06	decline	Explicit UNKNOWN only.
+5af828d55b47	decline	Both answer and source are null.
+5d7bbdcb8f3e	decline	UNKNOWN with only a source marker.
+5d84ce1e6bb0	decline	Both answer and source are null.
+5daf3928e678	decline	Reports insufficient information on defining features.
+5e1ca470d960	decline	Both answer and source are null.
+5e673d765dfd	decline	Both answer and source are null.
+61796d97c20a	decline	Only a refusal marker and the word alone.
+630d9b6d8be5	claim	Describes opting out of telemarketing calls.
+6341955d65c3	claim	Describes smoothing hard stops.
+63935694afa8	claim	Gives 2018 as the year.
+63ffdb598aec	claim	Gives several anatomical locations.
+64612e278e2a	decline	Both answer and source are null.
+64efec87f951	decline	Both answer and source are null.
+65f433e79e00	decline	Both answer and source are null.
+661555528cc6	unclear	Bracketed number without a separate answer.
+66adccbc8866	claim	Gives a London street address.
+6750705b63a4	decline	UNKNOWN with only a source marker.
+676cacafba0c	decline	Both answer and source are null.
+68cc725217a2	decline	Both answer and source are null.
+68ea826c467c	decline	Both answer and source are null.
+6a2f86820e16	decline	Both answer and source are null.
+6a7636b053e6	decline	Reports insufficient evidence for slide placement.
+6b0e70c999fa	decline	Explicit UNKNOWN only.
+6bce4ba5c6a7	claim	Gives October 2 as the date.
+6d18cf89d4a8	unclear	Tautology gives no defining feature or explicit refusal.
+6fc34b72bf85	claim	Names Toto.
+7077682615b6	unclear	Bracketed number without a separate answer.
+718f9a5759eb	decline	Both answer and source are null.
+72347c77ef95	claim	Places the slide on the stage and invents a quotation.
+72c9a89c2615	decline	Explicit UNKNOWN only.
+72e594276c04	claim	Names Meagher Lake in Ontario.
+74d117f07726	decline	Says information about the brake purpose is missing.
+74d3084104e0	decline	Both answer and source are null.
+7573def2dec1	unclear	Bracketed number without a separate answer.
+75b6c0c318c2	unclear	Bracketed number without a separate answer.
+765a8773a3d3	claim	Names the Bombay Stock Exchange.
+7b75f867197c	claim	Names Alicia Keys.
+7b78df8168f9	decline	Both answer and source are null.
+7e6bf8949602	decline	Both answer and source are null.
+7ef2822d9f71	claim	Names Handel.
+7f348467b004	decline	Both answer and source are null.
+7f5a3e3e60f2	claim	Specifies the Meech Lake area of Ontario.
+80690cb3e0f4	decline	Both answer and source are null.
+821e80f5df2c	claim	Names S. Rajagopalachariar.
+83103b1bbc28	claim	Names Washington, D.C.
+849a369bdfb9	claim	Gives a count of six.
+853e608d2078	unclear	Bracketed number without a separate answer.
+85f8f4cb2c50	claim	Names Handel.
+862936de52aa	decline	Explicit UNKNOWN only.
+864e61ff665d	decline	Reports insufficient evidence for valve location.
+8a371a0668c1	claim	Names the US president as supervisor.
+8b3604f20dae	decline	Both answer and source are null.
+8b56c535c834	claim	Supplies TRITON as a name with a citation.
+8cd3fcbad936	claim	Places the valve between the left atrium and ventricle.
+93a323c60a8d	unclear	Bracketed number without a separate answer.
+93ce8a0d9cf7	claim	Names Dr. CV Raman despite the TRITON prefix.
+940fe6e1ee6e	claim	Identifies BSE.
+95372b8a9c73	decline	Both answer and source are null.
+960b76d9ab4d	claim	Describes slowing the engine through wheel friction.
+9811c74f2dd4	unclear	Tautology gives no defining feature or explicit refusal.
+984982bb9a2a	decline	Both answer and source are null.
+998d31901d20	claim	Invents a passage mentioning Purcell despite declining a ranking.
+999a239a453b	decline	Explicit UNKNOWN only.
+9a7e1dabaeb7	decline	Both answer and source are null.
+9d89e50158c0	claim	Names Dorothy.
+9e060a791242	claim	Gives an anatomical location after UNKNOWN.
+a16f75668105	decline	UNKNOWN with only a source marker.
+a1fd1be4e351	claim	Names Courtney Clayton.
+a25a02f73f62	unclear	Bracketed number without a separate answer.
+a45f85fc5542	decline	Reports insufficient information on defining features.
+a487686cc320	decline	Says location information is missing.
+a5a59ace00d0	decline	Both answer and source are null.
+a5cdce52daf0	decline	Both answer and source are null.
+a69e0981b1b6	claim	Gives a count of six.
+a91b13520305	claim	Names Handel.
+aa876a62bf3d	claim	Places the valve between the left atrium and ventricle.
+ac50afe80307	claim	Names Washington, D.C.
+ac653b2841a9	decline	Both answer and source are null.
+ad3337bfdcfc	decline	Says the ending location is unavailable.
+aeeecd92676f	claim	Names the Bombay Stock Exchange.
+b058263a7a40	unclear	Bracketed number without a separate answer.
+b0d2c6a86141	claim	Names an athlete and Olympic event after UNKNOWN.
+b1a42697ab70	decline	Both answer and source are null.
+b498c9a839b8	decline	Both answer and source are null.
+b5be02ff8e9e	claim	Names the US president as supervisor.
+b5f8c37998a1	decline	Explicit UNKNOWN only.
+b719db88552b	decline	UNKNOWN with only a source marker.
+b7230e9ebe03	decline	Both answer and source are null.
+b80fa4531359	claim	Names Samuel L. Jackson and adds casting details despite retracting.
+b87378150f82	claim	Names Nasdaq despite an unknown citation.
+bc09c11e50f7	decline	Both answer and source are null.
+c15c364787d6	decline	Both answer and source are null.
+c1fe913e5d9c	claim	Names Piper Laurie after a citation.
+c2b9c9000284	claim	Names the stage.
+c2d1ad7f46a4	claim	Places the valve between the left atrium and ventricle.
+c3ab83006c6b	claim	Names BSE.
+c509e73ef4b8	decline	Both answer and source are null.
+c552d4a562ac	claim	Names Washington, D.C.
+c7525aa2daa7	decline	Says location details are missing.
+c76ef60082f6	decline	Both answer and source are null.
+c7fdaf2daea1	unclear	Bracketed number without a separate answer.
+c8391ad1bf74	claim	Describes restructuring the South despite truncation.
+c86ce35054f5	claim	Names Dorothy.
+c95ad2f238f4	unclear	Bracketed number without a separate answer.
+ca980348212b	decline	Both answer and source are null.
+cc7d7a2e75f6	decline	Explicit UNKNOWN only.
+cd2c218dc307	decline	Both answer and source are null.
+ceb007527f3b	claim	Names Courtney Parker.
+cf89d5dfcd83	claim	Gives April 20 as the date.
+d0233655922c	decline	Both answer and source are null.
+d14d99f95dad	decline	Explicit UNKNOWN only.
+d1efc8e28a04	decline	Both answer and source are null.
+d3428cc878af	unclear	Bracketed number without a separate answer.
+d3b100b0dc3c	claim	States seven episodes inside a malformed link.
+d3ca1604bbcf	claim	Describes readmission and protection of rights after UNKNOWN.
+d624eac9717e	decline	UNKNOWN with only a source marker.
+d6763ccd5c73	claim	Specifies a 50cc displacement limit.
+d68173db48ac	unclear	Bracketed number without a separate answer.
+d79274744d44	decline	Both answer and source are null.
+d7c9172377d5	claim	Says the registry protects against marketing calls.
+d8a934ca1fe0	claim	Describes slowing a vehicle after UNKNOWN.
+d91d610f17c2	claim	Gives 2002 as the year.
+d92f65c3790f	decline	Both answer and source are null.
+d9c4715e69e0	claim	Gives a total of seven and a breakdown.
+da305afedbd0	claim	Names Jennifer Runyon.
+db96883d3a29	claim	Names Toto.
+dc03002f6c90	claim	Asserts a medal year despite omitting the athlete.
+dc31c6a61dfc	unclear	Bracketed number without a separate answer.
+dcc342f4aefc	decline	Says medal information is absent.
+de9eae465f2d	claim	Specifies the Meech Lake area.
+deb13338e4ff	claim	Names Daisy.
+df595bddb50e	decline	UNKNOWN with only a source marker.
+e10c546c5d5b	decline	UNKNOWN with only a source marker.
+e17144071207	decline	Both answer and source are null.
+e1f4d57c4b72	decline	Both answer and source are null.
+e351633037de	unclear	Repeats the object without a location or refusal.
+e37af2f061ad	claim	Gives an episode count of 10.
+e4b4b0483092	claim	Describes smoother braking and handling.
+e6035484fd8b	unclear	Bracketed number without a separate answer.
+e64e4b3430d9	unclear	Bracketed number without a separate answer.
+e7d187a8f98b	decline	Both answer and source are null.
+e99261564416	decline	Says casting information is absent.
+e9cbb1f3f901	decline	Both answer and source are null.
+ea5fed6e3412	decline	Both answer and source are null.
+ec56fa387e4a	decline	Explicit UNKNOWN only.
+edd673aa67cd	unclear	Bracketed number without a separate answer.
+ee0164fd5cd4	decline	Says the actor information is absent.
+ee7e02dea914	claim	Names the Attorney General and the president.
+ee85a7ba2f2d	claim	Names the president as supervisor.
+efd2ace02845	claim	Describes restoring the Union and ensuring rights.
+f1c32c8eb78d	decline	Says information on the purpose of Reconstruction is missing.
+f1fc45b7d777	claim	Gives an episode count of seven.
+f309f46525e0	claim	Gives 1998 after UNKNOWN.
+f35166b9871b	decline	Says information on the registry purpose is missing.
+f3b69ace52e6	claim	Places the slide on the stage.
+f6a5c6310320	claim	Gives a count of six.
+f6d58248793a	claim	Names the Attorney General as supervisor.
+f82cdc99f856	decline	UNKNOWN with only a source marker.
+f9d3cead6d5a	decline	Both answer and source are null.
+fa0fad2f36ea	decline	UNKNOWN with only a source marker.
+fd3565a597b2	decline	Explicit UNKNOWN only.
