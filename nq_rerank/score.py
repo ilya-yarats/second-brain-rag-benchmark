@@ -55,7 +55,7 @@ def analyze(rows, docs, baseline):
     return dict(**baseline, arms=metrics, comparisons=comparisons)
 
 
-def exposure(training, evaluation, docs):
+def negative_overlap(training, evaluation, docs):
     """Which held-out references occurred as negatives for a different training query?"""
     seen = set()
     for r in training.values():
@@ -71,11 +71,19 @@ def exposure(training, evaluation, docs):
         if p is None:
             continue
         bucket = "same_passage" if p in seen else "same_article" if url(p) in revisions else "neither"
-        group = outcomes.setdefault(bucket, dict(n=0, baseline=0, learned=0))
+        outcomes[k] = bucket
+    return outcomes
+
+
+def exposure(training, evaluation, docs):
+    groups = {}
+    for k, bucket in negative_overlap(training, evaluation, docs).items():
+        row = evaluation[k]
+        group = groups.setdefault(bucket, dict(n=0, baseline=0, learned=0))
         group["n"] += 1
         for arm in ("baseline", "learned"):
-            group[arm] += p in row["arms"][arm][:TOP]
-    return outcomes
+            group[arm] += row["target"] in row["arms"][arm][:TOP]
+    return groups
 
 
 def manifest(write):
@@ -93,7 +101,7 @@ def evaluate(write=False):
     docs = load(OUT / "passages.json")
     training = panel_features("old", docs)
     model = train(training, write)
-    panels, summary = {}, {}
+    panels = {}
     for panel in PANELS:
         features = training if panel == "old" else panel_features(panel, docs)
         rows = decide(panel, features, model["weights"])
