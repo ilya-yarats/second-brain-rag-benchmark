@@ -105,7 +105,7 @@ In the original run, each `prepare` preceded `infer`, then `archive`
 validated the complete output before the next stage. Baseline inference
 began with an independently computed BM25 ranking during index encoding.
 Every position must match the final BM25 ranking. The treatment was
-chosen on development data before ranking the new sample. After generation
+chosen on development data before comparing all six transfer rankings. After generation
 `python3.11 -B -m nq_final.audit --batch 80` materializes the next packet
 of distinct blinded cards in `run/v2/`. Cards can also be generated from
 completed batches while inference continues. Packet order has no scoring

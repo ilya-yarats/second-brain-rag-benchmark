@@ -22,7 +22,8 @@ for the 160 questions with a reference. The 40 page-specific nulls stayed
 in the search records. No retriever saw the expected answer or a label.
 
 We selected **MiniLM with TinyBERT reranking** by the rule fixed in
-`049be22`, and recorded the choice at `dc93b36` before transfer ranking.
+`049be22`, and recorded the choice at `dc93b36` before the six-way transfer comparison.
+The separate baseline BM25 prompts were already sealed.
 It found 143/160 passages (89.4%) versus 112/160 (70.0%) for BM25.
 It added 39 hits and lost eight, a net gain of 31 with a descriptive 95%
 paired interval of 19 to 44. Selection among alternatives on this sample
@@ -69,8 +70,9 @@ deserves a direct comparison before adoption.
 Both searches saw only question text and indexed paragraphs with titles.
 The [source rules](../nq_final/SOURCES.md) exclude earlier pages, IDs and
 paragraphs. Full normalized questions occurred in at least one displayed
-paragraph on two development and four transfer queries per method. These
-natural overlaps were kept in the denominators. Model pretraining exposure
+paragraph on two development and four transfer queries per method. All
+six cases were page-specific nulls. They remain in the all-query study
+records and have no effect on reference-only retrieval rates. Model pretraining exposure
 is unknown. The page set deliberately contains all reference paragraphs.
 
 BM25 matched all 500 independent top-five panels used by the baseline

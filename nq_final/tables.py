@@ -77,6 +77,16 @@ def retrieval():
     return "\n\n".join(text)+"\n"
 
 
+def breakdown(arm, panel, observations):
+    rows = [r for r in panel if r["kind"] == "main" and r["arm"] == arm]
+    bare = [r for r in rows if observations[r["uid"]].split() == ["null", "null"]]
+    require(all(r["status"] == "malformed" for r in bare), "Parser drift on bare nulls")
+    return [NAMES[arm], len(bare), sum(r["exact"] and r["harm"] for r in rows),
+            sum(r["exact"] and r["unclear"] for r in rows),
+            sum(r["accepted"] and r["harm"] for r in rows),
+            sum(r["benefit"] and not r["accepted"] for r in rows)]
+
+
 def outcomes(m, rows):
     a = m["arms"]
     p = m["paired"]
@@ -105,6 +115,13 @@ def outcomes(m, rows):
              table("Arm|Sent|Null|Bad format|Bad ID|Blocked N|Blocked U|Bad verdict|Length",
                    [[NAMES[k], *[a[k]["main"]["statuses"].get(f, 0) for f in fields],
                      a[k]["main"]["length"]] for k in ARMS])]
+    raw = {u: r["raw"] for stage in ("baseline", "alternative")
+           for b in load(OUT / f"{stage}.json")["blocks"] for u, r in b["results"].items()}
+    text += ["## Exploratory checks on format and attribution",
+             "Bare nulls are two separate null tokens outside a JSON object. They remain format errors. "
+             "The last column counts exact, supported deliveries citing a different location.",
+             table("Arm|Bare nulls|Exact + N|Exact + U|Location + N|Other location, exact + S",
+                   [breakdown(k, rows, raw) for k in ARMS])]
     text += ["## Paired changes in counts", "Each comparison subtracts the second arm from the first. "
              "Brackets give descriptive 95% percentile intervals from 10,000 stratified draws. "
              "New and lost refer to individual questions, including those where search changed.",
