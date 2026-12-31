@@ -25,8 +25,9 @@ Do not return the answer, text, punctuation or an explanation."""
 def source(model):
     require(fingerprint(snapshot()) == PREVIOUS, "Changed experiment 4 data")
     q, _, docs = inputs(PREV)
-    _, parsed, checked = observations(model)
-    cases = {k.replace("/base/", "/"): v for k, v in parsed.items() if "/base/" in k}
+    generated, parsed, checked = observations(model)
+    cases = {k.replace("/base/", "/"): dict(v, truncated=generated[v["uid"]]["stop"] == "length")
+             for k, v in parsed.items() if "/base/" in k}
     require(len(cases) == 260 and READERS["verify"+model[0]] == STAGES["judge"+model[0]],
             "Frozen panel or judge family changed")
     return cases, q, docs, checked

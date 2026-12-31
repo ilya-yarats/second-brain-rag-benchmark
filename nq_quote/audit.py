@@ -67,10 +67,15 @@ def packets(size, view):
 
 def combine():
     cards, _ = inventory()
+    combine_cards(cards, CACHE, OUT)
+
+
+def combine_cards(cards, cache, out):
+    """Check and join two independent ledgers for content-addressed cards."""
     ledgers = {}
     for letter in "ab":
         data = {}
-        for path in sorted(CACHE.glob("blind-*.json")):
+        for path in sorted(cache.glob("blind-*.json")):
             batch = load(path)
             require(all(cards[k] == v and k not in data for k, v in batch.items()),
                     "Changed or repeated card")
@@ -81,10 +86,10 @@ def combine():
                     data[row["id"]] = row
         require(cards.keys() == data.keys(), "Incomplete audit")
         ledgers[letter] = data
-    require(all(not (OUT / f"audit_{letter}.tsv").exists() for letter in ledgers),
+    require(all(not (out / f"audit_{letter}.tsv").exists() for letter in ledgers),
             "Preserve the existing audit")
     for letter, data in ledgers.items():
-        with (OUT / f"audit_{letter}.tsv").open("x") as stream:
+        with (out / f"audit_{letter}.tsv").open("x") as stream:
             writer = csv.DictWriter(stream, ("id", "label", "reason"), delimiter="\t", lineterminator="\n")
             writer.writeheader()
             writer.writerows(data[k] for k in sorted(data))

@@ -15,7 +15,7 @@ deliverables. Research results do not automatically change the app.
 | [2.2](../results/nq_200/REPORT.md) | Locate the loss of usable answers across retrieval, generation and verification. | Complete |
 | [2.3](../results/nq_generation/REPORT.md) | Compare four readers, response formats and refusal behavior. | Complete |
 | [2.4](../results/nq_quote/REPORT.md) | Compare copying quotes with verifying the full passage. | Complete |
-| [2.5](plans/nq-sentence.md) | Hold answers and sources fixed. Select a sentence by ID and compare one sentence, a local window and the paragraph. | Current study |
+| [2.5](../results/nq_sentence/REPORT.md) | Select by ID and compare evidence windows on fixed answers. Neighbors showed no clear primary advantage. [Protocol](plans/nq-sentence.md) | Complete |
 | 2.6 | Compare BM25, dense and hybrid retrieval with and without reranking on real questions. | Planned |
 | 2.7 | Freeze configurations before a final comparison on previously unused questions. | Planned |
 | v2.0 | Package the evidence, code, limitations, technical article and demo for review, including negative results. | Planned |

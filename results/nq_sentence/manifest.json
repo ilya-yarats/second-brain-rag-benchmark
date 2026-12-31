@@ -1,0 +1,15 @@
+{
+  "inputs": {
+    "audit_a.tsv": "a6084161a494b020d75df64940abe1ace82853d840cfd75359adefef9b50e5d3",
+    "audit_b.tsv": "6efd6643f99f13349ff47804f5b4494dfa4591639e3cb4432c127889ccaac186",
+    "judge3-lock.json": "7525f96e73af1bce8cf98e4ad2c8e66f4ca5866105408ecde98c96e45ac18673",
+    "judge3.json": "ad56cc2c6955b32a80a6bbdae60cc74f1f94981cc952154140cf94eae0867b38",
+    "judge7-lock.json": "104a7b2f2c9856452d16211bed0cf44a310de51b9f231c96ed7ef33358bd30e6",
+    "judge7.json": "9df61d7625b979caa965f93124cba52d4a386d94bac48cd7d108e965dae3345e",
+    "select3-lock.json": "5950ea11ded3da0e8bca3876705ec225258e9c79d672da5251a8b91f9b24326d",
+    "select3.json": "80cc34368465f0fe6a6b7e372dd3585a7b835940bca4397966ab0c4c31da0cf3",
+    "select7-lock.json": "6f520bc7f2b3bd85b873942d3a81942abfbaa403e1c1cf31af40836a68c32109",
+    "select7.json": "b4835cd3facf3391ac8f0411b87e8d5862c641845a3bb6f09d666a58a746165d"
+  },
+  "source": "a5a3a6b8f512ef2e787b29f06eebd23a7684af42194a5628b94e1a72a8468860"
+}
