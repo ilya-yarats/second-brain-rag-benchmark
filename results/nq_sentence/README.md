@@ -29,7 +29,10 @@ generalization to new questions or authenticate the collection of ratings.
 1. Find a row in [decisions](decisions.json) using model, kind, question
    digest `k` and arm. The [questions](../nq_quote/queries.json),
    [references](../nq_quote/key.json) and [ranking](../nq_quote/ranking.json)
-   are keyed by this digest. Only the scoring step uses the answer key.
+   are keyed by this digest. Reconstructing the fixed control panels uses
+   annotation groups and accepted locations. Reference answer strings
+   are used for scoring and never supplied as labels in model requests
+   or evidence cards.
 2. Resolve `pid` in [passages](../nq_quote/passages.json). The first
    locator identifies the displayed revision, candidate and token range.
    For one sentence or a window, `offsets` select the original body with
