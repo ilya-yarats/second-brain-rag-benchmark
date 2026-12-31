@@ -36,6 +36,12 @@ def verify_stage(stage, packet, index, partial=False):
     lock = dict(model=family, limit=LIMITS[stage], batch=BATCH, inputs=fingerprint(packet),
                 mapping=fingerprint(index), calls=len(packet), assignments=len(index))
     freeze(OUT / f"{stage}-lock.json", lock)
+    return validate_run(stage, packet, lock, config, blocks, incomplete)
+
+
+def validate_run(stage, packet, lock, config, blocks, incomplete=False):
+    """Check the shared offline runner's archive against an independently rebuilt lock."""
+    family = lock["model"]
     revisions = models.REVISIONS | assets.REVISIONS
     require(config["lock"] == lock and config["stage"] == stage and config["seed"] == 0 and
             config["weights"] == list(revisions[family]) and config["decoding"] == "greedy",
@@ -80,14 +86,18 @@ def observations(model, partial=False, with_judge=True):
 def tokens(stage, root):
     """Optional, requires the local tokenizers but no inference."""
     os.environ.update(HF_HUB_OFFLINE="1", TRANSFORMERS_OFFLINE="1", TOKENIZERS_PARALLELISM="false")
-    from mlx_lm.utils import load_tokenizer
-    from .infer import prepare
     family = MODELS[stage]
     packet, index = generation(stage[-1]+"b")
     if stage.startswith("verify"):
         generated = verify_stage("gen"+stage[-1], packet, index)
         packet, index, _ = verification(stage[-1]+"b", index, generated)
     output = verify_stage(stage, packet, index)
+    check_tokens(root, family, stage, packet, output)
+
+
+def check_tokens(root, family, stage, packet, output):
+    from mlx_lm.utils import load_tokenizer
+    from .infer import prepare
     tok = load_tokenizer(str((root / family).resolve()))
     for uid, msg in packet.items():
         p, r = prepare(tok, family, uid, msg), output[uid]
