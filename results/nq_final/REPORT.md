@@ -1,4 +1,4 @@
-# Better search recovered the answers that a paragraph check cost
+# Better search increased the number of exact, supported answers after verification
 
 [Study design](../../docs/plans/nq-final.md) · [Tables](TABLES.md) ·
 [Compare any question](explorer.ru.html) · [Reproduction](README.md) ·
@@ -67,6 +67,9 @@ The [tables](TABLES.md) show all four outcomes and the matched comparisons.
   deliveries. Four were unique to each, so the two methods still failed
   on different cases. Relative to checking BM25 alone, the combination
   gained 20 exact supported answers on balance and delivered 47 more.
+  In a follow-up check by question, none of the nine exact, supported
+  answers withheld by the BM25 checker regained that status in the
+  combined arm. The additional successes came on other questions.
 
 All count intervals use 10,000 paired question resamples with seed zero
 within the reference and null strata. The [primary test](../../nq_final/power.py)
@@ -87,6 +90,7 @@ Conversely, 22 exact supported answers used another location.
 | [Film ending](explorer.ru.html#1eb4b0cff2166049) | Both systems said Katherine. The new passage supports the ending. The original one only put the characters in the same scene. |
 | [Setting of a novel](explorer.ru.html#2fcc8b2ce8cf324b) | Both said Prince Edward Island. The first passage discussed tourism. The second described the real farmhouse. The latter passed verification but remained unresolved in the audit. |
 | [Actor or character](explorer.ru.html#5ef11bcfdd73fb31) | The combined system found the annotated source and returned the character's name when the question asked for the actor. |
+| [Brightest star in Lyra](explorer.ru.html#7717e2ceb6995f3a) | Both searches led to Vega. Both proposed answers had support. The checker withheld both as ambiguous. |
 | [A console release](explorer.ru.html#00090c6e04b0b9e8) | Both passages support the dates. Neither answer matches the exact string "in 2010". |
 
 The strict parser classified 203 baseline and 148 search replies as

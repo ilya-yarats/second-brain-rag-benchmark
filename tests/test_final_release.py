@@ -31,6 +31,17 @@ class TransferArchive(unittest.TestCase):
         matched = Counter(r["k"] for r in rows if r["kind"] == "main")
         self.assertEqual(Counter(matched.values()), {4: 500})
 
+    def test_checked_count_growth_is_on_different_questions(self):
+        rows = load(OUT/"decisions.json")
+        def successes(arm):
+            return {r["k"] for r in rows if r["kind"] == "main" and
+                    r["arm"] == arm and r["benefit"]}
+        baseline, checked, combined = map(successes, ("baseline", "check", "combined"))
+        withheld = baseline - checked
+        self.assertEqual(len(withheld), 9)
+        self.assertFalse(withheld & combined)
+        self.assertEqual((len(combined - checked), len(checked - combined)), (30, 10))
+
     def test_exact_but_unsupported_is_retained(self):
         item = next(r for r in load(OUT/"decisions.json") if r["kind"] == "main"
                     and r["arm"] == "baseline" and r["k"] == "2fcc8b2ce8cf324b")

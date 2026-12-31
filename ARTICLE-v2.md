@@ -65,7 +65,7 @@ We excluded earlier example IDs, article titles, revisions and normalized paragr
 
 ### Two changes, four ways to answer
 
-A four-bit Qwen2.5 7B reader saw the first five passages and returned a short answer and a source number, or two null fields. We compared BM25 with one search alternative selected on earlier questions. In each arm we also tested a Qwen2.5 3B checker that saw only the question, proposed answer, title and cited paragraph. It could withhold a proposal, never rewrite it. No retries or format repairs were allowed.
+A four-bit Qwen2.5 7B reader saw the first five passages and was asked for JSON with a short answer and source number, or two null fields. We compared BM25 with one search alternative selected on earlier questions. In each arm we also tested a Qwen2.5 3B checker that saw only the question, proposed answer, title and cited paragraph. It could withhold a proposal, never rewrite it. We kept 203 malformed BM25 replies and 148 malformed search replies as failures. No retries or repairs were allowed.
 
 > **Example of the scoring rule.** A correct answer backed by an alternative passage earns exact-answer and evidence credit. It misses the annotated location. A correct name next to an unrelated claim can earn exact-answer credit alone.
 
@@ -129,7 +129,7 @@ As a diagnostic, we calculated the expected result of randomly keeping 193 deliv
 
 ### More useful answers, with uncertainty
 
-The combined system gained 30 exact, supported answers and lost 19. Its net gain of 11 had a 95% interval from -2 to 25. Requiring the annotated location as well reduced the net gain to three, from 82 to 85. Of 107 exact, supported deliveries, 22 cited an alternative passage. A claim of reliable improvement in exact supported answers would go beyond these data.
+The combined system gained 30 exact, supported answers and lost 19. Its net gain of 11 had a 95% interval from -2 to 25. Requiring the annotated location as well reduced the net gain to three, from 82 to 85. Of 107 exact, supported deliveries, 22 cited an alternative passage. None of the nine exact, supported answers lost when checking BM25 returned as a success in the combined arm. Its gains came on other questions.
 
 ---
 
