@@ -26,14 +26,14 @@ def digest(obj):
     return hashlib.sha256(canonical(obj).encode()).hexdigest()
 
 
-def decode(model, tok, pack):
+def decode(model, tok, pack, *, limit=LIMIT):
     import mlx.core as mx
     from mlx_lm.generate import BatchGenerator
     from .schema import make_processor
 
     mx.synchronize()
     start = time.perf_counter()
-    gen = BatchGenerator(model, max_tokens=LIMIT, stop_tokens=[[t] for t in tok.eos_token_ids],
+    gen = BatchGenerator(model, max_tokens=limit, stop_tokens=[[t] for t in tok.eos_token_ids],
                          prefill_batch_size=len(pack), completion_batch_size=len(pack))
     ids = gen.insert([p["tokens"][:] for p in pack],
                      logits_processors=[[make_processor(tok)] if p["grammar"] else [] for p in pack])

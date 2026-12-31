@@ -1,0 +1,63 @@
+{
+  "articles": 1868,
+  "corpus_sha256": "2841adfa51855c519e207d0b6a0f7a6d1d1dddf49f1e69495a7e85f712deb13c",
+  "eligible": {
+    "clear": 279,
+    "lower": 103,
+    "null": 570
+  },
+  "excluded": {
+    "annotation_type": 45,
+    "empty": 15,
+    "multi_span": 178,
+    "no_paragraph": 174,
+    "no_unique_consensus": 573,
+    "prior_source": 299,
+    "quota": 750,
+    "same_title": 2
+  },
+  "exclusions_sha256": "44be16df058fe70695512180b118626824a892961b8a719509c9a2fdffb34b9d",
+  "flagged": [],
+  "key_sha256": "fd585c71ca91f15711e671662f819dbbbc9616d7dec4a015d0ee7593cadca8dc",
+  "locators": 45568,
+  "paragraphs": 45518,
+  "passages_sha256": "da2e886666c9ff953f5998c060dbdf5efaac7ced8714b3960fccf9795bdd27cc",
+  "pilot_sha256": {
+    "inputs.json": "ad15aaa326f2891e0a769d7a1265ad7fe58312d497d3ed5a3bc039ad84235717",
+    "references.json": "ab604595be69ca28ecfdb4c1a2e4034a2431cc3853258f33b39bccd66b6d226a"
+  },
+  "prior_corpus_sha256": {
+    "nq_200": "c42faf0d15822749d45299abcd386da7e0b1f4986b593ed51029be2eba4194fe",
+    "nq_generation": "553fca2b5d0ff563de6df32907a705895e9c615c3521823d7ef1b895380a9b13"
+  },
+  "queries_sha256": "d43cd2ee1f848c851558ba7a8af3d905fa02b37f0cf40ec8de0aabce63205aac",
+  "ranking_sha256": "9111f1362ec76482ef0eb4d542709f9c58bcad2eee8d06c755d0060e2453fdf0",
+  "revision": "e8103d566bef4154c2c12b17c6095ec5275840cc",
+  "rows": 2236,
+  "seed": "nq-quote-v1",
+  "shard_numbers": [
+    5,
+    6
+  ],
+  "shards": [
+    "bcfb9bb030f08a999043f1cc68480e48ae7daccc813a0766a1db1ca00e35ac32",
+    "4c82530fa32d129db257f12b1ffdd9f4db208083b701e4937ec5e0221d47e465"
+  ],
+  "unindexable_locations": {
+    "03c8d1d1185e55e3": [
+      158
+    ],
+    "0baef2c121b9983b": [
+      0
+    ],
+    "1ac3906d895d1432": [
+      0
+    ],
+    "457dadd1925b6649": [
+      1
+    ],
+    "54319db7b09cd27f": [
+      57
+    ]
+  }
+}
