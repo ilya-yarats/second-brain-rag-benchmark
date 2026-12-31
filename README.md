@@ -46,3 +46,5 @@ The [real-question pilot](results/nq_pilot/REPORT.md) checks whether the selecte
 The [200-question follow-up](results/nq_200/REPORT.md) runs retrieval and generation end to end. It records how often a usable citation reaches a separate verifier and what that check costs in lost answers. [Replay the comparison](results/nq_200/README.md).
 
 The [generation study](results/nq_generation/REPORT.md) compares four readers on 200 new Natural Questions queries. It separates refusals, formatting failures and citations that do not support the answer. [All 14 conditions](results/nq_generation/TABLES.md) · [Offline replay](results/nq_generation/README.md).
+
+The [verbatim quote study](results/nq_quote/REPORT.md) tests Qwen2.5 3B and 7B on 200 more real questions. It compares checking the full paragraph with requiring an exact quote and checking its meaning. [Detailed results](results/nq_quote/TABLES.md) · [Offline replay](results/nq_quote/README.md).

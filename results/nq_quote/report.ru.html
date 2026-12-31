@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Что даёт дословная цитата? · Natural Questions 04</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:4vw 4vw 3em;max-width:1080px;background:#fffdf8;
+font:17px/1.5 -apple-system,BlinkMacSystemFont,Arial,sans-serif;color:#212a29}
+header{border-top:5px solid;padding-top:1em}h1,h2,p{margin:0 0 .65em}h1{font:600 clamp(31px,5.6vw,55px)/1.06
+Georgia,serif;letter-spacing:-.03em;max-width:22ch}h2{font-size:1.32em;letter-spacing:-.02em}
+section,details{margin-top:1.55em;border-top:1px solid #babeb4;padding-top:1em}
+aside{letter-spacing:.1em;font-size:.74em;font-weight:650;color:#166457;text-transform:uppercase;margin-bottom:1em}
+p{max-width:78ch}.lead{font-size:1.14em;max-width:70ch}strong{font-weight:650}
+table{width:100%;border-collapse:collapse;font-size:.9em;font-variant-numeric:tabular-nums}
+th,td{padding:.52em .38em;text-align:right;border-bottom:1px solid #e3e3d9}th:first-child,td:first-child{text-align:left}
+th{color:#414e4d;font-size:.86em}td:first-child{width:26%}td:nth-child(2),th:nth-child(2){width:32%;text-align:left}
+tr:nth-child(3) td{border-top:2px solid #aab2aa}tr:nth-child(2),tr:nth-child(5){background:#f0f2e9}
+td i{display:inline-block;height:.8em;vertical-align:baseline}i.s{background:#147760}
+i.n{background:#c14629}i.u{background:#aaaba3}.ntext{color:#a03c22}.stext{color:#11634e}
+.small,footer{font-size:.86em;color:#485451}section p{margin-top:.65em}
+footer{border-top:1px solid #babeb4;padding-top:1.2em;margin-top:2em}
+a{color:#166457}summary{font-weight:650;cursor:pointer}
+blockquote{margin:.6em 0 .7em;border-left:.25em solid #be553a;padding:.4em .9em;
+font:italic 1.2em/1.4 Georgia,serif;background:#f8eee5}details p{margin-top:.8em}
+@media(max-width:660px){body{font-size:15px}th:nth-child(2),td:nth-child(2){display:none}
+table{font-size:.88em}td,th{padding:.4em .12em}td:first-child{width:29%}td:last-child{width:19%}}
+@media print{body{padding:0;font-size:11pt}section,details{break-inside:avoid}*{-webkit-print-color-adjust:exact}}
+</style><body>
+<header><aside>Second Brain · Natural Questions &nbsp; / &nbsp; 04</aside>
+<h1>Что даёт дословная цитата?</h1>
+<p class="lead">Проверка полного абзаца сохранила больше точных ответов, чем проверка дословной цитаты.
+Обе проверки сократили число неподтверждённых ответов. Ни одна не сохранила
+заданные 90% точных ответов с опорой на источник.</p></header>
+<p>Для каждого из 200 новых вопросов обе модели получили одинаковую пятёрку абзацев.
+В первых двух строках модель даёт ответ и номер источника. В трёх следующих
+она ещё и копирует цитату. Ответы 3B проверяет 7B, а ответы 7B проверяет 3B.</p>
+<p class="small">Каждая полоса охватывает 200 вопросов. <b class="stext">Зелёный</b> означает,
+что абзац подтверждает ответ, <b class="ntext">красный</b> — что подтверждения нет.
+Серый обозначает спорные случаи. Пустое место соответствует вопросам без выданного ответа.
+В последнем столбце учитываются только совпадения с эталоном среди 160 вопросов, где он есть.</p>
+<section><h2>Qwen2.5 3B</h2>
+<table><thead><tr><th>Вариант</th><th>Из 200 вопросов</th><th>Выдано</th>
+<th>Есть<br>опора</th><th>Нет<br>опоры</th><th>Спорно</th><th>Точные<br>с опорой</th></tr></thead>
+<tbody><tr><td>Ответ и ссылка</td><td aria-hidden="true"><i class="s" style="width:29.0%"></i><i class="n" style="width:23.5%"></i><i class="u" style="width:15.5%"></i></td><td>136</td><td class="stext">58</td><td class="ntext">47</td><td>31</td><td>27</td></tr><tr><td>Проверка абзаца</td><td aria-hidden="true"><i class="s" style="width:25.0%"></i><i class="n" style="width:2.5%"></i><i class="u" style="width:9.5%"></i></td><td>74</td><td class="stext">50</td><td class="ntext">5</td><td>19</td><td>22</td></tr><tr><td>Просьба о цитате</td><td aria-hidden="true"><i class="s" style="width:26.5%"></i><i class="n" style="width:30.5%"></i><i class="u" style="width:18.0%"></i></td><td>150</td><td class="stext">53</td><td class="ntext">61</td><td>36</td><td>27</td></tr><tr><td>Дословная цитата</td><td aria-hidden="true"><i class="s" style="width:15.5%"></i><i class="n" style="width:16.5%"></i><i class="u" style="width:10.0%"></i></td><td>84</td><td class="stext">31</td><td class="ntext">33</td><td>20</td><td>14</td></tr><tr><td>Проверка цитаты</td><td aria-hidden="true"><i class="s" style="width:11.0%"></i><i class="n" style="width:1.5%"></i><i class="u" style="width:7.0%"></i></td><td>39</td><td class="stext">22</td><td class="ntext">3</td><td>14</td><td>11</td></tr></tbody></table>
+<p>После проверки цитаты осталось <strong>11 точных ответов с опорой</strong>.
+При проверке абзаца их было <strong>22</strong>.
+Чтобы пройти заданный порог, нужно было получить хотя бы 25.</p>
+<p class="small">По сравнению с исходным вариантом число неподтверждённых ответов
+сократилось на 44 из 200. Парный 97,5%-й интервал для разницы
+составляет [-58, -31]. Их доля среди выданных ответов снизилась с 34,6% до 7,7%.</p></section><section><h2>Qwen2.5 7B</h2>
+<table><thead><tr><th>Вариант</th><th>Из 200 вопросов</th><th>Выдано</th>
+<th>Есть<br>опора</th><th>Нет<br>опоры</th><th>Спорно</th><th>Точные<br>с опорой</th></tr></thead>
+<tbody><tr><td>Ответ и ссылка</td><td aria-hidden="true"><i class="s" style="width:38.5%"></i><i class="n" style="width:4.5%"></i><i class="u" style="width:15.5%"></i></td><td>117</td><td class="stext">77</td><td class="ntext">9</td><td>31</td><td>40</td></tr><tr><td>Проверка абзаца</td><td aria-hidden="true"><i class="s" style="width:32.5%"></i><i class="n" style="width:2.0%"></i><i class="u" style="width:12.0%"></i></td><td>93</td><td class="stext">65</td><td class="ntext">4</td><td>24</td><td>34</td></tr><tr><td>Просьба о цитате</td><td aria-hidden="true"><i class="s" style="width:23.0%"></i><i class="n" style="width:1.5%"></i><i class="u" style="width:8.0%"></i></td><td>65</td><td class="stext">46</td><td class="ntext">3</td><td>16</td><td>25</td></tr><tr><td>Дословная цитата</td><td aria-hidden="true"><i class="s" style="width:7.5%"></i><i class="n" style="width:0.0%"></i><i class="u" style="width:1.0%"></i></td><td>17</td><td class="stext">15</td><td class="ntext">0</td><td>2</td><td>7</td></tr><tr><td>Проверка цитаты</td><td aria-hidden="true"><i class="s" style="width:6.5%"></i><i class="n" style="width:0.0%"></i><i class="u" style="width:1.0%"></i></td><td>15</td><td class="stext">13</td><td class="ntext">0</td><td>2</td><td>6</td></tr></tbody></table>
+<p>После проверки цитаты осталось <strong>6 точных ответов с опорой</strong>.
+При проверке абзаца их было <strong>34</strong>.
+Чтобы пройти заданный порог, нужно было получить хотя бы 36.</p>
+<p class="small">По сравнению с исходным вариантом число неподтверждённых ответов
+сократилось на 9 из 200. Парный 97,5%-й интервал для разницы
+составляет [-16, -3]. Их доля среди выданных ответов снизилась с 7,7% до 0,0%.</p></section>
+<section><h2>Что дала проверка смысла</h2>
+<p>Из 84 дословных цитат 3B в 33 случаях даже весь абзац не подтверждал ответ.
+После проверки смысла таких ответов осталось 3. У 7B уже на этапе дословного совпадения
+было 0 таких случаев из 17. После проверки осталось всего 15 ответов из 200,
+из них два спорных. Такую выборку нельзя считать доказательством безошибочности.</p></section>
+<section><h2>Восемь серий или дата премьеры?</h2>
+<p>На вопрос о числе серий в «Белой принцессе» 3B ответила «8». В эталоне то же число
+записано словом <i lang="en">eight</i>. А вот что модель дословно скопировала из источника.</p>
+<blockquote lang="en">The White Princess would premiere on 16 April 2017 .</blockquote>
+<p>Здесь есть дата премьеры. Число серий не указано даже в полном абзаце.
+Проверка смысла остановила этот ответ. <a href="https://en.wikipedia.org/w/index.php?title=The_White_Princess_(miniseries)&amp;oldid=815394441">Версия статьи из набора данных</a></p></section>
+<details open><summary>Где терялись цитаты</summary><p>У 3B дословно совпали 84 из 150 выданных цитат. Ещё в 30 случаях нашлась единственная последовательность с теми же словами и знаками препинания, но с другими пробелами. У 7B дословно совпали 17 из 65 выданных цитат. Ещё в 29 случаях нашлась единственная последовательность с теми же словами и знаками препинания, но с другими пробелами.
+В Natural Questions пробелы часто отделяют запятые и точки от слов.
+Эти наблюдения сделаны после прогона и не меняют результат.</p></details>
+<details><summary>Как устроена проверка</summary>
+<p>Поиск BM25 нашёл эталонный абзац в первой пятёрке для 112 из 160 вопросов.
+Ещё у 40 вопросов нет эталона на исходной странице. Две раздельные слепые оценки
+учитывали сам вопрос, ответ, заголовок и текст. Разногласия остаются спорными.</p>
+<p>Вариант с цитатой требует точного совпадения с фрагментом выбранного абзаца.
+После этого другая модель видит только вопрос, ответ, заголовок и цитату.
+В варианте с проверкой абзаца она видит его целиком. Инструкции для 3B и 7B различались.
+Корректнее сравнивать изменения внутри каждой модели.</p>
+<p>Без источников 3B попыталась дать цитату в 4 случаях из 20,
+а 7B в 3 из 20. Проверки формата и номера источника
+остановили все эти ответы. При пустом списке нельзя указать допустимый номер,
+так что отсутствие выдач само по себе ничего не говорит об осторожности модели.</p></details>
+<section><h2>Что стоит проверить дальше</h2>
+<p>Пусть модель выбирает номер предложения, а программа сама берёт дословный текст.
+Затем можно сравнить проверку одного предложения и проверку с соседним контекстом,
+оставив исходные ответы неизменными. Так получится отделить ошибку копирования
+от ошибки в подборе доказательства.</p></section>
+<footer>Данные Google Research Natural Questions и материалы участников Wikipedia,
+<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.
+Отбор вопросов, разметка и расчёты описаны в <a href="REPORT.md">отчёте</a>.
+<a href="TABLES.md">Все таблицы</a> · <a href="README.md">Воспроизведение</a></footer>
+</body></html>

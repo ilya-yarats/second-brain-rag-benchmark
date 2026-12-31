@@ -1,5 +1,6 @@
 """End-to-end replay with independent passage and quote labels."""
 import argparse
+import re
 from collections import Counter, defaultdict
 from statistics import median
 
@@ -42,6 +43,7 @@ def source_check():
     return dict(top1=sum(i == 1 for i in positions.values()),
                 top5=sum(bool(i) for i in positions.values()),
                 by_group=Counter(keys[k]["group"] for k, i in positions.items() if i),
+                positions=positions,
                 echoes=[k for k in sorted(q) if any(contains(docs[p]["body"], q[k]) for p in ranks[k])])
 
 
@@ -114,7 +116,85 @@ def filter_table(rows, scope):
     return {s: Counter(r["verdict"] for r in given if r[scope] == s) for s in LABELS}
 
 
-def summarize_model(rows, parsed, votes, stats):
+def spacing_span(quote, body):
+    """Unique token sequence, retaining every punctuation mark, case and word."""
+    pattern = r"\w+|[^\s\w]"
+    src, target = list(re.finditer(pattern, body)), re.findall(pattern, quote)
+    if not target:
+        return None
+    tokens = [t[0] for t in src]
+    n = len(target)
+    matches = [i for i in range(len(tokens)-n+1) if tokens[i:i+n] == target]
+    if len(matches) == 1:
+        i, = matches
+        return [src[i].start(), src[i+n-1].end()]
+
+
+def miss_diagnostics(parsed):
+    """Post hoc provenance triage only. No transformed text can pass the gate."""
+    _, ranks, docs = inputs(OUT)
+    result = {}
+    for key, obj in parsed.items():
+        if not key.startswith("main/ask/") or not obj["quote"] or obj["offsets"] is not None:
+            continue
+        k = key.split("/")[-1]
+        quote, pid = obj["quote"], obj["pid"]
+        tokens = norm(quote)
+        result[k] = dict(
+            spacing_span=spacing_span(quote, docs[pid]["body"]),
+            other=[i for i, p in enumerate(ranks[k], 1) if p != pid and quote in docs[p]["body"]],
+            normalized=bool(tokens and f" {tokens} " in f" {norm(docs[pid]['body'])} "))
+    return result
+
+
+def bare_nulls(raw, arm):
+    return raw.split() == ["null"] * (2 if arm == "base" else 3)
+
+
+def empty_outputs(parsed, generated):
+    """Describe raw empty-context outputs separately from strict delivery."""
+    result = {}
+    for key, obj in parsed.items():
+        kind, arm, k = key.split("/")
+        if kind != "empty":
+            continue
+        raw = generated[obj["uid"]]["raw"]
+        if obj["status"] == "unknown":
+            label = "valid_refusal"
+        elif bare_nulls(raw, arm):
+            label = "bare_nulls"
+        else:
+            label = "inspect"
+        result.setdefault(arm, {})[k] = label
+    return result
+
+
+def prompt_changes(parsed, generated):
+    """Post hoc, account for every pair including abstentions and parser failures."""
+    counts = Counter()
+    nulls = Counter()
+    for key, base in parsed.items():
+        if not key.startswith("main/base/"):
+            continue
+        ask = parsed[key.replace("main/base/", "main/ask/")]
+        for arm, row in (("base", base), ("ask", ask)):
+            if bare_nulls(generated[row["uid"]]["raw"], arm):
+                nulls[arm] += 1
+        if base["status"] == ask["status"] == "answer":
+            same = norm(base["answer"]) == norm(ask["answer"])
+            counts["same_answer" if same else "different_answer"] += 1
+            if same and base["pid"] == ask["pid"]:
+                counts["same_answer_and_source"] += 1
+        elif base["status"] == "answer":
+            counts["only_base"] += 1
+        elif ask["status"] == "answer":
+            counts["only_ask"] += 1
+        else:
+            counts["neither"] += 1
+    return dict(pairs=counts, bare_nulls=nulls)
+
+
+def summarize_model(rows, parsed, votes, stats, generated, retrieved):
     panels = defaultdict(list)
     for r in rows:
         panels[r["kind"], r["arm"]].append(r)
@@ -133,6 +213,8 @@ def summarize_model(rows, parsed, votes, stats):
                                        harm=sum(s == "N" for _, s in counts))
         results[arm] = dict(main=tally(main),
                             groups={g: tally([r for r in main if r["group"] == g]) for g in QUOTAS},
+                            retrieval={g: tally([r for r in main if retrieved[r["k"]] == g])
+                                       for g in ("hit", "miss", "null")},
                             controls={p: tally(panels[p, arm]) for p in PANELS if p != "main"},
                             readings=sensitivity)
     quotes = [v for k, v in parsed.items() if k.startswith("main/ask/") and v["quote"]]
@@ -140,7 +222,12 @@ def summarize_model(rows, parsed, votes, stats):
     decision = dict(harm_reduced=stats["primary"]["ci"][1] < 0,
                     retains_benefit=base["benefit"] > 0 and 10*final["benefit"] >= 9*base["benefit"],
                     no_empty_deliveries=results["verified"]["controls"]["empty"]["delivered"] == 0)
+    misses = miss_diagnostics(parsed)
+    spacing = [r for r in panels["main", "ask"] if misses.get(r["k"], {}).get("spacing_span")]
     return dict(arms=results, gates=decision, advance=all(decision.values()),
+                nonliteral=misses, spacing_subset=tally(spacing),
+                empty_outputs=empty_outputs(parsed, generated),
+                prompt_changes=prompt_changes(parsed, generated),
                 median_quote_chars=median([len(v["quote"]) for v in quotes]) if quotes else None,
                 whitespace_only=sum(v["whitespace_only"] for v in quotes),
                 empty_flags={a: [r["k"] for r in panels["empty", a] if r["status"] != "unknown"]
@@ -156,11 +243,17 @@ def runtime(stage):
     data = load(OUT / f"{stage}.json")
     blocks = data["blocks"]
     replies = [r for b in blocks for r in b["results"].values()]
-    seconds = sum(b["elapsed_ms"] for b in blocks)/1000
-    return dict(seconds=round(seconds, 3), calls=len(replies),
-                calls_per_second=ratio(len(replies), seconds) if seconds else None,
+    # The user paused the 7B process during block 71 (one-based). Retain
+    # all observations but exclude this entire block from timing statistics.
+    excluded = [71] if stage == "gen7" else []
+    timed = [b for i, b in enumerate(blocks, 1) if i not in excluded]
+    durations = [r["ms"] for b in timed for r in b["results"].values()]
+    seconds = sum(b["elapsed_ms"] for b in timed)/1000
+    return dict(seconds=round(seconds, 3), calls=len(replies), timed_calls=len(durations),
+                untimed_blocks=excluded,
+                calls_per_second=ratio(len(durations), seconds) if seconds else None,
                 output_tokens=sum(len(r["ids"]) for r in replies),
-                latency_ms=percentiles([r["ms"] for r in replies]),
+                latency_ms=percentiles(durations),
                 peak_bytes=max((b["peak_bytes"] for b in blocks), default=None))
 
 
@@ -190,8 +283,10 @@ def replay(write=False):
     require(len(rows) == 2600 and len(main) == 2000 and {r["k"] for r in main} == keys.keys(),
             "Case count mismatch")
     stats = compute(main)
+    retrieved = {k: "null" if keys[k]["group"] == "null" else "hit" if i else "miss"
+                 for k, i in retrieval["positions"].items()}
     models = {m: summarize_model([r for r in rows if r["model"] == m], sources[m][1],
-                                 votes, stats["models"][m]) for m in POLICY}
+                                 votes, stats["models"][m], sources[m][0], retrieved) for m in POLICY}
     distinct = {s: {v[s] for view in links.values() for v in view.values() if s in v}
                 for s in ("paragraph", "excerpt")}
     agreement = dict(n=len(cards), matched=sum(v["a"] == v["b"] for v in votes.values()),

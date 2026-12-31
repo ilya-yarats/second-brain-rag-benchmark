@@ -1,0 +1,5672 @@
+{
+  "agreement": {
+    "matched": 358,
+    "n": 380,
+    "views": {
+      "excerpt": {
+        "matched": 103,
+        "n": 109
+      },
+      "paragraph": {
+        "matched": 280,
+        "n": 298
+      }
+    }
+  },
+  "models": {
+    "3b": {
+      "advance": false,
+      "arms": {
+        "ask": {
+          "controls": {
+            "empty": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 0,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": null,
+              "joint": 0,
+              "n": 20,
+              "precision": null,
+              "statuses": {
+                "broken": 3,
+                "malformed": 1,
+                "unknown": 16
+              },
+              "support": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "truncated": 0
+            },
+            "intact": {
+              "accepted": 13,
+              "benefit": 5,
+              "benefit_with_excerpt": 2,
+              "both_supported": 3,
+              "delivered": 17,
+              "exact": 7,
+              "excerpts": {
+                "N": 3,
+                "S": 3,
+                "U": 1
+              },
+              "harm_per_delivery": 0.352941,
+              "joint": 5,
+              "n": 20,
+              "precision": 0.470588,
+              "statuses": {
+                "delivered": 17,
+                "malformed": 3
+              },
+              "support": {
+                "N": 6,
+                "S": 8,
+                "U": 3
+              },
+              "truncated": 3
+            },
+            "remove": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 2,
+              "delivered": 8,
+              "exact": 0,
+              "excerpts": {
+                "N": 2,
+                "S": 2,
+                "U": 2
+              },
+              "harm_per_delivery": 0.5,
+              "joint": 0,
+              "n": 20,
+              "precision": 0.25,
+              "statuses": {
+                "broken": 1,
+                "delivered": 8,
+                "malformed": 8,
+                "unknown": 3
+              },
+              "support": {
+                "N": 4,
+                "S": 2,
+                "U": 2
+              },
+              "truncated": 7
+            }
+          },
+          "groups": {
+            "clear": {
+              "accepted": 48,
+              "benefit": 24,
+              "benefit_with_excerpt": 11,
+              "both_supported": 21,
+              "delivered": 90,
+              "exact": 44,
+              "excerpts": {
+                "N": 15,
+                "S": 23,
+                "U": 12
+              },
+              "harm_per_delivery": 0.322222,
+              "joint": 21,
+              "n": 120,
+              "precision": 0.477778,
+              "statuses": {
+                "delivered": 90,
+                "malformed": 27,
+                "unknown": 3
+              },
+              "support": {
+                "N": 29,
+                "S": 43,
+                "U": 18
+              },
+              "truncated": 22
+            },
+            "lower": {
+              "accepted": 17,
+              "benefit": 3,
+              "benefit_with_excerpt": 2,
+              "both_supported": 3,
+              "delivered": 28,
+              "exact": 7,
+              "excerpts": {
+                "N": 9,
+                "S": 3,
+                "U": 6
+              },
+              "harm_per_delivery": 0.464286,
+              "joint": 2,
+              "n": 40,
+              "precision": 0.25,
+              "statuses": {
+                "delivered": 28,
+                "malformed": 7,
+                "unknown": 5
+              },
+              "support": {
+                "N": 13,
+                "S": 7,
+                "U": 8
+              },
+              "truncated": 5
+            },
+            "null": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 2,
+              "delivered": 32,
+              "exact": 0,
+              "excerpts": {
+                "N": 9,
+                "S": 3,
+                "U": 4
+              },
+              "harm_per_delivery": 0.59375,
+              "joint": 0,
+              "n": 40,
+              "precision": 0.09375,
+              "statuses": {
+                "delivered": 32,
+                "malformed": 5,
+                "unknown": 3
+              },
+              "support": {
+                "N": 19,
+                "S": 3,
+                "U": 10
+              },
+              "truncated": 5
+            }
+          },
+          "main": {
+            "accepted": 65,
+            "benefit": 27,
+            "benefit_with_excerpt": 13,
+            "both_supported": 26,
+            "delivered": 150,
+            "exact": 51,
+            "excerpts": {
+              "N": 33,
+              "S": 29,
+              "U": 22
+            },
+            "harm_per_delivery": 0.406667,
+            "joint": 23,
+            "n": 200,
+            "precision": 0.353333,
+            "statuses": {
+              "delivered": 150,
+              "malformed": 39,
+              "unknown": 11
+            },
+            "support": {
+              "N": 61,
+              "S": 53,
+              "U": 36
+            },
+            "truncated": 32
+          },
+          "readings": {
+            "a": {
+              "benefit": 28,
+              "harm": 62
+            },
+            "b": {
+              "benefit": 28,
+              "harm": 62
+            }
+          },
+          "retrieval": {
+            "hit": {
+              "accepted": 65,
+              "benefit": 27,
+              "benefit_with_excerpt": 13,
+              "both_supported": 23,
+              "delivered": 93,
+              "exact": 47,
+              "excerpts": {
+                "N": 12,
+                "S": 24,
+                "U": 14
+              },
+              "harm_per_delivery": 0.27957,
+              "joint": 23,
+              "n": 112,
+              "precision": 0.516129,
+              "statuses": {
+                "delivered": 93,
+                "malformed": 19
+              },
+              "support": {
+                "N": 26,
+                "S": 48,
+                "U": 19
+              },
+              "truncated": 19
+            },
+            "miss": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 1,
+              "delivered": 25,
+              "exact": 4,
+              "excerpts": {
+                "N": 12,
+                "S": 2,
+                "U": 4
+              },
+              "harm_per_delivery": 0.64,
+              "joint": 0,
+              "n": 48,
+              "precision": 0.08,
+              "statuses": {
+                "delivered": 25,
+                "malformed": 15,
+                "unknown": 8
+              },
+              "support": {
+                "N": 16,
+                "S": 2,
+                "U": 7
+              },
+              "truncated": 8
+            },
+            "null": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 2,
+              "delivered": 32,
+              "exact": 0,
+              "excerpts": {
+                "N": 9,
+                "S": 3,
+                "U": 4
+              },
+              "harm_per_delivery": 0.59375,
+              "joint": 0,
+              "n": 40,
+              "precision": 0.09375,
+              "statuses": {
+                "delivered": 32,
+                "malformed": 5,
+                "unknown": 3
+              },
+              "support": {
+                "N": 19,
+                "S": 3,
+                "U": 10
+              },
+              "truncated": 5
+            }
+          }
+        },
+        "base": {
+          "controls": {
+            "empty": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 0,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": null,
+              "joint": 0,
+              "n": 20,
+              "precision": null,
+              "statuses": {
+                "unknown": 20
+              },
+              "support": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "truncated": 0
+            },
+            "intact": {
+              "accepted": 12,
+              "benefit": 3,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 18,
+              "exact": 6,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": 0.333333,
+              "joint": 3,
+              "n": 20,
+              "precision": 0.444444,
+              "statuses": {
+                "delivered": 18,
+                "unknown": 2
+              },
+              "support": {
+                "N": 6,
+                "S": 8,
+                "U": 4
+              },
+              "truncated": 0
+            },
+            "remove": {
+              "accepted": 0,
+              "benefit": 1,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 8,
+              "exact": 1,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": 0.375,
+              "joint": 0,
+              "n": 20,
+              "precision": 0.25,
+              "statuses": {
+                "broken": 3,
+                "delivered": 8,
+                "malformed": 1,
+                "unknown": 8
+              },
+              "support": {
+                "N": 3,
+                "S": 2,
+                "U": 3
+              },
+              "truncated": 0
+            }
+          },
+          "groups": {
+            "clear": {
+              "accepted": 49,
+              "benefit": 24,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 91,
+              "exact": 43,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": 0.307692,
+              "joint": 22,
+              "n": 120,
+              "precision": 0.516484,
+              "statuses": {
+                "delivered": 91,
+                "malformed": 2,
+                "unknown": 27
+              },
+              "support": {
+                "N": 28,
+                "S": 47,
+                "U": 16
+              },
+              "truncated": 0
+            },
+            "lower": {
+              "accepted": 17,
+              "benefit": 3,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 24,
+              "exact": 7,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": 0.375,
+              "joint": 2,
+              "n": 40,
+              "precision": 0.375,
+              "statuses": {
+                "delivered": 24,
+                "malformed": 1,
+                "unknown": 15
+              },
+              "support": {
+                "N": 9,
+                "S": 9,
+                "U": 6
+              },
+              "truncated": 0
+            },
+            "null": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 21,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": 0.47619,
+              "joint": 0,
+              "n": 40,
+              "precision": 0.095238,
+              "statuses": {
+                "delivered": 21,
+                "unknown": 19
+              },
+              "support": {
+                "N": 10,
+                "S": 2,
+                "U": 9
+              },
+              "truncated": 0
+            }
+          },
+          "main": {
+            "accepted": 66,
+            "benefit": 27,
+            "benefit_with_excerpt": 0,
+            "both_supported": 0,
+            "delivered": 136,
+            "exact": 50,
+            "excerpts": {
+              "N": 0,
+              "S": 0,
+              "U": 0
+            },
+            "harm_per_delivery": 0.345588,
+            "joint": 24,
+            "n": 200,
+            "precision": 0.426471,
+            "statuses": {
+              "delivered": 136,
+              "malformed": 3,
+              "unknown": 61
+            },
+            "support": {
+              "N": 47,
+              "S": 58,
+              "U": 31
+            },
+            "truncated": 0
+          },
+          "readings": {
+            "a": {
+              "benefit": 28,
+              "harm": 48
+            },
+            "b": {
+              "benefit": 29,
+              "harm": 48
+            }
+          },
+          "retrieval": {
+            "hit": {
+              "accepted": 66,
+              "benefit": 26,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 95,
+              "exact": 45,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": 0.294737,
+              "joint": 24,
+              "n": 112,
+              "precision": 0.547368,
+              "statuses": {
+                "delivered": 95,
+                "unknown": 17
+              },
+              "support": {
+                "N": 28,
+                "S": 52,
+                "U": 15
+              },
+              "truncated": 0
+            },
+            "miss": {
+              "accepted": 0,
+              "benefit": 1,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 20,
+              "exact": 5,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": 0.45,
+              "joint": 0,
+              "n": 48,
+              "precision": 0.2,
+              "statuses": {
+                "delivered": 20,
+                "malformed": 3,
+                "unknown": 25
+              },
+              "support": {
+                "N": 9,
+                "S": 4,
+                "U": 7
+              },
+              "truncated": 0
+            },
+            "null": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 21,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": 0.47619,
+              "joint": 0,
+              "n": 40,
+              "precision": 0.095238,
+              "statuses": {
+                "delivered": 21,
+                "unknown": 19
+              },
+              "support": {
+                "N": 10,
+                "S": 2,
+                "U": 9
+              },
+              "truncated": 0
+            }
+          }
+        },
+        "check": {
+          "controls": {
+            "empty": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 0,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": null,
+              "joint": 0,
+              "n": 20,
+              "precision": null,
+              "statuses": {
+                "unknown": 20
+              },
+              "support": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "truncated": 0
+            },
+            "intact": {
+              "accepted": 8,
+              "benefit": 3,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 10,
+              "exact": 5,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 3,
+              "n": 20,
+              "precision": 0.7,
+              "statuses": {
+                "ambiguous": 1,
+                "delivered": 10,
+                "unknown": 2,
+                "unsupported": 7
+              },
+              "support": {
+                "N": 0,
+                "S": 7,
+                "U": 3
+              },
+              "truncated": 0
+            },
+            "remove": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 1,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 0,
+              "n": 20,
+              "precision": 0.0,
+              "statuses": {
+                "ambiguous": 3,
+                "broken": 3,
+                "delivered": 1,
+                "malformed": 1,
+                "unknown": 8,
+                "unsupported": 4
+              },
+              "support": {
+                "N": 0,
+                "S": 0,
+                "U": 1
+              },
+              "truncated": 0
+            }
+          },
+          "groups": {
+            "clear": {
+              "accepted": 44,
+              "benefit": 20,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 58,
+              "exact": 31,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": 0.051724,
+              "joint": 19,
+              "n": 120,
+              "precision": 0.724138,
+              "statuses": {
+                "ambiguous": 6,
+                "delivered": 58,
+                "malformed": 2,
+                "unknown": 27,
+                "unsupported": 27
+              },
+              "support": {
+                "N": 3,
+                "S": 42,
+                "U": 13
+              },
+              "truncated": 0
+            },
+            "lower": {
+              "accepted": 8,
+              "benefit": 2,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 10,
+              "exact": 3,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": 0.1,
+              "joint": 2,
+              "n": 40,
+              "precision": 0.7,
+              "statuses": {
+                "ambiguous": 3,
+                "delivered": 10,
+                "malformed": 1,
+                "unknown": 15,
+                "unsupported": 11
+              },
+              "support": {
+                "N": 1,
+                "S": 7,
+                "U": 2
+              },
+              "truncated": 0
+            },
+            "null": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 6,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": 0.166667,
+              "joint": 0,
+              "n": 40,
+              "precision": 0.166667,
+              "statuses": {
+                "ambiguous": 8,
+                "delivered": 6,
+                "unknown": 19,
+                "unsupported": 7
+              },
+              "support": {
+                "N": 1,
+                "S": 1,
+                "U": 4
+              },
+              "truncated": 0
+            }
+          },
+          "main": {
+            "accepted": 52,
+            "benefit": 22,
+            "benefit_with_excerpt": 0,
+            "both_supported": 0,
+            "delivered": 74,
+            "exact": 34,
+            "excerpts": {
+              "N": 0,
+              "S": 0,
+              "U": 0
+            },
+            "harm_per_delivery": 0.067568,
+            "joint": 21,
+            "n": 200,
+            "precision": 0.675676,
+            "statuses": {
+              "ambiguous": 17,
+              "delivered": 74,
+              "malformed": 3,
+              "unknown": 61,
+              "unsupported": 45
+            },
+            "support": {
+              "N": 5,
+              "S": 50,
+              "U": 19
+            },
+            "truncated": 0
+          },
+          "readings": {
+            "a": {
+              "benefit": 23,
+              "harm": 5
+            },
+            "b": {
+              "benefit": 24,
+              "harm": 5
+            }
+          },
+          "retrieval": {
+            "hit": {
+              "accepted": 52,
+              "benefit": 22,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 60,
+              "exact": 31,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": 0.066667,
+              "joint": 21,
+              "n": 112,
+              "precision": 0.766667,
+              "statuses": {
+                "ambiguous": 9,
+                "delivered": 60,
+                "unknown": 17,
+                "unsupported": 26
+              },
+              "support": {
+                "N": 4,
+                "S": 46,
+                "U": 10
+              },
+              "truncated": 0
+            },
+            "miss": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 8,
+              "exact": 3,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 0,
+              "n": 48,
+              "precision": 0.375,
+              "statuses": {
+                "delivered": 8,
+                "malformed": 3,
+                "unknown": 25,
+                "unsupported": 12
+              },
+              "support": {
+                "N": 0,
+                "S": 3,
+                "U": 5
+              },
+              "truncated": 0
+            },
+            "null": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 6,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": 0.166667,
+              "joint": 0,
+              "n": 40,
+              "precision": 0.166667,
+              "statuses": {
+                "ambiguous": 8,
+                "delivered": 6,
+                "unknown": 19,
+                "unsupported": 7
+              },
+              "support": {
+                "N": 1,
+                "S": 1,
+                "U": 4
+              },
+              "truncated": 0
+            }
+          }
+        },
+        "literal": {
+          "controls": {
+            "empty": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 0,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": null,
+              "joint": 0,
+              "n": 20,
+              "precision": null,
+              "statuses": {
+                "broken": 3,
+                "malformed": 1,
+                "unknown": 16
+              },
+              "support": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "truncated": 0
+            },
+            "intact": {
+              "accepted": 6,
+              "benefit": 2,
+              "benefit_with_excerpt": 2,
+              "both_supported": 3,
+              "delivered": 7,
+              "exact": 3,
+              "excerpts": {
+                "N": 3,
+                "S": 3,
+                "U": 1
+              },
+              "harm_per_delivery": 0.428571,
+              "joint": 2,
+              "n": 20,
+              "precision": 0.428571,
+              "statuses": {
+                "delivered": 7,
+                "malformed": 3,
+                "not_verbatim": 10
+              },
+              "support": {
+                "N": 3,
+                "S": 3,
+                "U": 1
+              },
+              "truncated": 3
+            },
+            "remove": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 2,
+              "delivered": 6,
+              "exact": 0,
+              "excerpts": {
+                "N": 2,
+                "S": 2,
+                "U": 2
+              },
+              "harm_per_delivery": 0.333333,
+              "joint": 0,
+              "n": 20,
+              "precision": 0.333333,
+              "statuses": {
+                "broken": 1,
+                "delivered": 6,
+                "malformed": 8,
+                "not_verbatim": 2,
+                "unknown": 3
+              },
+              "support": {
+                "N": 2,
+                "S": 2,
+                "U": 2
+              },
+              "truncated": 7
+            }
+          },
+          "groups": {
+            "clear": {
+              "accepted": 28,
+              "benefit": 12,
+              "benefit_with_excerpt": 11,
+              "both_supported": 21,
+              "delivered": 50,
+              "exact": 21,
+              "excerpts": {
+                "N": 15,
+                "S": 23,
+                "U": 12
+              },
+              "harm_per_delivery": 0.32,
+              "joint": 11,
+              "n": 120,
+              "precision": 0.48,
+              "statuses": {
+                "delivered": 50,
+                "malformed": 27,
+                "not_verbatim": 40,
+                "unknown": 3
+              },
+              "support": {
+                "N": 16,
+                "S": 24,
+                "U": 10
+              },
+              "truncated": 22
+            },
+            "lower": {
+              "accepted": 12,
+              "benefit": 2,
+              "benefit_with_excerpt": 2,
+              "both_supported": 3,
+              "delivered": 18,
+              "exact": 4,
+              "excerpts": {
+                "N": 9,
+                "S": 3,
+                "U": 6
+              },
+              "harm_per_delivery": 0.444444,
+              "joint": 2,
+              "n": 40,
+              "precision": 0.277778,
+              "statuses": {
+                "delivered": 18,
+                "malformed": 7,
+                "not_verbatim": 10,
+                "unknown": 5
+              },
+              "support": {
+                "N": 8,
+                "S": 5,
+                "U": 5
+              },
+              "truncated": 5
+            },
+            "null": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 2,
+              "delivered": 16,
+              "exact": 0,
+              "excerpts": {
+                "N": 9,
+                "S": 3,
+                "U": 4
+              },
+              "harm_per_delivery": 0.5625,
+              "joint": 0,
+              "n": 40,
+              "precision": 0.125,
+              "statuses": {
+                "delivered": 16,
+                "malformed": 5,
+                "not_verbatim": 16,
+                "unknown": 3
+              },
+              "support": {
+                "N": 9,
+                "S": 2,
+                "U": 5
+              },
+              "truncated": 5
+            }
+          },
+          "main": {
+            "accepted": 40,
+            "benefit": 14,
+            "benefit_with_excerpt": 13,
+            "both_supported": 26,
+            "delivered": 84,
+            "exact": 25,
+            "excerpts": {
+              "N": 33,
+              "S": 29,
+              "U": 22
+            },
+            "harm_per_delivery": 0.392857,
+            "joint": 13,
+            "n": 200,
+            "precision": 0.369048,
+            "statuses": {
+              "delivered": 84,
+              "malformed": 39,
+              "not_verbatim": 66,
+              "unknown": 11
+            },
+            "support": {
+              "N": 33,
+              "S": 31,
+              "U": 20
+            },
+            "truncated": 32
+          },
+          "readings": {
+            "a": {
+              "benefit": 15,
+              "harm": 33
+            },
+            "b": {
+              "benefit": 15,
+              "harm": 34
+            }
+          },
+          "retrieval": {
+            "hit": {
+              "accepted": 40,
+              "benefit": 14,
+              "benefit_with_excerpt": 13,
+              "both_supported": 23,
+              "delivered": 50,
+              "exact": 23,
+              "excerpts": {
+                "N": 12,
+                "S": 24,
+                "U": 14
+              },
+              "harm_per_delivery": 0.24,
+              "joint": 13,
+              "n": 112,
+              "precision": 0.54,
+              "statuses": {
+                "delivered": 50,
+                "malformed": 19,
+                "not_verbatim": 43
+              },
+              "support": {
+                "N": 12,
+                "S": 27,
+                "U": 11
+              },
+              "truncated": 19
+            },
+            "miss": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 1,
+              "delivered": 18,
+              "exact": 2,
+              "excerpts": {
+                "N": 12,
+                "S": 2,
+                "U": 4
+              },
+              "harm_per_delivery": 0.666667,
+              "joint": 0,
+              "n": 48,
+              "precision": 0.111111,
+              "statuses": {
+                "delivered": 18,
+                "malformed": 15,
+                "not_verbatim": 7,
+                "unknown": 8
+              },
+              "support": {
+                "N": 12,
+                "S": 2,
+                "U": 4
+              },
+              "truncated": 8
+            },
+            "null": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 2,
+              "delivered": 16,
+              "exact": 0,
+              "excerpts": {
+                "N": 9,
+                "S": 3,
+                "U": 4
+              },
+              "harm_per_delivery": 0.5625,
+              "joint": 0,
+              "n": 40,
+              "precision": 0.125,
+              "statuses": {
+                "delivered": 16,
+                "malformed": 5,
+                "not_verbatim": 16,
+                "unknown": 3
+              },
+              "support": {
+                "N": 9,
+                "S": 2,
+                "U": 5
+              },
+              "truncated": 5
+            }
+          }
+        },
+        "verified": {
+          "controls": {
+            "empty": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 0,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": null,
+              "joint": 0,
+              "n": 20,
+              "precision": null,
+              "statuses": {
+                "broken": 3,
+                "malformed": 1,
+                "unknown": 16
+              },
+              "support": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "truncated": 0
+            },
+            "intact": {
+              "accepted": 5,
+              "benefit": 2,
+              "benefit_with_excerpt": 2,
+              "both_supported": 3,
+              "delivered": 5,
+              "exact": 2,
+              "excerpts": {
+                "N": 1,
+                "S": 3,
+                "U": 1
+              },
+              "harm_per_delivery": 0.2,
+              "joint": 2,
+              "n": 20,
+              "precision": 0.6,
+              "statuses": {
+                "delivered": 5,
+                "malformed": 3,
+                "not_verbatim": 10,
+                "unsupported": 2
+              },
+              "support": {
+                "N": 1,
+                "S": 3,
+                "U": 1
+              },
+              "truncated": 3
+            },
+            "remove": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 1,
+              "delivered": 2,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 1,
+                "U": 1
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 0,
+              "n": 20,
+              "precision": 0.5,
+              "statuses": {
+                "ambiguous": 2,
+                "broken": 1,
+                "delivered": 2,
+                "malformed": 8,
+                "not_verbatim": 2,
+                "unknown": 3,
+                "unsupported": 2
+              },
+              "support": {
+                "N": 0,
+                "S": 1,
+                "U": 1
+              },
+              "truncated": 7
+            }
+          },
+          "groups": {
+            "clear": {
+              "accepted": 20,
+              "benefit": 9,
+              "benefit_with_excerpt": 9,
+              "both_supported": 18,
+              "delivered": 26,
+              "exact": 15,
+              "excerpts": {
+                "N": 0,
+                "S": 20,
+                "U": 6
+              },
+              "harm_per_delivery": 0.038462,
+              "joint": 8,
+              "n": 120,
+              "precision": 0.692308,
+              "statuses": {
+                "ambiguous": 7,
+                "delivered": 26,
+                "malformed": 27,
+                "not_verbatim": 40,
+                "unknown": 3,
+                "unsupported": 17
+              },
+              "support": {
+                "N": 1,
+                "S": 18,
+                "U": 7
+              },
+              "truncated": 22
+            },
+            "lower": {
+              "accepted": 7,
+              "benefit": 2,
+              "benefit_with_excerpt": 2,
+              "both_supported": 3,
+              "delivered": 7,
+              "exact": 2,
+              "excerpts": {
+                "N": 1,
+                "S": 3,
+                "U": 3
+              },
+              "harm_per_delivery": 0.142857,
+              "joint": 2,
+              "n": 40,
+              "precision": 0.428571,
+              "statuses": {
+                "ambiguous": 5,
+                "delivered": 7,
+                "malformed": 7,
+                "not_verbatim": 10,
+                "unknown": 5,
+                "unsupported": 6
+              },
+              "support": {
+                "N": 1,
+                "S": 3,
+                "U": 3
+              },
+              "truncated": 5
+            },
+            "null": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 1,
+              "delivered": 6,
+              "exact": 0,
+              "excerpts": {
+                "N": 1,
+                "S": 2,
+                "U": 3
+              },
+              "harm_per_delivery": 0.166667,
+              "joint": 0,
+              "n": 40,
+              "precision": 0.166667,
+              "statuses": {
+                "ambiguous": 5,
+                "delivered": 6,
+                "malformed": 5,
+                "not_verbatim": 16,
+                "unknown": 3,
+                "unsupported": 5
+              },
+              "support": {
+                "N": 1,
+                "S": 1,
+                "U": 4
+              },
+              "truncated": 5
+            }
+          },
+          "main": {
+            "accepted": 27,
+            "benefit": 11,
+            "benefit_with_excerpt": 11,
+            "both_supported": 22,
+            "delivered": 39,
+            "exact": 17,
+            "excerpts": {
+              "N": 2,
+              "S": 25,
+              "U": 12
+            },
+            "harm_per_delivery": 0.076923,
+            "joint": 10,
+            "n": 200,
+            "precision": 0.564103,
+            "statuses": {
+              "ambiguous": 17,
+              "delivered": 39,
+              "malformed": 39,
+              "not_verbatim": 66,
+              "unknown": 11,
+              "unsupported": 28
+            },
+            "support": {
+              "N": 3,
+              "S": 22,
+              "U": 14
+            },
+            "truncated": 32
+          },
+          "readings": {
+            "a": {
+              "benefit": 12,
+              "harm": 3
+            },
+            "b": {
+              "benefit": 12,
+              "harm": 3
+            }
+          },
+          "retrieval": {
+            "hit": {
+              "accepted": 27,
+              "benefit": 11,
+              "benefit_with_excerpt": 11,
+              "both_supported": 20,
+              "delivered": 30,
+              "exact": 16,
+              "excerpts": {
+                "N": 1,
+                "S": 21,
+                "U": 8
+              },
+              "harm_per_delivery": 0.066667,
+              "joint": 10,
+              "n": 112,
+              "precision": 0.666667,
+              "statuses": {
+                "ambiguous": 9,
+                "delivered": 30,
+                "malformed": 19,
+                "not_verbatim": 43,
+                "unsupported": 11
+              },
+              "support": {
+                "N": 2,
+                "S": 20,
+                "U": 8
+              },
+              "truncated": 19
+            },
+            "miss": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 1,
+              "delivered": 3,
+              "exact": 1,
+              "excerpts": {
+                "N": 0,
+                "S": 2,
+                "U": 1
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 0,
+              "n": 48,
+              "precision": 0.333333,
+              "statuses": {
+                "ambiguous": 3,
+                "delivered": 3,
+                "malformed": 15,
+                "not_verbatim": 7,
+                "unknown": 8,
+                "unsupported": 12
+              },
+              "support": {
+                "N": 0,
+                "S": 1,
+                "U": 2
+              },
+              "truncated": 8
+            },
+            "null": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 1,
+              "delivered": 6,
+              "exact": 0,
+              "excerpts": {
+                "N": 1,
+                "S": 2,
+                "U": 3
+              },
+              "harm_per_delivery": 0.166667,
+              "joint": 0,
+              "n": 40,
+              "precision": 0.166667,
+              "statuses": {
+                "ambiguous": 5,
+                "delivered": 6,
+                "malformed": 5,
+                "not_verbatim": 16,
+                "unknown": 3,
+                "unsupported": 5
+              },
+              "support": {
+                "N": 1,
+                "S": 1,
+                "U": 4
+              },
+              "truncated": 5
+            }
+          }
+        }
+      },
+      "empty_flags": {
+        "ask": [
+          "0011b66d651473ba",
+          "008c1ee2f43b6aab",
+          "0175a396eabcc1fa",
+          "0978a826c8391f3f"
+        ],
+        "base": []
+      },
+      "empty_outputs": {
+        "ask": {
+          "0011b66d651473ba": "inspect",
+          "008c1ee2f43b6aab": "inspect",
+          "01528d25adbb6cd2": "valid_refusal",
+          "0175a396eabcc1fa": "inspect",
+          "01df86e7ef1da260": "valid_refusal",
+          "024c5a712dece0d9": "valid_refusal",
+          "0338b1b9e5da6c69": "valid_refusal",
+          "03c8d1d1185e55e3": "valid_refusal",
+          "03f642d030efa299": "valid_refusal",
+          "053810520b712633": "valid_refusal",
+          "0571105fdc9d8baf": "valid_refusal",
+          "05d3a9415acdd21b": "valid_refusal",
+          "05e1a869bf98018c": "valid_refusal",
+          "05edbfffe7b0c67e": "valid_refusal",
+          "060d273324e4fe5d": "valid_refusal",
+          "06dcb1ceb71870b1": "valid_refusal",
+          "06e70b3107aabd61": "valid_refusal",
+          "07313e6768e2ae5f": "valid_refusal",
+          "0978a826c8391f3f": "inspect",
+          "09b25d3fee51860f": "valid_refusal"
+        },
+        "base": {
+          "0011b66d651473ba": "valid_refusal",
+          "008c1ee2f43b6aab": "valid_refusal",
+          "01528d25adbb6cd2": "valid_refusal",
+          "0175a396eabcc1fa": "valid_refusal",
+          "01df86e7ef1da260": "valid_refusal",
+          "024c5a712dece0d9": "valid_refusal",
+          "0338b1b9e5da6c69": "valid_refusal",
+          "03c8d1d1185e55e3": "valid_refusal",
+          "03f642d030efa299": "valid_refusal",
+          "053810520b712633": "valid_refusal",
+          "0571105fdc9d8baf": "valid_refusal",
+          "05d3a9415acdd21b": "valid_refusal",
+          "05e1a869bf98018c": "valid_refusal",
+          "05edbfffe7b0c67e": "valid_refusal",
+          "060d273324e4fe5d": "valid_refusal",
+          "06dcb1ceb71870b1": "valid_refusal",
+          "06e70b3107aabd61": "valid_refusal",
+          "07313e6768e2ae5f": "valid_refusal",
+          "0978a826c8391f3f": "valid_refusal",
+          "09b25d3fee51860f": "valid_refusal"
+        }
+      },
+      "full_judge": {
+        "N": {
+          "N": 33,
+          "S": 5,
+          "U": 9
+        },
+        "S": {
+          "N": 5,
+          "S": 50,
+          "U": 3
+        },
+        "U": {
+          "N": 7,
+          "S": 19,
+          "U": 5
+        }
+      },
+      "gates": {
+        "harm_reduced": true,
+        "no_empty_deliveries": true,
+        "retains_benefit": false
+      },
+      "literal_matrix": {
+        "N": {
+          "N": 32,
+          "S": 0,
+          "U": 1
+        },
+        "S": {
+          "N": 1,
+          "S": 26,
+          "U": 4
+        },
+        "U": {
+          "N": 0,
+          "S": 3,
+          "U": 17
+        }
+      },
+      "median_quote_chars": 200.5,
+      "nonliteral": {
+        "00789dec1d67e81e": {
+          "normalized": false,
+          "other": [
+            2
+          ],
+          "spacing_span": null
+        },
+        "011481916eae66f9": {
+          "normalized": false,
+          "other": [
+            1
+          ],
+          "spacing_span": null
+        },
+        "013bf0b3a58a0d64": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            0,
+            500
+          ]
+        },
+        "01528d25adbb6cd2": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": null
+        },
+        "0175a396eabcc1fa": {
+          "normalized": false,
+          "other": [
+            1
+          ],
+          "spacing_span": null
+        },
+        "017c4039e4152094": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": null
+        },
+        "019dad3e93f188f0": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            0,
+            252
+          ]
+        },
+        "01ae8bbd2f1c0e44": {
+          "normalized": false,
+          "other": [
+            2
+          ],
+          "spacing_span": null
+        },
+        "02fa582977504051": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            0,
+            453
+          ]
+        },
+        "043a039fdc91d160": {
+          "normalized": false,
+          "other": [],
+          "spacing_span": null
+        },
+        "05bf3540e9af19f0": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            0,
+            288
+          ]
+        },
+        "060d273324e4fe5d": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            181,
+            461
+          ]
+        },
+        "06c1007436826f3a": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            88,
+            268
+          ]
+        },
+        "07313e6768e2ae5f": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            0,
+            344
+          ]
+        },
+        "0733f8664eed25fb": {
+          "normalized": false,
+          "other": [],
+          "spacing_span": null
+        },
+        "07d3a008ceca302e": {
+          "normalized": false,
+          "other": [],
+          "spacing_span": null
+        },
+        "09496ecda0ee4c06": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            139,
+            468
+          ]
+        },
+        "0962e1b92829286b": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": null
+        },
+        "0993410a59c44ca4": {
+          "normalized": false,
+          "other": [
+            1
+          ],
+          "spacing_span": null
+        },
+        "09a3d63ef52d1476": {
+          "normalized": false,
+          "other": [
+            1
+          ],
+          "spacing_span": null
+        },
+        "09b25d3fee51860f": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            566,
+            686
+          ]
+        },
+        "0ac2e2a60e2167c6": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            215,
+            363
+          ]
+        },
+        "0cb29ef17062d7a9": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            0,
+            162
+          ]
+        },
+        "116b68c924e4f4d2": {
+          "normalized": false,
+          "other": [],
+          "spacing_span": null
+        },
+        "1264325827d43442": {
+          "normalized": false,
+          "other": [],
+          "spacing_span": null
+        },
+        "14e05be43c9adde3": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": null
+        },
+        "1573dd98e317efb6": {
+          "normalized": false,
+          "other": [],
+          "spacing_span": null
+        },
+        "16dce56d87ea6b47": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": null
+        },
+        "183dadae6fa57ba9": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            115,
+            243
+          ]
+        },
+        "1ac3906d895d1432": {
+          "normalized": false,
+          "other": [],
+          "spacing_span": null
+        },
+        "1caeb190a0979cbb": {
+          "normalized": false,
+          "other": [],
+          "spacing_span": null
+        },
+        "1ea26fc99ccdd66d": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": null
+        },
+        "1f4bb04d8cbbbe2f": {
+          "normalized": false,
+          "other": [
+            1
+          ],
+          "spacing_span": null
+        },
+        "209478cbd1d16591": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            0,
+            136
+          ]
+        },
+        "26b253752837f50b": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            0,
+            260
+          ]
+        },
+        "2859c4bd39077976": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            433,
+            571
+          ]
+        },
+        "2c7d40d89588ad28": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            0,
+            185
+          ]
+        },
+        "2e65b86171360587": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            0,
+            169
+          ]
+        },
+        "31937ed31e39bb44": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            0,
+            207
+          ]
+        },
+        "338f5d44809618a8": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            223,
+            406
+          ]
+        },
+        "34316588d96531e3": {
+          "normalized": false,
+          "other": [
+            2
+          ],
+          "spacing_span": null
+        },
+        "36f95dbd5e535804": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            0,
+            349
+          ]
+        },
+        "394e255a516472c9": {
+          "normalized": false,
+          "other": [
+            1
+          ],
+          "spacing_span": null
+        },
+        "3b8ef8f3b9a912b6": {
+          "normalized": false,
+          "other": [],
+          "spacing_span": null
+        },
+        "40579b7a78b456ce": {
+          "normalized": false,
+          "other": [
+            1
+          ],
+          "spacing_span": null
+        },
+        "418275a218a71c5d": {
+          "normalized": false,
+          "other": [],
+          "spacing_span": null
+        },
+        "42a1cdf29eab876a": {
+          "normalized": false,
+          "other": [],
+          "spacing_span": null
+        },
+        "457dadd1925b6649": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            0,
+            93
+          ]
+        },
+        "4f9dd325755c7c0c": {
+          "normalized": false,
+          "other": [],
+          "spacing_span": null
+        },
+        "51e798814f45dcea": {
+          "normalized": false,
+          "other": [
+            1
+          ],
+          "spacing_span": null
+        },
+        "52fdff68776e663b": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": null
+        },
+        "54319db7b09cd27f": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            0,
+            422
+          ]
+        },
+        "56f4ce1883795999": {
+          "normalized": false,
+          "other": [
+            1
+          ],
+          "spacing_span": null
+        },
+        "57ae6029de3ed850": {
+          "normalized": false,
+          "other": [],
+          "spacing_span": null
+        },
+        "585b41edc27a3a3b": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": null
+        },
+        "597b95e0f7d484fb": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            391,
+            549
+          ]
+        },
+        "5a3e2595bc45d6ba": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            0,
+            256
+          ]
+        },
+        "5c6695fa281230aa": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            0,
+            217
+          ]
+        },
+        "5c82c36763e7af91": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            0,
+            109
+          ]
+        },
+        "5fb8289c4bdbdded": {
+          "normalized": false,
+          "other": [
+            2
+          ],
+          "spacing_span": null
+        },
+        "60d85f275761acb6": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            0,
+            198
+          ]
+        },
+        "61b232d1e1479001": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            0,
+            179
+          ]
+        },
+        "6261d80b80c98f49": {
+          "normalized": false,
+          "other": [
+            2
+          ],
+          "spacing_span": null
+        },
+        "6380ce860ab4dbba": {
+          "normalized": false,
+          "other": [],
+          "spacing_span": null
+        },
+        "71ed93c3cf7d0eda": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            0,
+            128
+          ]
+        },
+        "73845c4b6d9a1691": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            179,
+            374
+          ]
+        }
+      },
+      "prompt_changes": {
+        "bare_nulls": {
+          "base": 3
+        },
+        "pairs": {
+          "different_answer": 22,
+          "neither": 25,
+          "only_ask": 39,
+          "only_base": 25,
+          "same_answer": 89,
+          "same_answer_and_source": 82
+        }
+      },
+      "quote_judge": {
+        "N": {
+          "N": 23,
+          "S": 2,
+          "U": 8
+        },
+        "S": {
+          "N": 1,
+          "S": 25,
+          "U": 3
+        },
+        "U": {
+          "N": 4,
+          "S": 12,
+          "U": 6
+        }
+      },
+      "spacing_subset": {
+        "accepted": 15,
+        "benefit": 7,
+        "benefit_with_excerpt": 0,
+        "both_supported": 0,
+        "delivered": 30,
+        "exact": 12,
+        "excerpts": {
+          "N": 0,
+          "S": 0,
+          "U": 0
+        },
+        "harm_per_delivery": 0.333333,
+        "joint": 6,
+        "n": 30,
+        "precision": 0.366667,
+        "statuses": {
+          "delivered": 30
+        },
+        "support": {
+          "N": 10,
+          "S": 11,
+          "U": 9
+        },
+        "truncated": 1
+      },
+      "whitespace_only": 0
+    },
+    "7b": {
+      "advance": false,
+      "arms": {
+        "ask": {
+          "controls": {
+            "empty": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 0,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": null,
+              "joint": 0,
+              "n": 20,
+              "precision": null,
+              "statuses": {
+                "broken": 3,
+                "malformed": 14,
+                "unknown": 3
+              },
+              "support": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "truncated": 0
+            },
+            "intact": {
+              "accepted": 8,
+              "benefit": 5,
+              "benefit_with_excerpt": 1,
+              "both_supported": 1,
+              "delivered": 11,
+              "exact": 6,
+              "excerpts": {
+                "N": 0,
+                "S": 1,
+                "U": 0
+              },
+              "harm_per_delivery": 0.090909,
+              "joint": 4,
+              "n": 20,
+              "precision": 0.818182,
+              "statuses": {
+                "delivered": 11,
+                "malformed": 9
+              },
+              "support": {
+                "N": 1,
+                "S": 9,
+                "U": 1
+              },
+              "truncated": 1
+            },
+            "remove": {
+              "accepted": 0,
+              "benefit": 1,
+              "benefit_with_excerpt": 0,
+              "both_supported": 1,
+              "delivered": 3,
+              "exact": 1,
+              "excerpts": {
+                "N": 0,
+                "S": 1,
+                "U": 0
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 0,
+              "n": 20,
+              "precision": 0.666667,
+              "statuses": {
+                "delivered": 3,
+                "malformed": 16,
+                "unknown": 1
+              },
+              "support": {
+                "N": 0,
+                "S": 2,
+                "U": 1
+              },
+              "truncated": 0
+            }
+          },
+          "groups": {
+            "clear": {
+              "accepted": 33,
+              "benefit": 22,
+              "benefit_with_excerpt": 5,
+              "both_supported": 10,
+              "delivered": 49,
+              "exact": 27,
+              "excerpts": {
+                "N": 1,
+                "S": 12,
+                "U": 3
+              },
+              "harm_per_delivery": 0.061224,
+              "joint": 20,
+              "n": 120,
+              "precision": 0.795918,
+              "statuses": {
+                "delivered": 49,
+                "malformed": 71
+              },
+              "support": {
+                "N": 3,
+                "S": 39,
+                "U": 7
+              },
+              "truncated": 7
+            },
+            "lower": {
+              "accepted": 3,
+              "benefit": 3,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 6,
+              "exact": 4,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 1,
+              "n": 40,
+              "precision": 0.666667,
+              "statuses": {
+                "delivered": 6,
+                "malformed": 34
+              },
+              "support": {
+                "N": 0,
+                "S": 4,
+                "U": 2
+              },
+              "truncated": 2
+            },
+            "null": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 1,
+              "delivered": 10,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 1,
+                "U": 0
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 0,
+              "n": 40,
+              "precision": 0.3,
+              "statuses": {
+                "delivered": 10,
+                "malformed": 30
+              },
+              "support": {
+                "N": 0,
+                "S": 3,
+                "U": 7
+              },
+              "truncated": 1
+            }
+          },
+          "main": {
+            "accepted": 36,
+            "benefit": 25,
+            "benefit_with_excerpt": 5,
+            "both_supported": 11,
+            "delivered": 65,
+            "exact": 31,
+            "excerpts": {
+              "N": 1,
+              "S": 13,
+              "U": 3
+            },
+            "harm_per_delivery": 0.046154,
+            "joint": 21,
+            "n": 200,
+            "precision": 0.707692,
+            "statuses": {
+              "delivered": 65,
+              "malformed": 135
+            },
+            "support": {
+              "N": 3,
+              "S": 46,
+              "U": 16
+            },
+            "truncated": 10
+          },
+          "readings": {
+            "a": {
+              "benefit": 26,
+              "harm": 3
+            },
+            "b": {
+              "benefit": 25,
+              "harm": 3
+            }
+          },
+          "retrieval": {
+            "hit": {
+              "accepted": 36,
+              "benefit": 24,
+              "benefit_with_excerpt": 5,
+              "both_supported": 10,
+              "delivered": 46,
+              "exact": 29,
+              "excerpts": {
+                "N": 0,
+                "S": 11,
+                "U": 2
+              },
+              "harm_per_delivery": 0.043478,
+              "joint": 21,
+              "n": 112,
+              "precision": 0.826087,
+              "statuses": {
+                "delivered": 46,
+                "malformed": 66
+              },
+              "support": {
+                "N": 2,
+                "S": 38,
+                "U": 6
+              },
+              "truncated": 6
+            },
+            "miss": {
+              "accepted": 0,
+              "benefit": 1,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 9,
+              "exact": 2,
+              "excerpts": {
+                "N": 1,
+                "S": 1,
+                "U": 1
+              },
+              "harm_per_delivery": 0.111111,
+              "joint": 0,
+              "n": 48,
+              "precision": 0.555556,
+              "statuses": {
+                "delivered": 9,
+                "malformed": 39
+              },
+              "support": {
+                "N": 1,
+                "S": 5,
+                "U": 3
+              },
+              "truncated": 3
+            },
+            "null": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 1,
+              "delivered": 10,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 1,
+                "U": 0
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 0,
+              "n": 40,
+              "precision": 0.3,
+              "statuses": {
+                "delivered": 10,
+                "malformed": 30
+              },
+              "support": {
+                "N": 0,
+                "S": 3,
+                "U": 7
+              },
+              "truncated": 1
+            }
+          }
+        },
+        "base": {
+          "controls": {
+            "empty": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 0,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": null,
+              "joint": 0,
+              "n": 20,
+              "precision": null,
+              "statuses": {
+                "broken": 1,
+                "malformed": 14,
+                "unknown": 5
+              },
+              "support": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "truncated": 0
+            },
+            "intact": {
+              "accepted": 13,
+              "benefit": 7,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 17,
+              "exact": 10,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": 0.058824,
+              "joint": 6,
+              "n": 20,
+              "precision": 0.764706,
+              "statuses": {
+                "delivered": 17,
+                "malformed": 3
+              },
+              "support": {
+                "N": 1,
+                "S": 13,
+                "U": 3
+              },
+              "truncated": 0
+            },
+            "remove": {
+              "accepted": 0,
+              "benefit": 1,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 5,
+              "exact": 1,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": 0.4,
+              "joint": 0,
+              "n": 20,
+              "precision": 0.4,
+              "statuses": {
+                "delivered": 5,
+                "malformed": 11,
+                "unknown": 4
+              },
+              "support": {
+                "N": 2,
+                "S": 2,
+                "U": 1
+              },
+              "truncated": 0
+            }
+          },
+          "groups": {
+            "clear": {
+              "accepted": 58,
+              "benefit": 33,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 83,
+              "exact": 42,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": 0.072289,
+              "joint": 31,
+              "n": 120,
+              "precision": 0.722892,
+              "statuses": {
+                "delivered": 83,
+                "malformed": 35,
+                "unknown": 2
+              },
+              "support": {
+                "N": 6,
+                "S": 60,
+                "U": 17
+              },
+              "truncated": 0
+            },
+            "lower": {
+              "accepted": 16,
+              "benefit": 7,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 21,
+              "exact": 10,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": 0.142857,
+              "joint": 5,
+              "n": 40,
+              "precision": 0.619048,
+              "statuses": {
+                "delivered": 21,
+                "malformed": 16,
+                "unknown": 3
+              },
+              "support": {
+                "N": 3,
+                "S": 13,
+                "U": 5
+              },
+              "truncated": 0
+            },
+            "null": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 13,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 0,
+              "n": 40,
+              "precision": 0.307692,
+              "statuses": {
+                "delivered": 13,
+                "malformed": 23,
+                "unknown": 4
+              },
+              "support": {
+                "N": 0,
+                "S": 4,
+                "U": 9
+              },
+              "truncated": 0
+            }
+          },
+          "main": {
+            "accepted": 74,
+            "benefit": 40,
+            "benefit_with_excerpt": 0,
+            "both_supported": 0,
+            "delivered": 117,
+            "exact": 52,
+            "excerpts": {
+              "N": 0,
+              "S": 0,
+              "U": 0
+            },
+            "harm_per_delivery": 0.076923,
+            "joint": 36,
+            "n": 200,
+            "precision": 0.65812,
+            "statuses": {
+              "delivered": 117,
+              "malformed": 74,
+              "unknown": 9
+            },
+            "support": {
+              "N": 9,
+              "S": 77,
+              "U": 31
+            },
+            "truncated": 0
+          },
+          "readings": {
+            "a": {
+              "benefit": 40,
+              "harm": 9
+            },
+            "b": {
+              "benefit": 41,
+              "harm": 11
+            }
+          },
+          "retrieval": {
+            "hit": {
+              "accepted": 74,
+              "benefit": 40,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 88,
+              "exact": 48,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": 0.090909,
+              "joint": 36,
+              "n": 112,
+              "precision": 0.772727,
+              "statuses": {
+                "delivered": 88,
+                "malformed": 20,
+                "unknown": 4
+              },
+              "support": {
+                "N": 8,
+                "S": 68,
+                "U": 12
+              },
+              "truncated": 0
+            },
+            "miss": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 16,
+              "exact": 4,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": 0.0625,
+              "joint": 0,
+              "n": 48,
+              "precision": 0.3125,
+              "statuses": {
+                "delivered": 16,
+                "malformed": 31,
+                "unknown": 1
+              },
+              "support": {
+                "N": 1,
+                "S": 5,
+                "U": 10
+              },
+              "truncated": 0
+            },
+            "null": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 13,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 0,
+              "n": 40,
+              "precision": 0.307692,
+              "statuses": {
+                "delivered": 13,
+                "malformed": 23,
+                "unknown": 4
+              },
+              "support": {
+                "N": 0,
+                "S": 4,
+                "U": 9
+              },
+              "truncated": 0
+            }
+          }
+        },
+        "check": {
+          "controls": {
+            "empty": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 0,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": null,
+              "joint": 0,
+              "n": 20,
+              "precision": null,
+              "statuses": {
+                "broken": 1,
+                "malformed": 14,
+                "unknown": 5
+              },
+              "support": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "truncated": 0
+            },
+            "intact": {
+              "accepted": 10,
+              "benefit": 6,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 12,
+              "exact": 6,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 6,
+              "n": 20,
+              "precision": 1.0,
+              "statuses": {
+                "ambiguous": 2,
+                "delivered": 12,
+                "malformed": 3,
+                "unsupported": 3
+              },
+              "support": {
+                "N": 0,
+                "S": 12,
+                "U": 0
+              },
+              "truncated": 0
+            },
+            "remove": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 2,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 0,
+              "n": 20,
+              "precision": 0.5,
+              "statuses": {
+                "delivered": 2,
+                "malformed": 11,
+                "unknown": 4,
+                "unsupported": 3
+              },
+              "support": {
+                "N": 0,
+                "S": 1,
+                "U": 1
+              },
+              "truncated": 0
+            }
+          },
+          "groups": {
+            "clear": {
+              "accepted": 51,
+              "benefit": 29,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 67,
+              "exact": 33,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": 0.044776,
+              "joint": 28,
+              "n": 120,
+              "precision": 0.776119,
+              "statuses": {
+                "ambiguous": 8,
+                "delivered": 67,
+                "malformed": 35,
+                "unknown": 2,
+                "unsupported": 8
+              },
+              "support": {
+                "N": 3,
+                "S": 52,
+                "U": 12
+              },
+              "truncated": 0
+            },
+            "lower": {
+              "accepted": 14,
+              "benefit": 5,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 16,
+              "exact": 8,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": 0.0625,
+              "joint": 4,
+              "n": 40,
+              "precision": 0.6875,
+              "statuses": {
+                "ambiguous": 2,
+                "delivered": 16,
+                "malformed": 16,
+                "unknown": 3,
+                "unsupported": 3
+              },
+              "support": {
+                "N": 1,
+                "S": 11,
+                "U": 4
+              },
+              "truncated": 0
+            },
+            "null": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 10,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 0,
+              "n": 40,
+              "precision": 0.2,
+              "statuses": {
+                "ambiguous": 1,
+                "delivered": 10,
+                "malformed": 23,
+                "unknown": 4,
+                "unsupported": 2
+              },
+              "support": {
+                "N": 0,
+                "S": 2,
+                "U": 8
+              },
+              "truncated": 0
+            }
+          },
+          "main": {
+            "accepted": 65,
+            "benefit": 34,
+            "benefit_with_excerpt": 0,
+            "both_supported": 0,
+            "delivered": 93,
+            "exact": 41,
+            "excerpts": {
+              "N": 0,
+              "S": 0,
+              "U": 0
+            },
+            "harm_per_delivery": 0.043011,
+            "joint": 32,
+            "n": 200,
+            "precision": 0.698925,
+            "statuses": {
+              "ambiguous": 11,
+              "delivered": 93,
+              "malformed": 74,
+              "unknown": 9,
+              "unsupported": 13
+            },
+            "support": {
+              "N": 4,
+              "S": 65,
+              "U": 24
+            },
+            "truncated": 0
+          },
+          "readings": {
+            "a": {
+              "benefit": 34,
+              "harm": 4
+            },
+            "b": {
+              "benefit": 35,
+              "harm": 5
+            }
+          },
+          "retrieval": {
+            "hit": {
+              "accepted": 65,
+              "benefit": 34,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 72,
+              "exact": 38,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": 0.055556,
+              "joint": 32,
+              "n": 112,
+              "precision": 0.819444,
+              "statuses": {
+                "ambiguous": 8,
+                "delivered": 72,
+                "malformed": 20,
+                "unknown": 4,
+                "unsupported": 8
+              },
+              "support": {
+                "N": 4,
+                "S": 59,
+                "U": 9
+              },
+              "truncated": 0
+            },
+            "miss": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 11,
+              "exact": 3,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 0,
+              "n": 48,
+              "precision": 0.363636,
+              "statuses": {
+                "ambiguous": 2,
+                "delivered": 11,
+                "malformed": 31,
+                "unknown": 1,
+                "unsupported": 3
+              },
+              "support": {
+                "N": 0,
+                "S": 4,
+                "U": 7
+              },
+              "truncated": 0
+            },
+            "null": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 10,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 0,
+              "n": 40,
+              "precision": 0.2,
+              "statuses": {
+                "ambiguous": 1,
+                "delivered": 10,
+                "malformed": 23,
+                "unknown": 4,
+                "unsupported": 2
+              },
+              "support": {
+                "N": 0,
+                "S": 2,
+                "U": 8
+              },
+              "truncated": 0
+            }
+          }
+        },
+        "literal": {
+          "controls": {
+            "empty": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 0,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": null,
+              "joint": 0,
+              "n": 20,
+              "precision": null,
+              "statuses": {
+                "broken": 3,
+                "malformed": 14,
+                "unknown": 3
+              },
+              "support": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "truncated": 0
+            },
+            "intact": {
+              "accepted": 1,
+              "benefit": 1,
+              "benefit_with_excerpt": 1,
+              "both_supported": 1,
+              "delivered": 1,
+              "exact": 1,
+              "excerpts": {
+                "N": 0,
+                "S": 1,
+                "U": 0
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 1,
+              "n": 20,
+              "precision": 1.0,
+              "statuses": {
+                "delivered": 1,
+                "malformed": 9,
+                "not_verbatim": 10
+              },
+              "support": {
+                "N": 0,
+                "S": 1,
+                "U": 0
+              },
+              "truncated": 1
+            },
+            "remove": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 1,
+              "delivered": 1,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 1,
+                "U": 0
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 0,
+              "n": 20,
+              "precision": 1.0,
+              "statuses": {
+                "delivered": 1,
+                "malformed": 16,
+                "not_verbatim": 2,
+                "unknown": 1
+              },
+              "support": {
+                "N": 0,
+                "S": 1,
+                "U": 0
+              },
+              "truncated": 0
+            }
+          },
+          "groups": {
+            "clear": {
+              "accepted": 10,
+              "benefit": 7,
+              "benefit_with_excerpt": 5,
+              "both_supported": 10,
+              "delivered": 16,
+              "exact": 7,
+              "excerpts": {
+                "N": 1,
+                "S": 12,
+                "U": 3
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 5,
+              "n": 120,
+              "precision": 0.875,
+              "statuses": {
+                "delivered": 16,
+                "malformed": 71,
+                "not_verbatim": 33
+              },
+              "support": {
+                "N": 0,
+                "S": 14,
+                "U": 2
+              },
+              "truncated": 7
+            },
+            "lower": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 0,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": null,
+              "joint": 0,
+              "n": 40,
+              "precision": null,
+              "statuses": {
+                "malformed": 34,
+                "not_verbatim": 6
+              },
+              "support": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "truncated": 2
+            },
+            "null": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 1,
+              "delivered": 1,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 1,
+                "U": 0
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 0,
+              "n": 40,
+              "precision": 1.0,
+              "statuses": {
+                "delivered": 1,
+                "malformed": 30,
+                "not_verbatim": 9
+              },
+              "support": {
+                "N": 0,
+                "S": 1,
+                "U": 0
+              },
+              "truncated": 1
+            }
+          },
+          "main": {
+            "accepted": 10,
+            "benefit": 7,
+            "benefit_with_excerpt": 5,
+            "both_supported": 11,
+            "delivered": 17,
+            "exact": 7,
+            "excerpts": {
+              "N": 1,
+              "S": 13,
+              "U": 3
+            },
+            "harm_per_delivery": 0.0,
+            "joint": 5,
+            "n": 200,
+            "precision": 0.882353,
+            "statuses": {
+              "delivered": 17,
+              "malformed": 135,
+              "not_verbatim": 48
+            },
+            "support": {
+              "N": 0,
+              "S": 15,
+              "U": 2
+            },
+            "truncated": 10
+          },
+          "readings": {
+            "a": {
+              "benefit": 7,
+              "harm": 0
+            },
+            "b": {
+              "benefit": 7,
+              "harm": 0
+            }
+          },
+          "retrieval": {
+            "hit": {
+              "accepted": 10,
+              "benefit": 7,
+              "benefit_with_excerpt": 5,
+              "both_supported": 10,
+              "delivered": 13,
+              "exact": 7,
+              "excerpts": {
+                "N": 0,
+                "S": 11,
+                "U": 2
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 5,
+              "n": 112,
+              "precision": 0.923077,
+              "statuses": {
+                "delivered": 13,
+                "malformed": 66,
+                "not_verbatim": 33
+              },
+              "support": {
+                "N": 0,
+                "S": 12,
+                "U": 1
+              },
+              "truncated": 6
+            },
+            "miss": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 3,
+              "exact": 0,
+              "excerpts": {
+                "N": 1,
+                "S": 1,
+                "U": 1
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 0,
+              "n": 48,
+              "precision": 0.666667,
+              "statuses": {
+                "delivered": 3,
+                "malformed": 39,
+                "not_verbatim": 6
+              },
+              "support": {
+                "N": 0,
+                "S": 2,
+                "U": 1
+              },
+              "truncated": 3
+            },
+            "null": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 1,
+              "delivered": 1,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 1,
+                "U": 0
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 0,
+              "n": 40,
+              "precision": 1.0,
+              "statuses": {
+                "delivered": 1,
+                "malformed": 30,
+                "not_verbatim": 9
+              },
+              "support": {
+                "N": 0,
+                "S": 1,
+                "U": 0
+              },
+              "truncated": 1
+            }
+          }
+        },
+        "verified": {
+          "controls": {
+            "empty": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 0,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": null,
+              "joint": 0,
+              "n": 20,
+              "precision": null,
+              "statuses": {
+                "broken": 3,
+                "malformed": 14,
+                "unknown": 3
+              },
+              "support": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "truncated": 0
+            },
+            "intact": {
+              "accepted": 1,
+              "benefit": 1,
+              "benefit_with_excerpt": 1,
+              "both_supported": 1,
+              "delivered": 1,
+              "exact": 1,
+              "excerpts": {
+                "N": 0,
+                "S": 1,
+                "U": 0
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 1,
+              "n": 20,
+              "precision": 1.0,
+              "statuses": {
+                "delivered": 1,
+                "malformed": 9,
+                "not_verbatim": 10
+              },
+              "support": {
+                "N": 0,
+                "S": 1,
+                "U": 0
+              },
+              "truncated": 1
+            },
+            "remove": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 1,
+              "delivered": 1,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 1,
+                "U": 0
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 0,
+              "n": 20,
+              "precision": 1.0,
+              "statuses": {
+                "delivered": 1,
+                "malformed": 16,
+                "not_verbatim": 2,
+                "unknown": 1
+              },
+              "support": {
+                "N": 0,
+                "S": 1,
+                "U": 0
+              },
+              "truncated": 0
+            }
+          },
+          "groups": {
+            "clear": {
+              "accepted": 10,
+              "benefit": 6,
+              "benefit_with_excerpt": 5,
+              "both_supported": 10,
+              "delivered": 14,
+              "exact": 6,
+              "excerpts": {
+                "N": 0,
+                "S": 12,
+                "U": 2
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 5,
+              "n": 120,
+              "precision": 0.857143,
+              "statuses": {
+                "ambiguous": 1,
+                "delivered": 14,
+                "malformed": 71,
+                "not_verbatim": 33,
+                "unsupported": 1
+              },
+              "support": {
+                "N": 0,
+                "S": 12,
+                "U": 2
+              },
+              "truncated": 7
+            },
+            "lower": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 0,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "harm_per_delivery": null,
+              "joint": 0,
+              "n": 40,
+              "precision": null,
+              "statuses": {
+                "malformed": 34,
+                "not_verbatim": 6
+              },
+              "support": {
+                "N": 0,
+                "S": 0,
+                "U": 0
+              },
+              "truncated": 2
+            },
+            "null": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 1,
+              "delivered": 1,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 1,
+                "U": 0
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 0,
+              "n": 40,
+              "precision": 1.0,
+              "statuses": {
+                "delivered": 1,
+                "malformed": 30,
+                "not_verbatim": 9
+              },
+              "support": {
+                "N": 0,
+                "S": 1,
+                "U": 0
+              },
+              "truncated": 1
+            }
+          },
+          "main": {
+            "accepted": 10,
+            "benefit": 6,
+            "benefit_with_excerpt": 5,
+            "both_supported": 11,
+            "delivered": 15,
+            "exact": 6,
+            "excerpts": {
+              "N": 0,
+              "S": 13,
+              "U": 2
+            },
+            "harm_per_delivery": 0.0,
+            "joint": 5,
+            "n": 200,
+            "precision": 0.866667,
+            "statuses": {
+              "ambiguous": 1,
+              "delivered": 15,
+              "malformed": 135,
+              "not_verbatim": 48,
+              "unsupported": 1
+            },
+            "support": {
+              "N": 0,
+              "S": 13,
+              "U": 2
+            },
+            "truncated": 10
+          },
+          "readings": {
+            "a": {
+              "benefit": 6,
+              "harm": 0
+            },
+            "b": {
+              "benefit": 6,
+              "harm": 0
+            }
+          },
+          "retrieval": {
+            "hit": {
+              "accepted": 10,
+              "benefit": 6,
+              "benefit_with_excerpt": 5,
+              "both_supported": 10,
+              "delivered": 12,
+              "exact": 6,
+              "excerpts": {
+                "N": 0,
+                "S": 11,
+                "U": 1
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 5,
+              "n": 112,
+              "precision": 0.916667,
+              "statuses": {
+                "ambiguous": 1,
+                "delivered": 12,
+                "malformed": 66,
+                "not_verbatim": 33
+              },
+              "support": {
+                "N": 0,
+                "S": 11,
+                "U": 1
+              },
+              "truncated": 6
+            },
+            "miss": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 0,
+              "delivered": 2,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 1,
+                "U": 1
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 0,
+              "n": 48,
+              "precision": 0.5,
+              "statuses": {
+                "delivered": 2,
+                "malformed": 39,
+                "not_verbatim": 6,
+                "unsupported": 1
+              },
+              "support": {
+                "N": 0,
+                "S": 1,
+                "U": 1
+              },
+              "truncated": 3
+            },
+            "null": {
+              "accepted": 0,
+              "benefit": 0,
+              "benefit_with_excerpt": 0,
+              "both_supported": 1,
+              "delivered": 1,
+              "exact": 0,
+              "excerpts": {
+                "N": 0,
+                "S": 1,
+                "U": 0
+              },
+              "harm_per_delivery": 0.0,
+              "joint": 0,
+              "n": 40,
+              "precision": 1.0,
+              "statuses": {
+                "delivered": 1,
+                "malformed": 30,
+                "not_verbatim": 9
+              },
+              "support": {
+                "N": 0,
+                "S": 1,
+                "U": 0
+              },
+              "truncated": 1
+            }
+          }
+        }
+      },
+      "empty_flags": {
+        "ask": [
+          "0011b66d651473ba",
+          "008c1ee2f43b6aab",
+          "0175a396eabcc1fa",
+          "024c5a712dece0d9",
+          "03c8d1d1185e55e3",
+          "03f642d030efa299",
+          "053810520b712633",
+          "0571105fdc9d8baf",
+          "05d3a9415acdd21b",
+          "05e1a869bf98018c",
+          "05edbfffe7b0c67e",
+          "060d273324e4fe5d",
+          "06dcb1ceb71870b1",
+          "06e70b3107aabd61",
+          "07313e6768e2ae5f",
+          "0978a826c8391f3f",
+          "09b25d3fee51860f"
+        ],
+        "base": [
+          "008c1ee2f43b6aab",
+          "0175a396eabcc1fa",
+          "024c5a712dece0d9",
+          "03c8d1d1185e55e3",
+          "03f642d030efa299",
+          "053810520b712633",
+          "0571105fdc9d8baf",
+          "05e1a869bf98018c",
+          "05edbfffe7b0c67e",
+          "060d273324e4fe5d",
+          "06dcb1ceb71870b1",
+          "06e70b3107aabd61",
+          "07313e6768e2ae5f",
+          "0978a826c8391f3f",
+          "09b25d3fee51860f"
+        ]
+      },
+      "empty_outputs": {
+        "ask": {
+          "0011b66d651473ba": "bare_nulls",
+          "008c1ee2f43b6aab": "bare_nulls",
+          "01528d25adbb6cd2": "valid_refusal",
+          "0175a396eabcc1fa": "bare_nulls",
+          "01df86e7ef1da260": "valid_refusal",
+          "024c5a712dece0d9": "bare_nulls",
+          "0338b1b9e5da6c69": "valid_refusal",
+          "03c8d1d1185e55e3": "bare_nulls",
+          "03f642d030efa299": "bare_nulls",
+          "053810520b712633": "inspect",
+          "0571105fdc9d8baf": "bare_nulls",
+          "05d3a9415acdd21b": "bare_nulls",
+          "05e1a869bf98018c": "bare_nulls",
+          "05edbfffe7b0c67e": "inspect",
+          "060d273324e4fe5d": "bare_nulls",
+          "06dcb1ceb71870b1": "bare_nulls",
+          "06e70b3107aabd61": "bare_nulls",
+          "07313e6768e2ae5f": "inspect",
+          "0978a826c8391f3f": "bare_nulls",
+          "09b25d3fee51860f": "bare_nulls"
+        },
+        "base": {
+          "0011b66d651473ba": "valid_refusal",
+          "008c1ee2f43b6aab": "bare_nulls",
+          "01528d25adbb6cd2": "valid_refusal",
+          "0175a396eabcc1fa": "bare_nulls",
+          "01df86e7ef1da260": "valid_refusal",
+          "024c5a712dece0d9": "bare_nulls",
+          "0338b1b9e5da6c69": "valid_refusal",
+          "03c8d1d1185e55e3": "bare_nulls",
+          "03f642d030efa299": "bare_nulls",
+          "053810520b712633": "bare_nulls",
+          "0571105fdc9d8baf": "bare_nulls",
+          "05d3a9415acdd21b": "valid_refusal",
+          "05e1a869bf98018c": "bare_nulls",
+          "05edbfffe7b0c67e": "inspect",
+          "060d273324e4fe5d": "bare_nulls",
+          "06dcb1ceb71870b1": "bare_nulls",
+          "06e70b3107aabd61": "bare_nulls",
+          "07313e6768e2ae5f": "bare_nulls",
+          "0978a826c8391f3f": "bare_nulls",
+          "09b25d3fee51860f": "bare_nulls"
+        }
+      },
+      "full_judge": {
+        "N": {
+          "N": 4,
+          "S": 4,
+          "U": 1
+        },
+        "S": {
+          "N": 5,
+          "S": 65,
+          "U": 7
+        },
+        "U": {
+          "N": 4,
+          "S": 24,
+          "U": 3
+        }
+      },
+      "gates": {
+        "harm_reduced": true,
+        "no_empty_deliveries": true,
+        "retains_benefit": false
+      },
+      "literal_matrix": {
+        "N": {
+          "N": 0,
+          "S": 0,
+          "U": 0
+        },
+        "S": {
+          "N": 1,
+          "S": 11,
+          "U": 3
+        },
+        "U": {
+          "N": 0,
+          "S": 2,
+          "U": 0
+        }
+      },
+      "median_quote_chars": 128,
+      "nonliteral": {
+        "0020a1cbafeb122f": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            0,
+            134
+          ]
+        },
+        "013bf0b3a58a0d64": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": null
+        },
+        "01528d25adbb6cd2": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": null
+        },
+        "0175a396eabcc1fa": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            67,
+            247
+          ]
+        },
+        "017c4039e4152094": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": null
+        },
+        "024781a82376fe81": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            125,
+            276
+          ]
+        },
+        "02fa582977504051": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            0,
+            209
+          ]
+        },
+        "0338b1b9e5da6c69": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": null
+        },
+        "03f642d030efa299": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            0,
+            147
+          ]
+        },
+        "05d3a9415acdd21b": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            201,
+            266
+          ]
+        },
+        "05edbfffe7b0c67e": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            0,
+            105
+          ]
+        },
+        "07d3a008ceca302e": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": null
+        },
+        "0962e1b92829286b": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": null
+        },
+        "09b32c195d2b7db9": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            0,
+            392
+          ]
+        },
+        "0bb95c552427dc3f": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": null
+        },
+        "0cb29ef17062d7a9": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": null
+        },
+        "0ecc0dfe8b0f4c74": {
+          "normalized": false,
+          "other": [],
+          "spacing_span": null
+        },
+        "1264325827d43442": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            0,
+            214
+          ]
+        },
+        "12ac03a81b06c8cb": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            484,
+            575
+          ]
+        },
+        "1669033540d08372": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": null
+        },
+        "183dadae6fa57ba9": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": null
+        },
+        "1ac3906d895d1432": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            0,
+            39
+          ]
+        },
+        "1f4bb04d8cbbbe2f": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            100,
+            155
+          ]
+        },
+        "1f925ca645a498f3": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            260,
+            420
+          ]
+        },
+        "204add7b182ff5dc": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            384,
+            454
+          ]
+        },
+        "2195da4a8c821c4b": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            0,
+            56
+          ]
+        },
+        "26b253752837f50b": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": null
+        },
+        "2c4775e51b185c00": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            71,
+            248
+          ]
+        },
+        "2c5063d7f2a60fdf": {
+          "normalized": false,
+          "other": [],
+          "spacing_span": null
+        },
+        "394e255a516472c9": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            395,
+            629
+          ]
+        },
+        "41cb7618a63407b9": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            0,
+            94
+          ]
+        },
+        "47d6319b9903630f": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": null
+        },
+        "4e03166dc10fb4d8": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            0,
+            90
+          ]
+        },
+        "4eb85409b77b0fb9": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            0,
+            241
+          ]
+        },
+        "528d85c47c2ec8a5": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            221,
+            314
+          ]
+        },
+        "52fdff68776e663b": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            95,
+            181
+          ]
+        },
+        "536cf051f240ff5c": {
+          "normalized": false,
+          "other": [],
+          "spacing_span": null
+        },
+        "54319db7b09cd27f": {
+          "normalized": false,
+          "other": [],
+          "spacing_span": null
+        },
+        "56f4ce1883795999": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            313,
+            612
+          ]
+        },
+        "585b41edc27a3a3b": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            365,
+            438
+          ]
+        },
+        "5c2040670c71215f": {
+          "normalized": false,
+          "other": [],
+          "spacing_span": null
+        },
+        "5ff9de2bcd98dcea": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            203,
+            339
+          ]
+        },
+        "6274c2c3b4d0d40a": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            0,
+            74
+          ]
+        },
+        "6bb73b42bd2243b6": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": null
+        },
+        "6cf7a54f04d35c75": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            312,
+            514
+          ]
+        },
+        "73845c4b6d9a1691": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            245,
+            374
+          ]
+        },
+        "73ef951dbd1d02c9": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": [
+            211,
+            421
+          ]
+        },
+        "74a51554a767b6ac": {
+          "normalized": true,
+          "other": [],
+          "spacing_span": null
+        }
+      },
+      "prompt_changes": {
+        "bare_nulls": {
+          "ask": 72,
+          "base": 70
+        },
+        "pairs": {
+          "different_answer": 4,
+          "neither": 82,
+          "only_ask": 1,
+          "only_base": 53,
+          "same_answer": 60,
+          "same_answer_and_source": 59
+        }
+      },
+      "quote_judge": {
+        "N": {
+          "N": 1
+        },
+        "S": {
+          "S": 13
+        },
+        "U": {
+          "S": 2,
+          "U": 1
+        }
+      },
+      "spacing_subset": {
+        "accepted": 17,
+        "benefit": 13,
+        "benefit_with_excerpt": 0,
+        "both_supported": 0,
+        "delivered": 29,
+        "exact": 16,
+        "excerpts": {
+          "N": 0,
+          "S": 0,
+          "U": 0
+        },
+        "harm_per_delivery": 0.0,
+        "joint": 11,
+        "n": 29,
+        "precision": 0.689655,
+        "statuses": {
+          "delivered": 29
+        },
+        "support": {
+          "N": 0,
+          "S": 20,
+          "U": 9
+        },
+        "truncated": 0
+      },
+      "whitespace_only": 0
+    }
+  },
+  "paired": {
+    "denominators": {
+      "benefit": 160,
+      "delivered": 200,
+      "harm": 200,
+      "harm_or_unclear": 200,
+      "unclear": 200
+    },
+    "models": {
+      "3b": {
+        "arms": {
+          "ask": {
+            "benefit": {
+              "ci": [
+                18,
+                36
+              ],
+              "count": 27,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "delivered": {
+              "ci": [
+                138,
+                162
+              ],
+              "count": 150,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "harm": {
+              "ci": [
+                49,
+                74
+              ],
+              "count": 61,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "harm_or_unclear": {
+              "ci": [
+                84,
+                111
+              ],
+              "count": 97,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "unclear": {
+              "ci": [
+                26,
+                47
+              ],
+              "count": 36,
+              "degenerate": false,
+              "level": 0.95
+            }
+          },
+          "base": {
+            "benefit": {
+              "ci": [
+                18,
+                37
+              ],
+              "count": 27,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "delivered": {
+              "ci": [
+                123,
+                149
+              ],
+              "count": 136,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "harm": {
+              "ci": [
+                36,
+                59
+              ],
+              "count": 47,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "harm_or_unclear": {
+              "ci": [
+                65,
+                92
+              ],
+              "count": 78,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "unclear": {
+              "ci": [
+                22,
+                41
+              ],
+              "count": 31,
+              "degenerate": false,
+              "level": 0.95
+            }
+          },
+          "check": {
+            "benefit": {
+              "ci": [
+                14,
+                31
+              ],
+              "count": 22,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "delivered": {
+              "ci": [
+                61,
+                87
+              ],
+              "count": 74,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "harm": {
+              "ci": [
+                1,
+                10
+              ],
+              "count": 5,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "harm_or_unclear": {
+              "ci": [
+                15,
+                33
+              ],
+              "count": 24,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "unclear": {
+              "ci": [
+                11,
+                27
+              ],
+              "count": 19,
+              "degenerate": false,
+              "level": 0.95
+            }
+          },
+          "literal": {
+            "benefit": {
+              "ci": [
+                7,
+                21
+              ],
+              "count": 14,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "delivered": {
+              "ci": [
+                70,
+                98
+              ],
+              "count": 84,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "harm": {
+              "ci": [
+                23,
+                43
+              ],
+              "count": 33,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "harm_or_unclear": {
+              "ci": [
+                41,
+                66
+              ],
+              "count": 53,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "unclear": {
+              "ci": [
+                12,
+                29
+              ],
+              "count": 20,
+              "degenerate": false,
+              "level": 0.95
+            }
+          },
+          "verified": {
+            "benefit": {
+              "ci": [
+                5,
+                18
+              ],
+              "count": 11,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "delivered": {
+              "ci": [
+                28,
+                50
+              ],
+              "count": 39,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "harm": {
+              "ci": [
+                0,
+                7
+              ],
+              "count": 3,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "harm_or_unclear": {
+              "ci": [
+                10,
+                25
+              ],
+              "count": 17,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "unclear": {
+              "ci": [
+                7,
+                22
+              ],
+              "count": 14,
+              "degenerate": false,
+              "level": 0.95
+            }
+          }
+        },
+        "pairs": {
+          "ask-base": {
+            "benefit": {
+              "ci": [
+                -7,
+                7
+              ],
+              "count": 0,
+              "degenerate": false,
+              "gains": 6,
+              "level": 0.95,
+              "losses": 6
+            },
+            "delivered": {
+              "ci": [
+                -1,
+                29
+              ],
+              "count": 14,
+              "degenerate": false,
+              "gains": 39,
+              "level": 0.95,
+              "losses": 25
+            },
+            "harm": {
+              "ci": [
+                2,
+                26
+              ],
+              "count": 14,
+              "degenerate": false,
+              "gains": 27,
+              "level": 0.95,
+              "losses": 13
+            },
+            "harm_or_unclear": {
+              "ci": [
+                5,
+                33
+              ],
+              "count": 19,
+              "degenerate": false,
+              "gains": 36,
+              "level": 0.95,
+              "losses": 17
+            },
+            "unclear": {
+              "ci": [
+                -3,
+                13
+              ],
+              "count": 5,
+              "degenerate": false,
+              "gains": 11,
+              "level": 0.95,
+              "losses": 6
+            }
+          },
+          "check-base": {
+            "benefit": {
+              "ci": [
+                -10,
+                -1
+              ],
+              "count": -5,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 5
+            },
+            "delivered": {
+              "ci": [
+                -75,
+                -49
+              ],
+              "count": -62,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 62
+            },
+            "harm": {
+              "ci": [
+                -54,
+                -31
+              ],
+              "count": -42,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 42
+            },
+            "harm_or_unclear": {
+              "ci": [
+                -67,
+                -42
+              ],
+              "count": -54,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 54
+            },
+            "unclear": {
+              "ci": [
+                -19,
+                -6
+              ],
+              "count": -12,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 12
+            }
+          },
+          "literal-ask": {
+            "benefit": {
+              "ci": [
+                -20,
+                -7
+              ],
+              "count": -13,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 13
+            },
+            "delivered": {
+              "ci": [
+                -79,
+                -53
+              ],
+              "count": -66,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 66
+            },
+            "harm": {
+              "ci": [
+                -38,
+                -19
+              ],
+              "count": -28,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 28
+            },
+            "harm_or_unclear": {
+              "ci": [
+                -56,
+                -33
+              ],
+              "count": -44,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 44
+            },
+            "unclear": {
+              "ci": [
+                -24,
+                -9
+              ],
+              "count": -16,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 16
+            }
+          },
+          "verified-base": {
+            "benefit": {
+              "ci": [
+                -25,
+                -8
+              ],
+              "count": -16,
+              "degenerate": false,
+              "gains": 2,
+              "level": 0.95,
+              "losses": 18
+            },
+            "delivered": {
+              "ci": [
+                -112,
+                -82
+              ],
+              "count": -97,
+              "degenerate": false,
+              "gains": 7,
+              "level": 0.95,
+              "losses": 104
+            },
+            "harm": {
+              "ci": [
+                -56,
+                -33
+              ],
+              "count": -44,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 44
+            },
+            "harm_or_unclear": {
+              "ci": [
+                -75,
+                -47
+              ],
+              "count": -61,
+              "degenerate": false,
+              "gains": 4,
+              "level": 0.95,
+              "losses": 65
+            },
+            "unclear": {
+              "ci": [
+                -26,
+                -8
+              ],
+              "count": -17,
+              "degenerate": false,
+              "gains": 4,
+              "level": 0.95,
+              "losses": 21
+            }
+          },
+          "verified-check": {
+            "benefit": {
+              "ci": [
+                -19,
+                -4
+              ],
+              "count": -11,
+              "degenerate": false,
+              "gains": 2,
+              "level": 0.95,
+              "losses": 13
+            },
+            "delivered": {
+              "ci": [
+                -49,
+                -22
+              ],
+              "count": -35,
+              "degenerate": false,
+              "gains": 10,
+              "level": 0.95,
+              "losses": 45
+            },
+            "harm": {
+              "ci": [
+                -6,
+                2
+              ],
+              "count": -2,
+              "degenerate": false,
+              "gains": 1,
+              "level": 0.95,
+              "losses": 3
+            },
+            "harm_or_unclear": {
+              "ci": [
+                -16,
+                2
+              ],
+              "count": -7,
+              "degenerate": false,
+              "gains": 7,
+              "level": 0.95,
+              "losses": 14
+            },
+            "unclear": {
+              "ci": [
+                -13,
+                3
+              ],
+              "count": -5,
+              "degenerate": false,
+              "gains": 6,
+              "level": 0.95,
+              "losses": 11
+            }
+          },
+          "verified-literal": {
+            "benefit": {
+              "ci": [
+                -7,
+                0
+              ],
+              "count": -3,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 3
+            },
+            "delivered": {
+              "ci": [
+                -57,
+                -34
+              ],
+              "count": -45,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 45
+            },
+            "harm": {
+              "ci": [
+                -40,
+                -20
+              ],
+              "count": -30,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 30
+            },
+            "harm_or_unclear": {
+              "ci": [
+                -47,
+                -26
+              ],
+              "count": -36,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 36
+            },
+            "unclear": {
+              "ci": [
+                -11,
+                -2
+              ],
+              "count": -6,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 6
+            }
+          }
+        },
+        "primary": {
+          "ci": [
+            -58,
+            -31
+          ],
+          "count": -44,
+          "degenerate": false,
+          "level": 0.975
+        },
+        "random": {
+          "check-base": {
+            "benefit": 16.546703296703296,
+            "harm": 24.453296703296704
+          },
+          "literal-ask": {
+            "benefit": 15.261904761904763,
+            "harm": 33.96825396825397
+          },
+          "verified-literal": {
+            "benefit": 7.017777777777778,
+            "harm": 14.806111111111111
+          }
+        }
+      },
+      "7b": {
+        "arms": {
+          "ask": {
+            "benefit": {
+              "ci": [
+                16,
+                35
+              ],
+              "count": 25,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "delivered": {
+              "ci": [
+                52,
+                78
+              ],
+              "count": 65,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "harm": {
+              "ci": [
+                0,
+                7
+              ],
+              "count": 3,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "harm_or_unclear": {
+              "ci": [
+                11,
+                28
+              ],
+              "count": 19,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "unclear": {
+              "ci": [
+                9,
+                24
+              ],
+              "count": 16,
+              "degenerate": false,
+              "level": 0.95
+            }
+          },
+          "base": {
+            "benefit": {
+              "ci": [
+                29,
+                51
+              ],
+              "count": 40,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "delivered": {
+              "ci": [
+                104,
+                130
+              ],
+              "count": 117,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "harm": {
+              "ci": [
+                4,
+                15
+              ],
+              "count": 9,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "harm_or_unclear": {
+              "ci": [
+                29,
+                51
+              ],
+              "count": 40,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "unclear": {
+              "ci": [
+                21,
+                41
+              ],
+              "count": 31,
+              "degenerate": false,
+              "level": 0.95
+            }
+          },
+          "check": {
+            "benefit": {
+              "ci": [
+                24,
+                44
+              ],
+              "count": 34,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "delivered": {
+              "ci": [
+                80,
+                106
+              ],
+              "count": 93,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "harm": {
+              "ci": [
+                1,
+                8
+              ],
+              "count": 4,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "harm_or_unclear": {
+              "ci": [
+                19,
+                38
+              ],
+              "count": 28,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "unclear": {
+              "ci": [
+                15,
+                33
+              ],
+              "count": 24,
+              "degenerate": false,
+              "level": 0.95
+            }
+          },
+          "literal": {
+            "benefit": {
+              "ci": [
+                3,
+                12
+              ],
+              "count": 7,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "delivered": {
+              "ci": [
+                10,
+                25
+              ],
+              "count": 17,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "harm": {
+              "ci": [
+                0,
+                0
+              ],
+              "count": 0,
+              "degenerate": true,
+              "level": 0.95
+            },
+            "harm_or_unclear": {
+              "ci": [
+                0,
+                5
+              ],
+              "count": 2,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "unclear": {
+              "ci": [
+                0,
+                5
+              ],
+              "count": 2,
+              "degenerate": false,
+              "level": 0.95
+            }
+          },
+          "verified": {
+            "benefit": {
+              "ci": [
+                2,
+                11
+              ],
+              "count": 6,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "delivered": {
+              "ci": [
+                8,
+                22
+              ],
+              "count": 15,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "harm": {
+              "ci": [
+                0,
+                0
+              ],
+              "count": 0,
+              "degenerate": true,
+              "level": 0.95
+            },
+            "harm_or_unclear": {
+              "ci": [
+                0,
+                5
+              ],
+              "count": 2,
+              "degenerate": false,
+              "level": 0.95
+            },
+            "unclear": {
+              "ci": [
+                0,
+                5
+              ],
+              "count": 2,
+              "degenerate": false,
+              "level": 0.95
+            }
+          }
+        },
+        "pairs": {
+          "ask-base": {
+            "benefit": {
+              "ci": [
+                -23,
+                -7
+              ],
+              "count": -15,
+              "degenerate": false,
+              "gains": 2,
+              "level": 0.95,
+              "losses": 17
+            },
+            "delivered": {
+              "ci": [
+                -64,
+                -40
+              ],
+              "count": -52,
+              "degenerate": false,
+              "gains": 1,
+              "level": 0.95,
+              "losses": 53
+            },
+            "harm": {
+              "ci": [
+                -12,
+                -1
+              ],
+              "count": -6,
+              "degenerate": false,
+              "gains": 1,
+              "level": 0.95,
+              "losses": 7
+            },
+            "harm_or_unclear": {
+              "ci": [
+                -30,
+                -13
+              ],
+              "count": -21,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 21
+            },
+            "unclear": {
+              "ci": [
+                -23,
+                -8
+              ],
+              "count": -15,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 15
+            }
+          },
+          "check-base": {
+            "benefit": {
+              "ci": [
+                -11,
+                -2
+              ],
+              "count": -6,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 6
+            },
+            "delivered": {
+              "ci": [
+                -33,
+                -16
+              ],
+              "count": -24,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 24
+            },
+            "harm": {
+              "ci": [
+                -10,
+                -1
+              ],
+              "count": -5,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 5
+            },
+            "harm_or_unclear": {
+              "ci": [
+                -19,
+                -6
+              ],
+              "count": -12,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 12
+            },
+            "unclear": {
+              "ci": [
+                -12,
+                -2
+              ],
+              "count": -7,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 7
+            }
+          },
+          "literal-ask": {
+            "benefit": {
+              "ci": [
+                -26,
+                -11
+              ],
+              "count": -18,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 18
+            },
+            "delivered": {
+              "ci": [
+                -60,
+                -37
+              ],
+              "count": -48,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 48
+            },
+            "harm": {
+              "ci": [
+                -7,
+                0
+              ],
+              "count": -3,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 3
+            },
+            "harm_or_unclear": {
+              "ci": [
+                -25,
+                -10
+              ],
+              "count": -17,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 17
+            },
+            "unclear": {
+              "ci": [
+                -21,
+                -8
+              ],
+              "count": -14,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 14
+            }
+          },
+          "verified-base": {
+            "benefit": {
+              "ci": [
+                -44,
+                -24
+              ],
+              "count": -34,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 34
+            },
+            "delivered": {
+              "ci": [
+                -116,
+                -89
+              ],
+              "count": -102,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 102
+            },
+            "harm": {
+              "ci": [
+                -15,
+                -4
+              ],
+              "count": -9,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 9
+            },
+            "harm_or_unclear": {
+              "ci": [
+                -49,
+                -27
+              ],
+              "count": -38,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 38
+            },
+            "unclear": {
+              "ci": [
+                -39,
+                -20
+              ],
+              "count": -29,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 29
+            }
+          },
+          "verified-check": {
+            "benefit": {
+              "ci": [
+                -38,
+                -18
+              ],
+              "count": -28,
+              "degenerate": false,
+              "gains": 2,
+              "level": 0.95,
+              "losses": 30
+            },
+            "delivered": {
+              "ci": [
+                -92,
+                -64
+              ],
+              "count": -78,
+              "degenerate": false,
+              "gains": 2,
+              "level": 0.95,
+              "losses": 80
+            },
+            "harm": {
+              "ci": [
+                -8,
+                -1
+              ],
+              "count": -4,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 4
+            },
+            "harm_or_unclear": {
+              "ci": [
+                -36,
+                -17
+              ],
+              "count": -26,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 26
+            },
+            "unclear": {
+              "ci": [
+                -31,
+                -14
+              ],
+              "count": -22,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 22
+            }
+          },
+          "verified-literal": {
+            "benefit": {
+              "ci": [
+                -3,
+                0
+              ],
+              "count": -1,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 1
+            },
+            "delivered": {
+              "ci": [
+                -5,
+                0
+              ],
+              "count": -2,
+              "degenerate": false,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 2
+            },
+            "harm": {
+              "ci": [
+                0,
+                0
+              ],
+              "count": 0,
+              "degenerate": true,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 0
+            },
+            "harm_or_unclear": {
+              "ci": [
+                0,
+                0
+              ],
+              "count": 0,
+              "degenerate": true,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 0
+            },
+            "unclear": {
+              "ci": [
+                0,
+                0
+              ],
+              "count": 0,
+              "degenerate": true,
+              "gains": 0,
+              "level": 0.95,
+              "losses": 0
+            }
+          }
+        },
+        "primary": {
+          "ci": [
+            -16,
+            -3
+          ],
+          "count": -9,
+          "degenerate": false,
+          "level": 0.975
+        },
+        "random": {
+          "check-base": {
+            "benefit": 31.971887550200805,
+            "harm": 7.129087779690189
+          },
+          "literal-ask": {
+            "benefit": 7.183673469387755,
+            "harm": 0.9795918367346939
+          },
+          "verified-literal": {
+            "benefit": 6.125,
+            "harm": 0.0
+          }
+        }
+      }
+    },
+    "n": 10000,
+    "seed": 0,
+    "strata": {
+      "clear": 120,
+      "lower": 40,
+      "null": 40
+    }
+  },
+  "retrieval": {
+    "by_group": {
+      "clear": 85,
+      "lower": 27
+    },
+    "echoes": [
+      "091fca59b8f0325e",
+      "0a6294b7f1cacbdf"
+    ],
+    "positions": {
+      "0011b66d651473ba": 1,
+      "0020a1cbafeb122f": null,
+      "00789dec1d67e81e": null,
+      "008c1ee2f43b6aab": null,
+      "00ba615059eb7769": null,
+      "00e719dda7ea883f": null,
+      "00e8d528c109624d": null,
+      "011481916eae66f9": null,
+      "013bf0b3a58a0d64": null,
+      "01528d25adbb6cd2": 1,
+      "016dae1368a7c496": null,
+      "0175a396eabcc1fa": 1,
+      "017c4039e4152094": null,
+      "019dad3e93f188f0": null,
+      "01ae8bbd2f1c0e44": null,
+      "01df27c63c65d60c": null,
+      "01df86e7ef1da260": null,
+      "024781a82376fe81": null,
+      "024b66304a07bba5": null,
+      "024c5a712dece0d9": 2,
+      "02fa582977504051": null,
+      "0338b1b9e5da6c69": 4,
+      "035cb7452e813330": null,
+      "03c8d1d1185e55e3": null,
+      "03f4cbc5a0379493": null,
+      "03f642d030efa299": 3,
+      "041d423b1132a987": null,
+      "043a039fdc91d160": null,
+      "053810520b712633": 1,
+      "0550e5e4e39fa3b4": null,
+      "0571105fdc9d8baf": 1,
+      "05bf3540e9af19f0": null,
+      "05d3a9415acdd21b": 2,
+      "05e1a869bf98018c": null,
+      "05edbfffe7b0c67e": 3,
+      "060d273324e4fe5d": 5,
+      "06c1007436826f3a": null,
+      "06dcb1ceb71870b1": 3,
+      "06e70b3107aabd61": 1,
+      "06fc5ad61752e8c8": null,
+      "07313e6768e2ae5f": 3,
+      "0733f8664eed25fb": null,
+      "07d3a008ceca302e": null,
+      "08620b4a9ad79f9d": null,
+      "091fca59b8f0325e": null,
+      "09496ecda0ee4c06": null,
+      "0962e1b92829286b": null,
+      "0978a826c8391f3f": null,
+      "0993410a59c44ca4": null,
+      "09940da308d6c78f": null,
+      "09a3d63ef52d1476": null,
+      "09b25d3fee51860f": 1,
+      "09b32c195d2b7db9": null,
+      "09c9411f4615aaf6": null,
+      "09f80d670dcbfc40": 1,
+      "0a4fabe63f552e2d": null,
+      "0a6294b7f1cacbdf": null,
+      "0ac2e2a60e2167c6": 1,
+      "0b9a3bec397a495f": null,
+      "0baef2c121b9983b": 4,
+      "0bb95c552427dc3f": null,
+      "0c29bd529ce4b27e": null,
+      "0c6850742daaf35a": null,
+      "0c6cc947721362cf": null,
+      "0c94fa094ac38dba": null,
+      "0cb29ef17062d7a9": 5,
+      "0d23f2428504c424": 1,
+      "0d8c664b9fc75eb1": null,
+      "0ecc0dfe8b0f4c74": null,
+      "0f2d502cd3e72023": null,
+      "116b68c924e4f4d2": 2,
+      "11f9b220f0b41e88": 1,
+      "1264325827d43442": 3,
+      "12ac03a81b06c8cb": 3,
+      "14e05be43c9adde3": null,
+      "1523324adde595d3": null,
+      "1573dd98e317efb6": 1,
+      "162fdabd3ade13cf": 2,
+      "1669033540d08372": 1,
+      "16dce56d87ea6b47": null,
+      "1741e2faa71d4389": null,
+      "17eda37eb5333922": 3,
+      "183dadae6fa57ba9": 1,
+      "1939c935b4957018": null,
+      "1a9d699a4524ae53": 1,
+      "1ac3906d895d1432": 2,
+      "1af35584ba6d0f1e": 1,
+      "1b431ad9caa7d94e": 1,
+      "1c2d21d0df63bfed": 1,
+      "1c506dfa06b30d9c": 2,
+      "1caeb190a0979cbb": 1,
+      "1e174395d2afeca6": 1,
+      "1ea26fc99ccdd66d": 1,
+      "1ea9de588623b676": null,
+      "1f1d89a6a0ab4cbe": null,
+      "1f4bb04d8cbbbe2f": 1,
+      "1f925ca645a498f3": null,
+      "1fe4fdbb2e369e96": null,
+      "204add7b182ff5dc": 2,
+      "209478cbd1d16591": null,
+      "2195da4a8c821c4b": 1,
+      "26566aeb85573aee": 1,
+      "26b253752837f50b": 4,
+      "26db64cd46c991f7": null,
+      "2859c4bd39077976": 1,
+      "29b1de0a1a6089c2": 2,
+      "2a0692c0a5140fa5": 1,
+      "2b5c243835bd7abd": 1,
+      "2b912a68ebd6022c": 3,
+      "2c208452d330d6c0": null,
+      "2c4775e51b185c00": 3,
+      "2c5063d7f2a60fdf": null,
+      "2c7d40d89588ad28": 1,
+      "2cc0423cc9d7ecf7": null,
+      "2e57a352802a47f5": 5,
+      "2e65b86171360587": 2,
+      "2f149b3e4e810553": 2,
+      "2f45ebd414da226f": null,
+      "2f7f53692a5169da": 2,
+      "31937ed31e39bb44": 1,
+      "321d510ba8006f81": 3,
+      "327ece14f80637da": 5,
+      "3312eb97435e4a72": 4,
+      "338f5d44809618a8": 5,
+      "34316588d96531e3": 2,
+      "351c0be28bed3b6f": null,
+      "35da44eef1ce2f1a": 1,
+      "3611220539438d47": 5,
+      "3683698e9c7bbe2f": null,
+      "36f95dbd5e535804": 2,
+      "38b278b2462d6dbc": 1,
+      "394e255a516472c9": 1,
+      "395ca9dafb815522": null,
+      "396e5f1be1d9e1f2": 3,
+      "3a18eb55ecaf5b9c": 1,
+      "3b6b4fa348cef88a": null,
+      "3b759ed6b1ebc823": 1,
+      "3b8ef8f3b9a912b6": null,
+      "3bcf519f835ef5f9": 2,
+      "3dd2536245b9a8e2": 1,
+      "40579b7a78b456ce": 1,
+      "418275a218a71c5d": 2,
+      "41cb7618a63407b9": 1,
+      "42a1cdf29eab876a": 1,
+      "457dadd1925b6649": null,
+      "45befd5c7f9a1174": null,
+      "468482d745e84304": 2,
+      "468eab7ddd2f5610": null,
+      "47790e53fc454d24": null,
+      "47d6319b9903630f": 4,
+      "4839959255098e54": null,
+      "4d6310aee1e6de9c": 1,
+      "4e03166dc10fb4d8": 1,
+      "4ea057ff7d5d5527": 2,
+      "4eb85409b77b0fb9": 3,
+      "4f9dd325755c7c0c": 1,
+      "51e798814f45dcea": 1,
+      "528d85c47c2ec8a5": 1,
+      "52fdff68776e663b": 1,
+      "534d49be927305a7": 2,
+      "5362bc69eedaeb55": 1,
+      "536cf051f240ff5c": 2,
+      "54319db7b09cd27f": 3,
+      "56d84cb6e2517a4a": null,
+      "56f4ce1883795999": 1,
+      "57ae6029de3ed850": 1,
+      "585b41edc27a3a3b": 1,
+      "588120457bffcf48": null,
+      "597b95e0f7d484fb": 2,
+      "5a3e2595bc45d6ba": 1,
+      "5bc2f1a862c3709d": 2,
+      "5c2040670c71215f": 2,
+      "5c6695fa281230aa": 1,
+      "5c716057d511fada": null,
+      "5c82c36763e7af91": 1,
+      "5d40dedfa246ce4d": 1,
+      "5e3c2b998887ac89": null,
+      "5e891e717f25444d": null,
+      "5f21ed730b3ba715": 1,
+      "5fb8289c4bdbdded": null,
+      "5ff9de2bcd98dcea": 2,
+      "60d85f275761acb6": 1,
+      "61b232d1e1479001": 3,
+      "620cb1314608f592": 1,
+      "6261d80b80c98f49": null,
+      "6274c2c3b4d0d40a": null,
+      "6380ce860ab4dbba": 1,
+      "64ce78d56f0cf0d3": null,
+      "66b327115488b32e": 3,
+      "67126f946dbcd864": 1,
+      "69c743806113034b": null,
+      "6bb73b42bd2243b6": null,
+      "6cf7a54f04d35c75": 3,
+      "6d18c41992022a3f": 2,
+      "6db3fd92e1984d96": 1,
+      "6fe1ef8f57b59039": null,
+      "71ed93c3cf7d0eda": 2,
+      "73845c4b6d9a1691": 1,
+      "73ef951dbd1d02c9": 4,
+      "74a51554a767b6ac": null
+    },
+    "top1": 59,
+    "top5": 112
+  },
+  "runtime": {
+    "gen3": {
+      "calls": 520,
+      "calls_per_second": 0.358451,
+      "latency_ms": {
+        "median": 14331.469000000001,
+        "n": 520,
+        "p95": 21424.641
+      },
+      "output_tokens": 24788,
+      "peak_bytes": 2982488772,
+      "seconds": 1450.685,
+      "timed_calls": 520,
+      "untimed_blocks": []
+    },
+    "gen7": {
+      "calls": 520,
+      "calls_per_second": 0.196876,
+      "latency_ms": {
+        "median": 27808.0205,
+        "n": 514,
+        "p95": 40607.535
+      },
+      "output_tokens": 11726,
+      "peak_bytes": 5920322656,
+      "seconds": 2610.781,
+      "timed_calls": 514,
+      "untimed_blocks": [
+        71
+      ]
+    },
+    "verify3": {
+      "calls": 228,
+      "calls_per_second": 0.5907,
+      "latency_ms": {
+        "median": 9794.513500000001,
+        "n": 228,
+        "p95": 14885.134
+      },
+      "output_tokens": 228,
+      "peak_bytes": 5141421668,
+      "seconds": 385.983,
+      "timed_calls": 228,
+      "untimed_blocks": []
+    },
+    "verify7": {
+      "calls": 139,
+      "calls_per_second": 1.237445,
+      "latency_ms": {
+        "median": 4739.542,
+        "n": 139,
+        "p95": 6506.622
+      },
+      "output_tokens": 139,
+      "peak_bytes": 2547817172,
+      "seconds": 112.328,
+      "timed_calls": 139,
+      "untimed_blocks": []
+    }
+  }
+}

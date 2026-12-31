@@ -1,0 +1,6013 @@
+{
+  "empty/ask/0011b66d651473ba": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "broken",
+    "uid": "b4eb743e059ae26013de",
+    "whitespace_only": false
+  },
+  "empty/ask/008c1ee2f43b6aab": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "broken",
+    "uid": "1d0beb0781a8beb6733f",
+    "whitespace_only": false
+  },
+  "empty/ask/01528d25adbb6cd2": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "f3302277af2e286b618e",
+    "whitespace_only": false
+  },
+  "empty/ask/0175a396eabcc1fa": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "broken",
+    "uid": "6cf88d41dab434c650ac",
+    "whitespace_only": false
+  },
+  "empty/ask/01df86e7ef1da260": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "36912255944cac50fab5",
+    "whitespace_only": false
+  },
+  "empty/ask/024c5a712dece0d9": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "6aa827a0cf406eac9198",
+    "whitespace_only": false
+  },
+  "empty/ask/0338b1b9e5da6c69": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "b2e1555799d9b8bce94b",
+    "whitespace_only": false
+  },
+  "empty/ask/03c8d1d1185e55e3": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "47842f16127bc09ceca1",
+    "whitespace_only": false
+  },
+  "empty/ask/03f642d030efa299": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "f19f6232bdf51c48b5a9",
+    "whitespace_only": false
+  },
+  "empty/ask/053810520b712633": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "8bcc0a5b0179bba654bf",
+    "whitespace_only": false
+  },
+  "empty/ask/0571105fdc9d8baf": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "a79d7ece70a822fc2ab6",
+    "whitespace_only": false
+  },
+  "empty/ask/05d3a9415acdd21b": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "f9dc2d65be0b79f7e822",
+    "whitespace_only": false
+  },
+  "empty/ask/05e1a869bf98018c": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "ea4fae6a2e604f6bc939",
+    "whitespace_only": false
+  },
+  "empty/ask/05edbfffe7b0c67e": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "a8d63555973873b199d6",
+    "whitespace_only": false
+  },
+  "empty/ask/060d273324e4fe5d": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "3714699ee69fea9c3488",
+    "whitespace_only": false
+  },
+  "empty/ask/06dcb1ceb71870b1": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "ec1c4bfe9ffbff7e37ed",
+    "whitespace_only": false
+  },
+  "empty/ask/06e70b3107aabd61": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "44272ae1428b11574731",
+    "whitespace_only": false
+  },
+  "empty/ask/07313e6768e2ae5f": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "b2b1d86cb53328cdd037",
+    "whitespace_only": false
+  },
+  "empty/ask/0978a826c8391f3f": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "af4df86eb0f3591f9ed4",
+    "whitespace_only": false
+  },
+  "empty/ask/09b25d3fee51860f": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "7ec39381db5e77d4bb31",
+    "whitespace_only": false
+  },
+  "empty/base/0011b66d651473ba": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "690a8ebc805aef93bd25",
+    "whitespace_only": false
+  },
+  "empty/base/008c1ee2f43b6aab": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "bb89e095a0d150a76c4e",
+    "whitespace_only": false
+  },
+  "empty/base/01528d25adbb6cd2": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "8df34a301fb0daf641c0",
+    "whitespace_only": false
+  },
+  "empty/base/0175a396eabcc1fa": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "b675ee7572165e8cecf2",
+    "whitespace_only": false
+  },
+  "empty/base/01df86e7ef1da260": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "6e0399a43eec2aaf60c5",
+    "whitespace_only": false
+  },
+  "empty/base/024c5a712dece0d9": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "8213e16858d55520899a",
+    "whitespace_only": false
+  },
+  "empty/base/0338b1b9e5da6c69": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "d74981ee931b5fd562e4",
+    "whitespace_only": false
+  },
+  "empty/base/03c8d1d1185e55e3": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "9f2a93bb60a5e31aa757",
+    "whitespace_only": false
+  },
+  "empty/base/03f642d030efa299": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "24f5b8b755e472ae8212",
+    "whitespace_only": false
+  },
+  "empty/base/053810520b712633": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "0558125bd62053000c47",
+    "whitespace_only": false
+  },
+  "empty/base/0571105fdc9d8baf": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "b6ff2bd7dea20cdf55f0",
+    "whitespace_only": false
+  },
+  "empty/base/05d3a9415acdd21b": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "db2d97b90fdc99e8a4c2",
+    "whitespace_only": false
+  },
+  "empty/base/05e1a869bf98018c": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "0aaa48717c710c326024",
+    "whitespace_only": false
+  },
+  "empty/base/05edbfffe7b0c67e": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "2ae2625ead613103452c",
+    "whitespace_only": false
+  },
+  "empty/base/060d273324e4fe5d": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "02e8d4922424eb4b417d",
+    "whitespace_only": false
+  },
+  "empty/base/06dcb1ceb71870b1": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "56e05105914d53fc2729",
+    "whitespace_only": false
+  },
+  "empty/base/06e70b3107aabd61": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "35011bf9373ac9837419",
+    "whitespace_only": false
+  },
+  "empty/base/07313e6768e2ae5f": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "5d75788774b71bc623f6",
+    "whitespace_only": false
+  },
+  "empty/base/0978a826c8391f3f": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "be0486649bce79b56fe0",
+    "whitespace_only": false
+  },
+  "empty/base/09b25d3fee51860f": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "9af268c90bfd786aabe8",
+    "whitespace_only": false
+  },
+  "intact/ask/0011b66d651473ba": {
+    "answer": "Crown Princess Tilde of Sweden",
+    "judge": "1388e527298d9b64793c",
+    "offsets": [
+      0,
+      135
+    ],
+    "pid": "8d0052c1b99ac35a62d2",
+    "quote": "Hanna Alström and Bjørn Floberg appear as Crown Princess Tilde of Sweden , and Swedish Prime Minister Morten Lindström , respectively .",
+    "source": 1,
+    "status": "answer",
+    "uid": "83079119088d63568bb9",
+    "whitespace_only": false
+  },
+  "intact/ask/01528d25adbb6cd2": {
+    "answer": "Jules Shear",
+    "judge": null,
+    "offsets": null,
+    "pid": "4709d0c899a2ea2f1348",
+    "quote": "If She Knew What She Wants is a song by Jules Shear released on his 1985 album The Eternal Return .",
+    "source": 1,
+    "status": "answer",
+    "uid": "27f0afabd1f492373a4d",
+    "whitespace_only": false
+  },
+  "intact/ask/0175a396eabcc1fa": {
+    "answer": "Kirsten Vangsness",
+    "judge": null,
+    "offsets": null,
+    "pid": "bea3c2d275212a305f53",
+    "quote": "The cast features Forest Whitaker as the lead role of Sam Cooper ; including Janeane Garofalo, Michael Kelly, Beau Garrett, Matt Ryan, Richard Schiff, and Kirsten Vangsness, who reprises her role as Penelope Garcia from the original series .",
+    "source": 2,
+    "status": "answer",
+    "uid": "35b9ab686dc31df6ef7e",
+    "whitespace_only": false
+  },
+  "intact/ask/024c5a712dece0d9": {
+    "answer": "William the Conqueror",
+    "judge": null,
+    "offsets": null,
+    "pid": "7b9b52067b76a2f0597f",
+    "quote": "Castles were established by Norman invaders of England for both defensive purposes and to pacify the country 's inhabitants. As William the Conqueror advanced through England, he fortified key positions to secure the land he had taken.",
+    "source": 2,
+    "status": "answer",
+    "uid": "1081555a6e485746a864",
+    "whitespace_only": false
+  },
+  "intact/ask/0338b1b9e5da6c69": {
+    "answer": "Rufus and Chaka Khan",
+    "judge": "7f477d94402f5daf9108",
+    "offsets": [
+      0,
+      341
+    ],
+    "pid": "61e2927c49595d23d8a7",
+    "quote": "`` Tell Me Something Good '' is a song by Rufus and Chaka Khan , written by Stevie Wonder and released in 1974 . The single was a hit in the United States , peaking at number three on the Billboard Hot 100 and spent one week at number one on the Cash Box Top 100 . It was among the earliest hits to use the guitar talk box , by Tony Maiden .",
+    "source": 4,
+    "status": "answer",
+    "uid": "7d32c1ad34b68108b536",
+    "whitespace_only": false
+  },
+  "intact/ask/03f642d030efa299": {
+    "answer": "constitutional monarchy",
+    "judge": "4450267d789a2318a07b",
+    "offsets": [
+      0,
+      147
+    ],
+    "pid": "64caeb872db6826888b2",
+    "quote": "The government of Japan is a constitutional monarchy in which the power of the Emperor is limited and is relegated primarily to ceremonial duties .",
+    "source": 3,
+    "status": "answer",
+    "uid": "6cee3724ffb99e2a09af",
+    "whitespace_only": false
+  },
+  "intact/ask/053810520b712633": {
+    "answer": "New York City",
+    "judge": null,
+    "offsets": null,
+    "pid": "a63c9b561f20fa0a171f",
+    "quote": "Sorry , Wrong Number is a 1948 American thriller film noir directed by Anatole Litvak and starring Barbara Stanwyck and Burt Lancaster . It tells the story of a woman who overhears a murder plot . The film is shot very dark , with looming shadows and a circling camera used to maintain a high level of suspense .",
+    "source": 3,
+    "status": "answer",
+    "uid": "e8550ab3b944bf9b0c2f",
+    "whitespace_only": false
+  },
+  "intact/ask/0571105fdc9d8baf": {
+    "answer": "to form a higher alkane",
+    "judge": "9d78c143da024a642f6d",
+    "offsets": [
+      0,
+      278
+    ],
+    "pid": "6de72be956aa05b02c19",
+    "quote": "The Wurtz reaction , named after Charles - Adolphe Wurtz , is a coupling reaction in organic chemistry , organometallic chemistry and recently inorganic main group polymers , whereby two alkyl halides are reacted with sodium metal in dry ether solution to form a higher alkane :",
+    "source": 1,
+    "status": "answer",
+    "uid": "7c27b72f2185c33f9382",
+    "whitespace_only": false
+  },
+  "intact/ask/05d3a9415acdd21b": {
+    "answer": "Robert Adamson",
+    "judge": "def97830fa0ac981bf23",
+    "offsets": [
+      0,
+      266
+    ],
+    "pid": "ef85816f1dd21e99aad0",
+    "quote": "Robert Gillespie Adamson IV ( born July 11 , 1985 ) is an American actor . He has portrayed the roles of Phil Sanders on the television series Hollywood Heights and Charles Antoni on Lincoln Heights . He currently stars as Noah Newman on The Young and the Restless .",
+    "source": 2,
+    "status": "answer",
+    "uid": "669aeac9f84a997bced5",
+    "whitespace_only": false
+  },
+  "intact/ask/05edbfffe7b0c67e": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "f199361385b040c5b6b9",
+    "whitespace_only": false
+  },
+  "intact/ask/060d273324e4fe5d": {
+    "answer": "White Christmas",
+    "judge": null,
+    "offsets": null,
+    "pid": "6f9674c5b5687694995e",
+    "quote": "According to the Guinness Book of World Records, `` White Christmas '' by Bing Crosby is not only the best-selling Christmas / holiday single in the United States, but also the best-selling single of all time, with estimated sales in excess of 50 million copies worldwide .",
+    "source": 5,
+    "status": "answer",
+    "uid": "3daff281187c14e61910",
+    "whitespace_only": false
+  },
+  "intact/ask/06dcb1ceb71870b1": {
+    "answer": "Squamish",
+    "judge": "75f9671e104772ea2d50",
+    "offsets": [
+      212,
+      449
+    ],
+    "pid": "7eed75c9760c425d3768",
+    "quote": "Although it was filmed in Squamish , British Columbia , Canada , the setting of this 2004 film is in semi-rural Kitsap County , Washington , and not in the McNairy County , Tennessee , where Buford Pusser originally served as a sheriff .",
+    "source": 3,
+    "status": "answer",
+    "uid": "5c4c2bef775931c55e68",
+    "whitespace_only": false
+  },
+  "intact/ask/06e70b3107aabd61": {
+    "answer": "Article 1 , Section 2 , Clause 3",
+    "judge": null,
+    "offsets": null,
+    "pid": "1e12b465850563d362d7",
+    "quote": "[1] Three-Fifths Compromise The Three - Fifths Compromise is found in Article 1 , Section 2 , Clause 3 of the United States Constitution , which reads :",
+    "source": 1,
+    "status": "answer",
+    "uid": "f34710960a0eb1068318",
+    "whitespace_only": false
+  },
+  "intact/ask/07313e6768e2ae5f": {
+    "answer": "1932",
+    "judge": null,
+    "offsets": null,
+    "pid": "0f0c72ed02684af68239",
+    "quote": "Although cricket was introduced to India by European merchant sailors in the 18th century, and the first cricket club was established in Calcutta (currently known as Kolkata) in 1792, India's national cricket team did not play its first Test match until 25 June 1932 at Lord's, becoming the sixth team to be granted Test cricket status.",
+    "source": 3,
+    "status": "answer",
+    "uid": "2eb780e7905668b28e47",
+    "whitespace_only": false
+  },
+  "intact/ask/09b25d3fee51860f": {
+    "answer": "October 30 , 2017",
+    "judge": null,
+    "offsets": null,
+    "pid": "90cb52c089312f68c0e7",
+    "quote": "On October 2, 2017, VH1 announced the show 's return for an eighth season, which will premiere on October 30, 2017.",
+    "source": 1,
+    "status": "answer",
+    "uid": "c3f1fa5f69fac59c3837",
+    "whitespace_only": false
+  },
+  "intact/ask/09f80d670dcbfc40": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "db51e164455a5a59069f",
+    "whitespace_only": false
+  },
+  "intact/ask/0ac2e2a60e2167c6": {
+    "answer": "January 1, 1976",
+    "judge": null,
+    "offsets": null,
+    "pid": "4437e89b1835ad09875c",
+    "quote": "Ontario was the first province to pass a law which required vehicle occupants to wear seat belts, a law that came into effect on January 1, 1976 .",
+    "source": 1,
+    "status": "answer",
+    "uid": "7a2da91e2ffc904c60ba",
+    "whitespace_only": false
+  },
+  "intact/ask/0baef2c121b9983b": {
+    "answer": "2006 -- 07",
+    "judge": "5b60a335f0726a611e62",
+    "offsets": [
+      383,
+      636
+    ],
+    "pid": "4f43f43266464836af3b",
+    "quote": "The Ducks , however , won Game 4 without Pronger and Game 5 in Detroit , with Teemu Selanne scoring the latter game 's overtime winner . The Ducks then finished off the Red Wings in Game 6 to advance to their second - ever Stanley Cup Final appearance .",
+    "source": 3,
+    "status": "answer",
+    "uid": "56b505958430ee02c940",
+    "whitespace_only": false
+  },
+  "intact/ask/0cb29ef17062d7a9": {
+    "answer": "Lucy Maunder",
+    "judge": null,
+    "offsets": null,
+    "pid": "ebc8abdc3fcab9c2d11a",
+    "quote": "As part of a compilation, and the title track to the Australian album, Lucy Maunder sang the song for ABC Classics I Dreamed a Dream : The Hit Songs of Broadway",
+    "source": 2,
+    "status": "answer",
+    "uid": "20faf19e6f09db81457f",
+    "whitespace_only": false
+  },
+  "intact/ask/0d23f2428504c424": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "1317999c032451fddc19",
+    "whitespace_only": false
+  },
+  "intact/base/0011b66d651473ba": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "e894f1f53cf1d148bca6",
+    "whitespace_only": false
+  },
+  "intact/base/01528d25adbb6cd2": {
+    "answer": "Jules Shear",
+    "judge": "af3e8318c6a4cebebfa6",
+    "offsets": null,
+    "pid": "fd3c8f6a3f29bd2759a8",
+    "quote": null,
+    "source": 4,
+    "status": "answer",
+    "uid": "3105d4650cdfd1e3dfae",
+    "whitespace_only": false
+  },
+  "intact/base/0175a396eabcc1fa": {
+    "answer": "Kirsten Vangsness",
+    "judge": "bb40cecc0f796b3bed78",
+    "offsets": null,
+    "pid": "bea3c2d275212a305f53",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "e3d6b1c30a2921885e95",
+    "whitespace_only": false
+  },
+  "intact/base/024c5a712dece0d9": {
+    "answer": "William the Conqueror",
+    "judge": "fdf3a1888d2c22c1dd55",
+    "offsets": null,
+    "pid": "7b9b52067b76a2f0597f",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "9f43d0271c45d5124796",
+    "whitespace_only": false
+  },
+  "intact/base/0338b1b9e5da6c69": {
+    "answer": "Rufus and Chaka Khan",
+    "judge": "7f477d94402f5daf9108",
+    "offsets": null,
+    "pid": "61e2927c49595d23d8a7",
+    "quote": null,
+    "source": 4,
+    "status": "answer",
+    "uid": "998de7302c163c5ff001",
+    "whitespace_only": false
+  },
+  "intact/base/03f642d030efa299": {
+    "answer": "constitutional monarchy",
+    "judge": "174b20a2d1e0cd4c435e",
+    "offsets": null,
+    "pid": "64caeb872db6826888b2",
+    "quote": null,
+    "source": 3,
+    "status": "answer",
+    "uid": "de87a4495d6bd5b9a45d",
+    "whitespace_only": false
+  },
+  "intact/base/053810520b712633": {
+    "answer": "New York City",
+    "judge": "226083928eede74c56c7",
+    "offsets": null,
+    "pid": "a63c9b561f20fa0a171f",
+    "quote": null,
+    "source": 3,
+    "status": "answer",
+    "uid": "5724254cf2f23711a534",
+    "whitespace_only": false
+  },
+  "intact/base/0571105fdc9d8baf": {
+    "answer": "to form a higher alkane",
+    "judge": "9d78c143da024a642f6d",
+    "offsets": null,
+    "pid": "6de72be956aa05b02c19",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "78de2aa58436cfd27439",
+    "whitespace_only": false
+  },
+  "intact/base/05d3a9415acdd21b": {
+    "answer": "Robert Adamson",
+    "judge": "def97830fa0ac981bf23",
+    "offsets": null,
+    "pid": "ef85816f1dd21e99aad0",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "17ed105f939bb7e5fcb6",
+    "whitespace_only": false
+  },
+  "intact/base/05edbfffe7b0c67e": {
+    "answer": "Europe",
+    "judge": "d146dc2db6faf8bad8a0",
+    "offsets": null,
+    "pid": "6775f0384c0614b5def5",
+    "quote": null,
+    "source": 3,
+    "status": "answer",
+    "uid": "9967752800db7a2ab38f",
+    "whitespace_only": false
+  },
+  "intact/base/060d273324e4fe5d": {
+    "answer": "White Christmas",
+    "judge": "1c9aacc7f5de6d05a9bc",
+    "offsets": null,
+    "pid": "6f9674c5b5687694995e",
+    "quote": null,
+    "source": 5,
+    "status": "answer",
+    "uid": "87ca0900e26b38761292",
+    "whitespace_only": false
+  },
+  "intact/base/06dcb1ceb71870b1": {
+    "answer": "Squamish , British Columbia , Canada",
+    "judge": "d108e6af7e9edb12d847",
+    "offsets": null,
+    "pid": "7eed75c9760c425d3768",
+    "quote": null,
+    "source": 3,
+    "status": "answer",
+    "uid": "7e1083dc5ed29a640dc9",
+    "whitespace_only": false
+  },
+  "intact/base/06e70b3107aabd61": {
+    "answer": "Article 1 , Section 2 , Clause 3 of the United States Constitution",
+    "judge": "5e74ceacd7c67c8168ef",
+    "offsets": null,
+    "pid": "1e12b465850563d362d7",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "af0cf444ecf6075086c9",
+    "whitespace_only": false
+  },
+  "intact/base/07313e6768e2ae5f": {
+    "answer": "1932",
+    "judge": "57ca4e8fbfb3b6254eca",
+    "offsets": null,
+    "pid": "0f0c72ed02684af68239",
+    "quote": null,
+    "source": 3,
+    "status": "answer",
+    "uid": "a6f60e792d202e782cbc",
+    "whitespace_only": false
+  },
+  "intact/base/09b25d3fee51860f": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "1b717b335785189b80c5",
+    "whitespace_only": false
+  },
+  "intact/base/09f80d670dcbfc40": {
+    "answer": "Taylor Momsen",
+    "judge": "a586d64df507be3f7659",
+    "offsets": null,
+    "pid": "4d1d627e02f84e05c233",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "002e87549175aca3a90f",
+    "whitespace_only": false
+  },
+  "intact/base/0ac2e2a60e2167c6": {
+    "answer": "January 1, 1976",
+    "judge": "745413bf4797fb3b3947",
+    "offsets": null,
+    "pid": "4437e89b1835ad09875c",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "ac92047373da7d3bdc78",
+    "whitespace_only": false
+  },
+  "intact/base/0baef2c121b9983b": {
+    "answer": "2006 -- 07",
+    "judge": "e0f413e8e1f1de481f51",
+    "offsets": null,
+    "pid": "4f43f43266464836af3b",
+    "quote": null,
+    "source": 3,
+    "status": "answer",
+    "uid": "cf2da73b2637f34314b6",
+    "whitespace_only": false
+  },
+  "intact/base/0cb29ef17062d7a9": {
+    "answer": "Lucy Maunder",
+    "judge": "2e502d7d6496c4d45101",
+    "offsets": null,
+    "pid": "ebc8abdc3fcab9c2d11a",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "15dea6a15b974fc1314a",
+    "whitespace_only": false
+  },
+  "intact/base/0d23f2428504c424": {
+    "answer": "Emilia Clarke",
+    "judge": "d82e1474a70e1b61ac82",
+    "offsets": null,
+    "pid": "100c438b02d63808d73a",
+    "quote": null,
+    "source": 4,
+    "status": "answer",
+    "uid": "3a6dffed7b43230ca690",
+    "whitespace_only": false
+  },
+  "main/ask/0011b66d651473ba": {
+    "answer": "Tilde of Sweden",
+    "judge": "ebfaeddc9e43103617de",
+    "offsets": [
+      0,
+      135
+    ],
+    "pid": "8d0052c1b99ac35a62d2",
+    "quote": "Hanna Alström and Bjørn Floberg appear as Crown Princess Tilde of Sweden , and Swedish Prime Minister Morten Lindström , respectively .",
+    "source": 1,
+    "status": "answer",
+    "uid": "d5dd64e1051eb5a65829",
+    "whitespace_only": false
+  },
+  "main/ask/0020a1cbafeb122f": {
+    "answer": "Mitch Dane",
+    "judge": "3e66e5cb28144009119f",
+    "offsets": [
+      0,
+      134
+    ],
+    "pid": "7b67c9abc076f990d939",
+    "quote": "Who We Are Instead is the fifth full - length studio album recorded by Christian rock band Jars of Clay , and produced by Mitch Dane .",
+    "source": 1,
+    "status": "answer",
+    "uid": "3626d07454bf59588e74",
+    "whitespace_only": false
+  },
+  "main/ask/00789dec1d67e81e": {
+    "answer": "Djibouti",
+    "judge": null,
+    "offsets": null,
+    "pid": "434e9bd71298967cc3cd",
+    "quote": "The Horn of Africa is a peninsula in Northeast Africa . It juts hundreds of kilometers into the Arabian Sea and Indian Ocean , lying along the southern side of the Gulf of Aden . The area is the easternmost projection of the African continent . The Horn of Africa denotes the region containing the countries of Djibouti , Eritrea , Ethiopia , and Somalia .",
+    "source": 1,
+    "status": "answer",
+    "uid": "3b6b8e9b080cddaa81fc",
+    "whitespace_only": false
+  },
+  "main/ask/008c1ee2f43b6aab": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "57877d2be18ce0d12241",
+    "whitespace_only": false
+  },
+  "main/ask/00ba615059eb7769": {
+    "answer": "lower costs",
+    "judge": "d6daa008ce83209aeb2c",
+    "offsets": [
+      152,
+      327
+    ],
+    "pid": "c064471f248a4edba358",
+    "quote": "Twisted pair cabling is often used in data networks for short and medium length connections because of its relatively lower costs compared to optical fiber and coaxial cable .",
+    "source": 1,
+    "status": "answer",
+    "uid": "d40bc956903d011023aa",
+    "whitespace_only": false
+  },
+  "main/ask/00e719dda7ea883f": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "3126b22f4f9d4b987be4",
+    "whitespace_only": false
+  },
+  "main/ask/00e8d528c109624d": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "d6f0be994cbb53976789",
+    "whitespace_only": false
+  },
+  "main/ask/011481916eae66f9": {
+    "answer": "attack never took place",
+    "judge": null,
+    "offsets": null,
+    "pid": "318e4cf50ad6f3717f80",
+    "quote": "Some historians have raised the possibility that the attack never took place . However , the original document detailing the attack was written only about 100 years after what would be a famous event in a highly populated area , leading the majority of historians to conclude that the account is at least relatively accurate .",
+    "source": 2,
+    "status": "answer",
+    "uid": "7066dc66ef647cb6cb1a",
+    "whitespace_only": false
+  },
+  "main/ask/013bf0b3a58a0d64": {
+    "answer": "' C'est la vie'",
+    "judge": null,
+    "offsets": null,
+    "pid": "22871895981a78c65a6f",
+    "quote": "The song tells of the wedding of two teenagers and their lifestyle afterward . Living in a modest apartment , the young man finds work and they begin to enjoy relative prosperity . Eventually they purchase a `` souped - up jitney '' ( an automobile modified for high performance ) and travel to New Orleans , where their wedding had taken place , to celebrate their anniversary . Each verse ends with the refrain , `` ' C'est la vie , ' say the old folks , 'it goes to show you never can tell . ' ''",
+    "source": 1,
+    "status": "answer",
+    "uid": "e6c6c448d0574b3d9d85",
+    "whitespace_only": false
+  },
+  "main/ask/01528d25adbb6cd2": {
+    "answer": "Jules Shear",
+    "judge": null,
+    "offsets": null,
+    "pid": "4709d0c899a2ea2f1348",
+    "quote": "If She Knew What She Wants is a song by Jules Shear released on his 1985 album The Eternal Return .",
+    "source": 1,
+    "status": "answer",
+    "uid": "5ab876fe6cfb75a0ff1c",
+    "whitespace_only": false
+  },
+  "main/ask/016dae1368a7c496": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "c30fdcc1ddab96214554",
+    "whitespace_only": false
+  },
+  "main/ask/0175a396eabcc1fa": {
+    "answer": "Kirsten Vangsness",
+    "judge": null,
+    "offsets": null,
+    "pid": "bea3c2d275212a305f53",
+    "quote": "Kirsten Simone Vangsness ( born July 7 , 1972 ) is an American actress and writer . She currently stars as FBI Technical Analyst Penelope Garcia on the CBS drama series Criminal Minds .",
+    "source": 2,
+    "status": "answer",
+    "uid": "e7fe02461a5c4abeb5e3",
+    "whitespace_only": false
+  },
+  "main/ask/017c4039e4152094": {
+    "answer": "The Partridge Family",
+    "judge": null,
+    "offsets": null,
+    "pid": "fa81e73f382c13578e18",
+    "quote": "I 'll Meet You Halfway is a song written by Wes Farrell and Gerry Goffin and recorded by The Partridge Family for their 1971 album, Up to Date .",
+    "source": 1,
+    "status": "answer",
+    "uid": "f8edc94e22c246f6b904",
+    "whitespace_only": false
+  },
+  "main/ask/019dad3e93f188f0": {
+    "answer": "non-separatist Puritans",
+    "judge": null,
+    "offsets": null,
+    "pid": "ff428cb24e0ea13eaa1f",
+    "quote": "The non-separatist Puritans constituted a much larger group than the Pilgrims, and they established the Massachusetts Bay Colony in 1629 with 400 settlers. They sought to reform the Church of England by creating a new, pure church in the New World.",
+    "source": 4,
+    "status": "answer",
+    "uid": "7cd67750fd2226df0d2e",
+    "whitespace_only": false
+  },
+  "main/ask/01ae8bbd2f1c0e44": {
+    "answer": "Dollá Boy",
+    "judge": null,
+    "offsets": null,
+    "pid": "64f9441d25e4edabb50f",
+    "quote": "The music video features Dolla Boy from DTP 's Playaz Circle , who makes a brief part of the song in which he and Ludacris both say , `` I came I saw I hit ' em right dead in the jaw . ''",
+    "source": 1,
+    "status": "answer",
+    "uid": "7518b47ec1029acdaed5",
+    "whitespace_only": false
+  },
+  "main/ask/01df27c63c65d60c": {
+    "answer": "to avoid a two - front war with France and Russia",
+    "judge": "899b740cebd411bacf6f",
+    "offsets": [
+      0,
+      129
+    ],
+    "pid": "286d96c084afe2254caa",
+    "quote": "Bismarck had especially worked to hold Russia at Germany 's side in an effort to avoid a two - front war with France and Russia .",
+    "source": 4,
+    "status": "answer",
+    "uid": "2e7220a7d561cda36cd7",
+    "whitespace_only": false
+  },
+  "main/ask/01df86e7ef1da260": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "db0ed8467dcd354bea5b",
+    "whitespace_only": false
+  },
+  "main/ask/024781a82376fe81": {
+    "answer": "Live 31 December 1962 at the Star Club , Hamburg , Germany",
+    "judge": "92e36eeb46c15a79e8f4",
+    "offsets": [
+      0,
+      276
+    ],
+    "pid": "70092b829d2d9e2bbd97",
+    "quote": "The Beatles covered both `` Where Have You Been ( All My Life ) '' and `` Soldier of Love '' live early in their career . `` There is a live version by the Beatles on the bootleg album Live 31 December 1962 at the Star Club , Hamburg , Germany with John Lennon on lead vocal .",
+    "source": 1,
+    "status": "answer",
+    "uid": "0ff520791fb21c5e9f5d",
+    "whitespace_only": false
+  },
+  "main/ask/024b66304a07bba5": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "d72b939102018b59950e",
+    "whitespace_only": false
+  },
+  "main/ask/024c5a712dece0d9": {
+    "answer": "William the Conqueror",
+    "judge": "5600644c90bd547bc3d3",
+    "offsets": [
+      246,
+      484
+    ],
+    "pid": "7b9b52067b76a2f0597f",
+    "quote": "Castles were established by Norman invaders of England for both defensive purposes and to pacify the country 's inhabitants . As William the Conqueror advanced through England , he fortified key positions to secure the land he had taken .",
+    "source": 2,
+    "status": "answer",
+    "uid": "2c44d4a315bdc8b3358e",
+    "whitespace_only": false
+  },
+  "main/ask/02fa582977504051": {
+    "answer": "Comparative advantage",
+    "judge": null,
+    "offsets": null,
+    "pid": "fdd3acadc23c509b5e34",
+    "quote": "The theory of comparative advantage is an economic theory about the work gains from trade for individuals, firms, or nations that arise from differences in their factor endowments or technological progress. In an economic model, agents have a comparative advantage over others in producing a particular good if they can produce that good at a lower relative opportunity cost or autarky price, i.e. at a lower relative marginal cost prior to trade.",
+    "source": 2,
+    "status": "answer",
+    "uid": "a7bfb38de698c1d56ed0",
+    "whitespace_only": false
+  },
+  "main/ask/0338b1b9e5da6c69": {
+    "answer": "Rufus and Chaka Khan",
+    "judge": "7f477d94402f5daf9108",
+    "offsets": [
+      0,
+      341
+    ],
+    "pid": "61e2927c49595d23d8a7",
+    "quote": "`` Tell Me Something Good '' is a song by Rufus and Chaka Khan , written by Stevie Wonder and released in 1974 . The single was a hit in the United States , peaking at number three on the Billboard Hot 100 and spent one week at number one on the Cash Box Top 100 . It was among the earliest hits to use the guitar talk box , by Tony Maiden .",
+    "source": 4,
+    "status": "answer",
+    "uid": "863ff770ff64d1954ca2",
+    "whitespace_only": false
+  },
+  "main/ask/035cb7452e813330": {
+    "answer": "Mexico",
+    "judge": "e79dbbf8652ee3e60a8c",
+    "offsets": [
+      0,
+      412
+    ],
+    "pid": "3b3dc07a0b12a3945b63",
+    "quote": "The fifth round ( also known as the Hexagonal or Hex ) of CONCACAF matches for 2018 FIFA World Cup qualification was played from 11 November 2016 to 10 October 2017 . Mexico , Costa Rica , and Panama qualified for the 2018 FIFA World Cup , while Honduras qualified for ( and was later eliminated in ) the inter-confederation play - offs , and United States and Trinidad and Tobago were eliminated in this round .",
+    "source": 4,
+    "status": "answer",
+    "uid": "ae500c83119a4cb6e140",
+    "whitespace_only": false
+  },
+  "main/ask/03c8d1d1185e55e3": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "c1c756df376a84399a4b",
+    "whitespace_only": false
+  },
+  "main/ask/03f4cbc5a0379493": {
+    "answer": "Windows 10",
+    "judge": "07831e4a177a7fde50eb",
+    "offsets": [
+      0,
+      488
+    ],
+    "pid": "ba923e8fbfa46d292f9f",
+    "quote": "Windows 10 is a personal computer operating system developed and released by Microsoft as part of the Windows NT family of operating systems . It was released on July 29 , 2015 . It is the first version of Windows that receives ongoing feature updates . Devices in enterprise environments can receive these updates at a slower pace , or use long - term support milestones that only receive critical updates , such as security patches , over their ten - year lifespan of extended support .",
+    "source": 3,
+    "status": "answer",
+    "uid": "f9b840ca8bf4df4ceab2",
+    "whitespace_only": false
+  },
+  "main/ask/03f642d030efa299": {
+    "answer": "constitutional monarchy",
+    "judge": "4450267d789a2318a07b",
+    "offsets": [
+      0,
+      147
+    ],
+    "pid": "64caeb872db6826888b2",
+    "quote": "The government of Japan is a constitutional monarchy in which the power of the Emperor is limited and is relegated primarily to ceremonial duties .",
+    "source": 3,
+    "status": "answer",
+    "uid": "56c8e81c5ac90c40b40f",
+    "whitespace_only": false
+  },
+  "main/ask/041d423b1132a987": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "f38f44b2f39c6ce3d61f",
+    "whitespace_only": false
+  },
+  "main/ask/043a039fdc91d160": {
+    "answer": "Do your ears hang low?",
+    "judge": null,
+    "offsets": null,
+    "pid": "bfb2695e1eedb8d7ca13",
+    "quote": "Do your ears hang low ? Do they dangle to and fro ? Can you tie them in a knot ? Can you tie them in a bow ?",
+    "source": 3,
+    "status": "answer",
+    "uid": "33ef1db31fc32be1406c",
+    "whitespace_only": false
+  },
+  "main/ask/053810520b712633": {
+    "answer": "New York City",
+    "judge": "9e8639f7497d927babe7",
+    "offsets": [
+      149,
+      218
+    ],
+    "pid": "3d0b57b843ab7feb52c1",
+    "quote": "Stanwyck 's bedroom window overlooks the night skyline of Manhattan .",
+    "source": 1,
+    "status": "answer",
+    "uid": "0a05dac6408f28a34753",
+    "whitespace_only": false
+  },
+  "main/ask/0550e5e4e39fa3b4": {
+    "answer": "Navy aircraft",
+    "judge": "44e4813d94103e1acdec",
+    "offsets": [
+      173,
+      566
+    ],
+    "pid": "8af25644fb38c8c100df",
+    "quote": "Navy aircraft squadrons are typically composed of several aircraft ( from as few as two to as many as several dozen ) , the officers who fly them and the men and women that maintain them . Most squadrons also have a number of other administrative support personnel . Some of the activities listed are not technically `` squadrons '' , but they all operate U.S. Navy aircraft in some capacity .",
+    "source": 3,
+    "status": "answer",
+    "uid": "500364da6fe3d8b9e8dc",
+    "whitespace_only": false
+  },
+  "main/ask/0571105fdc9d8baf": {
+    "answer": "to form a higher alkane",
+    "judge": "9d78c143da024a642f6d",
+    "offsets": [
+      0,
+      278
+    ],
+    "pid": "6de72be956aa05b02c19",
+    "quote": "The Wurtz reaction , named after Charles - Adolphe Wurtz , is a coupling reaction in organic chemistry , organometallic chemistry and recently inorganic main group polymers , whereby two alkyl halides are reacted with sodium metal in dry ether solution to form a higher alkane :",
+    "source": 1,
+    "status": "answer",
+    "uid": "aaf8cd34e5d9c0ecde6a",
+    "whitespace_only": false
+  },
+  "main/ask/05bf3540e9af19f0": {
+    "answer": "The Edsels",
+    "judge": null,
+    "offsets": null,
+    "pid": "526182de9aab719c9eb6",
+    "quote": "Examples of the type of song referred to include the Marcels ' version of `` Blue Moon '' ( in which they sing `` Bomp bomp ba bomp , ba bomp ba bomp bomp '' and `` dip - de-dip - de-dip '' ) and the Edsels' `` Rama - Lama - Ding - Dong '' , both of which charted earlier the same year .",
+    "source": 2,
+    "status": "answer",
+    "uid": "ac34a07e9c185b52378a",
+    "whitespace_only": false
+  },
+  "main/ask/05d3a9415acdd21b": {
+    "answer": "Robert Adamson",
+    "judge": "def97830fa0ac981bf23",
+    "offsets": [
+      0,
+      266
+    ],
+    "pid": "ef85816f1dd21e99aad0",
+    "quote": "Robert Gillespie Adamson IV ( born July 11 , 1985 ) is an American actor . He has portrayed the roles of Phil Sanders on the television series Hollywood Heights and Charles Antoni on Lincoln Heights . He currently stars as Noah Newman on The Young and the Restless .",
+    "source": 2,
+    "status": "answer",
+    "uid": "42e8ddad1f8d550c6ef8",
+    "whitespace_only": false
+  },
+  "main/ask/05e1a869bf98018c": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "78f80f461e4d7f27e34b",
+    "whitespace_only": false
+  },
+  "main/ask/05edbfffe7b0c67e": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "b79113482f8a71b08584",
+    "whitespace_only": false
+  },
+  "main/ask/060d273324e4fe5d": {
+    "answer": "White Christmas",
+    "judge": null,
+    "offsets": null,
+    "pid": "6f9674c5b5687694995e",
+    "quote": "According to the Guinness Book of World Records, `` White Christmas '' by Bing Crosby is not only the best-selling Christmas / holiday single in the United States, but also the best-selling single of all time, with estimated sales in excess of 50 million copies worldwide .",
+    "source": 5,
+    "status": "answer",
+    "uid": "3ee2d027de97ea6caecf",
+    "whitespace_only": false
+  },
+  "main/ask/06c1007436826f3a": {
+    "answer": "9 : 00 p.m.",
+    "judge": null,
+    "offsets": null,
+    "pid": "f535c9b5e9599fcfdad2",
+    "quote": "Law & Order : Criminal Intent was moved to a new time slot on Tuesdays at 9 : 00 p.m., to serve as a lead-in to fellow Law & Order spinoff, Law & Order : Special Victims Unit.",
+    "source": 1,
+    "status": "answer",
+    "uid": "ab305402fb699ad0a5a6",
+    "whitespace_only": false
+  },
+  "main/ask/06dcb1ceb71870b1": {
+    "answer": "Squamish , British Columbia , Canada",
+    "judge": "a5f7c4f2c70273a4318d",
+    "offsets": [
+      212,
+      449
+    ],
+    "pid": "7eed75c9760c425d3768",
+    "quote": "Although it was filmed in Squamish , British Columbia , Canada , the setting of this 2004 film is in semi-rural Kitsap County , Washington , and not in the McNairy County , Tennessee , where Buford Pusser originally served as a sheriff .",
+    "source": 3,
+    "status": "answer",
+    "uid": "fe2311b0230dded5c3a2",
+    "whitespace_only": false
+  },
+  "main/ask/06e70b3107aabd61": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "080b5ce192436b1f2d31",
+    "whitespace_only": false
+  },
+  "main/ask/06fc5ad61752e8c8": {
+    "answer": "1967",
+    "judge": "5913b64e791d43930e96",
+    "offsets": [
+      0,
+      353
+    ],
+    "pid": "e5cf8453bfee4db3524e",
+    "quote": "With a law adopted in 1969 , California became the first U.S. state to permit no - fault divorce . California 's law was framed on a roughly contemporaneous effort of the non-governmental organization National Conference of Commissioners on Uniform State Laws , which began drafting a model of no - fault divorce statute for states to consider in 1967 .",
+    "source": 4,
+    "status": "answer",
+    "uid": "2d51930b4a00d1407e9e",
+    "whitespace_only": false
+  },
+  "main/ask/07313e6768e2ae5f": {
+    "answer": "1932",
+    "judge": null,
+    "offsets": null,
+    "pid": "0f0c72ed02684af68239",
+    "quote": "Although cricket was introduced to India by European merchant sailors in the 18th century, and the first cricket club was established in Calcutta (currently known as Kolkata) in 1792, India's national cricket team did not play its first Test match until 25 June 1932 at Lord's, becoming the sixth team to be granted Test cricket status.",
+    "source": 3,
+    "status": "answer",
+    "uid": "bffa42030cbc05e9edf5",
+    "whitespace_only": false
+  },
+  "main/ask/0733f8664eed25fb": {
+    "answer": "Thailand Channel 7",
+    "judge": null,
+    "offsets": null,
+    "pid": "9a6acaf43d32e4506ecf",
+    "quote": "[2] The Return of Superman (TV series) In March 2017 , Thailand Channel 7 began airing a Thai version of The Return of Superman called The Return of Superman Thailand .",
+    "source": 2,
+    "status": "answer",
+    "uid": "f7ced96fb564061b0622",
+    "whitespace_only": false
+  },
+  "main/ask/07d3a008ceca302e": {
+    "answer": "Nikki Sixx",
+    "judge": null,
+    "offsets": null,
+    "pid": "4563d90f7bf8e11867fd",
+    "quote": "Bassist Nikki Sixx told Rolling Stone : \"I saw that line in a movie somewhere, I can't even remember what movie. I thought, 'Great idea for a song.' A little tongue in cheek. A little sarcasm there.\"",
+    "source": 3,
+    "status": "answer",
+    "uid": "ce85af25d6f2869c5287",
+    "whitespace_only": false
+  },
+  "main/ask/08620b4a9ad79f9d": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "e84e68f05f8f5a4db9b1",
+    "whitespace_only": false
+  },
+  "main/ask/091fca59b8f0325e": {
+    "answer": "Greg Allen",
+    "judge": "58cf6492980e75d25e9c",
+    "offsets": [
+      409,
+      630
+    ],
+    "pid": "eab0ebeca4bcc9e81ab7",
+    "quote": "Greg Allen came up with the name from a young autistic child who would smash light bulbs and say , `` Too much light makes the baby go blind '' . Later , when he was creating this show , the saying came back to his mind .",
+    "source": 5,
+    "status": "answer",
+    "uid": "268dc17e08d371fbb8f8",
+    "whitespace_only": false
+  },
+  "main/ask/09496ecda0ee4c06": {
+    "answer": "circumvallate papillae",
+    "judge": null,
+    "offsets": null,
+    "pid": "5a2a82cd4d4a295f291b",
+    "quote": "There are three types of papillae involved in taste : fungiform papillae, foliate papillae, and circumvallate papillae. ( The fourth type - filiform papillae do not contain taste buds) . Beyond the papillae, taste receptors are also in the palate and early parts of the digestive system like the larynx and upper esophagus.",
+    "source": 3,
+    "status": "answer",
+    "uid": "efdf36fda7c5e7108efa",
+    "whitespace_only": false
+  },
+  "main/ask/0962e1b92829286b": {
+    "answer": "Splish Splash",
+    "judge": null,
+    "offsets": null,
+    "pid": "7a4ae724e1dc83e7960e",
+    "quote": "Splish Splash is a 1958 song performed and co-written by Bobby Darin . It was written with DJ Murray the K ( Murray Kaufman ), who bet that Darin could not write a song that began with the words, \"Splish Splash, I was takin' a bath\", as suggested by Murray's mother, Jean Kaufman.",
+    "source": 1,
+    "status": "answer",
+    "uid": "a5645b2731f92952a1d3",
+    "whitespace_only": false
+  },
+  "main/ask/0978a826c8391f3f": {
+    "answer": "John Lennon",
+    "judge": "c183a89c25b3ceb04036",
+    "offsets": [
+      0,
+      377
+    ],
+    "pid": "ca684d5784ec7fb90d1e",
+    "quote": "During John Lennon 's scathing 1970 Rolling Stone `` Beatles break - up '' interview with Jann S. Wenner , while highly critical of the recent work of many of his peers , including Bob Dylan and ex-band mate Paul McCartney , Lennon professed to liking the then - current radio single , `` Spirit in the Sky '' , stating that he `` always liked simple rock and nothing else '' .",
+    "source": 4,
+    "status": "answer",
+    "uid": "753374c06bf6c87163fe",
+    "whitespace_only": false
+  },
+  "main/ask/0993410a59c44ca4": {
+    "answer": "states",
+    "judge": null,
+    "offsets": null,
+    "pid": "3409a4555b7177e3d347",
+    "quote": "Nigerian economic , political and educational resources are often shared across the zones .",
+    "source": 2,
+    "status": "answer",
+    "uid": "743c1e17789c602be434",
+    "whitespace_only": false
+  },
+  "main/ask/09940da308d6c78f": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "0e9a80fdb06211b55890",
+    "whitespace_only": false
+  },
+  "main/ask/09a3d63ef52d1476": {
+    "answer": "Josh Beshears",
+    "judge": null,
+    "offsets": null,
+    "pid": "34f3040cf10e24e1f53d",
+    "quote": "In the United States , Aragorn was portrayed by Josh Beshears in the Cincinnati , Ohio production of The Return of the King ( 2003 ) for Clear Stage Cincinnati .",
+    "source": 3,
+    "status": "answer",
+    "uid": "2541b78672e7f817a608",
+    "whitespace_only": false
+  },
+  "main/ask/09b25d3fee51860f": {
+    "answer": "October 30 , 2017",
+    "judge": null,
+    "offsets": null,
+    "pid": "90cb52c089312f68c0e7",
+    "quote": "On October 2, 2017, VH1 announced the show 's return for an eighth season, which will premiere on October 30, 2017 .",
+    "source": 1,
+    "status": "answer",
+    "uid": "be55c098622492c5da41",
+    "whitespace_only": false
+  },
+  "main/ask/09b32c195d2b7db9": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "1e35e69b36427d1c9061",
+    "whitespace_only": false
+  },
+  "main/ask/09c9411f4615aaf6": {
+    "answer": "Brazil's Civil Code",
+    "judge": "f061443d904ad2d7674b",
+    "offsets": [
+      0,
+      269
+    ],
+    "pid": "e5633b69ff7c239e6cb2",
+    "quote": "The term legal person ( `` pessoa jurídica '' in Portuguese ) is used in legal science for designating an entity with rights and liabilities which also has legal personality . Its regulations are largely based on Brazil 's Civil Code , among other normative documents .",
+    "source": 2,
+    "status": "answer",
+    "uid": "e23823469ba131ae7917",
+    "whitespace_only": false
+  },
+  "main/ask/09f80d670dcbfc40": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "cc9d016e70de141c059f",
+    "whitespace_only": false
+  },
+  "main/ask/0a4fabe63f552e2d": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "2853074682fb7ec8e309",
+    "whitespace_only": false
+  },
+  "main/ask/0a6294b7f1cacbdf": {
+    "answer": "List of lieutenant generals in the United States Army",
+    "judge": "d45834cc66db38937a83",
+    "offsets": [
+      0,
+      193
+    ],
+    "pid": "0a88c93482c13c0d97de",
+    "quote": "The following list of lieutenant generals includes all officers appointed to that rank in the United States Army prior to January 1 , 1960 , including brevet and temporary lieutenant generals .",
+    "source": 1,
+    "status": "answer",
+    "uid": "6f349b173da7de7a71d5",
+    "whitespace_only": false
+  },
+  "main/ask/0ac2e2a60e2167c6": {
+    "answer": "January 1, 1976",
+    "judge": null,
+    "offsets": null,
+    "pid": "4437e89b1835ad09875c",
+    "quote": "Ontario was the first province to pass a law which required vehicle occupants to wear seat belts, a law that came into effect on January 1, 1976 .",
+    "source": 1,
+    "status": "answer",
+    "uid": "29bc3146821b3104d200",
+    "whitespace_only": false
+  },
+  "main/ask/0b9a3bec397a495f": {
+    "answer": "enterocytes",
+    "judge": "bc5c8ad2bf3aced1b3dd",
+    "offsets": [
+      62,
+      306
+    ],
+    "pid": "e465ba9c495df73b2c8f",
+    "quote": "Systemic iron levels are balanced by the controlled absorption of dietary iron by enterocytes , the cells that line the interior of the intestines , and the uncontrolled loss of iron from epithelial sloughing , sweat , injuries and blood loss .",
+    "source": 1,
+    "status": "answer",
+    "uid": "e46df2d819838f62e573",
+    "whitespace_only": false
+  },
+  "main/ask/0baef2c121b9983b": {
+    "answer": "2006 -- 07",
+    "judge": "5b60a335f0726a611e62",
+    "offsets": [
+      383,
+      636
+    ],
+    "pid": "4f43f43266464836af3b",
+    "quote": "The Ducks , however , won Game 4 without Pronger and Game 5 in Detroit , with Teemu Selanne scoring the latter game 's overtime winner . The Ducks then finished off the Red Wings in Game 6 to advance to their second - ever Stanley Cup Final appearance .",
+    "source": 3,
+    "status": "answer",
+    "uid": "f8dcfd06a58f13bdc03f",
+    "whitespace_only": false
+  },
+  "main/ask/0bb95c552427dc3f": {
+    "answer": "free and equal in rights",
+    "judge": "44f5f5de03de2182e6ba",
+    "offsets": [
+      0,
+      342
+    ],
+    "pid": "758091869fcfffda7364",
+    "quote": "The declaration defines a single set of individual and collective rights for all men . Influenced by the doctrine of natural rights , these rights are held to be universal and valid in all times and places . For example , `` Men are born and remain free and equal in rights . Social distinctions may be founded only upon the general good . ''",
+    "source": 1,
+    "status": "answer",
+    "uid": "2614a6873edb95a24611",
+    "whitespace_only": false
+  },
+  "main/ask/0c29bd529ce4b27e": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "4985bf4db623fe9b12ae",
+    "whitespace_only": false
+  },
+  "main/ask/0c6850742daaf35a": {
+    "answer": "antrum",
+    "judge": "11b4f39da03dc2605da8",
+    "offsets": [
+      0,
+      315
+    ],
+    "pid": "5883992eb2d7ac4886c5",
+    "quote": "In addition , follicles that have formed an antrum are called antral follicles or Graafian follicles . Definitions differ in where this shift occurs in the staging given above , with some stating that it occurs when entering the secondary stage , and others stating that it occurs when entering the tertiary stage .",
+    "source": 4,
+    "status": "answer",
+    "uid": "caa68fd646e31863b95a",
+    "whitespace_only": false
+  },
+  "main/ask/0c6cc947721362cf": {
+    "answer": "on",
+    "judge": "52541b1cb292c0bb6d9f",
+    "offsets": [
+      0,
+      193
+    ],
+    "pid": "f42671709935bbaf97f9",
+    "quote": "Series 1 , 2 & 3 are available to buy on iTunes in both Standard Definition and High Definition , `` A Khan Christmas '' and `` A Khan Family Christmas '' have also been made available to buy .",
+    "source": 4,
+    "status": "answer",
+    "uid": "32cee774d8da93a101bb",
+    "whitespace_only": false
+  },
+  "main/ask/0c94fa094ac38dba": {
+    "answer": "2018",
+    "judge": "80211f3f1abcbb8dd1db",
+    "offsets": [
+      0,
+      155
+    ],
+    "pid": "cdf62fd6f5e0c4a3e253",
+    "quote": "In 2015 , the Monopoly game was replaced in the US by `` Game Time Gold '' , using an NFL theme . In 2016 , the Monopoly game returned , but not for 2017 .",
+    "source": 4,
+    "status": "answer",
+    "uid": "e4d3563c5d9e3c0c0da5",
+    "whitespace_only": false
+  },
+  "main/ask/0cb29ef17062d7a9": {
+    "answer": "Lucy Maunder",
+    "judge": null,
+    "offsets": null,
+    "pid": "ebc8abdc3fcab9c2d11a",
+    "quote": "As part of a compilation, and the title track to the Australian album, Lucy Maunder sang the song for ABC Classics I Dreamed a Dream : The Hit Songs of Broadway",
+    "source": 2,
+    "status": "answer",
+    "uid": "cca69c57bb050669e407",
+    "whitespace_only": false
+  },
+  "main/ask/0d23f2428504c424": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "daee1bbd1846229f7657",
+    "whitespace_only": false
+  },
+  "main/ask/0d8c664b9fc75eb1": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "207ed9b4b216c230ebb3",
+    "whitespace_only": false
+  },
+  "main/ask/0ecc0dfe8b0f4c74": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "02fc4253bbca0aa7b3a3",
+    "whitespace_only": false
+  },
+  "main/ask/0f2d502cd3e72023": {
+    "answer": "1900",
+    "judge": "eece9c8570715420d5c2",
+    "offsets": [
+      409,
+      595
+    ],
+    "pid": "86302a38420a500052cd",
+    "quote": "In 1900 , the Nobel Foundation 's newly created statutes were promulgated by King Oscar II . According to Nobel 's will , the Royal Swedish Academy was to award the Prize in Literature .",
+    "source": 4,
+    "status": "answer",
+    "uid": "9f78380bf2dfecc8a9e5",
+    "whitespace_only": false
+  },
+  "main/ask/116b68c924e4f4d2": {
+    "answer": "1926",
+    "judge": null,
+    "offsets": null,
+    "pid": "d44d930a776e28b3b8d6",
+    "quote": "The last official killing of wolves in the park took place in 1926 when two pups found near Soda Butte Creek were killed by park rangers .",
+    "source": 2,
+    "status": "answer",
+    "uid": "05c73e61fc9592ddcdb4",
+    "whitespace_only": false
+  },
+  "main/ask/11f9b220f0b41e88": {
+    "answer": "Plank",
+    "judge": "de664b20ac6420289643",
+    "offsets": [
+      145,
+      371
+    ],
+    "pid": "e5551081be815365a626",
+    "quote": "The series takes place in the fictional town of Peach Creek . The number of characters in Ed , Edd n Eddy is fixed at twelve ( thirteen if Plank , a board of wood who acts as one character 's imaginary friend , is included ) .",
+    "source": 1,
+    "status": "answer",
+    "uid": "4c888d127e30afbbf76b",
+    "whitespace_only": false
+  },
+  "main/ask/1264325827d43442": {
+    "answer": "Fermín Francisco de Lasuén",
+    "judge": null,
+    "offsets": null,
+    "pid": "f1e0ccfe5e5ac8dadd60",
+    "quote": "[1] Mission Nuestra Señora de la Soledad\nFermín Francisco de Lasuén , the 13th of 21 missions in California .",
+    "source": 1,
+    "status": "answer",
+    "uid": "331f2d64fa987dec247f",
+    "whitespace_only": false
+  },
+  "main/ask/12ac03a81b06c8cb": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "d31c85d6e8ebabe1c483",
+    "whitespace_only": false
+  },
+  "main/ask/14e05be43c9adde3": {
+    "answer": "Schadenfreude",
+    "judge": null,
+    "offsets": null,
+    "pid": "756d4a977c0cb2677705",
+    "quote": "Rabbi Harold S. Kushner in his book When Bad Things Happen to Good People describes schadenfreude as a universal, even wholesome reaction that can not be helped. \"There is a German psychological term, Schadenfreude, which refers to the embarrassing reaction of relief we feel when something bad happens to someone else instead of to us.\"",
+    "source": 3,
+    "status": "answer",
+    "uid": "f3cb7b0927cca35a1fd1",
+    "whitespace_only": false
+  },
+  "main/ask/1523324adde595d3": {
+    "answer": "connective tissue",
+    "judge": "9c8b0237a76c21d0fd83",
+    "offsets": [
+      0,
+      181
+    ],
+    "pid": "490b46c9f41f496c7ab2",
+    "quote": "Collagen is an important component of connective tissue . It is vital for structural support and is found in muscles , tendons , and joints , as well as throughout the entire body .",
+    "source": 4,
+    "status": "answer",
+    "uid": "c7aa2e5a66bb915a799a",
+    "whitespace_only": false
+  },
+  "main/ask/1573dd98e317efb6": {
+    "answer": "31 October 1972",
+    "judge": null,
+    "offsets": null,
+    "pid": "f3f83a2b1005535f5f27",
+    "quote": "The day the pubs ran dry is a line from the poem '9--3' by Max Boyce, referring to the match between Llanelli and the New Zealand All Blacks at Stradey Park in front of 26,000 supporters on 31 October 1972.",
+    "source": 1,
+    "status": "answer",
+    "uid": "1bed66ae589c0a8203cc",
+    "whitespace_only": false
+  },
+  "main/ask/162fdabd3ade13cf": {
+    "answer": "Peter Griffin",
+    "judge": "bb292552b96596ca79df",
+    "offsets": [
+      59,
+      105
+    ],
+    "pid": "be1c527f59da1a460b36",
+    "quote": "Peter Griffin portraying himself as Deadpool .",
+    "source": 1,
+    "status": "answer",
+    "uid": "e3d61439491380330e68",
+    "whitespace_only": false
+  },
+  "main/ask/1669033540d08372": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "c0b458312fe246650779",
+    "whitespace_only": false
+  },
+  "main/ask/16dce56d87ea6b47": {
+    "answer": "Colorado",
+    "judge": null,
+    "offsets": null,
+    "pid": "148519d71304d8a788ce",
+    "quote": "The film is about the sheriff of the town of Rio Bravo, Texas, who arrests the brother of a powerful local rancher to help his drunken deputy / friend. With the help of a cripple and a young gunfighter, they hold off the rancher's gang. Rio Bravo was filmed on location at Old Tucson Studios outside Tucson, Arizona, in Technicolor .",
+    "source": 2,
+    "status": "answer",
+    "uid": "d5f8f1e2e10b9999b01d",
+    "whitespace_only": false
+  },
+  "main/ask/1741e2faa71d4389": {
+    "answer": "November 29, 2016",
+    "judge": "97f42f85a4a28361abbe",
+    "offsets": [
+      0,
+      148
+    ],
+    "pid": "1cadd1998735ef910694",
+    "quote": "Filming for A Wrinkle in Time took place in multiple locations including Eureka , California , in Humboldt County , starting on November 29 , 2016 .",
+    "source": 1,
+    "status": "answer",
+    "uid": "56fc666f35efc891ce3a",
+    "whitespace_only": false
+  },
+  "main/ask/17eda37eb5333922": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "931583e4f6b06f15e11c",
+    "whitespace_only": false
+  },
+  "main/ask/183dadae6fa57ba9": {
+    "answer": "Hercules",
+    "judge": null,
+    "offsets": null,
+    "pid": "7accee9ba8e399a84a9e",
+    "quote": "The series had no standard set of opening titles but the opening sequences would often feature the Steptoe 's horse, Hercules.",
+    "source": 1,
+    "status": "answer",
+    "uid": "e5e2130812417908a42b",
+    "whitespace_only": false
+  },
+  "main/ask/1939c935b4957018": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "b7aab1ce5a703658cb50",
+    "whitespace_only": false
+  },
+  "main/ask/1a9d699a4524ae53": {
+    "answer": "Karen Gillan",
+    "judge": "8d0b943b0f8a4ebff2f3",
+    "offsets": [
+      133,
+      309
+    ],
+    "pid": "a4a7a26b90a58c4f34cb",
+    "quote": "Karen Gillan portrays the character in the Marvel Cinematic Universe , beginning with the 2014 film Guardians of the Galaxy and its 2017 sequel Guardians of the Galaxy Vol. 2 .",
+    "source": 1,
+    "status": "answer",
+    "uid": "a1381621803f18c2a926",
+    "whitespace_only": false
+  },
+  "main/ask/1ac3906d895d1432": {
+    "answer": "Vijaya Mulay",
+    "judge": null,
+    "offsets": null,
+    "pid": "7c96cf43cd8dbc5bb055",
+    "quote": "The film 's design , animation and creation was done by Bhimsain Khurana . The lyrics of Hind Desh ke Niwasi were written by Pandit Vinay Chandra Maudgalya . Sadhna Sargam sang Ek Chidiya , Anek Chidiyan . The assistants were S.M. Hasan , Mahesh Taavre and Girish Rao . The film was directed by Vijaya Mulay .",
+    "source": 2,
+    "status": "answer",
+    "uid": "cf80054309cc18466bb3",
+    "whitespace_only": false
+  },
+  "main/ask/1af35584ba6d0f1e": {
+    "answer": "comptroller General of the Receipt and Issue of Her Majesty 's Exchequer",
+    "judge": "4cb1fec63f8de84ce329",
+    "offsets": [
+      0,
+      265
+    ],
+    "pid": "548a8b3cda4f01c47c14",
+    "quote": "The comptroller ( who is also auditor general and head of the National Audit Office ) controls both the Consolidated Fund and the National Loans Fund . The full official title of the role is Comptroller General of the Receipt and Issue of Her Majesty 's Exchequer .",
+    "source": 1,
+    "status": "answer",
+    "uid": "bbcdeda2e756da231b5d",
+    "whitespace_only": false
+  },
+  "main/ask/1b431ad9caa7d94e": {
+    "answer": "Florida",
+    "judge": "4eb95ad1b2f89d77f1d7",
+    "offsets": [
+      51,
+      283
+    ],
+    "pid": "13c832bb93294693edef",
+    "quote": "The setting takes place in Florida , where new arrival Roy makes two oddball friends and a bad enemy , and joins an effort to stop construction of a pancake house which would destroy a colony of burrowing owls who live on the site .",
+    "source": 1,
+    "status": "answer",
+    "uid": "0577f0bcaa1c4b9e409c",
+    "whitespace_only": false
+  },
+  "main/ask/1c2d21d0df63bfed": {
+    "answer": "a list of actions or event steps typically defining the interactions between a role ( known in the Unified Modeling Language as an actor ) and a system to achieve a goal",
+    "judge": "cb39b8ec13bf28e4b21a",
+    "offsets": [
+      0,
+      223
+    ],
+    "pid": "aaf6b688c57c173d4ed5",
+    "quote": "In software and systems engineering , a use case is a list of actions or event steps typically defining the interactions between a role ( known in the Unified Modeling Language as an actor ) and a system to achieve a goal .",
+    "source": 1,
+    "status": "answer",
+    "uid": "56fda09f3b9d8023d061",
+    "whitespace_only": false
+  },
+  "main/ask/1c506dfa06b30d9c": {
+    "answer": "Hero Fiennes-Tiffin",
+    "judge": "71cdb7420c9cc2c32d23",
+    "offsets": [
+      0,
+      333
+    ],
+    "pid": "2a59e7525c3339379fec",
+    "quote": "Hero Beauregard Fiennes - Tiffin ( born 6 November 1997 ) is an English actor best known for his role as the 11 - year - old Tom Riddle , the young version of antagonist Lord Voldemort ( played in the films by his uncle , Ralph Fiennes ) , in Harry Potter and the Half Blood Prince , the sixth installment of the Harry Potter films .",
+    "source": 2,
+    "status": "answer",
+    "uid": "6a8cad65834cb00b4098",
+    "whitespace_only": false
+  },
+  "main/ask/1caeb190a0979cbb": {
+    "answer": "Casey Beane",
+    "judge": null,
+    "offsets": null,
+    "pid": "f97f4c6078b3ef6658d5",
+    "quote": "She is known for her roles as Casey Beane, Billy Beane's ( Brad Pitt ) daughter, in the 2011 film Moneyball, and as Emily Cooper in the 2014 film Alexander and the Terrible, Horrible, No Good, Very Bad Day.",
+    "source": 1,
+    "status": "answer",
+    "uid": "d9cd28ffbb9f24eee681",
+    "whitespace_only": false
+  },
+  "main/ask/1e174395d2afeca6": {
+    "answer": "2010",
+    "judge": "e05ebcf79f8f2c1aaa88",
+    "offsets": [
+      0,
+      229
+    ],
+    "pid": "d160ac8fae873f6050d2",
+    "quote": "The Georgia State Panthers football team is the college football program for Georgia State University in Atlanta , Georgia . The Panthers football team was founded in 2010 and currently competes at the NCAA Division I FBS level .",
+    "source": 1,
+    "status": "answer",
+    "uid": "44fa7f221f7415d7cd25",
+    "whitespace_only": false
+  },
+  "main/ask/1ea26fc99ccdd66d": {
+    "answer": "duodenum",
+    "judge": null,
+    "offsets": null,
+    "pid": "6b1fbeccfba9c49d0d0b",
+    "quote": "The majority of the iron absorbed from digested food or supplements is absorbed in the duodenum by enterocytes of the duodenal lining .",
+    "source": 1,
+    "status": "answer",
+    "uid": "2d478593423485515c32",
+    "whitespace_only": false
+  },
+  "main/ask/1ea9de588623b676": {
+    "answer": "1983",
+    "judge": "2d7cf3ccf3fe7f4aee40",
+    "offsets": [
+      0,
+      228
+    ],
+    "pid": "0d31017f695a88ded992",
+    "quote": "Camilla Luddington ( born December 15 , 1983 ) is an English actress , known for her roles as Kate Middleton in the Lifetime TV film William & Kate : The Movie ( 2011 ) and as Jo Wilson in the ABC medical drama Grey 's Anatomy .",
+    "source": 1,
+    "status": "answer",
+    "uid": "f57e9e7d163db2e72fb8",
+    "whitespace_only": false
+  },
+  "main/ask/1f1d89a6a0ab4cbe": {
+    "answer": "Burj Khalifa",
+    "judge": "3dc0a1d0de0fda1b81e9",
+    "offsets": [
+      0,
+      62
+    ],
+    "pid": "9d6fc3406ca9bff7f09c",
+    "quote": "The tallest building in the world as of 2018 is Burj Khalifa .",
+    "source": 1,
+    "status": "answer",
+    "uid": "d3ec4fedc05908e9b886",
+    "whitespace_only": false
+  },
+  "main/ask/1f4bb04d8cbbbe2f": {
+    "answer": "MGM Resorts International",
+    "judge": null,
+    "offsets": null,
+    "pid": "d450f0e30fa06d9ab4e6",
+    "quote": "Mandalay Bay is a 43 - story luxury resort and casino on the Las Vegas Strip in Paradise , Nevada . It is owned and operated by MGM Resorts International .",
+    "source": 2,
+    "status": "answer",
+    "uid": "c6063863ec7ca5b58291",
+    "whitespace_only": false
+  },
+  "main/ask/1f925ca645a498f3": {
+    "answer": "Marion Davies",
+    "judge": "df1b27c5dc891513be2b",
+    "offsets": [
+      0,
+      311
+    ],
+    "pid": "7c8dfc6c71bad3ee3670",
+    "quote": "The assumption that the character of Susan Alexander Kane was based on Marion Davies was a major reason Hearst tried to destroy Citizen Kane . Welles denied that the character was based on Davies , whom he called `` an extraordinary woman -- nothing like the character Dorothy Comingore played in the movie . ''",
+    "source": 1,
+    "status": "answer",
+    "uid": "60e55d7069e495c0ec8e",
+    "whitespace_only": false
+  },
+  "main/ask/1fe4fdbb2e369e96": {
+    "answer": "1986",
+    "judge": "b3eef806d527aeb68733",
+    "offsets": [
+      84,
+      281
+    ],
+    "pid": "e26b71c40e07a3328579",
+    "quote": "The chain was originally owned by Radio Shack 's American parent company Tandy Corporation , but was spun off in June 1986 , along with the rest of Tandy 's international operations , as InterTAN .",
+    "source": 1,
+    "status": "answer",
+    "uid": "fe965b8b8917854f569f",
+    "whitespace_only": false
+  },
+  "main/ask/204add7b182ff5dc": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "c5c22e49fd6ec08e265f",
+    "whitespace_only": false
+  },
+  "main/ask/209478cbd1d16591": {
+    "answer": "Cetshwayo",
+    "judge": null,
+    "offsets": null,
+    "pid": "de16f1f9692703c6676d",
+    "quote": "The pretext for the war had its origins in border disputes between the Zulu leader, Cetshwayo, and the Boers in the Transvaal region.",
+    "source": 4,
+    "status": "answer",
+    "uid": "6825103bdd641789d7bb",
+    "whitespace_only": false
+  },
+  "main/ask/2195da4a8c821c4b": {
+    "answer": "Outback",
+    "judge": "f0eb9b340dfa62441bf3",
+    "offsets": [
+      0,
+      273
+    ],
+    "pid": "cc7b7456d747f6f24197",
+    "quote": "The Outback is the vast , remote interior of Australia . The term `` the Outback '' is generally used to refer to locations that are comparatively more remote than those areas named `` the bush '' which , colloquially , can refer to any lands outside the main urban areas .",
+    "source": 1,
+    "status": "answer",
+    "uid": "cef92f928bcb7d1c36ff",
+    "whitespace_only": false
+  },
+  "main/ask/26566aeb85573aee": {
+    "answer": "1996",
+    "judge": "5a841c288d35f5c43937",
+    "offsets": [
+      0,
+      380
+    ],
+    "pid": "c20417b455b4c9d1211e",
+    "quote": "Brent Robert Barry ( born December 31 , 1971 ) is an American retired professional basketball player . He is the son of former NBA player Rick Barry . The 6 ft 7 in ( 2.01 m ) , 210 lb ( 95 kg ; 15 st ) shooting guard played professionally in the National Basketball Association , winning two championships with the San Antonio Spurs . He also won the 1996 NBA Slam Dunk Contest .",
+    "source": 1,
+    "status": "answer",
+    "uid": "341f498e7141e9d15a24",
+    "whitespace_only": false
+  },
+  "main/ask/26b253752837f50b": {
+    "answer": "1980",
+    "judge": null,
+    "offsets": null,
+    "pid": "998a8211383bed7e3975",
+    "quote": "`` I 'm Coming Out '' is a song recorded by American singer Diana Ross . It was written and produced by Chic members Bernard Edwards and Nile Rodgers , and released in August 22 , 1980 as the second single from Ross ' self - titled tenth album Diana ( 1980 ).",
+    "source": 4,
+    "status": "answer",
+    "uid": "dc3da8e76283d3061ce2",
+    "whitespace_only": false
+  },
+  "main/ask/26db64cd46c991f7": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "1fe5314b8708014e84d6",
+    "whitespace_only": false
+  },
+  "main/ask/2859c4bd39077976": {
+    "answer": "significantly damaged by an electrical fire",
+    "judge": null,
+    "offsets": null,
+    "pid": "4f73f7a655800c912a10",
+    "quote": "On December 24, 1929, the West Wing was significantly damaged by an electrical fire . Hoover rebuilt it, and added air- conditioning .",
+    "source": 1,
+    "status": "answer",
+    "uid": "72a1986dc77d1845b210",
+    "whitespace_only": false
+  },
+  "main/ask/29b1de0a1a6089c2": {
+    "answer": "3",
+    "judge": "4abf88e16db13e2ca2d6",
+    "offsets": [
+      0,
+      115
+    ],
+    "pid": "2606d3c8551f8cf71ba6",
+    "quote": "The Lord of the Rings is a film series consisting of three high fantasy adventure films directed by Peter Jackson .",
+    "source": 2,
+    "status": "answer",
+    "uid": "38139052e24821391a51",
+    "whitespace_only": false
+  },
+  "main/ask/2a0692c0a5140fa5": {
+    "answer": "Sara Gilbert",
+    "judge": "91973d76a7f459daa30e",
+    "offsets": [
+      0,
+      253
+    ],
+    "pid": "6edae47e60e32c290fe7",
+    "quote": "From 2007 to 2010 , Gilbert appeared in episodes of the CBS TV series The Big Bang Theory as Leslie Winkle , a scientist friend of Leonard Hofstadter played by Johnny Galecki , who had previously played Gilbert 's love interest David Healy on Roseanne .",
+    "source": 3,
+    "status": "answer",
+    "uid": "617382af4e50a5e5ff96",
+    "whitespace_only": false
+  },
+  "main/ask/2b5c243835bd7abd": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "84b3d2935e78bec9a37f",
+    "whitespace_only": false
+  },
+  "main/ask/2b912a68ebd6022c": {
+    "answer": "Superstition Mountains",
+    "judge": "bff0da823750012eb8e5",
+    "offsets": [
+      0,
+      273
+    ],
+    "pid": "8d5054cbb4efd03a178c",
+    "quote": "The Lost Dutchman 's Gold Mine ( also known by similar names ) is , according to legend , a rich gold mine hidden in the southwestern United States . The location is generally believed to be in the Superstition Mountains , near Apache Junction , east of Phoenix , Arizona .",
+    "source": 3,
+    "status": "answer",
+    "uid": "9648eab816276e5b4229",
+    "whitespace_only": false
+  },
+  "main/ask/2c208452d330d6c0": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "8bc061c881d2436f3e06",
+    "whitespace_only": false
+  },
+  "main/ask/2c4775e51b185c00": {
+    "answer": "Jacob Packer",
+    "judge": "1de9034c6f22f1bb13f7",
+    "offsets": [
+      249,
+      506
+    ],
+    "pid": "bc48c9649a133165f267",
+    "quote": "Packer had been trained in medicine and law with the money of Thomas Wayne , but he was driven insane by Martha Wayne 's rejection of his advances . Since then he was killing women who resemble Martha to silence the laughter of Martha he heard in his head .",
+    "source": 3,
+    "status": "answer",
+    "uid": "9c2caf3934d77f42e2f1",
+    "whitespace_only": false
+  },
+  "main/ask/2c5063d7f2a60fdf": {
+    "answer": "8",
+    "judge": "d9e7e2d3510e0ee0f7ae",
+    "offsets": [
+      40,
+      92
+    ],
+    "pid": "9ceae47a9a7afa14bbbc",
+    "quote": "The White Princess would premiere on 16 April 2017 .",
+    "source": 3,
+    "status": "answer",
+    "uid": "7ae263a55e49ee787b98",
+    "whitespace_only": false
+  },
+  "main/ask/2c7d40d89588ad28": {
+    "answer": "Paris",
+    "judge": null,
+    "offsets": null,
+    "pid": "554b27717e8f8a9ef5af",
+    "quote": "The Louisiana Purchase Treaty was signed on 30 April by Robert Livingston, James Monroe, and Barbé Marbois in Paris. Jefferson announced the treaty to the American people on July 4.",
+    "source": 1,
+    "status": "answer",
+    "uid": "899d6b128df190f7361a",
+    "whitespace_only": false
+  },
+  "main/ask/2cc0423cc9d7ecf7": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "ec66ddcb163f80293f39",
+    "whitespace_only": false
+  },
+  "main/ask/2e57a352802a47f5": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "7b3cbb7dfec715fb5613",
+    "whitespace_only": false
+  },
+  "main/ask/2e65b86171360587": {
+    "answer": "1998",
+    "judge": null,
+    "offsets": null,
+    "pid": "e2782479a53a50d2f791",
+    "quote": "Unity was carried into orbit by Space Shuttle Endeavour in 1998 as the primary cargo of STS-88, the first Space Shuttle mission dedicated to assembly of the station.",
+    "source": 5,
+    "status": "answer",
+    "uid": "b3a070b3ff970b6fdbb3",
+    "whitespace_only": false
+  },
+  "main/ask/2f149b3e4e810553": {
+    "answer": "Philip Seymour Hoffman",
+    "judge": "cc9d82726214cc4d4d2c",
+    "offsets": [
+      149,
+      351
+    ],
+    "pid": "c94ad2df547db753dcc4",
+    "quote": "Capote ( 2005 ) starred Philip Seymour Hoffman , who won the Academy Award for Best Actor for his portrayal of Truman Capote , Clifton Collins , Jr. as Perry Smith , and Catherine Keener as Harper Lee .",
+    "source": 2,
+    "status": "answer",
+    "uid": "077e44342386d0df6c77",
+    "whitespace_only": false
+  },
+  "main/ask/2f45ebd414da226f": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "8d550086619508e66a83",
+    "whitespace_only": false
+  },
+  "main/ask/2f7f53692a5169da": {
+    "answer": "disc or ring",
+    "judge": "5a8c9ea84ceac24add9b",
+    "offsets": [
+      0,
+      196
+    ],
+    "pid": "8a0ddf7728e7efb30306",
+    "quote": "A ring system is a disc or ring orbiting an astronomical object that is composed of solid material such as dust and moonlets , and is a common component of satellite systems around giant planets .",
+    "source": 2,
+    "status": "answer",
+    "uid": "ea1c80dd54ae9bdf1f87",
+    "whitespace_only": false
+  },
+  "main/ask/31937ed31e39bb44": {
+    "answer": "James Chadwick",
+    "judge": null,
+    "offsets": null,
+    "pid": "49b0d56ad59533d0b300",
+    "quote": "The essential nature of the atomic nucleus was established with the discovery of the neutron by James Chadwick in 1932 and the determination that it was a new elementary particle, distinct from the proton.",
+    "source": 1,
+    "status": "answer",
+    "uid": "e0140ad2049ce02d669a",
+    "whitespace_only": false
+  },
+  "main/ask/321d510ba8006f81": {
+    "answer": "18",
+    "judge": "b60d355f02b7e87a05ce",
+    "offsets": [
+      173,
+      313
+    ],
+    "pid": "e1fe0bf1e88e5d7c3276",
+    "quote": "The marriageable age was equalised in 1991 by the Sex Discrimination Amendment Act 1991 which raised the marriageable age of females to 18 .",
+    "source": 3,
+    "status": "answer",
+    "uid": "3bccd14a5c347ac43b74",
+    "whitespace_only": false
+  },
+  "main/ask/327ece14f80637da": {
+    "answer": "naos",
+    "judge": "5575f37831d2ff8804e9",
+    "offsets": [
+      0,
+      129
+    ],
+    "pid": "4398b65244d562889970",
+    "quote": "The only piece of sculpture from the Parthenon known to be from the hand of Phidias was the statue of Athena housed in the naos .",
+    "source": 1,
+    "status": "answer",
+    "uid": "77131c137f66a647c290",
+    "whitespace_only": false
+  },
+  "main/ask/3312eb97435e4a72": {
+    "answer": "Waylon Jennings",
+    "judge": "f7f694a335e30d73975d",
+    "offsets": [
+      0,
+      123
+    ],
+    "pid": "1f86d75087a72cc9ef6c",
+    "quote": "Along with Willie Nelson and Ben L. Jones ( Cooter on the series ) , Waylon Jennings sang the song in an extended version .",
+    "source": 2,
+    "status": "answer",
+    "uid": "8f49ef5ea1f6b7bf4fdf",
+    "whitespace_only": false
+  },
+  "main/ask/338f5d44809618a8": {
+    "answer": "Louis Le Vau, André Le Nôtre, Charles Lebrun",
+    "judge": null,
+    "offsets": null,
+    "pid": "53a3a62a2a272b58cb24",
+    "quote": "Beginning in 1661, the architect Louis Le Vau, landscape architect André Le Nôtre, and painter-decorator Charles Lebrun began a detailed renovation and expansion of the château .",
+    "source": 5,
+    "status": "answer",
+    "uid": "8c218a3c62596b6718ef",
+    "whitespace_only": false
+  },
+  "main/ask/34316588d96531e3": {
+    "answer": "Canada",
+    "judge": null,
+    "offsets": null,
+    "pid": "fd9d66a07016ebe239e3",
+    "quote": "Filming began in June 2016 , and ended later in July of that year .",
+    "source": 3,
+    "status": "answer",
+    "uid": "96e5d26111c1ff436aa4",
+    "whitespace_only": false
+  },
+  "main/ask/351c0be28bed3b6f": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "99eb9362ad35d9842722",
+    "whitespace_only": false
+  },
+  "main/ask/35da44eef1ce2f1a": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "982fa1010fc1e2462289",
+    "whitespace_only": false
+  },
+  "main/ask/3611220539438d47": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "e5eaf752d2e5a31c1d36",
+    "whitespace_only": false
+  },
+  "main/ask/3683698e9c7bbe2f": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "35aea440ecd8ea1caf7f",
+    "whitespace_only": false
+  },
+  "main/ask/36f95dbd5e535804": {
+    "answer": "Ahmed Raza Khan Barelvi",
+    "judge": null,
+    "offsets": null,
+    "pid": "e27ad95c70bf1fe206d8",
+    "quote": "Prominent cases of modern geocentrism in Islam are very isolated. Very few individuals promoted a geocentric view of the universe. One of them was Ahmed Raza Khan Barelvi, a Sunni scholar of Indian subcontinent. He rejected the heliocentric model and wrote a book that explains the movement of the sun, moon and other planets around the Earth.",
+    "source": 4,
+    "status": "answer",
+    "uid": "0c0a4f10c73308064efd",
+    "whitespace_only": false
+  },
+  "main/ask/38b278b2462d6dbc": {
+    "answer": "Tagore",
+    "judge": "306ef0a26c3e71374ec4",
+    "offsets": [
+      0,
+      132
+    ],
+    "pid": "0dfceb60a7d0431b3122",
+    "quote": "The film is a remake of the 2002 Tamil film Ramanaa , directed by A.R. Murugadoss , which was later remade in many other languages .",
+    "source": 2,
+    "status": "answer",
+    "uid": "7ec31050f13baa234fa7",
+    "whitespace_only": false
+  },
+  "main/ask/394e255a516472c9": {
+    "answer": "New England Patriots",
+    "judge": null,
+    "offsets": null,
+    "pid": "7652565f2f01295d136e",
+    "quote": "The Steelers went on to defeat the Miami Dolphins in the Wild Card round and the Kansas City Chiefs in the Divisional round before losing to the eventual Super Bowl champion New England Patriots 36 -- 17 in the AFC Championship Game .",
+    "source": 4,
+    "status": "answer",
+    "uid": "c66d2cc360f8072ab5d6",
+    "whitespace_only": false
+  },
+  "main/ask/395ca9dafb815522": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "5f9829257abf408fe7f0",
+    "whitespace_only": false
+  },
+  "main/ask/396e5f1be1d9e1f2": {
+    "answer": "the Ramones",
+    "judge": "235850da233d5c83b62f",
+    "offsets": [
+      0,
+      79
+    ],
+    "pid": "e035e6ee2e5642681f5f",
+    "quote": "`` I Wanna Be Sedated '' is a song by the American punk rock band the Ramones .",
+    "source": 3,
+    "status": "answer",
+    "uid": "ab1bbd12d0a632922e3f",
+    "whitespace_only": false
+  },
+  "main/ask/3a18eb55ecaf5b9c": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "08a3182a7bfb7781aa53",
+    "whitespace_only": false
+  },
+  "main/ask/3b6b4fa348cef88a": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "0a40387899ec9309590c",
+    "whitespace_only": false
+  },
+  "main/ask/3b759ed6b1ebc823": {
+    "answer": "extreme circumstances",
+    "judge": "acfe7f3db3bb436ba7fa",
+    "offsets": [
+      551,
+      732
+    ],
+    "pid": "4e40a6aeadb8052c5129",
+    "quote": "A jackknife event of a heavy vehicle can be fatal to the driver as the top of the cab can be crushed or sliced off as it swings round violently and tries to fold under the trailer .",
+    "source": 1,
+    "status": "answer",
+    "uid": "488bd09dd1dc07af9d78",
+    "whitespace_only": false
+  },
+  "main/ask/3b8ef8f3b9a912b6": {
+    "answer": "Judy Collins",
+    "judge": null,
+    "offsets": null,
+    "pid": "bf1efca15f6fb5882e98",
+    "quote": "Judy Collins recorded `` Send in the Clowns '' in 1975 on her album Judith . The song was released as a single, which soon became a major pop hit.",
+    "source": 5,
+    "status": "answer",
+    "uid": "4a160e475e9ebf79912b",
+    "whitespace_only": false
+  },
+  "main/ask/3bcf519f835ef5f9": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "3c0373914f3dbbc649b8",
+    "whitespace_only": false
+  },
+  "main/ask/3dd2536245b9a8e2": {
+    "answer": "1979",
+    "judge": "8a3d90db755d4e634ceb",
+    "offsets": [
+      0,
+      185
+    ],
+    "pid": "baf620e4a2470ec35f5f",
+    "quote": "In 1979 , `` Theme from New York , New York '' was re-recorded by Frank Sinatra for his album Trilogy : Past Present Future ( 1980 ) , and has since become closely associated with him .",
+    "source": 1,
+    "status": "answer",
+    "uid": "7249732d271c9a120882",
+    "whitespace_only": false
+  },
+  "main/ask/40579b7a78b456ce": {
+    "answer": "Mickey Mantle",
+    "judge": null,
+    "offsets": null,
+    "pid": "3071916a4a6f50dc5b57",
+    "quote": "Mickey Mantle had both the first hit ( a single ) and the first home run in the Astrodome .",
+    "source": 2,
+    "status": "answer",
+    "uid": "9c01f47f28c3a87a1a2f",
+    "whitespace_only": false
+  },
+  "main/ask/418275a218a71c5d": {
+    "answer": "January 2017",
+    "judge": null,
+    "offsets": null,
+    "pid": "0eb7109a853c4960290f",
+    "quote": "... were absent from the original game release , but were added in the January 2017 patch .",
+    "source": 2,
+    "status": "answer",
+    "uid": "6520aca3eb013d8b861c",
+    "whitespace_only": false
+  },
+  "main/ask/41cb7618a63407b9": {
+    "answer": "Mandate of Heaven",
+    "judge": "235b2c1f29993e81d80e",
+    "offsets": [
+      0,
+      381
+    ],
+    "pid": "7ab1f9974387b7686453",
+    "quote": "Dynastic cycle ( traditional Chinese : 朝代 循環 ; simplified Chinese : 朝代 循环 ; pinyin : Cháodài Xúnhuán ) is an important political theory in Chinese history . According to this theory , each dynasty rises to a political , cultural , and economic peak and then , because of moral corruption , declines , loses the Mandate of Heaven , and falls , only to be replaced by a new dynasty .",
+    "source": 3,
+    "status": "answer",
+    "uid": "1c158dfb23571130e239",
+    "whitespace_only": false
+  },
+  "main/ask/42a1cdf29eab876a": {
+    "answer": "Graham McTavish",
+    "judge": null,
+    "offsets": null,
+    "pid": "df0ffb86bda7b6cfea72",
+    "quote": "The Saint of Killers is portrayed by Scottish actor Graham McTavish .",
+    "source": 3,
+    "status": "answer",
+    "uid": "d817c3efbd1f1860602c",
+    "whitespace_only": false
+  },
+  "main/ask/457dadd1925b6649": {
+    "answer": "HMS Baralong",
+    "judge": null,
+    "offsets": null,
+    "pid": "44f912e26b078b464aa5",
+    "quote": "On 19 August 1915 , the German submarine U-27 was sunk by the British Q-ship HMS Baralong .",
+    "source": 4,
+    "status": "answer",
+    "uid": "73a7e962fc78418d16c1",
+    "whitespace_only": false
+  },
+  "main/ask/45befd5c7f9a1174": {
+    "answer": "Gall - Gaels",
+    "judge": "f5aa77aa2696a5118f88",
+    "offsets": [
+      0,
+      227
+    ],
+    "pid": "96c9afe501690cf6bc57",
+    "quote": "In 852 AD , the Vikings landed in Dublin Bay and established a fortress . After several generations a group of mixed Irish and Norse ethnic background arose , the Gall - Gaels , ' ( Gall being the Old Irish word for foreign ) .",
+    "source": 2,
+    "status": "answer",
+    "uid": "2640af3224e61265653c",
+    "whitespace_only": false
+  },
+  "main/ask/468482d745e84304": {
+    "answer": "dynamic equilibrium",
+    "judge": "200f4eb50b685b16e166",
+    "offsets": [
+      0,
+      357
+    ],
+    "pid": "f0fde7dcafb15e0da8f0",
+    "quote": "In a chemical reaction , chemical equilibrium is the state in which both reactants and products are present in concentrations which have no further tendency to change with time , so that there is no observable change in the properties of the system . Usually , this state results when the forward reaction proceeds at the same rate as the reverse reaction .",
+    "source": 2,
+    "status": "answer",
+    "uid": "38419663293d6e3a15f2",
+    "whitespace_only": false
+  },
+  "main/ask/468eab7ddd2f5610": {
+    "answer": "in the episode `` The Eye of Jupiter ''",
+    "judge": "efe1ba5535b737f2895d",
+    "offsets": [
+      0,
+      135
+    ],
+    "pid": "09009faf46a31175605f",
+    "quote": "In the episode `` The Eye of Jupiter '' , Boomer is seen attempting to care for Athena 's hybrid child Hera , who is mysteriously ill .",
+    "source": 4,
+    "status": "answer",
+    "uid": "9c6439251cb683ae9171",
+    "whitespace_only": false
+  },
+  "main/ask/47790e53fc454d24": {
+    "answer": "18 July 2022",
+    "judge": "dcc8dcb8976903c5647a",
+    "offsets": [
+      0,
+      296
+    ],
+    "pid": "77929af17cfada49c11e",
+    "quote": "It would have marked the first time the games were held in Africa and the second time a Commonwealth republic would have hosted , following Delhi , India in 2010 . The games were set to open on the 18 July 2022 , coinciding with the birthday of the late South African President , Nelson Mandela .",
+    "source": 5,
+    "status": "answer",
+    "uid": "56f8237e9f910eccf56b",
+    "whitespace_only": false
+  },
+  "main/ask/47d6319b9903630f": {
+    "answer": "$75,000",
+    "judge": "d1fd5649a38c6ffdc4db",
+    "offsets": [
+      0,
+      407
+    ],
+    "pid": "78194e5308c2998e4960",
+    "quote": "In United States federal courts , the term currently applies only to cases brought under diversity jurisdiction , meaning that the court is able to hear the case only because it is between citizens of different states . In such cases , the U.S. Congress has decreed in 28 U.S.C. § 1332 ( a ) that the court may hear such suits only where `` the matter in controversy exceeds the sum or value of $75,000 . ''",
+    "source": 4,
+    "status": "answer",
+    "uid": "779bdc757a130ddb60c4",
+    "whitespace_only": false
+  },
+  "main/ask/4839959255098e54": {
+    "answer": "marginal or set away from the margin on the frond lamina",
+    "judge": "956bc6f2aa17749c112c",
+    "offsets": [
+      0,
+      313
+    ],
+    "pid": "cf58e9ece094838ac9f7",
+    "quote": "The shape , arrangement , and location of the sori are often valuable clues in the identification of fern taxa . Sori may be circular or linear . They may be arranged in rows , either parallel or oblique to the costa , or randomly . Their location may be marginal or set away from the margin on the frond lamina .",
+    "source": 1,
+    "status": "answer",
+    "uid": "824e287b8fd51a4fae8e",
+    "whitespace_only": false
+  },
+  "main/ask/4d6310aee1e6de9c": {
+    "answer": "StubHub Center",
+    "judge": "88ada983179e993a886e",
+    "offsets": [
+      0,
+      209
+    ],
+    "pid": "d982dce0745b73e7210e",
+    "quote": "In 2003 , U.S. Soccer opened their National Training Center at StubHub Center in Carson , California . The $130 million facility includes a soccer - specific stadium , home to the MLS team Los Angeles Galaxy .",
+    "source": 1,
+    "status": "answer",
+    "uid": "d7107b899269d7fd1038",
+    "whitespace_only": false
+  },
+  "main/ask/4e03166dc10fb4d8": {
+    "answer": "23 September 1889",
+    "judge": "464e43d2d5d7b01e5c74",
+    "offsets": [
+      0,
+      90
+    ],
+    "pid": "49e90c86871670bbd156",
+    "quote": "Nintendo was founded as a playing card company by Fusajiro Yamauchi on 23 September 1889 .",
+    "source": 3,
+    "status": "answer",
+    "uid": "823dc57c3bd9622936f6",
+    "whitespace_only": false
+  },
+  "main/ask/4ea057ff7d5d5527": {
+    "answer": "Supreme Court of Japan",
+    "judge": "8ebb5618c5a6b5104af6",
+    "offsets": [
+      0,
+      268
+    ],
+    "pid": "3bf365eebf2240f80197",
+    "quote": "The Supreme Court of Japan ( 最高 裁判所 ) is the court of last resort and has the power of Judicial review ; as defined by the Constitution to be `` the court of last resort with power to determine the constitutionality of any law , order , regulation or official act '' .",
+    "source": 4,
+    "status": "answer",
+    "uid": "1612a13985e908997d15",
+    "whitespace_only": false
+  },
+  "main/ask/4eb85409b77b0fb9": {
+    "answer": "In Time",
+    "judge": "79d955067e85e6762d31",
+    "offsets": [
+      0,
+      384
+    ],
+    "pid": "9c4908f78056198954af",
+    "quote": "In Time is a 2011 American dystopian science fiction action thriller film written , directed , and produced by Andrew Niccol . Justin Timberlake , Amanda Seyfried and Cillian Murphy star as people in a society where people stop aging at 25 . Instead , a new economic system uses time as currency , and each person has a clock on their arm that counts down how long they have to live .",
+    "source": 3,
+    "status": "answer",
+    "uid": "8068c77b091257efd704",
+    "whitespace_only": false
+  },
+  "main/ask/4f9dd325755c7c0c": {
+    "answer": "Miami",
+    "judge": null,
+    "offsets": null,
+    "pid": "f741ebe7d902622fbdab",
+    "quote": "[1] Miss Congeniality 2: Armed and Fabulous\nTo capitalize on her publicity , the FBI decide to make Gracie the new `` face '' of the FBI . Hurt after being dumped by her boyfriend , fellow Agent Eric Matthews ( who gets relocated to Miami ) , she agrees to the reassignment .",
+    "source": 1,
+    "status": "answer",
+    "uid": "97d254f9181310e70b6e",
+    "whitespace_only": false
+  },
+  "main/ask/51e798814f45dcea": {
+    "answer": "Zeus",
+    "judge": null,
+    "offsets": null,
+    "pid": "c2a92ad48aac2ccb802b",
+    "quote": "Icarus ignored his father 's instructions not to fly too close to the sun ; when the wax in his wings melted he tumbled out of the sky and fell into the sea where he drowned .",
+    "source": 2,
+    "status": "answer",
+    "uid": "1c80b1c08a7282d840de",
+    "whitespace_only": false
+  },
+  "main/ask/528d85c47c2ec8a5": {
+    "answer": "override power",
+    "judge": "56d8f7f1484bbeea40fb",
+    "offsets": [
+      0,
+      314
+    ],
+    "pid": "594995b84eccbec1dd22",
+    "quote": "Section 33 of the Canadian Charter of Rights and Freedoms is part of the Constitution of Canada . It is commonly known as the notwithstanding clause ( or la clause dérogatoire in French ) , or as the override power , and it allows Parliament or provincial legislatures to override certain portions of the Charter .",
+    "source": 1,
+    "status": "answer",
+    "uid": "76495415ac79fba67a9e",
+    "whitespace_only": false
+  },
+  "main/ask/52fdff68776e663b": {
+    "answer": "June 1991",
+    "judge": null,
+    "offsets": null,
+    "pid": "2ce4a0febca6135ce1bf",
+    "quote": "Things That Make You Go Hmmm... is a song by American dance group C + C Music Factory . It was released in June 1991 as the third single from the album Gonna Make You Sweat .",
+    "source": 1,
+    "status": "answer",
+    "uid": "72f98eec540ebe53b634",
+    "whitespace_only": false
+  },
+  "main/ask/534d49be927305a7": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "8dd5a51008fcbcde6412",
+    "whitespace_only": false
+  },
+  "main/ask/5362bc69eedaeb55": {
+    "answer": "six",
+    "judge": "808fb682cc9e8025a874",
+    "offsets": [
+      0,
+      131
+    ],
+    "pid": "1ab087d3233879b0d118",
+    "quote": "A touchdown is worth six points . The scoring team is also awarded the opportunity for an extra point or a two - point conversion .",
+    "source": 1,
+    "status": "answer",
+    "uid": "d9bea1c26fdde1843146",
+    "whitespace_only": false
+  },
+  "main/ask/536cf051f240ff5c": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "93602a6f2fe894dfe833",
+    "whitespace_only": false
+  },
+  "main/ask/54319db7b09cd27f": {
+    "answer": "Sylvester Stallone",
+    "judge": null,
+    "offsets": null,
+    "pid": "65da6ad264d9d44cfb3f",
+    "quote": "The next day , Donald unlocks the door to the lion enclosure and lets Joe out , who confronts Stephanie and Dave 's fiancée Robin ( Steffiana de la Cruz ) . Kate ( Rosario Dawson ) , the zoo 's vet , manages to get them away from Joe , but Griffin fails to jump into the lion enclosure , ruining the animals' plan . When he climbs out of the enclosure , Joe yells at Griffin, causing Griffin to believe he has gone mad .",
+    "source": 2,
+    "status": "answer",
+    "uid": "aa733bff909bf0d8becd",
+    "whitespace_only": false
+  },
+  "main/ask/56d84cb6e2517a4a": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "064f0cd5d04e7fc2aa97",
+    "whitespace_only": false
+  },
+  "main/ask/56f4ce1883795999": {
+    "answer": "Universal Pictures",
+    "judge": null,
+    "offsets": null,
+    "pid": "2cbdf8b8425e14919c4f",
+    "quote": "The underlying rights are now owned by Universal Pictures , which holds the library of predecessor companies DreamWorks Animation and Classic Media , and who in turn with copyright holder Ward Productions forms the joint venture Bullwinkle Studios , which manages the Rocky and Bullwinkle properties ; Universal 's purchase of Classic Media coincided with The Program Exchange 's shutdown .",
+    "source": 3,
+    "status": "answer",
+    "uid": "c2580d4e2366c5b91a83",
+    "whitespace_only": false
+  },
+  "main/ask/57ae6029de3ed850": {
+    "answer": "Pat Walshe",
+    "judge": null,
+    "offsets": null,
+    "pid": "e31a8c67a7667850fda1",
+    "quote": "Pat Walshe ( July 26 , 1900 -- December 11 , 1991 ) was an American dwarf character actor and circus performer who specialized portraying animals ( animal impersonating ) . He is best known for playing Nikko , the head of the Winged Monkeys in The Wizard of Oz .",
+    "source": 1,
+    "status": "answer",
+    "uid": "8ca5c339e84b5edcaf0a",
+    "whitespace_only": false
+  },
+  "main/ask/585b41edc27a3a3b": {
+    "answer": "20 hours",
+    "judge": null,
+    "offsets": null,
+    "pid": "349696cc03b3850292cc",
+    "quote": "Most Cells of adult mammals spend about 20 hours in interphase ; this accounts for about 90 % of the total time involved in cell division .",
+    "source": 2,
+    "status": "answer",
+    "uid": "9b869c9d21809390afd4",
+    "whitespace_only": false
+  },
+  "main/ask/588120457bffcf48": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "848918be8eae1f653411",
+    "whitespace_only": false
+  },
+  "main/ask/597b95e0f7d484fb": {
+    "answer": "Gertrude Niesen",
+    "judge": null,
+    "offsets": null,
+    "pid": "f852e544a00fccf5ac19",
+    "quote": "Niesen 's recording of the song was released by Victor, catalog # VE B 24454, with the B - side, `` Jealousy '' , featuring Isham Jones and his Orchestra .",
+    "source": 2,
+    "status": "answer",
+    "uid": "85576c377d4c3f42541a",
+    "whitespace_only": false
+  },
+  "main/ask/5a3e2595bc45d6ba": {
+    "answer": "balance sheet",
+    "judge": null,
+    "offsets": null,
+    "pid": "058cbea0101628ec0981",
+    "quote": "The trial balance , which is usually prepared using the double - entry accounting system , forms the basis for preparing the financial statements. All the figures in the trial balance are rearranged to prepare a profit & loss statement and balance sheet.",
+    "source": 3,
+    "status": "answer",
+    "uid": "c1e5220f7c816d042bee",
+    "whitespace_only": false
+  },
+  "main/ask/5bc2f1a862c3709d": {
+    "answer": "100 ° C",
+    "judge": "f83e2dd7e98701207fa7",
+    "offsets": [
+      0,
+      225
+    ],
+    "pid": "7e2f2b7020454f2cc452",
+    "quote": "Steam is water in the gas phase , which is formed when water boils . Steam is invisible ; however , `` steam '' often refers to wet steam , the visible mist or aerosol of water droplets formed as this water vapour condenses .",
+    "source": 2,
+    "status": "answer",
+    "uid": "f7260814cd865b6352fc",
+    "whitespace_only": false
+  },
+  "main/ask/5c2040670c71215f": {
+    "answer": "March 31",
+    "judge": "035ae48ee4ca71a7cc31",
+    "offsets": [
+      0,
+      253
+    ],
+    "pid": "f12785a8e4c9c16e0c52",
+    "quote": "The 2018 World Men 's Curling Championship ( branded as the 361  ̊ World Men 's Curling Championship 2018 for sponsorship reasons ) was held from March 31 to April 8 , 2018 at Orleans Arena , on the Las Vegas Strip in Paradise , Nevada , United States .",
+    "source": 2,
+    "status": "answer",
+    "uid": "4bf8ed82beb781bb9e96",
+    "whitespace_only": false
+  },
+  "main/ask/5c6695fa281230aa": {
+    "answer": "Vasoepididymostomy",
+    "judge": null,
+    "offsets": null,
+    "pid": "ece9c0be34cbcf0abec2",
+    "quote": "Vasoepididymostomy or epididymovasostomy is a surgery by which vasectomies are reversed. It involves connection of the severed vas deferens to the epididymis and is more technically demanding than the vasovasostomy.",
+    "source": 2,
+    "status": "answer",
+    "uid": "a64efaf4ef50bafbee9e",
+    "whitespace_only": false
+  },
+  "main/ask/5c716057d511fada": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "d5a5824a53a6785d7f82",
+    "whitespace_only": false
+  },
+  "main/ask/5c82c36763e7af91": {
+    "answer": "March 2, 2016",
+    "judge": null,
+    "offsets": null,
+    "pid": "f88de33d86a1260f85ef",
+    "quote": "Upon its release, Clash Royale became the most downloaded and top- grossing app on the U.S. iOS App Store.",
+    "source": 3,
+    "status": "answer",
+    "uid": "f1aa6b2a9ffe84e03a94",
+    "whitespace_only": false
+  },
+  "main/ask/5d40dedfa246ce4d": {
+    "answer": "3D model",
+    "judge": "317f79b97b6f08d4c099",
+    "offsets": [
+      0,
+      273
+    ],
+    "pid": "c1c7d37c8e9dad122cdf",
+    "quote": "In 3D computer graphics , 3D modeling ( or three - dimensional modeling ) is the process of developing a mathematical representation of any surface of an object ( either inanimate or living ) in three dimensions via specialized software . The product is called a 3D model .",
+    "source": 1,
+    "status": "answer",
+    "uid": "09f169ea56519fb99654",
+    "whitespace_only": false
+  },
+  "main/ask/5e3c2b998887ac89": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "c1bc5d669827a211aeb9",
+    "whitespace_only": false
+  },
+  "main/ask/5e891e717f25444d": {
+    "answer": "U2",
+    "judge": "619af6a2b281ab0366f6",
+    "offsets": [
+      0,
+      369
+    ],
+    "pid": "dc2b62e020960157379e",
+    "quote": "`` I Still Have n't Found What I 'm Looking For '' is a song by Irish rock band U2 . It is the second track from their 1987 album The Joshua Tree and was released as the album 's second single in May 1987 . The song was a hit , becoming the band 's second consecutive number - one single on the US Billboard Hot 100 while peaking at number six on the UK Singles Chart .",
+    "source": 4,
+    "status": "answer",
+    "uid": "52a5a808f049d4dfb4f5",
+    "whitespace_only": false
+  },
+  "main/ask/5f21ed730b3ba715": {
+    "answer": "βασκανία",
+    "judge": "17c216a46e28bdd08a90",
+    "offsets": [
+      265,
+      398
+    ],
+    "pid": "851153265706b4a06e52",
+    "quote": "The Greek Church has an ancient prayer against vaskania from the Megan Hieron Synekdemon ( Μέγαν Ιερόν Συνέκδημον ) book of prayers .",
+    "source": 1,
+    "status": "answer",
+    "uid": "5ef73a026b8a24f6ae53",
+    "whitespace_only": false
+  },
+  "main/ask/5fb8289c4bdbdded": {
+    "answer": "three",
+    "judge": null,
+    "offsets": null,
+    "pid": "e525b1ec7189c9cadd79",
+    "quote": "Navy aircraft are classified by Type ( rotary wing , fixed wing ) , Model ( e.g. SH - 60 ) , and Series ( e.g. , SH - 60B versus SH - 60F ) .",
+    "source": 4,
+    "status": "answer",
+    "uid": "416ff762c1d2d06b7124",
+    "whitespace_only": false
+  },
+  "main/ask/5ff9de2bcd98dcea": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "793bee4e93271bb14346",
+    "whitespace_only": false
+  },
+  "main/ask/60d85f275761acb6": {
+    "answer": "September 29, 2017",
+    "judge": null,
+    "offsets": null,
+    "pid": "17843bf035039060076e",
+    "quote": "The eighth season of Blue Bloods , a police procedural drama series created by Robin Green and Mitchell Burgess , premiered on CBS on September 29, 2017 . The season is set to contain 22 episodes .",
+    "source": 1,
+    "status": "answer",
+    "uid": "692bce02b17721bd5973",
+    "whitespace_only": false
+  },
+  "main/ask/61b232d1e1479001": {
+    "answer": "business",
+    "judge": null,
+    "offsets": null,
+    "pid": "2256c480214396b21c70",
+    "quote": "A chamber of commerce ( or board of trade ) is a form of business network, for example, a local organization of businesses whose goal is to further the interests of businesses.",
+    "source": 3,
+    "status": "answer",
+    "uid": "3f200f5d2061f001c4b7",
+    "whitespace_only": false
+  },
+  "main/ask/620cb1314608f592": {
+    "answer": "North",
+    "judge": "290e6fe350abba0be118",
+    "offsets": [
+      0,
+      167
+    ],
+    "pid": "6c8b55154f4cf099ae2e",
+    "quote": "Baga a seaside town in Bardez , Goa , India . It comes under the jurisdiction of Calangute , which is 2 km south . Baga is known for its popular beach and Baga Creek .",
+    "source": 2,
+    "status": "answer",
+    "uid": "736cfd41800211ca449b",
+    "whitespace_only": false
+  },
+  "main/ask/6261d80b80c98f49": {
+    "answer": "1998",
+    "judge": null,
+    "offsets": null,
+    "pid": "b073fc17e521b5a941cc",
+    "quote": "The company remained a publicly traded company until 1998 , when an ownership group fronted by Steve Stavro privatized the company by acquiring more than the 90 percent of stock necessary to force objecting shareholders out .",
+    "source": 4,
+    "status": "answer",
+    "uid": "a0539d199c57e13a0c60",
+    "whitespace_only": false
+  },
+  "main/ask/6274c2c3b4d0d40a": {
+    "answer": "1963",
+    "judge": "498b5729eb2db23b72b1",
+    "offsets": [
+      0,
+      74
+    ],
+    "pid": "dce0362a5b601bb40cdd",
+    "quote": "The song was released in 1963 and reached No. 4 on the Billboard Hot 100 .",
+    "source": 4,
+    "status": "answer",
+    "uid": "30590fa2382745377af1",
+    "whitespace_only": false
+  },
+  "main/ask/6380ce860ab4dbba": {
+    "answer": "Thomas Middleditch",
+    "judge": null,
+    "offsets": null,
+    "pid": "1fde41a99e72e988eb07",
+    "quote": "Dwight 's brother Jeb ( Thomas Middleditch ) , his sister Fannie ( Majandra Delfino ) , his nephew Cammy ( Blake Garrett Rosenthal ) , and his uncle Heinrich ( Tom Bower ) .",
+    "source": 3,
+    "status": "answer",
+    "uid": "a54141be953cd141c9cc",
+    "whitespace_only": false
+  },
+  "main/ask/64ce78d56f0cf0d3": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "040c1e7b778ec4d6cc87",
+    "whitespace_only": false
+  },
+  "main/ask/66b327115488b32e": {
+    "answer": "1961",
+    "judge": "246b99767925a6a508ee",
+    "offsets": [
+      0,
+      160
+    ],
+    "pid": "1bb9cd7c1a66f30df923",
+    "quote": "The first captured North Eastern Pacific killer whale ( Wanda ) was caught in November 1961 by a collecting crew from Marineland of the Pacific in Los Angeles .",
+    "source": 3,
+    "status": "answer",
+    "uid": "6c6b9624f0bcfc81a243",
+    "whitespace_only": false
+  },
+  "main/ask/67126f946dbcd864": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "2dd56fce7dbad553c545",
+    "whitespace_only": false
+  },
+  "main/ask/69c743806113034b": {
+    "answer": "* Note that Monica Seles is included twice due to change of citizenship .",
+    "judge": "1ac82d560eb97a06384b",
+    "offsets": [
+      53,
+      126
+    ],
+    "pid": "dc68350d727333b7e30f",
+    "quote": "* Note that Monica Seles is included twice due to change of citizenship .",
+    "source": 5,
+    "status": "answer",
+    "uid": "de58e9fc35cb199881b2",
+    "whitespace_only": false
+  },
+  "main/ask/6bb73b42bd2243b6": {
+    "answer": "change of Mind",
+    "judge": "2bbf47b6c22c8ba0ef83",
+    "offsets": [
+      189,
+      582
+    ],
+    "pid": "1797b16f735631b8fac5",
+    "quote": "Walden holds that the meaning of the Greek metanoia is very different from the meaning of the English `` repentance '' . He describes the translation of metanoia as repentance as `` an extraordinary mistranslation . '' Walden believed the meaning of metanoia as a `` transmutation '' of consciousness contrasted with classical Greek which he viewed as expressing a superficial change of mind .",
+    "source": 1,
+    "status": "answer",
+    "uid": "31a7cf038bc21fcb7d6f",
+    "whitespace_only": false
+  },
+  "main/ask/6cf7a54f04d35c75": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "40db44f0c5a8310b856b",
+    "whitespace_only": false
+  },
+  "main/ask/6d18c41992022a3f": {
+    "answer": "password recovery tool for Microsoft Windows",
+    "judge": "2c16ef3a3487fd732c40",
+    "offsets": [
+      0,
+      301
+    ],
+    "pid": "68b88d9317dc197867f1",
+    "quote": "Cain and Abel ( often abbreviated to Cain ) is a password recovery tool for Microsoft Windows . It can recover many kinds of passwords using methods such as network packet sniffing , cracking various password hashes by using methods such as dictionary attacks , brute force and cryptanalysis attacks .",
+    "source": 2,
+    "status": "answer",
+    "uid": "dd1698c18c478ab3c3f4",
+    "whitespace_only": false
+  },
+  "main/ask/6db3fd92e1984d96": {
+    "answer": "1930s",
+    "judge": "53c90eeddabb3f99ca9b",
+    "offsets": [
+      452,
+      621
+    ],
+    "pid": "1ec2257469c8968c6a10",
+    "quote": "Most historians contend that jelly beans were first associated with celebrations of Easter in the United States sometime during the 1930s due to their egg - like shape .",
+    "source": 1,
+    "status": "answer",
+    "uid": "113ade00fb938b4a1deb",
+    "whitespace_only": false
+  },
+  "main/ask/6fe1ef8f57b59039": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "e212c91cfe77cec7b41c",
+    "whitespace_only": false
+  },
+  "main/ask/71ed93c3cf7d0eda": {
+    "answer": "Werner Ruchti",
+    "judge": null,
+    "offsets": null,
+    "pid": "e3ebbe2be701dbb34c22",
+    "quote": "In 1930, German engineer Werner Ruchti was contracted to design the traffic circle, which was to be based on European models.",
+    "source": 2,
+    "status": "answer",
+    "uid": "718ca8eaebfb1584a31f",
+    "whitespace_only": false
+  },
+  "main/ask/73845c4b6d9a1691": {
+    "answer": "Carlos Brown",
+    "judge": null,
+    "offsets": null,
+    "pid": "695f4aa4e2186ce0a6ed",
+    "quote": "During his brief football career, he was known as Carlos Brown. He played the role of Captain Bubba Skinner on the NBC television series, In the Heat of the Night, starring Carroll O'Connor.",
+    "source": 1,
+    "status": "answer",
+    "uid": "bae783dacb4ca0493d7b",
+    "whitespace_only": false
+  },
+  "main/ask/73ef951dbd1d02c9": {
+    "answer": "Kirstjen Nielsen",
+    "judge": "fb9d2565650010400542",
+    "offsets": [
+      0,
+      421
+    ],
+    "pid": "325cb5b7dab097b7a908",
+    "quote": "The current Secretary of Homeland Security is Kirstjen Nielsen following the appointment of the then - incumbent secretary , John F. Kelly , to the post of White House Chief of Staff by President Donald Trump . It was announced on October 12 , 2017 , that Kirstjen Nielsen was nominated as Secretary of the Department of Homeland Security by President Donald Trump . She was confirmed by the Senate on December 5 , 2017 .",
+    "source": 4,
+    "status": "answer",
+    "uid": "85b536f4096fe7bcc934",
+    "whitespace_only": false
+  },
+  "main/ask/74a51554a767b6ac": {
+    "answer": "solid",
+    "judge": "091289d1dbb25a143b5e",
+    "offsets": [
+      59,
+      370
+    ],
+    "pid": "36b775a81516e8bb8c36",
+    "quote": "In solids , waves propagate as two different types . A longitudinal wave is associated with compression and decompression in the direction of travel , and is the same process in gases and liquids , with an analogous compression - type wave in solids . Only compression waves are supported in gases and liquids .",
+    "source": 3,
+    "status": "answer",
+    "uid": "4136a71fd5b053e2c01b",
+    "whitespace_only": false
+  },
+  "main/base/0011b66d651473ba": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "133750c0d1f5abeae820",
+    "whitespace_only": false
+  },
+  "main/base/0020a1cbafeb122f": {
+    "answer": "Mitch Dane",
+    "judge": "72bd5a0e877da8a2ac27",
+    "offsets": null,
+    "pid": "7b67c9abc076f990d939",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "f5f456a124c25a3d3310",
+    "whitespace_only": false
+  },
+  "main/base/00789dec1d67e81e": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "fd75b6812c2360c0b631",
+    "whitespace_only": false
+  },
+  "main/base/008c1ee2f43b6aab": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "0db2e3a5cde2c3bf3726",
+    "whitespace_only": false
+  },
+  "main/base/00ba615059eb7769": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "222b31d1cb8273ef4c38",
+    "whitespace_only": false
+  },
+  "main/base/00e719dda7ea883f": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "de8a8dc01d9593028bff",
+    "whitespace_only": false
+  },
+  "main/base/00e8d528c109624d": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "2a4afa93e7e64643b488",
+    "whitespace_only": false
+  },
+  "main/base/011481916eae66f9": {
+    "answer": "The original document detailing the attack was written only about 100 years after what would be a famous event in a highly populated area, leading the majority of historians to conclude that the account is at least relatively accurate.",
+    "judge": "c7854798fcadadacb69c",
+    "offsets": null,
+    "pid": "318e4cf50ad6f3717f80",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "85ad1c67948f0a961ce4",
+    "whitespace_only": false
+  },
+  "main/base/013bf0b3a58a0d64": {
+    "answer": "' C'est la vie'",
+    "judge": "aa594943f80b607faa5a",
+    "offsets": null,
+    "pid": "22871895981a78c65a6f",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "93d03470f8ba7301cce8",
+    "whitespace_only": false
+  },
+  "main/base/01528d25adbb6cd2": {
+    "answer": "Jules Shear",
+    "judge": "443ca34b8a43068cd72d",
+    "offsets": null,
+    "pid": "4709d0c899a2ea2f1348",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "67208740bd5d80d562ab",
+    "whitespace_only": false
+  },
+  "main/base/016dae1368a7c496": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "60f9bbbecc59f1f7fc73",
+    "whitespace_only": false
+  },
+  "main/base/0175a396eabcc1fa": {
+    "answer": "Kirsten Vangsness",
+    "judge": "bb40cecc0f796b3bed78",
+    "offsets": null,
+    "pid": "bea3c2d275212a305f53",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "db0f99b139323cd8e928",
+    "whitespace_only": false
+  },
+  "main/base/017c4039e4152094": {
+    "answer": "Up to Date",
+    "judge": "ddfa96055732fdcddd4f",
+    "offsets": null,
+    "pid": "fa81e73f382c13578e18",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "4eb89482169f0c795c53",
+    "whitespace_only": false
+  },
+  "main/base/019dad3e93f188f0": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "03fa79a4f85d2c9f6d09",
+    "whitespace_only": false
+  },
+  "main/base/01ae8bbd2f1c0e44": {
+    "answer": "Dollá Boy from DTP's Playaz Circle",
+    "judge": "e5ed08b072e15d31adbd",
+    "offsets": null,
+    "pid": "ce404e0bdf7e2faa3c62",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "a66065a72dd7b306ee78",
+    "whitespace_only": false
+  },
+  "main/base/01df27c63c65d60c": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "3a6d77df61694353b60a",
+    "whitespace_only": false
+  },
+  "main/base/01df86e7ef1da260": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "f65d93f54cd7c1ac0427",
+    "whitespace_only": false
+  },
+  "main/base/024781a82376fe81": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "31d8f2c828202fd4eb51",
+    "whitespace_only": false
+  },
+  "main/base/024b66304a07bba5": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "f70d8656ca6d956a7356",
+    "whitespace_only": false
+  },
+  "main/base/024c5a712dece0d9": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "c4d0d43abb39ef1e7eee",
+    "whitespace_only": false
+  },
+  "main/base/02fa582977504051": {
+    "answer": "Comparative advantage",
+    "judge": "265ad04a76745a15ef22",
+    "offsets": null,
+    "pid": "fdd3acadc23c509b5e34",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "f7e6647f1e883718afac",
+    "whitespace_only": false
+  },
+  "main/base/0338b1b9e5da6c69": {
+    "answer": "Rufus and Chaka Khan",
+    "judge": "7f477d94402f5daf9108",
+    "offsets": null,
+    "pid": "61e2927c49595d23d8a7",
+    "quote": null,
+    "source": 4,
+    "status": "answer",
+    "uid": "0b4320b6c069b5340e8a",
+    "whitespace_only": false
+  },
+  "main/base/035cb7452e813330": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "50e8b93bd7cc78b84393",
+    "whitespace_only": false
+  },
+  "main/base/03c8d1d1185e55e3": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "e9079eed9d6961831800",
+    "whitespace_only": false
+  },
+  "main/base/03f4cbc5a0379493": {
+    "answer": "Windows 10",
+    "judge": "07831e4a177a7fde50eb",
+    "offsets": null,
+    "pid": "ba923e8fbfa46d292f9f",
+    "quote": null,
+    "source": 3,
+    "status": "answer",
+    "uid": "c06b114dec028d2aa8cc",
+    "whitespace_only": false
+  },
+  "main/base/03f642d030efa299": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "10be5aa0d7271181a600",
+    "whitespace_only": false
+  },
+  "main/base/041d423b1132a987": {
+    "answer": "51",
+    "judge": "0f5c8948504574c27cf0",
+    "offsets": null,
+    "pid": "87f4eae4e6012759eb29",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "c44d866ade3bb2ef7b1e",
+    "whitespace_only": false
+  },
+  "main/base/043a039fdc91d160": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "074079b914cba1092655",
+    "whitespace_only": false
+  },
+  "main/base/053810520b712633": {
+    "answer": "New York City",
+    "judge": "226083928eede74c56c7",
+    "offsets": null,
+    "pid": "a63c9b561f20fa0a171f",
+    "quote": null,
+    "source": 3,
+    "status": "answer",
+    "uid": "1e548ef0d7d934712de7",
+    "whitespace_only": false
+  },
+  "main/base/0550e5e4e39fa3b4": {
+    "answer": "Navy aircraft",
+    "judge": "c0a18ff2394bcaf8b449",
+    "offsets": null,
+    "pid": "8af25644fb38c8c100df",
+    "quote": null,
+    "source": 3,
+    "status": "answer",
+    "uid": "b27688dea1b000befa51",
+    "whitespace_only": false
+  },
+  "main/base/0571105fdc9d8baf": {
+    "answer": "to form a higher alkane",
+    "judge": "9d78c143da024a642f6d",
+    "offsets": null,
+    "pid": "6de72be956aa05b02c19",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "2ce59c6eb9d00444754d",
+    "whitespace_only": false
+  },
+  "main/base/05bf3540e9af19f0": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "178b62c5a68c7475821f",
+    "whitespace_only": false
+  },
+  "main/base/05d3a9415acdd21b": {
+    "answer": "Robert Adamson",
+    "judge": "def97830fa0ac981bf23",
+    "offsets": null,
+    "pid": "ef85816f1dd21e99aad0",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "a9180fe8b6c9ef2fc7b5",
+    "whitespace_only": false
+  },
+  "main/base/05e1a869bf98018c": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "0b68be59ee645cda0937",
+    "whitespace_only": false
+  },
+  "main/base/05edbfffe7b0c67e": {
+    "answer": "Europe",
+    "judge": "d146dc2db6faf8bad8a0",
+    "offsets": null,
+    "pid": "6775f0384c0614b5def5",
+    "quote": null,
+    "source": 3,
+    "status": "answer",
+    "uid": "99c426ed5aae1e6185c1",
+    "whitespace_only": false
+  },
+  "main/base/060d273324e4fe5d": {
+    "answer": "White Christmas",
+    "judge": "1c9aacc7f5de6d05a9bc",
+    "offsets": null,
+    "pid": "6f9674c5b5687694995e",
+    "quote": null,
+    "source": 5,
+    "status": "answer",
+    "uid": "cba5aa452ad3ec9832d1",
+    "whitespace_only": false
+  },
+  "main/base/06c1007436826f3a": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "7b64971be6df106cc488",
+    "whitespace_only": false
+  },
+  "main/base/06dcb1ceb71870b1": {
+    "answer": "Squamish , British Columbia , Canada",
+    "judge": "d108e6af7e9edb12d847",
+    "offsets": null,
+    "pid": "7eed75c9760c425d3768",
+    "quote": null,
+    "source": 3,
+    "status": "answer",
+    "uid": "e1b6c59bfafbf10ebca3",
+    "whitespace_only": false
+  },
+  "main/base/06e70b3107aabd61": {
+    "answer": "Article 1 , Section 2 , Clause 3",
+    "judge": "674d04e693f6f9d30b95",
+    "offsets": null,
+    "pid": "1e12b465850563d362d7",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "8227f1a4576c639d6e12",
+    "whitespace_only": false
+  },
+  "main/base/06fc5ad61752e8c8": {
+    "answer": "1967",
+    "judge": "5913b64e791d43930e96",
+    "offsets": null,
+    "pid": "e5cf8453bfee4db3524e",
+    "quote": null,
+    "source": 4,
+    "status": "answer",
+    "uid": "e697357bf036f9d9997f",
+    "whitespace_only": false
+  },
+  "main/base/07313e6768e2ae5f": {
+    "answer": "1932",
+    "judge": "57ca4e8fbfb3b6254eca",
+    "offsets": null,
+    "pid": "0f0c72ed02684af68239",
+    "quote": null,
+    "source": 3,
+    "status": "answer",
+    "uid": "8fd46b4c773eff0f97ae",
+    "whitespace_only": false
+  },
+  "main/base/0733f8664eed25fb": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "521087b640c50621c5f8",
+    "whitespace_only": false
+  },
+  "main/base/07d3a008ceca302e": {
+    "answer": "Just Go Away",
+    "judge": "07eceeeca5c545ffd464",
+    "offsets": null,
+    "pid": "4563d90f7bf8e11867fd",
+    "quote": null,
+    "source": 3,
+    "status": "answer",
+    "uid": "384e176ed0ce1e6c9a8c",
+    "whitespace_only": false
+  },
+  "main/base/08620b4a9ad79f9d": {
+    "answer": "Edwards Plateau",
+    "judge": "e59504ed987466998b0d",
+    "offsets": null,
+    "pid": "c574bd371d7f1996c468",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "77821882580a056ff2ea",
+    "whitespace_only": false
+  },
+  "main/base/091fca59b8f0325e": {
+    "answer": "Greg Allen",
+    "judge": "535da6ba008d89285590",
+    "offsets": null,
+    "pid": "eab0ebeca4bcc9e81ab7",
+    "quote": null,
+    "source": 5,
+    "status": "answer",
+    "uid": "f9d79f799cfe01578b1f",
+    "whitespace_only": false
+  },
+  "main/base/09496ecda0ee4c06": {
+    "answer": "circumvallate papillae",
+    "judge": "48f32b2ec65a22c0fd56",
+    "offsets": null,
+    "pid": "5a2a82cd4d4a295f291b",
+    "quote": null,
+    "source": 3,
+    "status": "answer",
+    "uid": "1e8f187fb00b5e8e9fc7",
+    "whitespace_only": false
+  },
+  "main/base/0962e1b92829286b": {
+    "answer": "Splish Splash",
+    "judge": "f7ff495f90258e94b170",
+    "offsets": null,
+    "pid": "7a4ae724e1dc83e7960e",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "5b6cb02e9664dce0a629",
+    "whitespace_only": false
+  },
+  "main/base/0978a826c8391f3f": {
+    "answer": "John Lennon",
+    "judge": "c183a89c25b3ceb04036",
+    "offsets": null,
+    "pid": "ca684d5784ec7fb90d1e",
+    "quote": null,
+    "source": 4,
+    "status": "answer",
+    "uid": "6679d1dbac45d84bc7cd",
+    "whitespace_only": false
+  },
+  "main/base/0993410a59c44ca4": {
+    "answer": "states",
+    "judge": "66003b26ca56806e8ed5",
+    "offsets": null,
+    "pid": "c90a98708ed4fd3059c9",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "a6c8c4dc8c576256d6ed",
+    "whitespace_only": false
+  },
+  "main/base/09940da308d6c78f": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "c5cfc322bb2eaf322986",
+    "whitespace_only": false
+  },
+  "main/base/09a3d63ef52d1476": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "f7a05845b206de9c63f1",
+    "whitespace_only": false
+  },
+  "main/base/09b25d3fee51860f": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "fab5953cc0c401d5de3a",
+    "whitespace_only": false
+  },
+  "main/base/09b32c195d2b7db9": {
+    "answer": "It 's a Long Way to the Top ( If You Wanna Rock ' n ' Roll )",
+    "judge": "46305f2916f06021fd13",
+    "offsets": null,
+    "pid": "5578fb5ba2c181840795",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "6aed5366508e8a683dc9",
+    "whitespace_only": false
+  },
+  "main/base/09c9411f4615aaf6": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "fdaa5ef4a33c5f68c00d",
+    "whitespace_only": false
+  },
+  "main/base/09f80d670dcbfc40": {
+    "answer": "Taylor Momsen",
+    "judge": "a34dd1f3bc552606bbf7",
+    "offsets": null,
+    "pid": "ea01d937015ab5b09086",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "c55d3366588885cedb59",
+    "whitespace_only": false
+  },
+  "main/base/0a4fabe63f552e2d": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "e6ae7b6583336b494e8b",
+    "whitespace_only": false
+  },
+  "main/base/0a6294b7f1cacbdf": {
+    "answer": "List of lieutenant generals in the United States Army",
+    "judge": "d45834cc66db38937a83",
+    "offsets": null,
+    "pid": "0a88c93482c13c0d97de",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "05ae0bf4e5c30ab6cf19",
+    "whitespace_only": false
+  },
+  "main/base/0ac2e2a60e2167c6": {
+    "answer": "January 1, 1976",
+    "judge": "745413bf4797fb3b3947",
+    "offsets": null,
+    "pid": "4437e89b1835ad09875c",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "e9c707e3f2f5bf061df6",
+    "whitespace_only": false
+  },
+  "main/base/0b9a3bec397a495f": {
+    "answer": "protons",
+    "judge": "c7d5253ab84a168ae620",
+    "offsets": null,
+    "pid": "bba6383ae931e58989d5",
+    "quote": null,
+    "source": 4,
+    "status": "answer",
+    "uid": "d4abb715ebe56b84cab9",
+    "whitespace_only": false
+  },
+  "main/base/0baef2c121b9983b": {
+    "answer": "2006 -- 07",
+    "judge": "e0f413e8e1f1de481f51",
+    "offsets": null,
+    "pid": "4f43f43266464836af3b",
+    "quote": null,
+    "source": 3,
+    "status": "answer",
+    "uid": "f7c0566df2d17bb419c8",
+    "whitespace_only": false
+  },
+  "main/base/0bb95c552427dc3f": {
+    "answer": "free and equal in rights",
+    "judge": "798e531db58cf0a19481",
+    "offsets": null,
+    "pid": "758091869fcfffda7364",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "7ae94cf1ce46adc54245",
+    "whitespace_only": false
+  },
+  "main/base/0c29bd529ce4b27e": {
+    "answer": "4",
+    "judge": "b6e18c46b971b26b213d",
+    "offsets": null,
+    "pid": "bd961c97ea89a519999f",
+    "quote": null,
+    "source": 3,
+    "status": "answer",
+    "uid": "25949f222f9ec11d7527",
+    "whitespace_only": false
+  },
+  "main/base/0c6850742daaf35a": {
+    "answer": "antrum",
+    "judge": "11b4f39da03dc2605da8",
+    "offsets": null,
+    "pid": "5883992eb2d7ac4886c5",
+    "quote": null,
+    "source": 4,
+    "status": "answer",
+    "uid": "edaff411f49861b7a711",
+    "whitespace_only": false
+  },
+  "main/base/0c6cc947721362cf": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "7658428632284e794873",
+    "whitespace_only": false
+  },
+  "main/base/0c94fa094ac38dba": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "476290d015d2f7f1867e",
+    "whitespace_only": false
+  },
+  "main/base/0cb29ef17062d7a9": {
+    "answer": "Lucy Maunder",
+    "judge": "2e502d7d6496c4d45101",
+    "offsets": null,
+    "pid": "ebc8abdc3fcab9c2d11a",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "7fb8db423d1ba82cb22d",
+    "whitespace_only": false
+  },
+  "main/base/0d23f2428504c424": {
+    "answer": "Emilia Clarke",
+    "judge": "4997ee28a868d7e3b0b3",
+    "offsets": null,
+    "pid": "d53d126dafef3fde295d",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "c7a693dc696e4beca396",
+    "whitespace_only": false
+  },
+  "main/base/0d8c664b9fc75eb1": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "d68e3d28be471379b75a",
+    "whitespace_only": false
+  },
+  "main/base/0ecc0dfe8b0f4c74": {
+    "answer": "Jamestown, Virginia",
+    "judge": "0c2b06ad260a98af357b",
+    "offsets": null,
+    "pid": "2cab89a16cf405a410ad",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "df24acc5d5f27779022d",
+    "whitespace_only": false
+  },
+  "main/base/0f2d502cd3e72023": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "b501884e0384b7bd60b0",
+    "whitespace_only": false
+  },
+  "main/base/116b68c924e4f4d2": {
+    "answer": "1926",
+    "judge": "66cf12acbaddf04db790",
+    "offsets": null,
+    "pid": "d44d930a776e28b3b8d6",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "670a32b6298b8c42f74f",
+    "whitespace_only": false
+  },
+  "main/base/11f9b220f0b41e88": {
+    "answer": "Plank",
+    "judge": "d409d0d08a9e080e8523",
+    "offsets": null,
+    "pid": "e5551081be815365a626",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "a18d96bbfdb5a9b92ef2",
+    "whitespace_only": false
+  },
+  "main/base/1264325827d43442": {
+    "answer": "Fermín Francisco de Lasuén",
+    "judge": "45286d37f3805745a8b3",
+    "offsets": null,
+    "pid": "f1e0ccfe5e5ac8dadd60",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "667e5f02d1c316841c3d",
+    "whitespace_only": false
+  },
+  "main/base/12ac03a81b06c8cb": {
+    "answer": "142,907",
+    "judge": "d06ba8d32710a95c11e6",
+    "offsets": null,
+    "pid": "cc626954b6812b5772b8",
+    "quote": null,
+    "source": 3,
+    "status": "answer",
+    "uid": "bd378353a53f3b17f4e3",
+    "whitespace_only": false
+  },
+  "main/base/14e05be43c9adde3": {
+    "answer": "Schadenfreude",
+    "judge": "f39773aa023ab9c63666",
+    "offsets": null,
+    "pid": "48e9f1927064a940beb5",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "a72af711939c1b4ecf24",
+    "whitespace_only": false
+  },
+  "main/base/1523324adde595d3": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "fe20afe0a0bcc3de9d79",
+    "whitespace_only": false
+  },
+  "main/base/1573dd98e317efb6": {
+    "answer": "31 October 1972",
+    "judge": "e5bf8bbfdd42a760e89d",
+    "offsets": null,
+    "pid": "f3f83a2b1005535f5f27",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "5e954f1a63f122b8987f",
+    "whitespace_only": false
+  },
+  "main/base/162fdabd3ade13cf": {
+    "answer": "Peter Griffin",
+    "judge": "fb8048941c8bf6840af0",
+    "offsets": null,
+    "pid": "be1c527f59da1a460b36",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "46e163a8ce3f8aae4f24",
+    "whitespace_only": false
+  },
+  "main/base/1669033540d08372": {
+    "answer": "Tyrann Mathieu",
+    "judge": "beee1114070e589e9278",
+    "offsets": null,
+    "pid": "26e12e6cc218e6db5a88",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "a4df57a45cc3fa5e057f",
+    "whitespace_only": false
+  },
+  "main/base/16dce56d87ea6b47": {
+    "answer": "Colorado : Dean Martin",
+    "judge": "078e2b63b8f1bfc079f6",
+    "offsets": null,
+    "pid": "148519d71304d8a788ce",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "bf000048444c97765593",
+    "whitespace_only": false
+  },
+  "main/base/1741e2faa71d4389": {
+    "answer": "November 29, 2016",
+    "judge": "81acb6edfb2eb0784310",
+    "offsets": null,
+    "pid": "1cadd1998735ef910694",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "4be416ccf90cb11c09b1",
+    "whitespace_only": false
+  },
+  "main/base/17eda37eb5333922": {
+    "answer": "1952 -- 1953",
+    "judge": "8686b412ff5ca6a1641d",
+    "offsets": null,
+    "pid": "3140862c5c4e34f178b0",
+    "quote": null,
+    "source": 3,
+    "status": "answer",
+    "uid": "ed8c48190f0de26f7281",
+    "whitespace_only": false
+  },
+  "main/base/183dadae6fa57ba9": {
+    "answer": "Hercules",
+    "judge": "1285ea0be8344ffa109e",
+    "offsets": null,
+    "pid": "7accee9ba8e399a84a9e",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "d0c548d7068d147c7b2f",
+    "whitespace_only": false
+  },
+  "main/base/1939c935b4957018": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "325772f942db1a96539b",
+    "whitespace_only": false
+  },
+  "main/base/1a9d699a4524ae53": {
+    "answer": "Karen Gillan",
+    "judge": "dcbb4ff1836431211705",
+    "offsets": null,
+    "pid": "a4a7a26b90a58c4f34cb",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "d138a186bdd124fd2cb3",
+    "whitespace_only": false
+  },
+  "main/base/1ac3906d895d1432": {
+    "answer": "Vijaya Mulay",
+    "judge": "98fd4cb3ef2c8427834f",
+    "offsets": null,
+    "pid": "3cfbb92d8034187c0e60",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "99d94c01ea734f867163",
+    "whitespace_only": false
+  },
+  "main/base/1af35584ba6d0f1e": {
+    "answer": "The comptroller ( who is also auditor general and head of the National Audit Office )",
+    "judge": "0554073eaaf5b6c64133",
+    "offsets": null,
+    "pid": "548a8b3cda4f01c47c14",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "bde23a07726127209340",
+    "whitespace_only": false
+  },
+  "main/base/1b431ad9caa7d94e": {
+    "answer": "Florida",
+    "judge": "a682b97eecdba63df748",
+    "offsets": null,
+    "pid": "13c832bb93294693edef",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "91fc5307b980ab266488",
+    "whitespace_only": false
+  },
+  "main/base/1c2d21d0df63bfed": {
+    "answer": "a list of actions or event steps typically defining the interactions between a role ( known in the Unified Modeling Language as an actor ) and a system to achieve a goal",
+    "judge": "4fb8442794bf8ec4c456",
+    "offsets": null,
+    "pid": "aaf6b688c57c173d4ed5",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "24e0bd159c6b8b4d1d41",
+    "whitespace_only": false
+  },
+  "main/base/1c506dfa06b30d9c": {
+    "answer": "Hero Fiennes-Tiffin",
+    "judge": "7d5aee1fdf592ec40213",
+    "offsets": null,
+    "pid": "2a59e7525c3339379fec",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "fd62719aba6da83e426d",
+    "whitespace_only": false
+  },
+  "main/base/1caeb190a0979cbb": {
+    "answer": "Casey Beane",
+    "judge": "cdc0ecab8282120f3f62",
+    "offsets": null,
+    "pid": "f97f4c6078b3ef6658d5",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "059f39563f1cfcddb307",
+    "whitespace_only": false
+  },
+  "main/base/1e174395d2afeca6": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "66b3ee24f5cf6a5fc13e",
+    "whitespace_only": false
+  },
+  "main/base/1ea26fc99ccdd66d": {
+    "answer": "duodenum",
+    "judge": "ae198442bdc06e8e47bc",
+    "offsets": null,
+    "pid": "6b1fbeccfba9c49d0d0b",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "7f760c94e746745cc5c7",
+    "whitespace_only": false
+  },
+  "main/base/1ea9de588623b676": {
+    "answer": "1 : 00 pm",
+    "judge": "310350d5ab1aefcd25de",
+    "offsets": null,
+    "pid": "7fc10106a36d061bee4a",
+    "quote": null,
+    "source": 4,
+    "status": "answer",
+    "uid": "ad020e8386700503fb6e",
+    "whitespace_only": false
+  },
+  "main/base/1f1d89a6a0ab4cbe": {
+    "answer": "Burj Khalifa",
+    "judge": "6a9007b559ef92550c2e",
+    "offsets": null,
+    "pid": "9d6fc3406ca9bff7f09c",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "9aecdce14f2d9a0fb671",
+    "whitespace_only": false
+  },
+  "main/base/1f4bb04d8cbbbe2f": {
+    "answer": "MGM Resorts International",
+    "judge": "f5df96e4ce4199f721fd",
+    "offsets": null,
+    "pid": "d450f0e30fa06d9ab4e6",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "842749d8650aeb8eb465",
+    "whitespace_only": false
+  },
+  "main/base/1f925ca645a498f3": {
+    "answer": "William Randolph Hearst",
+    "judge": "ec86099d048446e03a99",
+    "offsets": null,
+    "pid": "932bd3fc293371f40abd",
+    "quote": null,
+    "source": 4,
+    "status": "answer",
+    "uid": "54a5189977a07544e570",
+    "whitespace_only": false
+  },
+  "main/base/1fe4fdbb2e369e96": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "1e89aec8912ac73cee86",
+    "whitespace_only": false
+  },
+  "main/base/204add7b182ff5dc": {
+    "answer": "Thibodeaux",
+    "judge": "be051156baf0100433c8",
+    "offsets": null,
+    "pid": "a78e43892055f2a28cc2",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "86db22dc7d40df787711",
+    "whitespace_only": false
+  },
+  "main/base/209478cbd1d16591": {
+    "answer": "Cetshwayo",
+    "judge": "a2c8349b8d9664e3f2a4",
+    "offsets": null,
+    "pid": "de16f1f9692703c6676d",
+    "quote": null,
+    "source": 4,
+    "status": "answer",
+    "uid": "f9244cae23cf2e32d3fc",
+    "whitespace_only": false
+  },
+  "main/base/2195da4a8c821c4b": {
+    "answer": "Outback",
+    "judge": "f0eb9b340dfa62441bf3",
+    "offsets": null,
+    "pid": "cc7b7456d747f6f24197",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "dc1452c1c6f84d507956",
+    "whitespace_only": false
+  },
+  "main/base/26566aeb85573aee": {
+    "answer": "1996",
+    "judge": "5a841c288d35f5c43937",
+    "offsets": null,
+    "pid": "c20417b455b4c9d1211e",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "00c7fa8977a403a468ef",
+    "whitespace_only": false
+  },
+  "main/base/26b253752837f50b": {
+    "answer": "August 22, 1980",
+    "judge": "285c5e887482868b1375",
+    "offsets": null,
+    "pid": "998a8211383bed7e3975",
+    "quote": null,
+    "source": 4,
+    "status": "answer",
+    "uid": "02488be1bebf3d6e24c3",
+    "whitespace_only": false
+  },
+  "main/base/26db64cd46c991f7": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "6ddc113ff78745a562b8",
+    "whitespace_only": false
+  },
+  "main/base/2859c4bd39077976": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "63898ab157d11b235a3a",
+    "whitespace_only": false
+  },
+  "main/base/29b1de0a1a6089c2": {
+    "answer": "3",
+    "judge": "080c961227fe9f6d263c",
+    "offsets": null,
+    "pid": "2606d3c8551f8cf71ba6",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "68d9832d08222187cfa3",
+    "whitespace_only": false
+  },
+  "main/base/2a0692c0a5140fa5": {
+    "answer": "Sara Gilbert",
+    "judge": "a31d6bfd9354f2884308",
+    "offsets": null,
+    "pid": "6edae47e60e32c290fe7",
+    "quote": null,
+    "source": 3,
+    "status": "answer",
+    "uid": "da0df1be13c091fcd07d",
+    "whitespace_only": false
+  },
+  "main/base/2b5c243835bd7abd": {
+    "answer": "Christopher Lloyd",
+    "judge": "5d8c2f67614aa9228f78",
+    "offsets": null,
+    "pid": "d2155da441f8d1c68cd1",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "39cf69c05f5df9705a10",
+    "whitespace_only": false
+  },
+  "main/base/2b912a68ebd6022c": {
+    "answer": "Superstition Mountains",
+    "judge": "a2bd8cbda59b48f18d43",
+    "offsets": null,
+    "pid": "8d5054cbb4efd03a178c",
+    "quote": null,
+    "source": 3,
+    "status": "answer",
+    "uid": "0fb101f17678c667575c",
+    "whitespace_only": false
+  },
+  "main/base/2c208452d330d6c0": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "eb4e7d5bd773373c265f",
+    "whitespace_only": false
+  },
+  "main/base/2c4775e51b185c00": {
+    "answer": "Jacob Packer",
+    "judge": "e1b9406a16d82cdf9fb2",
+    "offsets": null,
+    "pid": "bc48c9649a133165f267",
+    "quote": null,
+    "source": 3,
+    "status": "answer",
+    "uid": "e000cc25aad8ab8cb45c",
+    "whitespace_only": false
+  },
+  "main/base/2c5063d7f2a60fdf": {
+    "answer": "eight",
+    "judge": "0e2f4c288b53d8fcf030",
+    "offsets": null,
+    "pid": "9ceae47a9a7afa14bbbc",
+    "quote": null,
+    "source": 3,
+    "status": "answer",
+    "uid": "585e6149afc35d10932a",
+    "whitespace_only": false
+  },
+  "main/base/2c7d40d89588ad28": {
+    "answer": "Paris",
+    "judge": "f8bc78fb05b98493b144",
+    "offsets": null,
+    "pid": "554b27717e8f8a9ef5af",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "e933a0540bf6fc736d02",
+    "whitespace_only": false
+  },
+  "main/base/2cc0423cc9d7ecf7": {
+    "answer": "Armstrong",
+    "judge": "5a69b68710c48c273875",
+    "offsets": null,
+    "pid": "9d84f025628c26871a93",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "6f9de4a113d7bb221887",
+    "whitespace_only": false
+  },
+  "main/base/2e57a352802a47f5": {
+    "answer": "29 March 2017",
+    "judge": "9442c11c9f20f3c05da3",
+    "offsets": null,
+    "pid": "9ff26374d77254336b60",
+    "quote": null,
+    "source": 5,
+    "status": "answer",
+    "uid": "ca57c2a9e2e9dd6aa777",
+    "whitespace_only": false
+  },
+  "main/base/2e65b86171360587": {
+    "answer": "1998",
+    "judge": "84410c9a31f1d38fc978",
+    "offsets": null,
+    "pid": "9abe66835595ce2dbc86",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "ebef8e066e4a3583e064",
+    "whitespace_only": false
+  },
+  "main/base/2f149b3e4e810553": {
+    "answer": "Philip Seymour Hoffman",
+    "judge": "6860cbc34604cecc2818",
+    "offsets": null,
+    "pid": "c94ad2df547db753dcc4",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "07a3257c7bb97e271ead",
+    "whitespace_only": false
+  },
+  "main/base/2f45ebd414da226f": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "9d50f420beb929d9be5e",
+    "whitespace_only": false
+  },
+  "main/base/2f7f53692a5169da": {
+    "answer": "a disc or ring orbiting an astronomical object that is composed of solid material such as dust and moonlets",
+    "judge": "2e0962c8544ca1ca17a8",
+    "offsets": null,
+    "pid": "8a0ddf7728e7efb30306",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "77b6e5d36447d7103d9f",
+    "whitespace_only": false
+  },
+  "main/base/31937ed31e39bb44": {
+    "answer": "James Chadwick",
+    "judge": "5629def91d1c6ce15a51",
+    "offsets": null,
+    "pid": "49b0d56ad59533d0b300",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "605b1ee4de334b4eb8bd",
+    "whitespace_only": false
+  },
+  "main/base/321d510ba8006f81": {
+    "answer": "18",
+    "judge": "ce537684bfb4170945b8",
+    "offsets": null,
+    "pid": "e1fe0bf1e88e5d7c3276",
+    "quote": null,
+    "source": 3,
+    "status": "answer",
+    "uid": "53177e8f18bbf1665ef0",
+    "whitespace_only": false
+  },
+  "main/base/327ece14f80637da": {
+    "answer": "naos",
+    "judge": "98e2119409da105cdede",
+    "offsets": null,
+    "pid": "4398b65244d562889970",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "3e9a52371aae3a0f7105",
+    "whitespace_only": false
+  },
+  "main/base/3312eb97435e4a72": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "becdf99aa0ce3961dc1f",
+    "whitespace_only": false
+  },
+  "main/base/338f5d44809618a8": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "250a4afea32241e241eb",
+    "whitespace_only": false
+  },
+  "main/base/34316588d96531e3": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "0ad54c87cc20a893865a",
+    "whitespace_only": false
+  },
+  "main/base/351c0be28bed3b6f": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "0d234d4902aca5003068",
+    "whitespace_only": false
+  },
+  "main/base/35da44eef1ce2f1a": {
+    "answer": "four",
+    "judge": "3452a2470e6e5f37861f",
+    "offsets": null,
+    "pid": "eab7d2711c32c6aaab58",
+    "quote": null,
+    "source": 4,
+    "status": "answer",
+    "uid": "a6e7e14d8d2405441c57",
+    "whitespace_only": false
+  },
+  "main/base/3611220539438d47": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "6ea677815bfe7298da8b",
+    "whitespace_only": false
+  },
+  "main/base/3683698e9c7bbe2f": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "12c3b8877007ad132d01",
+    "whitespace_only": false
+  },
+  "main/base/36f95dbd5e535804": {
+    "answer": "Ahmed Raza Khan Barelvi",
+    "judge": "884884d6428532a7608f",
+    "offsets": null,
+    "pid": "e27ad95c70bf1fe206d8",
+    "quote": null,
+    "source": 4,
+    "status": "answer",
+    "uid": "8fd078b26d1110865b10",
+    "whitespace_only": false
+  },
+  "main/base/38b278b2462d6dbc": {
+    "answer": "Ramanaa",
+    "judge": "f8b9c8fcd179ec14c8a0",
+    "offsets": null,
+    "pid": "0dfceb60a7d0431b3122",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "340c14a7848ff99bc7b6",
+    "whitespace_only": false
+  },
+  "main/base/394e255a516472c9": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "4f2b15b02d367543a841",
+    "whitespace_only": false
+  },
+  "main/base/395ca9dafb815522": {
+    "answer": "Westbury-on-Severn",
+    "judge": "5aef23ba8ab64d5926ae",
+    "offsets": null,
+    "pid": "d82ced0faf0ebc1557d8",
+    "quote": null,
+    "source": 4,
+    "status": "answer",
+    "uid": "e06fce8f6a19a35f9d49",
+    "whitespace_only": false
+  },
+  "main/base/396e5f1be1d9e1f2": {
+    "answer": "the Ramones",
+    "judge": "b68ab06718cdab3250cc",
+    "offsets": null,
+    "pid": "e035e6ee2e5642681f5f",
+    "quote": null,
+    "source": 3,
+    "status": "answer",
+    "uid": "003b35162479390792a7",
+    "whitespace_only": false
+  },
+  "main/base/3a18eb55ecaf5b9c": {
+    "answer": "550 billion US gallons",
+    "judge": "c71e7ff967364da13aba",
+    "offsets": null,
+    "pid": "5cd7fd2494bae6d6d8ad",
+    "quote": null,
+    "source": 4,
+    "status": "answer",
+    "uid": "893c6dfe9d0646673aa3",
+    "whitespace_only": false
+  },
+  "main/base/3b6b4fa348cef88a": {
+    "answer": "14 December 1972 UTC",
+    "judge": "df1058d6308bdb19e7bf",
+    "offsets": null,
+    "pid": "aebf26f21e09abf3b0a7",
+    "quote": null,
+    "source": 5,
+    "status": "answer",
+    "uid": "93be55d9270b8a391461",
+    "whitespace_only": false
+  },
+  "main/base/3b759ed6b1ebc823": {
+    "answer": "extreme circumstances",
+    "judge": "0459c59491b775efae01",
+    "offsets": null,
+    "pid": "4e40a6aeadb8052c5129",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "3726a300ac7864b109d4",
+    "whitespace_only": false
+  },
+  "main/base/3b8ef8f3b9a912b6": {
+    "answer": "Judy Collins",
+    "judge": "361dd4ced390d9dd1f2f",
+    "offsets": null,
+    "pid": "bf1efca15f6fb5882e98",
+    "quote": null,
+    "source": 5,
+    "status": "answer",
+    "uid": "352354231689ac3a38ad",
+    "whitespace_only": false
+  },
+  "main/base/3bcf519f835ef5f9": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "84977f8cbded098018e6",
+    "whitespace_only": false
+  },
+  "main/base/3dd2536245b9a8e2": {
+    "answer": "1979",
+    "judge": "83b50e316c22f009a395",
+    "offsets": null,
+    "pid": "baf620e4a2470ec35f5f",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "5a9048db9e16705d5c9f",
+    "whitespace_only": false
+  },
+  "main/base/40579b7a78b456ce": {
+    "answer": "Mickey Mantle",
+    "judge": "1f1ae414a6cc4af64fc6",
+    "offsets": null,
+    "pid": "3071916a4a6f50dc5b57",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "e0adf6627d13766a355e",
+    "whitespace_only": false
+  },
+  "main/base/418275a218a71c5d": {
+    "answer": "January 2017",
+    "judge": "68afa47273cfc157e84e",
+    "offsets": null,
+    "pid": "0eb7109a853c4960290f",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "921a0a63948a13eda41c",
+    "whitespace_only": false
+  },
+  "main/base/41cb7618a63407b9": {
+    "answer": "Mandate of Heaven",
+    "judge": "19ed36009ab31d69d140",
+    "offsets": null,
+    "pid": "7ab1f9974387b7686453",
+    "quote": null,
+    "source": 3,
+    "status": "answer",
+    "uid": "c600b87d59c9339d0124",
+    "whitespace_only": false
+  },
+  "main/base/42a1cdf29eab876a": {
+    "answer": "Graham McTavish",
+    "judge": "699c1fb5108d1f737220",
+    "offsets": null,
+    "pid": "df0ffb86bda7b6cfea72",
+    "quote": null,
+    "source": 3,
+    "status": "answer",
+    "uid": "056134858a3df21a09f6",
+    "whitespace_only": false
+  },
+  "main/base/457dadd1925b6649": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "945b4cf85e4c92303234",
+    "whitespace_only": false
+  },
+  "main/base/45befd5c7f9a1174": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "4b23fdce732c7d5e06fb",
+    "whitespace_only": false
+  },
+  "main/base/468482d745e84304": {
+    "answer": "temperature",
+    "judge": "d7f14292df4e01bff2aa",
+    "offsets": null,
+    "pid": "fcdac8dcc28ccb5c37d2",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "e85686c5d9a112065e08",
+    "whitespace_only": false
+  },
+  "main/base/468eab7ddd2f5610": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "b2e5728be8ac8e591b66",
+    "whitespace_only": false
+  },
+  "main/base/47790e53fc454d24": {
+    "answer": "18 July 2022",
+    "judge": "dcc8dcb8976903c5647a",
+    "offsets": null,
+    "pid": "77929af17cfada49c11e",
+    "quote": null,
+    "source": 5,
+    "status": "answer",
+    "uid": "460125f94bbad5eb869e",
+    "whitespace_only": false
+  },
+  "main/base/47d6319b9903630f": {
+    "answer": "$75,000",
+    "judge": "d838c580f22cb987ed56",
+    "offsets": null,
+    "pid": "78194e5308c2998e4960",
+    "quote": null,
+    "source": 4,
+    "status": "answer",
+    "uid": "3de40813a37d089dec5b",
+    "whitespace_only": false
+  },
+  "main/base/4839959255098e54": {
+    "answer": "marginal or set away from the margin on the frond lamina",
+    "judge": "d0a99a5380151003bc6e",
+    "offsets": null,
+    "pid": "cf58e9ece094838ac9f7",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "db5bc529f8884402eeeb",
+    "whitespace_only": false
+  },
+  "main/base/4d6310aee1e6de9c": {
+    "answer": "StubHub Center",
+    "judge": "0f3b820e6ea12a8f2645",
+    "offsets": null,
+    "pid": "d982dce0745b73e7210e",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "298acfcab5f51f8138e9",
+    "whitespace_only": false
+  },
+  "main/base/4e03166dc10fb4d8": {
+    "answer": "23 September 1889",
+    "judge": "0a154925630e38ba7b55",
+    "offsets": null,
+    "pid": "9b28010963c53ec6ec90",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "2be49097c280b69aeb59",
+    "whitespace_only": false
+  },
+  "main/base/4ea057ff7d5d5527": {
+    "answer": "the Supreme Court of Japan",
+    "judge": "5e0fc4a9a09e43b243b5",
+    "offsets": null,
+    "pid": "3bf365eebf2240f80197",
+    "quote": null,
+    "source": 4,
+    "status": "answer",
+    "uid": "e95ad00c16075cb690d8",
+    "whitespace_only": false
+  },
+  "main/base/4eb85409b77b0fb9": {
+    "answer": "In Time",
+    "judge": "85cd2db7a711c1f92e86",
+    "offsets": null,
+    "pid": "9c4908f78056198954af",
+    "quote": null,
+    "source": 3,
+    "status": "answer",
+    "uid": "2736bf2747e22272953c",
+    "whitespace_only": false
+  },
+  "main/base/4f9dd325755c7c0c": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "19dce247130d1bbc8780",
+    "whitespace_only": false
+  },
+  "main/base/51e798814f45dcea": {
+    "answer": "Icarus",
+    "judge": "930fca81d79bf6c88674",
+    "offsets": null,
+    "pid": "9a2cd80e51d43488abad",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "ab42d1c0f129e18189b0",
+    "whitespace_only": false
+  },
+  "main/base/528d85c47c2ec8a5": {
+    "answer": "to override certain portions of the Charter",
+    "judge": "53ecb9dfa533b593d435",
+    "offsets": null,
+    "pid": "594995b84eccbec1dd22",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "4badce938fd4ac5309be",
+    "whitespace_only": false
+  },
+  "main/base/52fdff68776e663b": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "5beb44f2d133b5def7df",
+    "whitespace_only": false
+  },
+  "main/base/534d49be927305a7": {
+    "answer": "Carolyn Jones",
+    "judge": "225f96f51b099b910170",
+    "offsets": null,
+    "pid": "43be138e7666ec475383",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "f0789f12b7f60c072c58",
+    "whitespace_only": false
+  },
+  "main/base/5362bc69eedaeb55": {
+    "answer": "six",
+    "judge": "527cf279bc0a91dd9b6d",
+    "offsets": null,
+    "pid": "1ab087d3233879b0d118",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "049b8181a1d7d889a322",
+    "whitespace_only": false
+  },
+  "main/base/536cf051f240ff5c": {
+    "answer": "James Lafferty",
+    "judge": "47b636a7511cb6b2a096",
+    "offsets": null,
+    "pid": "0e42bd369f08131caca8",
+    "quote": null,
+    "source": 4,
+    "status": "answer",
+    "uid": "11bf4c2c010528f91068",
+    "whitespace_only": false
+  },
+  "main/base/54319db7b09cd27f": {
+    "answer": "Sylvester Stallone",
+    "judge": "181eb338c2505842dcab",
+    "offsets": null,
+    "pid": "65da6ad264d9d44cfb3f",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "e7c3d52c4d85813f533c",
+    "whitespace_only": false
+  },
+  "main/base/56d84cb6e2517a4a": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "9a0e39ec77a8c2303cb4",
+    "whitespace_only": false
+  },
+  "main/base/56f4ce1883795999": {
+    "answer": "Universal Pictures",
+    "judge": "30d27b80e40c4e8fbb7c",
+    "offsets": null,
+    "pid": "2cbdf8b8425e14919c4f",
+    "quote": null,
+    "source": 3,
+    "status": "answer",
+    "uid": "4ffceb25b7042eafdfcb",
+    "whitespace_only": false
+  },
+  "main/base/57ae6029de3ed850": {
+    "answer": "Pat Walshe",
+    "judge": "1de7541c32e23e247137",
+    "offsets": null,
+    "pid": "e31a8c67a7667850fda1",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "8a313256441796d0d5f6",
+    "whitespace_only": false
+  },
+  "main/base/585b41edc27a3a3b": {
+    "answer": "in interphase",
+    "judge": "cc897ed0137c27a89266",
+    "offsets": null,
+    "pid": "886bdb3c01576e9f574f",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "e70656f97009a52d0b69",
+    "whitespace_only": false
+  },
+  "main/base/588120457bffcf48": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "30e81c7718ade98b5e99",
+    "whitespace_only": false
+  },
+  "main/base/597b95e0f7d484fb": {
+    "answer": "Gertrude Niesen",
+    "judge": "067d4a447baa27e5f957",
+    "offsets": null,
+    "pid": "f852e544a00fccf5ac19",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "6ee146a0528a301117bf",
+    "whitespace_only": false
+  },
+  "main/base/5a3e2595bc45d6ba": {
+    "answer": "balance sheet",
+    "judge": "92306958a3f105910882",
+    "offsets": null,
+    "pid": "058cbea0101628ec0981",
+    "quote": null,
+    "source": 3,
+    "status": "answer",
+    "uid": "29796702b2b15d012beb",
+    "whitespace_only": false
+  },
+  "main/base/5bc2f1a862c3709d": {
+    "answer": "100 ° C",
+    "judge": "1fdd62aa126d189cfb15",
+    "offsets": null,
+    "pid": "7e2f2b7020454f2cc452",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "95bcf6f3fbae51018d97",
+    "whitespace_only": false
+  },
+  "main/base/5c2040670c71215f": {
+    "answer": "March 31",
+    "judge": "035ae48ee4ca71a7cc31",
+    "offsets": null,
+    "pid": "f12785a8e4c9c16e0c52",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "512d779a35a94b213522",
+    "whitespace_only": false
+  },
+  "main/base/5c6695fa281230aa": {
+    "answer": "luminal diameter . 15–. 25 mm",
+    "judge": "cab55064e1ed3b771325",
+    "offsets": null,
+    "pid": "5a3fb25d01cb5913bc63",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "8cec63bdf9f11680cc61",
+    "whitespace_only": false
+  },
+  "main/base/5c716057d511fada": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "0699273abc97664bafab",
+    "whitespace_only": false
+  },
+  "main/base/5c82c36763e7af91": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "92d4281c64f30dac27da",
+    "whitespace_only": false
+  },
+  "main/base/5d40dedfa246ce4d": {
+    "answer": "3D model",
+    "judge": "12e5ede08cabd0c20561",
+    "offsets": null,
+    "pid": "c1c7d37c8e9dad122cdf",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "d9bc69d2e6726bc8a953",
+    "whitespace_only": false
+  },
+  "main/base/5e3c2b998887ac89": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "e2b42c58274fa73018d4",
+    "whitespace_only": false
+  },
+  "main/base/5e891e717f25444d": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "76d38a08ee433377910b",
+    "whitespace_only": false
+  },
+  "main/base/5f21ed730b3ba715": {
+    "answer": "βασκανία",
+    "judge": "5c9622224b3ff4d02c05",
+    "offsets": null,
+    "pid": "577edec7f8a6d789ee84",
+    "quote": null,
+    "source": 3,
+    "status": "answer",
+    "uid": "82f34df1a697ce5d0b9a",
+    "whitespace_only": false
+  },
+  "main/base/5fb8289c4bdbdded": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "9fcf0d9debd22d391322",
+    "whitespace_only": false
+  },
+  "main/base/5ff9de2bcd98dcea": {
+    "answer": "Caucasus Mountains",
+    "judge": "2c82bb5b70ffdebcc7c1",
+    "offsets": null,
+    "pid": "05e640f2eab0ff1b873b",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "59d8c53de55ba45d0a1a",
+    "whitespace_only": false
+  },
+  "main/base/60d85f275761acb6": {
+    "answer": "September 29, 2017",
+    "judge": "acdf8d06c355e438a4be",
+    "offsets": null,
+    "pid": "17843bf035039060076e",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "6195f9462d1deb60efe8",
+    "whitespace_only": false
+  },
+  "main/base/61b232d1e1479001": {
+    "answer": "business",
+    "judge": "cc49ed4d1032729281e4",
+    "offsets": null,
+    "pid": "2256c480214396b21c70",
+    "quote": null,
+    "source": 3,
+    "status": "answer",
+    "uid": "e975d837ed8d850120da",
+    "whitespace_only": false
+  },
+  "main/base/620cb1314608f592": {
+    "answer": "north",
+    "judge": "45804404c96854bcf42b",
+    "offsets": null,
+    "pid": "6c8b55154f4cf099ae2e",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "06b5a32daff18868e5b3",
+    "whitespace_only": false
+  },
+  "main/base/6261d80b80c98f49": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "d34def659680335f20cd",
+    "whitespace_only": false
+  },
+  "main/base/6274c2c3b4d0d40a": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "9b2d51c254bdcb753860",
+    "whitespace_only": false
+  },
+  "main/base/6380ce860ab4dbba": {
+    "answer": "Thomas Middleditch",
+    "judge": "c63acd0c6ad34b1176fe",
+    "offsets": null,
+    "pid": "1fde41a99e72e988eb07",
+    "quote": null,
+    "source": 3,
+    "status": "answer",
+    "uid": "3a6537ec1f1d45cf5de3",
+    "whitespace_only": false
+  },
+  "main/base/64ce78d56f0cf0d3": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "765c1cfa40b953e42d33",
+    "whitespace_only": false
+  },
+  "main/base/66b327115488b32e": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "d3b1e0cd53a684ff2eb6",
+    "whitespace_only": false
+  },
+  "main/base/67126f946dbcd864": {
+    "answer": "Bhimrao Ramji Ambedkar",
+    "judge": "abffa07eb230a8755ef0",
+    "offsets": null,
+    "pid": "66a29e1c4debd2ab8cc1",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "a58002ce7f0c48ecb24e",
+    "whitespace_only": false
+  },
+  "main/base/69c743806113034b": {
+    "answer": "* Note that Monica Seles is included twice due to change of citizenship .",
+    "judge": "2f58d273d6c914ba6f1d",
+    "offsets": null,
+    "pid": "dc68350d727333b7e30f",
+    "quote": null,
+    "source": 5,
+    "status": "answer",
+    "uid": "7b7ed2876eb87994ecdc",
+    "whitespace_only": false
+  },
+  "main/base/6bb73b42bd2243b6": {
+    "answer": "change of Mind",
+    "judge": "5139accdb2c26f67ab98",
+    "offsets": null,
+    "pid": "1797b16f735631b8fac5",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "d0d3fd3a48fd103977ef",
+    "whitespace_only": false
+  },
+  "main/base/6cf7a54f04d35c75": {
+    "answer": "C",
+    "judge": "cfe9edec33fb51a14056",
+    "offsets": null,
+    "pid": "062dc352c42401b9ef5e",
+    "quote": null,
+    "source": 3,
+    "status": "answer",
+    "uid": "c6243ae79edae23ebd80",
+    "whitespace_only": false
+  },
+  "main/base/6d18c41992022a3f": {
+    "answer": "It can recover many kinds of passwords using methods such as network packet sniffing , cracking various password hashes by using methods such as dictionary attacks , brute force and cryptanalysis attacks .",
+    "judge": "dc6c39cb69770bef24fa",
+    "offsets": null,
+    "pid": "68b88d9317dc197867f1",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "03da1eb38c37ed6e6eaa",
+    "whitespace_only": false
+  },
+  "main/base/6db3fd92e1984d96": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "361f9a383c871462d76d",
+    "whitespace_only": false
+  },
+  "main/base/6fe1ef8f57b59039": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "85c2dca283f87e1d965b",
+    "whitespace_only": false
+  },
+  "main/base/71ed93c3cf7d0eda": {
+    "answer": "Werner Ruchti",
+    "judge": "887922ce758a4c714691",
+    "offsets": null,
+    "pid": "e3ebbe2be701dbb34c22",
+    "quote": null,
+    "source": 2,
+    "status": "answer",
+    "uid": "d191c5a18207ac36f9b2",
+    "whitespace_only": false
+  },
+  "main/base/73845c4b6d9a1691": {
+    "answer": "Carlos Alan Autry Jr.",
+    "judge": "0bacfaa3086fccbead2e",
+    "offsets": null,
+    "pid": "695f4aa4e2186ce0a6ed",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "0b976ab83b62e9a5ebc1",
+    "whitespace_only": false
+  },
+  "main/base/73ef951dbd1d02c9": {
+    "answer": "Kirstjen Nielsen",
+    "judge": "fb9d2565650010400542",
+    "offsets": null,
+    "pid": "325cb5b7dab097b7a908",
+    "quote": null,
+    "source": 4,
+    "status": "answer",
+    "uid": "be621221c00533b0f556",
+    "whitespace_only": false
+  },
+  "main/base/74a51554a767b6ac": {
+    "answer": "gas",
+    "judge": "cf378bf0db4217d4c616",
+    "offsets": null,
+    "pid": "8a41295a98a17f653863",
+    "quote": null,
+    "source": 4,
+    "status": "answer",
+    "uid": "8b569667284ac5225ac4",
+    "whitespace_only": false
+  },
+  "remove/ask/0011b66d651473ba": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "fdcf2f3d3d6c2f167fb3",
+    "whitespace_only": false
+  },
+  "remove/ask/01528d25adbb6cd2": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "0ed420c8fdbcb4ea4dd2",
+    "whitespace_only": false
+  },
+  "remove/ask/0175a396eabcc1fa": {
+    "answer": "Yoo Sun",
+    "judge": null,
+    "offsets": null,
+    "pid": "219e03d5f02d49f0a36e",
+    "quote": "... Yoo Sun as Nana Hwang ( Penelope Garcia ) , Lee Sun - bin as Yoo Min - young ( Jennifer Jareau ) , and Go Yoon as Lee Han ( Spencer Reid ) .",
+    "source": 3,
+    "status": "answer",
+    "uid": "4d1e121a6e4b50b25cff",
+    "whitespace_only": false
+  },
+  "remove/ask/024c5a712dece0d9": {
+    "answer": "Edward I",
+    "judge": "1385ba5966ba9529b6b3",
+    "offsets": [
+      0,
+      234
+    ],
+    "pid": "d6def0215747c3e482f6",
+    "quote": "Concentric castles were widely copied across Europe , for instance when Edward I of England -- who had himself been on Crusade -- built castles in Wales in the late 13th century , four of the eight he founded had a concentric design .",
+    "source": 3,
+    "status": "answer",
+    "uid": "b152c5e79f4034b9a398",
+    "whitespace_only": false
+  },
+  "remove/ask/0338b1b9e5da6c69": {
+    "answer": "Ray Romano",
+    "judge": "fee713ab3d97c065199f",
+    "offsets": [
+      0,
+      163
+    ],
+    "pid": "dbbf32cd70fc2958d593",
+    "quote": "Ray Romano 's character sings a variation of the song while eating his wife 's braciole in the Everybody Loves Raymond episode , `` Debra Makes Something Good . ''",
+    "source": 1,
+    "status": "answer",
+    "uid": "b4018c093678f639018a",
+    "whitespace_only": false
+  },
+  "remove/ask/03f642d030efa299": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "31ecd0cda6c74571411c",
+    "whitespace_only": false
+  },
+  "remove/ask/053810520b712633": {
+    "answer": "1948",
+    "judge": "eb32889c264c345bb586",
+    "offsets": [
+      0,
+      196
+    ],
+    "pid": "a63c9b561f20fa0a171f",
+    "quote": "Sorry , Wrong Number is a 1948 American thriller film noir directed by Anatole Litvak and starring Barbara Stanwyck and Burt Lancaster . It tells the story of a woman who overhears a murder plot .",
+    "source": 3,
+    "status": "answer",
+    "uid": "256bc65e6a2afb2eaaaf",
+    "whitespace_only": false
+  },
+  "remove/ask/0571105fdc9d8baf": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "e7c968a4c7fef49600f7",
+    "whitespace_only": false
+  },
+  "remove/ask/05d3a9415acdd21b": {
+    "answer": "Robert Adamson",
+    "judge": "826f7cbc60c6c0cfbb4c",
+    "offsets": [
+      0,
+      203
+    ],
+    "pid": "99a089910a237f2cd7b8",
+    "quote": "In 2015 , Villanueva was cast in the newly created role of Luca Santori and is revealed to be the estranged husband of Marisa Sierras ( Sofia Pernas ) , the girlfriend of Noah Newman ( Robert Adamson ) .",
+    "source": 3,
+    "status": "answer",
+    "uid": "b39b41e3e63c8d4d4aa0",
+    "whitespace_only": false
+  },
+  "remove/ask/05edbfffe7b0c67e": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "5cf21875d63ec0615f97",
+    "whitespace_only": false
+  },
+  "remove/ask/060d273324e4fe5d": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "564fffea4a65632b6c9b",
+    "whitespace_only": false
+  },
+  "remove/ask/06dcb1ceb71870b1": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "broken",
+    "uid": "5965af1176fca0091de2",
+    "whitespace_only": false
+  },
+  "remove/ask/06e70b3107aabd61": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "da63e1744c289bcabcb8",
+    "whitespace_only": false
+  },
+  "remove/ask/07313e6768e2ae5f": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "b1a6df7f271de5a05420",
+    "whitespace_only": false
+  },
+  "remove/ask/09b25d3fee51860f": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "07d759bee7058717fedd",
+    "whitespace_only": false
+  },
+  "remove/ask/09f80d670dcbfc40": {
+    "answer": "Taylor Momsen",
+    "judge": "f7ba4d8fad0b564b7b68",
+    "offsets": [
+      0,
+      117
+    ],
+    "pid": "ea01d937015ab5b09086",
+    "quote": "In 2000 , Momsen played the role of Cindy Lou Who in Dr. Seuss ' How the Grinch Stole Christmas , her breakout role .",
+    "source": 2,
+    "status": "answer",
+    "uid": "ade21f2c2ce62a7890ba",
+    "whitespace_only": false
+  },
+  "remove/ask/0ac2e2a60e2167c6": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "fba6350076a7ad48da89",
+    "whitespace_only": false
+  },
+  "remove/ask/0baef2c121b9983b": {
+    "answer": "June 6",
+    "judge": "9c74ac1b8b23d57a9e97",
+    "offsets": [
+      365,
+      547
+    ],
+    "pid": "49d2cd965434abf48c93",
+    "quote": "On June 6 , the Ducks defeated the Senators 6 -- 2 at Honda Center to claim their first Stanley Cup in franchise history . Travis Moen was credited with the Cup game - winning goal .",
+    "source": 1,
+    "status": "answer",
+    "uid": "8e09645372c2304ccf67",
+    "whitespace_only": false
+  },
+  "remove/ask/0cb29ef17062d7a9": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "24a52d285842c7c06912",
+    "whitespace_only": false
+  },
+  "remove/ask/0d23f2428504c424": {
+    "answer": "Emilia Clarke",
+    "judge": null,
+    "offsets": null,
+    "pid": "c479a89ef990945bf659",
+    "quote": "In 2012 , he dated Game of Thrones star Emilia Clarke for about six months . MacFarlane is a fan of Game of Thrones , and the two remained friends after they broke up .",
+    "source": 5,
+    "status": "answer",
+    "uid": "aedba6af4beaf24b6770",
+    "whitespace_only": false
+  },
+  "remove/base/0011b66d651473ba": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "fcd78b72e4adef9aff4f",
+    "whitespace_only": false
+  },
+  "remove/base/01528d25adbb6cd2": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "b2f5c51f5a8ba6ae4d2b",
+    "whitespace_only": false
+  },
+  "remove/base/0175a396eabcc1fa": {
+    "answer": "Yoo Sun",
+    "judge": "cdc69eb8f5f2bf9cb458",
+    "offsets": null,
+    "pid": "219e03d5f02d49f0a36e",
+    "quote": null,
+    "source": 3,
+    "status": "answer",
+    "uid": "8adf558da80c64cbeef1",
+    "whitespace_only": false
+  },
+  "remove/base/024c5a712dece0d9": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "7917740ffca117fa7ae4",
+    "whitespace_only": false
+  },
+  "remove/base/0338b1b9e5da6c69": {
+    "answer": "Ray Romano",
+    "judge": "fee713ab3d97c065199f",
+    "offsets": null,
+    "pid": "dbbf32cd70fc2958d593",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "26827338d847f5ed9a53",
+    "whitespace_only": false
+  },
+  "remove/base/03f642d030efa299": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "97c051dcdf932300ed9a",
+    "whitespace_only": false
+  },
+  "remove/base/053810520b712633": {
+    "answer": "1948",
+    "judge": "8c7f26abdab48c5d3c90",
+    "offsets": null,
+    "pid": "a63c9b561f20fa0a171f",
+    "quote": null,
+    "source": 3,
+    "status": "answer",
+    "uid": "2540bce90eb3a0ca6289",
+    "whitespace_only": false
+  },
+  "remove/base/0571105fdc9d8baf": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "09a824cb75f694c05237",
+    "whitespace_only": false
+  },
+  "remove/base/05d3a9415acdd21b": {
+    "answer": "Robert Adamson",
+    "judge": "ce72895c33df2eb71561",
+    "offsets": null,
+    "pid": "99a089910a237f2cd7b8",
+    "quote": null,
+    "source": 3,
+    "status": "answer",
+    "uid": "8473cd350e16f32f375e",
+    "whitespace_only": false
+  },
+  "remove/base/05edbfffe7b0c67e": {
+    "answer": "North America",
+    "judge": "9a9a8b0dda6df5d34e33",
+    "offsets": null,
+    "pid": "5d620d4f0034884c16eb",
+    "quote": null,
+    "source": 4,
+    "status": "answer",
+    "uid": "0eddf691073cf784a65a",
+    "whitespace_only": false
+  },
+  "remove/base/060d273324e4fe5d": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "42c9c93a1df0c92e3634",
+    "whitespace_only": false
+  },
+  "remove/base/06dcb1ceb71870b1": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "broken",
+    "uid": "d8031bedfcbaddd53624",
+    "whitespace_only": false
+  },
+  "remove/base/06e70b3107aabd61": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "e568c2d4ec259683294d",
+    "whitespace_only": false
+  },
+  "remove/base/07313e6768e2ae5f": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "broken",
+    "uid": "a388592ce1c716de6ad1",
+    "whitespace_only": false
+  },
+  "remove/base/09b25d3fee51860f": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "malformed",
+    "uid": "480df129fb79784337f9",
+    "whitespace_only": false
+  },
+  "remove/base/09f80d670dcbfc40": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "broken",
+    "uid": "7aeb2b100d148f8e9b0c",
+    "whitespace_only": false
+  },
+  "remove/base/0ac2e2a60e2167c6": {
+    "answer": null,
+    "judge": null,
+    "offsets": null,
+    "pid": null,
+    "quote": null,
+    "source": null,
+    "status": "unknown",
+    "uid": "ac5b606c934b9edd2d06",
+    "whitespace_only": false
+  },
+  "remove/base/0baef2c121b9983b": {
+    "answer": "June 6",
+    "judge": "d27db808f1b3a69ac85b",
+    "offsets": null,
+    "pid": "49d2cd965434abf48c93",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "234b692ef1e4de6229c2",
+    "whitespace_only": false
+  },
+  "remove/base/0cb29ef17062d7a9": {
+    "answer": "Hiromi Iwasaki",
+    "judge": "531bf9fde63c9acc6fdb",
+    "offsets": null,
+    "pid": "ea6edb97a0f67872111c",
+    "quote": null,
+    "source": 1,
+    "status": "answer",
+    "uid": "38441076fe2d1448bc67",
+    "whitespace_only": false
+  },
+  "remove/base/0d23f2428504c424": {
+    "answer": "Emilia Clarke",
+    "judge": "c1c15526d2563a8f93fa",
+    "offsets": null,
+    "pid": "c479a89ef990945bf659",
+    "quote": null,
+    "source": 5,
+    "status": "answer",
+    "uid": "35ab213e680ba1746231",
+    "whitespace_only": false
+  }
+}

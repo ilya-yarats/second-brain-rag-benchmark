@@ -41,6 +41,10 @@ def tables(metrics):
         paired = metrics["paired"]["models"][model]
         arms = m["arms"]
         panels = {a: arms[a]["main"] for a in ARMS}
+        changes = m["prompt_changes"]
+        pair = changes["pairs"]
+        misses = m["nonliteral"]
+        loose = m["spacing_subset"]
         sections += [f"## Qwen {model.upper()}",
                      "All conditions have 200 questions, with 160 reference answers. "
                      "Accepted counts the reference paragraph even when the answer is wrong. "
@@ -59,6 +63,33 @@ def tables(metrics):
                                "unknown", "malformed", "broken", "not_verbatim", "unsupported",
                                "ambiguous", "invalid_verdict")), r["truncated"]]
                             for a, r in panels.items()]),
+                     "In the main panel, malformed outputs include "
+                     f"{changes['bare_nulls'].get('base', 0)} base and "
+                     f"{changes['bare_nulls'].get('ask', 0)} quote responses consisting of bare "
+                     "nulls only. These look like refusals but fail the object contract.",
+                     "### Before filtering",
+                     "Counts across all 200 paired requests. Answer equality uses the same "
+                     "normalization as the reference metric. Same source is a subset of same answer.",
+                     table(["Neither", "Base only", "Ask only", "Both, different answer",
+                            "Same answer", "Same answer and source"],
+                           [[pair.get(k, 0) for k in ("neither", "only_base", "only_ask",
+                                                     "different_answer", "same_answer",
+                                                     "same_answer_and_source")]]),
+                     f"Of {len(misses)} non-matching quotes, "
+                     f"{sum(bool(x['other']) for x in misses.values())} occur verbatim in another "
+                     f"displayed passage. Collapsing repeated whitespace recovers {m['whitespace_only']}. "
+                     f"Matching words and punctuation with their original case but ignoring spacing "
+                     f"gives {loose['n']} unique matches within the cited body. Their paragraph grades "
+                     f"are {counts(loose['support'])} (S / N / U), with {loose['benefit']} exact + S. "
+                     "These diagnostic sets can overlap. None changes an acceptance decision.",
+                     "### Where was the reference?",
+                     "S / N / U among deliveries. Hit and miss refer to an accepted location anywhere "
+                     "in the top five. A null annotation covers the original page only. These "
+                     "descriptive subgroups use the same fixed retrieval in all arms.",
+                     table(["Arm", *[f"{g.title()} ({arms['base']['retrieval'][g]['n']})"
+                                     for g in ("hit", "miss", "null")]],
+                           [[NAMES[a], *[counts(arms[a]["retrieval"][g]["support"])
+                                        for g in ("hit", "miss", "null")]] for a in ARMS]),
                      "### Paired changes",
                      "Each row is later minus earlier. Newly unsupported and prevented are "
                      "question-level flips. Intervals are descriptive 95% bounds, except the "
@@ -108,9 +139,11 @@ def tables(metrics):
                  "The suffix identifies the generator. The verification stage uses the other "
                  "size. Includes controls. A prompt shared between panels is executed once. "
                  "Timing excludes model loading, warmups and tokenization. Completion latency "
-                 "is measured from microbatch start. Peak is MLX allocation in GiB.",
-                 table(["Stage", "Calls", "Seconds", "Tokens out", "p50 ms", "p95 ms", "Peak GiB"],
-                       [[stage, d["calls"], d["seconds"], d["output_tokens"],
+                 "is measured from microbatch start. The timer for gen7 block 71 included an "
+                 "overnight pause. All six outputs count, but this block is excluded from "
+                 "durations and latency percentiles. Peak is MLX allocation in GiB.",
+                 table(["Stage", "Calls", "Timed", "Seconds", "Tokens out", "p50 ms", "p95 ms", "Peak GiB"],
+                       [[stage, d["calls"], d["timed_calls"], d["seconds"], d["output_tokens"],
                          round(d["latency_ms"]["median"]), round(d["latency_ms"]["p95"]),
                          round(d["peak_bytes"]/2**30, 2)] for stage, d in metrics["runtime"].items()])]
     return "\n\n".join(sections)+"\n"
@@ -119,8 +152,9 @@ def tables(metrics):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--write", action="store_true")
+    args = ap.parse_args()
     path = OUT / "TABLES.md"
     body = tables(load(OUT / "metrics.json"))
-    if ap.parse_args().write and not path.exists():
+    if args.write and not path.exists():
         path.write_text(body)
     require(path.read_text() == body, "Table drift")

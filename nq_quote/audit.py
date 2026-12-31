@@ -67,6 +67,7 @@ def packets(size, view):
 
 def combine():
     cards, _ = inventory()
+    ledgers = {}
     for letter in "ab":
         data = {}
         for path in sorted(CACHE.glob("blind-*.json")):
@@ -79,6 +80,10 @@ def combine():
                 for row in csv.DictReader(stream, delimiter="\t"):
                     data[row["id"]] = row
         require(cards.keys() == data.keys(), "Incomplete audit")
+        ledgers[letter] = data
+    require(all(not (OUT / f"audit_{letter}.tsv").exists() for letter in ledgers),
+            "Preserve the existing audit")
+    for letter, data in ledgers.items():
         with (OUT / f"audit_{letter}.tsv").open("x") as stream:
             writer = csv.DictWriter(stream, ("id", "label", "reason"), delimiter="\t", lineterminator="\n")
             writer.writeheader()
